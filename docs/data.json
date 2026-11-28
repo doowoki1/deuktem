@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T05:53:02+09:00",
- "generated_at_label": "11.29 05:53",
+ "generated_at": "2026-11-29T06:50:36+09:00",
+ "generated_at_label": "11.29 06:50",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -394,12 +394,12 @@
   },
   {
    "id": "sdk-ff05c39bdf84",
-   "name": "[클리어런스] 바겐슈타이거/까사베니/키친아트 외 100종",
+   "name": "[클리어런스] 조리도구 외 주방용품 베스트 100종",
    "price": 1900,
    "base_price": 2500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/6/8/8/8/5/YFWfP/9344168885_234036707.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/6/8/8/8/5/WmrZD/9344168885_244332724_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9344168885",
-   "category": "기타",
+   "category": "생활",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
@@ -408,8 +408,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-29T01:54:19+09:00",
+   "first_seen": "2026-11-29T06:50:36+09:00",
+   "last_seen": "2026-11-29T06:50:36+09:00",
    "history": [
     [
      "2026-11-29T01:54:19+09:00",
@@ -469,7 +469,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-11-29T04:57:33+09:00",
+   "last_seen": "2026-11-29T06:50:36+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -529,7 +529,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T22:33:44+09:00",
-   "last_seen": "2026-11-29T04:57:33+09:00",
+   "last_seen": "2026-11-29T06:50:36+09:00",
    "history": [
     [
      "2026-11-25T08:00:42+09:00",
@@ -589,7 +589,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T08:53:35+09:00",
-   "last_seen": "2026-11-28T22:02:04+09:00",
+   "last_seen": "2026-11-29T06:50:36+09:00",
    "history": [
     [
      "2026-11-25T08:00:42+09:00",
@@ -649,7 +649,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T08:55:29+09:00",
-   "last_seen": "2026-11-28T08:00:07+09:00",
+   "last_seen": "2026-11-29T06:50:36+09:00",
    "history": [
     [
      "2026-11-23T19:17:46+09:00",
@@ -819,7 +819,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-11-29T05:53:02+09:00",
+   "last_seen": "2026-11-29T06:50:36+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -1119,7 +1119,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T21:00:22+09:00",
-   "last_seen": "2026-11-29T03:55:03+09:00",
+   "last_seen": "2026-11-29T06:50:36+09:00",
    "history": [
     [
      "2026-11-26T21:06:12+09:00",
@@ -1688,8 +1688,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-29T00:51:42+09:00",
+   "first_seen": "2026-11-29T06:50:36+09:00",
+   "last_seen": "2026-11-29T06:50:36+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
