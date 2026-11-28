@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T06:50:36+09:00",
- "generated_at_label": "11.29 06:50",
+ "generated_at": "2026-11-29T07:49:17+09:00",
+ "generated_at_label": "11.29 07:49",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -529,7 +529,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T22:33:44+09:00",
-   "last_seen": "2026-11-29T06:50:36+09:00",
+   "last_seen": "2026-11-29T07:49:17+09:00",
    "history": [
     [
      "2026-11-25T08:00:42+09:00",
@@ -687,7 +687,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T00:08:48+09:00",
-   "last_seen": "2026-11-29T05:53:02+09:00",
+   "last_seen": "2026-11-29T07:49:17+09:00",
    "history": [
     [
      "2026-11-23T22:23:42+09:00",
@@ -725,7 +725,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T21:02:19+09:00",
-   "last_seen": "2026-11-29T02:50:08+09:00",
+   "last_seen": "2026-11-29T07:49:17+09:00",
    "history": [
     [
      "2026-11-24T07:57:33+09:00",
@@ -759,7 +759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T02:07:53+09:00",
-   "last_seen": "2026-11-29T02:50:08+09:00",
+   "last_seen": "2026-11-29T07:49:17+09:00",
    "history": [
     [
      "2026-11-23T17:41:05+09:00",
@@ -918,36 +918,6 @@
    ],
    "low": 3480,
    "high": 3480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c8736ccb1b1a",
-   "name": "고기느타리 버섯 300g 팩  SSG.COM",
-   "price": 3980,
-   "base_price": 3980,
-   "image": "https://sitem.ssgcdn.com/62/21/73/item/0000010732162_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000010732162",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-27T02:58:54+09:00",
-   "last_seen": "2026-11-27T06:58:52+09:00",
-   "history": [
-    [
-     "2026-11-26T13:05:38+09:00",
-     3980
-    ]
-   ],
-   "low": 3980,
-   "high": 3980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1119,7 +1089,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T21:00:22+09:00",
-   "last_seen": "2026-11-29T06:50:36+09:00",
+   "last_seen": "2026-11-29T07:49:17+09:00",
    "history": [
     [
      "2026-11-26T21:06:12+09:00",
@@ -1359,7 +1329,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-11-29T03:55:03+09:00",
+   "last_seen": "2026-11-29T07:49:17+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1479,7 +1449,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T19:57:41+09:00",
-   "last_seen": "2026-11-28T19:55:14+09:00",
+   "last_seen": "2026-11-29T07:49:17+09:00",
    "history": [
     [
      "2026-11-26T19:50:43+09:00",
@@ -1764,10 +1734,10 @@
   },
   {
    "id": "sdk-cac555883b3d",
-   "name": "청정라도 국내산 별미 전라도 석박지 5kg",
+   "name": "MD추천 전라도할매 국내산 원재료 별미 전라도 석박지 2kg",
    "price": 7800,
    "base_price": 9170,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/0/9/6/7/9/5/EdYSw/7401096795_B.jpg",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/9/6/7/9/5/ipMaP/7401096795_244531235_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7401096795",
    "category": "기타",
    "keyword": "",
@@ -1778,8 +1748,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-29T02:50:08+09:00",
+   "first_seen": "2026-11-29T07:49:17+09:00",
+   "last_seen": "2026-11-29T07:49:17+09:00",
    "history": [
     [
      "2026-11-29T02:50:08+09:00",
@@ -1818,6 +1788,36 @@
    ],
    "low": 8010,
    "high": 8010,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-756abd585223",
+   "name": "만두 골라담기",
+   "price": 8780,
+   "base_price": 8780,
+   "image": "https://img.cjthemarket.com/images/file/product/481/20260318111350106.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002735%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D35",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-29T07:49:17+09:00",
+   "history": [
+    [
+     "2026-11-29T07:49:17+09:00",
+     8780
+    ]
+   ],
+   "low": 8780,
+   "high": 8780,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
