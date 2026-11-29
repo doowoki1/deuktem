@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T13:00:01+09:00",
- "generated_at_label": "11.29 13:00",
+ "generated_at": "2026-11-29T14:10:42+09:00",
+ "generated_at_label": "11.29 14:10",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -28,8 +28,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-29T08:46:34+09:00",
+   "first_seen": "2026-11-29T14:10:42+09:00",
+   "last_seen": "2026-11-29T14:10:42+09:00",
    "history": [
     [
      "2026-11-29T08:46:34+09:00",
@@ -59,7 +59,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T08:00:07+09:00",
-   "last_seen": "2026-11-29T13:00:01+09:00",
+   "last_seen": "2026-11-29T14:10:42+09:00",
    "history": [
     [
      "2026-11-28T06:01:51+09:00",
@@ -191,7 +191,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-11-29T10:13:18+09:00",
+   "last_seen": "2026-11-29T14:10:42+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -260,36 +260,6 @@
    ],
    "low": 399,
    "high": 399,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-75579a6295a9",
-   "name": "[가희담] 6년근 고려홍삼정 기력스틱 30포 +쇼핑백[국내산 6년근/사양벌꿀,영지버섯 함유](2개이상 구매가능)",
-   "price": 417,
-   "base_price": 417,
-   "image": "http://www.eyoumall.co.kr/shop/img/goods650370.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D650370",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-11-27T13:08:10+09:00",
-   "history": [
-    [
-     "2026-11-26T03:56:06+09:00",
-     417
-    ]
-   ],
-   "low": 417,
-   "high": 417,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -461,7 +431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-11-29T06:50:36+09:00",
+   "last_seen": "2026-11-29T14:10:42+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -491,7 +461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T22:33:44+09:00",
-   "last_seen": "2026-11-29T13:00:01+09:00",
+   "last_seen": "2026-11-29T14:10:42+09:00",
    "history": [
     [
      "2026-11-25T08:00:42+09:00",
@@ -687,7 +657,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T21:02:19+09:00",
-   "last_seen": "2026-11-29T11:55:43+09:00",
+   "last_seen": "2026-11-29T14:10:42+09:00",
    "history": [
     [
      "2026-11-24T07:57:33+09:00",
@@ -1020,8 +990,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-28T14:05:16+09:00",
+   "first_seen": "2026-11-29T14:10:42+09:00",
+   "last_seen": "2026-11-29T14:10:42+09:00",
    "history": [
     [
      "2026-11-28T14:05:16+09:00",
@@ -1231,7 +1201,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T20:02:09+09:00",
-   "last_seen": "2026-11-29T11:55:43+09:00",
+   "last_seen": "2026-11-29T14:10:42+09:00",
    "history": [
     [
      "2026-11-25T15:04:26+09:00",
@@ -1330,36 +1300,6 @@
    ],
    "low": 4999,
    "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-699ea7a55296",
-   "name": "(골라담기) 아워홈 온더고 소고기 오색비빔밥 310g, 1개",
-   "price": 5090,
-   "base_price": 6980,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8168031235/B.jpg?124283053",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8168031235%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-27T11:59:44+09:00",
-   "last_seen": "2026-11-27T13:08:10+09:00",
-   "history": [
-    [
-     "2026-11-27T08:59:41+09:00",
-     5090
-    ]
-   ],
-   "low": 5090,
-   "high": 5090,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1840,6 +1780,66 @@
    ],
    "low": 9900,
    "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-507dac02866b",
+   "name": "오리온 고소미 70g, 5개 + 치즈크림 샌드 나 77g, 5개",
+   "price": 9900,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8614071818/B.webp?563344966",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8614071818%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-29T14:10:42+09:00",
+   "history": [
+    [
+     "2026-11-29T14:10:42+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-0f279e476efa",
+   "name": "오리온 예감 오리지널 64g, 10개",
+   "price": 10400,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167337169/B.webp?714901762",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167337169",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-29T14:10:42+09:00",
+   "history": [
+    [
+     "2026-11-29T14:10:42+09:00",
+     10400
+    ]
+   ],
+   "low": 10400,
+   "high": 10400,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
