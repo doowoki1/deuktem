@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T06:53:50+09:00",
- "generated_at_label": "11.30 06:53",
+ "generated_at": "2026-11-30T07:53:35+09:00",
+ "generated_at_label": "11.30 07:53",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -387,7 +387,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-11-30T06:53:50+09:00",
+   "last_seen": "2026-11-30T07:53:35+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -477,7 +477,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-11-30T04:58:42+09:00",
+   "last_seen": "2026-11-30T07:53:35+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -567,7 +567,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T08:55:29+09:00",
-   "last_seen": "2026-11-30T01:53:29+09:00",
+   "last_seen": "2026-11-30T07:53:35+09:00",
    "history": [
     [
      "2026-11-23T19:17:46+09:00",
@@ -643,7 +643,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T21:02:19+09:00",
-   "last_seen": "2026-11-30T05:54:38+09:00",
+   "last_seen": "2026-11-30T07:53:35+09:00",
    "history": [
     [
      "2026-11-24T07:57:33+09:00",
@@ -707,7 +707,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T10:18:04+09:00",
-   "last_seen": "2026-11-30T06:53:50+09:00",
+   "last_seen": "2026-11-30T07:53:35+09:00",
    "history": [
     [
      "2026-11-25T02:57:45+09:00",
@@ -737,7 +737,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-11-30T04:58:42+09:00",
+   "last_seen": "2026-11-30T07:53:35+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -917,7 +917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T21:00:22+09:00",
-   "last_seen": "2026-11-30T04:58:42+09:00",
+   "last_seen": "2026-11-30T07:53:35+09:00",
    "history": [
     [
      "2026-11-26T21:06:12+09:00",
@@ -947,7 +947,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-11-30T03:56:34+09:00",
+   "last_seen": "2026-11-30T07:53:35+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1071,6 +1071,36 @@
    "history": [
     [
      "2026-11-30T05:54:38+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-062447cdfd9e",
+   "name": "세레니끄 콜라겐 크림 50ml (캐비어함유)",
+   "price": 3999,
+   "base_price": 94000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261125/b/18.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659877%26amp%253Bmode%3Devent",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-30T07:53:35+09:00",
+   "history": [
+    [
+     "2026-11-30T07:53:35+09:00",
      3999
     ]
    ],
@@ -1427,7 +1457,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-11-30T03:56:34+09:00",
+   "last_seen": "2026-11-30T07:53:35+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
@@ -1826,36 +1856,6 @@
    ],
    "low": 8910,
    "high": 8910,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f815f9c9cd1d",
-   "name": "뉴트로지나 딥클린 젠틀 폼클렌저 100g x2+(증)아크네폼10g 2개",
-   "price": 9500,
-   "base_price": 27500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/9/1/5/9/4/xyXNF/9523791594_239294609_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9523791594%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-11-30T02:51:20+09:00",
-   "history": [
-    [
-     "2026-11-30T01:53:29+09:00",
-     9500
-    ]
-   ],
-   "low": 9500,
-   "high": 9500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
