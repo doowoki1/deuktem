@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T22:02:20+09:00",
- "generated_at_label": "11.29 22:02",
+ "generated_at": "2026-11-29T23:10:24+09:00",
+ "generated_at_label": "11.29 23:10",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -143,8 +143,8 @@
   {
    "id": "sdk-2b1a71232607",
    "name": "[B급] 프리차드 기버터 400g",
-   "price": 164,
-   "base_price": 164,
+   "price": 167,
+   "base_price": 167,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658960.jpeg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658960",
    "category": "식품",
@@ -157,7 +157,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T04:57:33+09:00",
-   "last_seen": "2026-11-29T22:02:20+09:00",
+   "last_seen": "2026-11-29T23:10:24+09:00",
    "history": [
     [
      "2026-11-29T02:50:08+09:00",
@@ -174,10 +174,14 @@
     [
      "2026-11-29T19:56:21+09:00",
      164
+    ],
+    [
+     "2026-11-29T23:10:24+09:00",
+     167
     ]
    ],
    "low": 155,
-   "high": 164,
+   "high": 167,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -635,7 +639,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T21:02:19+09:00",
-   "last_seen": "2026-11-29T14:10:42+09:00",
+   "last_seen": "2026-11-29T23:10:24+09:00",
    "history": [
     [
      "2026-11-24T07:57:33+09:00",
@@ -669,7 +673,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T02:07:53+09:00",
-   "last_seen": "2026-11-29T08:46:34+09:00",
+   "last_seen": "2026-11-29T23:10:24+09:00",
    "history": [
     [
      "2026-11-23T17:41:05+09:00",
@@ -789,7 +793,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T01:07:50+09:00",
-   "last_seen": "2026-11-29T18:57:10+09:00",
+   "last_seen": "2026-11-29T23:10:24+09:00",
    "history": [
     [
      "2026-11-27T22:19:56+09:00",
@@ -999,7 +1003,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T10:23:33+09:00",
-   "last_seen": "2026-11-29T22:02:20+09:00",
+   "last_seen": "2026-11-29T23:10:24+09:00",
    "history": [
     [
      "2026-11-26T19:50:43+09:00",
@@ -1103,36 +1107,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-b995fe1e415b",
-   "name": "프로스펙스 메타 넥워머 블랙 동계 방한용품 러닝 조깅 (메타넥워머-BK)",
-   "price": 4830,
-   "base_price": 6900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/3/1/5/8/1/HAEFx/6371231581_244289737_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6371231581",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-27T22:19:56+09:00",
-   "last_seen": "2026-11-27T22:19:56+09:00",
-   "history": [
-    [
-     "2026-11-27T21:00:22+09:00",
-     4830
-    ]
-   ],
-   "low": 4830,
-   "high": 4830,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-8153c6f04cb3",
    "name": "햇반 죽 골라담기",
    "price": 4980,
@@ -1209,7 +1183,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T19:57:41+09:00",
-   "last_seen": "2026-11-29T22:02:20+09:00",
+   "last_seen": "2026-11-29T23:10:24+09:00",
    "history": [
     [
      "2026-11-26T19:50:43+09:00",
@@ -1553,6 +1527,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-7dccb06ea18c",
+   "name": "[20%+T멤11%]살림시대 버블톡 변기클리너1+1 최저가 외 십일절 대특가!",
+   "price": 7920,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/9/8/1/5/DwFuA/5002059815_244227245_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5002059815%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-29T23:10:24+09:00",
+   "history": [
+    [
+     "2026-11-29T23:10:24+09:00",
+     7920
+    ]
+   ],
+   "low": 7920,
+   "high": 7920,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-ea9767e666f9",
    "name": "[2개입 색상선택가능]써니콘 아보 히알 멜팅 글로우 립 앤 치크 [6컬러]",
    "price": 8010,
@@ -1839,7 +1843,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T22:02:20+09:00",
-   "last_seen": "2026-11-29T22:02:20+09:00",
+   "last_seen": "2026-11-29T23:10:24+09:00",
    "history": [
     [
      "2026-11-29T13:00:01+09:00",
