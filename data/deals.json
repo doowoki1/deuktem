@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T10:13:18+09:00",
- "generated_at_label": "11.29 10:13",
+ "generated_at": "2026-11-29T11:55:43+09:00",
+ "generated_at_label": "11.29 11:55",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -409,7 +409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-11-29T08:46:34+09:00",
+   "last_seen": "2026-11-29T11:55:43+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -619,7 +619,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T16:40:46+09:00",
-   "last_seen": "2026-11-29T08:46:34+09:00",
+   "last_seen": "2026-11-29T11:55:43+09:00",
    "history": [
     [
      "2026-11-22T15:41:25+09:00",
@@ -725,7 +725,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T21:02:19+09:00",
-   "last_seen": "2026-11-29T07:49:17+09:00",
+   "last_seen": "2026-11-29T11:55:43+09:00",
    "history": [
     [
      "2026-11-24T07:57:33+09:00",
@@ -863,36 +863,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-1cabc097d2c4",
-   "name": "닭가슴살 골라담기",
-   "price": 3480,
-   "base_price": 3480,
-   "image": "https://img.cjthemarket.com/images/file/product/997/20260511173124599.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002450%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D19",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-27T10:23:33+09:00",
-   "history": [
-    [
-     "2026-11-27T10:23:33+09:00",
-     3480
-    ]
-   ],
-   "low": 3480,
-   "high": 3480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-96f61e56580c",
    "name": "닭가슴살 골라담기",
    "price": 3480,
@@ -918,66 +888,6 @@
    ],
    "low": 3480,
    "high": 3480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-bb9e5793e243",
-   "name": "지금부터 비타민B/밀크씨슬 샷 25ml*10개입 2종",
-   "price": 3999,
-   "base_price": 39000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261113/b/16-1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658612",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-24T06:56:19+09:00",
-   "last_seen": "2026-11-27T10:23:33+09:00",
-   "history": [
-    [
-     "2026-11-24T04:04:33+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8b15017e1c5f",
-   "name": "스와니브 멜라즈노 톤업미백 에센셜 커버쿠션 15g 2종",
-   "price": 3999,
-   "base_price": 29900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/13.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659258",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-25T01:21:18+09:00",
-   "last_seen": "2026-11-27T10:23:33+09:00",
-   "history": [
-    [
-     "2026-11-24T07:57:33+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1268,8 +1178,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-27T17:32:56+09:00",
+   "first_seen": "2026-11-29T11:55:43+09:00",
+   "last_seen": "2026-11-29T11:55:43+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1359,7 +1269,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T20:02:09+09:00",
-   "last_seen": "2026-11-29T04:57:33+09:00",
+   "last_seen": "2026-11-29T11:55:43+09:00",
    "history": [
     [
      "2026-11-25T15:04:26+09:00",
@@ -1583,6 +1493,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-f4d516827598",
+   "name": "냉동간식 골라담기",
+   "price": 5480,
+   "base_price": 5480,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002734%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D25",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-29T11:55:43+09:00",
+   "history": [
+    [
+     "2026-11-29T11:55:43+09:00",
+     5480
+    ]
+   ],
+   "low": 5480,
+   "high": 5480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-ab5bcb2e7400",
    "name": "스포메틱스 모이스춰라이징 코코넛 오일 바디 고보습 로션 300ml",
    "price": 5999,
@@ -1659,7 +1599,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T23:08:28+09:00",
-   "last_seen": "2026-11-28T23:08:28+09:00",
+   "last_seen": "2026-11-29T11:55:43+09:00",
    "history": [
     [
      "2026-11-28T19:55:14+09:00",
@@ -1763,6 +1703,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-69bbd31088cc",
+   "name": "오리온 치킨팝 닭강정 65g, 10개",
+   "price": 8900,
+   "base_price": 12900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9201133826/B.webp?72386042",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9201133826%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-29T11:55:43+09:00",
+   "history": [
+    [
+     "2026-11-29T11:55:43+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-155bda904a8e",
    "name": "유나네농장 제주 초고당도 조생귤 10kg",
    "price": 9700,
@@ -1848,6 +1818,36 @@
    ],
    "low": 9900,
    "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "가전",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-29T11:55:43+09:00",
+   "history": [
+    [
+     "2026-11-29T11:55:43+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
