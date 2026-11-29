@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T17:55:36+09:00",
- "generated_at_label": "11.29 17:55",
+ "generated_at": "2026-11-29T18:57:10+09:00",
+ "generated_at_label": "11.29 18:57",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -435,7 +435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T22:33:44+09:00",
-   "last_seen": "2026-11-29T14:10:42+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
      "2026-11-25T08:00:42+09:00",
@@ -525,7 +525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T16:40:46+09:00",
-   "last_seen": "2026-11-29T13:00:01+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
      "2026-11-22T15:41:25+09:00",
@@ -593,7 +593,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T00:08:48+09:00",
-   "last_seen": "2026-11-29T13:00:01+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
      "2026-11-23T22:23:42+09:00",
@@ -695,7 +695,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T10:18:04+09:00",
-   "last_seen": "2026-11-29T08:46:34+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
      "2026-11-25T02:57:45+09:00",
@@ -785,7 +785,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T01:07:50+09:00",
-   "last_seen": "2026-11-29T17:55:36+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
      "2026-11-27T22:19:56+09:00",
@@ -815,7 +815,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T19:59:11+09:00",
-   "last_seen": "2026-11-29T17:55:36+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
      "2026-11-24T16:22:13+09:00",
@@ -995,7 +995,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T10:23:33+09:00",
-   "last_seen": "2026-11-29T05:53:02+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
      "2026-11-26T19:50:43+09:00",
@@ -1205,7 +1205,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-11-29T08:46:34+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1730,10 +1730,10 @@
   },
   {
    "id": "sdk-873c2667e750",
-   "name": "티젠 카페 NEW오르조/콤부차/ 외 9,900 골라담기",
+   "name": "티젠 카페 NEW 말차라떼/무카페인 오르조 9,900 골라담기",
    "price": 9900,
    "base_price": 13200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/6/9/8/8/8/ecbBJ/8652469888_241520389_05.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/6/9/8/8/8/DRrVB/8652469888_244414224_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8652469888%3FtrTypeCd%3D42",
    "category": "식품",
    "keyword": "",
@@ -1744,8 +1744,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-29T13:00:01+09:00",
+   "first_seen": "2026-11-29T18:57:10+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
      "2026-11-29T13:00:01+09:00",
@@ -1819,12 +1819,12 @@
    "best_price": true
   },
   {
-   "id": "sdk-68708106c302",
-   "name": "오리온 예감 치즈 64g, 10개",
-   "price": 10400,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167340841/B.webp?495650262",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167340841",
+   "id": "sdk-b1ce1ddb4f23",
+   "name": "오리온 고소미, 70g, 10개",
+   "price": 9900,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167511417/B.webp?437878526",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167511417%3FtrTypeCd%3D42",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
@@ -1835,15 +1835,15 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-11-29T17:55:36+09:00",
+   "last_seen": "2026-11-29T18:57:10+09:00",
    "history": [
     [
-     "2026-11-29T17:55:36+09:00",
-     10400
+     "2026-11-29T18:57:10+09:00",
+     9900
     ]
    ],
-   "low": 10400,
-   "high": 10400,
+   "low": 9900,
+   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
