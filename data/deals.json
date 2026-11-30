@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T01:11:17+09:00",
- "generated_at_label": "12.01 01:11",
+ "generated_at": "2026-12-01T03:09:12+09:00",
+ "generated_at_label": "12.01 03:09",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -417,11 +417,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
+   "commission": "3%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-11-30T17:51:19+09:00",
+   "last_seen": "2026-12-01T03:09:12+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -1190,8 +1190,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-01T01:11:17+09:00",
+   "first_seen": "2026-12-01T03:09:12+09:00",
+   "last_seen": "2026-12-01T03:09:12+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -1251,7 +1251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-01T01:11:17+09:00",
+   "last_seen": "2026-12-01T03:09:12+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -1461,7 +1461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-11-30T05:54:38+09:00",
+   "last_seen": "2026-12-01T03:09:12+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1577,11 +1577,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
+   "commission": "3%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-11-30T07:53:35+09:00",
+   "last_seen": "2026-12-01T03:09:12+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
@@ -1715,6 +1715,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-b14f6497b17e",
+   "name": "오쎄 퍼퓸 헤어&바디 3종 기프트 세트(750ml x 3개)",
+   "price": 6999,
+   "base_price": 39000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261123/b/5.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659502",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-01T03:09:12+09:00",
+   "history": [
+    [
+     "2026-12-01T03:09:12+09:00",
+     6999
+    ]
+   ],
+   "low": 6999,
+   "high": 6999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-86501884b77d",
    "name": "[예일X하버드 키즈]가을 클리어런스 & 겨울 준비! / 겨울 아우터 기모 셋업 긴팔티 후드티 조거팬츠 백팩 모자 100종 모음",
    "price": 7430,
@@ -1830,36 +1860,6 @@
    ],
    "low": 7800,
    "high": 7800,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-7dccb06ea18c",
-   "name": "[20%+T멤11%]살림시대 버블톡 변기클리너1+1 최저가 외 십일절 대특가!",
-   "price": 7920,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/9/8/1/5/DwFuA/5002059815_244227245_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5002059815%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-29T23:10:24+09:00",
-   "history": [
-    [
-     "2026-11-29T23:10:24+09:00",
-     7920
-    ]
-   ],
-   "low": 7920,
-   "high": 7920,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
