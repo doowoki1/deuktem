@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T10:20:35+09:00",
- "generated_at_label": "11.30 10:20",
+ "generated_at": "2026-11-30T12:06:03+09:00",
+ "generated_at_label": "11.30 12:06",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -127,7 +127,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T04:02:29+09:00",
-   "last_seen": "2026-11-30T06:53:50+09:00",
+   "last_seen": "2026-11-30T12:06:03+09:00",
    "history": [
     [
      "2026-11-25T02:57:45+09:00",
@@ -387,7 +387,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-11-30T08:51:20+09:00",
+   "last_seen": "2026-11-30T12:06:03+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -605,7 +605,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T00:08:48+09:00",
-   "last_seen": "2026-11-30T10:20:35+09:00",
+   "last_seen": "2026-11-30T12:06:03+09:00",
    "history": [
     [
      "2026-11-23T22:23:42+09:00",
@@ -782,10 +782,10 @@
   },
   {
    "id": "sdk-767bdfb6ec9b",
-   "name": "부침가루 1kg",
+   "name": "백설 부침가루 1kg",
    "price": 3177,
    "base_price": 3380,
-   "image": "https://img.cjthemarket.com/images/file/product/043/20231220081144008.jpg",
+   "image": "https://img.cjthemarket.com/images/file/product/20260212/131_100131_1.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40134496%26ctgrId%3D%26plnId%3D400031%26giftSetEvntId%3D%26areaNum%3D1",
    "category": "기타",
    "keyword": "",
@@ -797,7 +797,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T08:51:20+09:00",
-   "last_seen": "2026-11-30T08:51:20+09:00",
+   "last_seen": "2026-11-30T12:06:03+09:00",
    "history": [
     [
      "2026-11-30T00:50:04+09:00",
@@ -917,7 +917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T19:50:43+09:00",
-   "last_seen": "2026-11-30T10:20:35+09:00",
+   "last_seen": "2026-11-30T12:06:03+09:00",
    "history": [
     [
      "2026-11-26T14:19:34+09:00",
@@ -1307,7 +1307,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-11-30T03:56:34+09:00",
+   "last_seen": "2026-11-30T12:06:03+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1547,7 +1547,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T06:50:36+09:00",
-   "last_seen": "2026-11-30T02:51:20+09:00",
+   "last_seen": "2026-11-30T12:06:03+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
