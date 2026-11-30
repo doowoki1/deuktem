@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T17:51:19+09:00",
- "generated_at_label": "11.30 17:51",
+ "generated_at": "2026-11-30T19:27:47+09:00",
+ "generated_at_label": "11.30 19:27",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -173,7 +173,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-11-30T04:58:42+09:00",
+   "last_seen": "2026-11-30T19:27:47+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -563,7 +563,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T16:40:46+09:00",
-   "last_seen": "2026-11-30T08:51:20+09:00",
+   "last_seen": "2026-11-30T19:27:47+09:00",
    "history": [
     [
      "2026-11-22T15:41:25+09:00",
@@ -703,7 +703,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T02:07:53+09:00",
-   "last_seen": "2026-11-30T15:21:38+09:00",
+   "last_seen": "2026-11-30T19:27:47+09:00",
    "history": [
     [
      "2026-11-23T17:41:05+09:00",
@@ -1033,7 +1033,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T18:56:04+09:00",
-   "last_seen": "2026-11-30T08:51:20+09:00",
+   "last_seen": "2026-11-30T19:27:47+09:00",
    "history": [
     [
      "2026-11-28T08:56:15+09:00",
@@ -1227,36 +1227,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-f1ed6894dd07",
-   "name": "[10%+~10%+T11%]리르 뽑아쓰는 퀵마스크팩 체험특가 외 베스트1+1&메이크업/스킨케어/헤어바디 득템찬스",
-   "price": 4410,
-   "base_price": 4900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/1/1/4/6/1/pPgjp/4017611461_242738336.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4017611461",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-28T02:58:23+09:00",
-   "last_seen": "2026-11-28T18:56:04+09:00",
-   "history": [
-    [
-     "2026-11-28T01:07:50+09:00",
-     4410
-    ]
-   ],
-   "low": 4410,
-   "high": 4410,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-4218673d7acc",
    "name": "삼립 미니 미니 꿀호떡 요요 192g  SSG.COM",
    "price": 4480,
@@ -1329,11 +1299,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
+   "commission": "3%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T20:02:09+09:00",
-   "last_seen": "2026-11-30T15:21:38+09:00",
+   "last_seen": "2026-11-30T19:27:47+09:00",
    "history": [
     [
      "2026-11-25T15:04:26+09:00",
@@ -1393,7 +1363,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T19:57:41+09:00",
-   "last_seen": "2026-11-30T17:51:19+09:00",
+   "last_seen": "2026-11-30T19:27:47+09:00",
    "history": [
     [
      "2026-11-26T19:50:43+09:00",
@@ -1573,7 +1543,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T06:50:36+09:00",
-   "last_seen": "2026-11-30T17:51:19+09:00",
+   "last_seen": "2026-11-30T19:27:47+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
@@ -1678,10 +1648,10 @@
   },
   {
    "id": "sdk-86501884b77d",
-   "name": "[예일키즈] 26FW 겨울 준비! / 경량 패딩 아우터 셋업 긴팔티 후드티 조거팬츠 백팩 모자 100종 모음",
+   "name": "[예일X하버드 키즈]가을 클리어런스 & 겨울 준비! / 겨울 아우터 기모 셋업 긴팔티 후드티 조거팬츠 백팩 모자 100종 모음",
    "price": 7430,
    "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/9/1/9/2/0/EIrtL/4806591920_242777522.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/9/1/9/2/0/sJync/4806591920_244810310.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4806591920",
    "category": "패션",
    "keyword": "",
@@ -1692,8 +1662,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-30T17:51:19+09:00",
+   "first_seen": "2026-11-30T19:27:47+09:00",
+   "last_seen": "2026-11-30T19:27:47+09:00",
    "history": [
     [
      "2026-11-30T17:51:19+09:00",
@@ -1852,6 +1822,36 @@
    ],
    "low": 8010,
    "high": 8010,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "가전",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-30T19:27:47+09:00",
+   "history": [
+    [
+     "2026-11-30T19:27:47+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
