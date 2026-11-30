@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T07:02:20+09:00",
- "generated_at_label": "12.01 07:02",
+ "generated_at": "2026-12-01T08:16:30+09:00",
+ "generated_at_label": "12.01 08:16",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -211,7 +211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-12-01T07:02:20+09:00",
+   "last_seen": "2026-12-01T08:16:30+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -361,7 +361,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-11-30T21:08:19+09:00",
+   "last_seen": "2026-12-01T08:16:30+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -477,11 +477,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
+   "commission": "3%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-11-30T13:27:57+09:00",
+   "last_seen": "2026-12-01T08:16:30+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -571,7 +571,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-11-30T17:51:19+09:00",
+   "last_seen": "2026-12-01T08:16:30+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -935,6 +935,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-3a885b95db49",
+   "name": "[아임닭] 한입 쫄깃 닭안심 오리지널 100g 3팩",
+   "price": 3660,
+   "base_price": 4880,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/1/5/3/1/1/8/EeCmP/8380153118_244140067_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8380153118%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-01T08:16:30+09:00",
+   "history": [
+    [
+     "2026-12-01T08:16:30+09:00",
+     3660
+    ]
+   ],
+   "low": 3660,
+   "high": 3660,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-446235338dde",
    "name": "[4+1/6+2] 고순대 찰순대 400g 외 10종 간 허파 염통 오소리감투 돼지내장",
    "price": 3980,
@@ -981,7 +1011,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-01T07:02:20+09:00",
+   "last_seen": "2026-12-01T08:16:30+09:00",
    "history": [
     [
      "2026-11-30T10:20:35+09:00",
@@ -1105,7 +1135,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-01T07:02:20+09:00",
+   "last_seen": "2026-12-01T08:16:30+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1465,7 +1495,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T20:02:09+09:00",
-   "last_seen": "2026-12-01T05:08:15+09:00",
+   "last_seen": "2026-12-01T08:16:30+09:00",
    "history": [
     [
      "2026-11-25T15:04:26+09:00",
@@ -1804,36 +1834,6 @@
    ],
    "low": 6960,
    "high": 6960,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b14f6497b17e",
-   "name": "오쎄 퍼퓸 헤어&바디 3종 기프트 세트(750ml x 3개)",
-   "price": 6999,
-   "base_price": 39000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261123/b/5.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659502",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-01T03:09:12+09:00",
-   "history": [
-    [
-     "2026-12-01T03:09:12+09:00",
-     6999
-    ]
-   ],
-   "low": 6999,
-   "high": 6999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
