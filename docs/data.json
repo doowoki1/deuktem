@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T23:33:11+09:00",
- "generated_at_label": "11.30 23:33",
+ "generated_at": "2026-12-01T01:11:17+09:00",
+ "generated_at_label": "12.01 01:11",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,15 +8,15 @@
   "rocket": 0,
   "drops": 0,
   "avg_drop": 0,
-  "min_price": 120,
+  "min_price": 129,
   "cheapest": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩"
  },
  "items": [
   {
    "id": "sdk-870d00e2bb62",
    "name": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩",
-   "price": 120,
-   "base_price": 120,
+   "price": 129,
+   "base_price": 129,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658631.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658631%26amp%253Bmode%3Devent",
    "category": "식품",
@@ -28,19 +28,23 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-30T21:08:19+09:00",
+   "first_seen": "2026-12-01T01:11:17+09:00",
+   "last_seen": "2026-12-01T01:11:17+09:00",
    "history": [
     [
      "2026-11-30T21:08:19+09:00",
      120
+    ],
+    [
+     "2026-12-01T01:11:17+09:00",
+     129
     ]
    ],
    "low": 120,
-   "high": 120,
+   "high": 129,
    "drop": 0,
    "drop_pct": 0,
-   "best_price": true
+   "best_price": false
   },
   {
    "id": "sdk-bf89a755d1de",
@@ -267,7 +271,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T10:18:04+09:00",
-   "last_seen": "2026-11-30T10:20:35+09:00",
+   "last_seen": "2026-12-01T01:11:17+09:00",
    "history": [
     [
      "2026-11-25T05:07:18+09:00",
@@ -767,7 +771,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T10:18:04+09:00",
-   "last_seen": "2026-11-30T15:21:38+09:00",
+   "last_seen": "2026-12-01T01:11:17+09:00",
    "history": [
     [
      "2026-11-25T02:57:45+09:00",
@@ -797,7 +801,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-11-30T15:21:38+09:00",
+   "last_seen": "2026-12-01T01:11:17+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -1171,6 +1175,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-dc7fc67ea0f9",
+   "name": "나나비 줄기세포 & EGF 레티놀 수분크림 100ml",
+   "price": 3999,
+   "base_price": 26000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261127/b/14.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D661582",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-01T01:11:17+09:00",
+   "history": [
+    [
+     "2026-12-01T01:11:17+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-8d96a4db620f",
    "name": "[간편용기]우동&떡볶이 골라담기",
    "price": 4290,
@@ -1213,11 +1247,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
+   "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-30T15:21:38+09:00",
+   "first_seen": "2026-12-01T01:11:17+09:00",
+   "last_seen": "2026-12-01T01:11:17+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -1281,6 +1315,36 @@
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
+     4480
+    ]
+   ],
+   "low": 4480,
+   "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-98c65afa51af",
+   "name": "햇반솥반 골라담기",
+   "price": 4480,
+   "base_price": 4480,
+   "image": "https://img.cjthemarket.com/images/file/product/288/20260318111550965.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002292%26code%3DLP1",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-01T01:11:17+09:00",
+   "history": [
+    [
+     "2026-12-01T01:11:17+09:00",
      4480
     ]
    ],
@@ -1796,66 +1860,6 @@
    ],
    "low": 7920,
    "high": 7920,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ea9767e666f9",
-   "name": "[2개입 색상선택가능]써니콘 아보 히알 멜팅 글로우 립 앤 치크 [6컬러]",
-   "price": 8010,
-   "base_price": 8900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9187731829/B.webp?142525436",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9187731829%3Fts%3D1794290645628",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-29T04:57:33+09:00",
-   "last_seen": "2026-11-29T04:57:33+09:00",
-   "history": [
-    [
-     "2026-11-29T03:55:03+09:00",
-     8010
-    ]
-   ],
-   "low": 8010,
-   "high": 8010,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-42fa1ea7ee97",
-   "name": "[품질보장] 호정가 옛날도나스 (16개입) / 달콤하고 부드러운 추억의 전통과자",
-   "price": 8900,
-   "base_price": 11860,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/3/4/0/5/2/TXClk/6704334052_244295233.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6704334052%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-30T23:33:11+09:00",
-   "history": [
-    [
-     "2026-11-30T23:33:11+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
