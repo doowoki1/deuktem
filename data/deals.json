@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T21:08:19+09:00",
- "generated_at_label": "11.30 21:08",
+ "generated_at": "2026-11-30T23:33:11+09:00",
+ "generated_at_label": "11.30 23:33",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -135,8 +135,8 @@
   {
    "id": "sdk-2b1a71232607",
    "name": "[B급] 프리차드 기버터 400g",
-   "price": 186,
-   "base_price": 186,
+   "price": 188,
+   "base_price": 188,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658960.jpeg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658960",
    "category": "식품",
@@ -149,7 +149,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T04:57:33+09:00",
-   "last_seen": "2026-11-30T17:51:19+09:00",
+   "last_seen": "2026-11-30T23:33:11+09:00",
    "history": [
     [
      "2026-11-29T02:50:08+09:00",
@@ -178,10 +178,14 @@
     [
      "2026-11-30T15:21:38+09:00",
      186
+    ],
+    [
+     "2026-11-30T23:33:11+09:00",
+     188
     ]
    ],
    "low": 155,
-   "high": 186,
+   "high": 188,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -559,11 +563,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
+   "commission": "3%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T08:53:35+09:00",
-   "last_seen": "2026-11-30T17:51:19+09:00",
+   "last_seen": "2026-11-30T23:33:11+09:00",
    "history": [
     [
      "2026-11-25T08:00:42+09:00",
@@ -593,7 +597,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T16:40:46+09:00",
-   "last_seen": "2026-11-30T21:08:19+09:00",
+   "last_seen": "2026-11-30T23:33:11+09:00",
    "history": [
     [
      "2026-11-22T15:41:25+09:00",
@@ -973,7 +977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T21:00:22+09:00",
-   "last_seen": "2026-11-30T07:53:35+09:00",
+   "last_seen": "2026-11-30T23:33:11+09:00",
    "history": [
     [
      "2026-11-26T21:06:12+09:00",
@@ -1437,6 +1441,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-261077b8a18b",
+   "name": "(더행사)영광 민물 장어집 장어진액 70ml*30포",
+   "price": 4999,
+   "base_price": 45000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261104/b/7.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D656650",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-11-30T23:33:11+09:00",
+   "history": [
+    [
+     "2026-11-30T23:33:11+09:00",
+     4999
+    ]
+   ],
+   "low": 4999,
+   "high": 4999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6a0291b22f8d",
    "name": "냉장 생선구이 골라담기",
    "price": 5480,
@@ -1797,61 +1831,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-1f84fc1be4c5",
-   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
-   "price": 9999,
-   "base_price": 33000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
-   "category": "가전",
+   "id": "sdk-42fa1ea7ee97",
+   "name": "[품질보장] 호정가 옛날도나스 (16개입) / 달콤하고 부드러운 추억의 전통과자",
+   "price": 8900,
+   "base_price": 11860,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/3/4/0/5/2/TXClk/6704334052_244295233.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6704334052%3FtrTypeCd%3D42",
+   "category": "식품",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-11-30T19:27:47+09:00",
+   "last_seen": "2026-11-30T23:33:11+09:00",
    "history": [
     [
-     "2026-11-30T19:27:47+09:00",
-     9999
+     "2026-11-30T23:33:11+09:00",
+     8900
     ]
    ],
-   "low": 9999,
-   "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-23efcf96d2c7",
-   "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
-   "price": 9999,
-   "base_price": 80000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/17.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659429",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-30T21:08:19+09:00",
-   "history": [
-    [
-     "2026-11-30T21:08:19+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
+   "low": 8900,
+   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
