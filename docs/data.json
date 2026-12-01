@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T10:47:36+09:00",
- "generated_at_label": "12.01 10:47",
+ "generated_at": "2026-12-01T13:04:55+09:00",
+ "generated_at_label": "12.01 13:04",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -395,7 +395,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-01T10:47:36+09:00",
+   "last_seen": "2026-12-01T13:04:55+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -455,7 +455,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-01T10:47:36+09:00",
+   "last_seen": "2026-12-01T13:04:55+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -485,7 +485,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-01T08:16:30+09:00",
+   "last_seen": "2026-12-01T13:04:55+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -891,11 +891,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
+   "commission": "3%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T01:07:50+09:00",
-   "last_seen": "2026-11-30T10:20:35+09:00",
+   "last_seen": "2026-12-01T13:04:55+09:00",
    "history": [
     [
      "2026-11-27T22:19:56+09:00",
@@ -954,8 +954,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-01T08:16:30+09:00",
+   "first_seen": "2026-12-01T13:04:55+09:00",
+   "last_seen": "2026-12-01T13:04:55+09:00",
    "history": [
     [
      "2026-12-01T08:16:30+09:00",
@@ -1139,7 +1139,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-01T08:16:30+09:00",
+   "last_seen": "2026-12-01T13:04:55+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1388,36 +1388,6 @@
    ],
    "low": 4290,
    "high": 4290,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4218673d7acc",
-   "name": "삼립 미니 미니 꿀호떡 요요 192g  SSG.COM",
-   "price": 4480,
-   "base_price": 4480,
-   "image": "https://sitem.ssgcdn.com/33/61/30/item/0000008306133_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008306133",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-29T11:55:43+09:00",
-   "last_seen": "2026-11-29T11:55:43+09:00",
-   "history": [
-    [
-     "2026-11-27T17:32:56+09:00",
-     4480
-    ]
-   ],
-   "low": 4480,
-   "high": 4480,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1868,6 +1838,36 @@
    ],
    "low": 7430,
    "high": 7430,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-756abd585223",
+   "name": "만두 골라담기",
+   "price": 8780,
+   "base_price": 8780,
+   "image": "https://img.cjthemarket.com/images/file/product/481/20260318111350106.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002735%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D35",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-01T13:04:55+09:00",
+   "history": [
+    [
+     "2026-12-01T13:04:55+09:00",
+     8780
+    ]
+   ],
+   "low": 8780,
+   "high": 8780,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
