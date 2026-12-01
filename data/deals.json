@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T03:00:29+09:00",
- "generated_at_label": "12.02 03:00",
+ "generated_at": "2026-12-02T05:02:33+09:00",
+ "generated_at_label": "12.02 05:02",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -395,7 +395,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T18:46:03+09:00",
-   "last_seen": "2026-12-01T18:46:03+09:00",
+   "last_seen": "2026-12-02T05:02:33+09:00",
    "history": [
     [
      "2026-12-01T07:02:20+09:00",
@@ -425,7 +425,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-01T13:04:55+09:00",
+   "last_seen": "2026-12-02T05:02:33+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -464,36 +464,6 @@
    ],
    "low": 2180,
    "high": 2180,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e1e07fbfa6e6",
-   "name": "다담 양념 골라담기",
-   "price": 2550,
-   "base_price": 2550,
-   "image": "https://img.cjthemarket.com/images/file/product/336/20260318112213539.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002552%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D35",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-25T22:33:44+09:00",
-   "last_seen": "2026-11-30T03:56:34+09:00",
-   "history": [
-    [
-     "2026-11-25T08:00:42+09:00",
-     2550
-    ]
-   ],
-   "low": 2550,
-   "high": 2550,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1123,36 +1093,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-bb9e5793e243",
-   "name": "지금부터 비타민B/밀크씨슬 샷 25ml*10개입 2종",
-   "price": 3999,
-   "base_price": 39000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261113/b/16-1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658612",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-11-30T03:56:34+09:00",
-   "history": [
-    [
-     "2026-11-30T00:50:04+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-8b15017e1c5f",
    "name": "스와니브 멜라즈노 톤업미백 에센셜 커버쿠션 15g 2종",
    "price": 3999,
@@ -1229,7 +1169,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-01T15:25:32+09:00",
+   "last_seen": "2026-12-02T05:02:33+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -1439,7 +1379,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T19:57:41+09:00",
-   "last_seen": "2026-12-01T21:18:07+09:00",
+   "last_seen": "2026-12-02T05:02:33+09:00",
    "history": [
     [
      "2026-11-26T19:50:43+09:00",
@@ -1469,7 +1409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-12-01T03:09:12+09:00",
+   "last_seen": "2026-12-02T05:02:33+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1589,7 +1529,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-12-01T18:46:03+09:00",
+   "last_seen": "2026-12-02T05:02:33+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
@@ -1859,7 +1799,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-02T00:18:42+09:00",
+   "last_seen": "2026-12-02T05:02:33+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1868,6 +1808,66 @@
    ],
    "low": 7680,
    "high": 7680,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e63c5848b82a",
+   "name": "고급형 심리스 핀턱 여성 기모 레깅스 바지 팬츠",
+   "price": 8610,
+   "base_price": 14800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/1/0/7/9/7/AWAPo/2265810797_241365403_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2265810797%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T05:02:33+09:00",
+   "history": [
+    [
+     "2026-12-02T05:02:33+09:00",
+     8610
+    ]
+   ],
+   "low": 8610,
+   "high": 8610,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-5af7fdfe1add",
+   "name": "[라이브기념~10/1특가][노프랍] 하이드로겔 아이패치 싱글 (60매)",
+   "price": 9360,
+   "base_price": 20000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/2/6/8/9/3/MKwyK/9597826893_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9597826893%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T05:02:33+09:00",
+   "history": [
+    [
+     "2026-12-02T05:02:33+09:00",
+     9360
+    ]
+   ],
+   "low": 9360,
+   "high": 9360,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
