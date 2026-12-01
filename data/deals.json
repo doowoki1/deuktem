@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T05:02:33+09:00",
- "generated_at_label": "12.02 05:02",
+ "generated_at": "2026-12-02T06:59:08+09:00",
+ "generated_at_label": "12.02 06:59",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -289,6 +289,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-06a92aeb85ad",
+   "name": "LOVE 러브 핸드폰 줄 스트랩 목 어깨끈",
+   "price": 1400,
+   "base_price": 2500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/4/0/1/6/fWlGS/6703054016_244845931_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6703054016%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T06:59:08+09:00",
+   "history": [
+    [
+     "2026-12-02T06:59:08+09:00",
+     1400
+    ]
+   ],
+   "low": 1400,
+   "high": 1400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-8355c6051321",
    "name": "[다향] 담백하고 쫄깃한 베이컨 300g",
    "price": 1699,
@@ -395,7 +425,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T18:46:03+09:00",
-   "last_seen": "2026-12-02T05:02:33+09:00",
+   "last_seen": "2026-12-02T06:59:08+09:00",
    "history": [
     [
      "2026-12-01T07:02:20+09:00",
@@ -545,7 +575,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T08:53:35+09:00",
-   "last_seen": "2026-12-02T03:00:29+09:00",
+   "last_seen": "2026-12-02T06:59:08+09:00",
    "history": [
     [
      "2026-11-25T08:00:42+09:00",
@@ -1093,36 +1123,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-8b15017e1c5f",
-   "name": "스와니브 멜라즈노 톤업미백 에센셜 커버쿠션 15g 2종",
-   "price": 3999,
-   "base_price": 29900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/13.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659258",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-11-30T05:54:38+09:00",
-   "history": [
-    [
-     "2026-11-30T05:54:38+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-062447cdfd9e",
    "name": "세레니끄 콜라겐 크림 50ml (캐비어함유)",
    "price": 3999,
@@ -1303,6 +1303,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-4218673d7acc",
+   "name": "삼립 미니 미니 꿀호떡 요요 192g  SSG.COM",
+   "price": 4480,
+   "base_price": 4480,
+   "image": "https://sitem.ssgcdn.com/33/61/30/item/0000008306133_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008306133",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T06:59:08+09:00",
+   "history": [
+    [
+     "2026-12-02T06:59:08+09:00",
+     4480
+    ]
+   ],
+   "low": 4480,
+   "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-8153c6f04cb3",
    "name": "햇반 죽 골라담기",
    "price": 4980,
@@ -1409,7 +1439,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-12-02T05:02:33+09:00",
+   "last_seen": "2026-12-02T06:59:08+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1589,7 +1619,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T18:46:03+09:00",
-   "last_seen": "2026-12-02T03:00:29+09:00",
+   "last_seen": "2026-12-02T06:59:08+09:00",
    "history": [
     [
      "2026-12-01T15:25:32+09:00",
@@ -1838,36 +1868,6 @@
    ],
    "low": 8610,
    "high": 8610,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5af7fdfe1add",
-   "name": "[라이브기념~10/1특가][노프랍] 하이드로겔 아이패치 싱글 (60매)",
-   "price": 9360,
-   "base_price": 20000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/2/6/8/9/3/MKwyK/9597826893_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9597826893%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T05:02:33+09:00",
-   "history": [
-    [
-     "2026-12-02T05:02:33+09:00",
-     9360
-    ]
-   ],
-   "low": 9360,
-   "high": 9360,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
