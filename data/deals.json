@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T13:04:55+09:00",
- "generated_at_label": "12.01 13:04",
+ "generated_at": "2026-12-01T15:25:32+09:00",
+ "generated_at_label": "12.01 15:25",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,40 +8,10 @@
   "rocket": 0,
   "drops": 0,
   "avg_drop": 0,
-  "min_price": 129,
-  "cheapest": "산지직송 국산 꿀고구마 베니하루까 2kg"
+  "min_price": 132,
+  "cheapest": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩"
  },
  "items": [
-  {
-   "id": "sdk-bf89a755d1de",
-   "name": "산지직송 국산 꿀고구마 베니하루까 2kg",
-   "price": 129,
-   "base_price": 129,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240930/b/136.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D543689",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-29T14:10:42+09:00",
-   "last_seen": "2026-11-29T14:10:42+09:00",
-   "history": [
-    [
-     "2026-11-29T08:46:34+09:00",
-     129
-    ]
-   ],
-   "low": 129,
-   "high": 129,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
   {
    "id": "sdk-870d00e2bb62",
    "name": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩",
@@ -395,7 +365,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-01T13:04:55+09:00",
+   "last_seen": "2026-12-01T15:25:32+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -545,7 +515,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T05:08:15+09:00",
-   "last_seen": "2026-12-01T10:47:36+09:00",
+   "last_seen": "2026-12-01T15:25:32+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -835,7 +805,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-12-01T05:08:15+09:00",
+   "last_seen": "2026-12-01T15:25:32+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -1109,7 +1079,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T21:00:22+09:00",
-   "last_seen": "2026-11-30T23:33:11+09:00",
+   "last_seen": "2026-12-01T15:25:32+09:00",
    "history": [
     [
      "2026-11-26T21:06:12+09:00",
@@ -1319,7 +1289,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-01T10:47:36+09:00",
+   "last_seen": "2026-12-01T15:25:32+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -1469,7 +1439,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T20:02:09+09:00",
-   "last_seen": "2026-12-01T08:16:30+09:00",
+   "last_seen": "2026-12-01T15:25:32+09:00",
    "history": [
     [
      "2026-11-25T15:04:26+09:00",
@@ -1679,7 +1649,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-12-01T03:09:12+09:00",
+   "last_seen": "2026-12-01T15:25:32+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
@@ -1713,6 +1683,36 @@
    "history": [
     [
      "2026-11-29T11:55:43+09:00",
+     5480
+    ]
+   ],
+   "low": 5480,
+   "high": 5480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-022d3ed222b7",
+   "name": "냉동간식 골라담기",
+   "price": 5480,
+   "base_price": 5480,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002734%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D27",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-01T15:25:32+09:00",
+   "history": [
+    [
+     "2026-12-01T15:25:32+09:00",
      5480
     ]
    ],
@@ -1843,31 +1843,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-756abd585223",
-   "name": "만두 골라담기",
-   "price": 8780,
-   "base_price": 8780,
-   "image": "https://img.cjthemarket.com/images/file/product/481/20260318111350106.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002735%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D35",
+   "id": "sdk-2e450140abb4",
+   "name": "CJ 비비고 한입교자 434g",
+   "price": 7980,
+   "base_price": 7980,
+   "image": "https://sitem.ssgcdn.com/92/48/78/item/1000882784892_i1_290.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000882784892%26siteNo%3D6001%26salestrNo%3D2037",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-01T13:04:55+09:00",
+   "last_seen": "2026-12-01T15:25:32+09:00",
    "history": [
     [
-     "2026-12-01T13:04:55+09:00",
-     8780
+     "2026-12-01T15:25:32+09:00",
+     7980
     ]
    ],
-   "low": 8780,
-   "high": 8780,
+   "low": 7980,
+   "high": 7980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
