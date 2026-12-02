@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T14:08:46+09:00",
- "generated_at_label": "12.02 14:08",
+ "generated_at": "2026-12-02T17:28:50+09:00",
+ "generated_at_label": "12.02 17:28",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -591,7 +591,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-02T11:08:46+09:00",
+   "last_seen": "2026-12-02T17:28:50+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -985,7 +985,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-02T14:08:46+09:00",
+   "last_seen": "2026-12-02T17:28:50+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1435,40 +1435,10 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-12-02T14:08:46+09:00",
+   "last_seen": "2026-12-02T17:28:50+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
-     5480
-    ]
-   ],
-   "low": 5480,
-   "high": 5480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f4d516827598",
-   "name": "냉동간식 골라담기",
-   "price": 5480,
-   "base_price": 5480,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002734%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D25",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-30T03:56:34+09:00",
-   "last_seen": "2026-11-30T15:21:38+09:00",
-   "history": [
-    [
-     "2026-11-29T11:55:43+09:00",
      5480
     ]
    ],
@@ -1615,7 +1585,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-02T08:48:54+09:00",
+   "last_seen": "2026-12-02T17:28:50+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -1624,6 +1594,36 @@
    ],
    "low": 5999,
    "high": 5999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c4001a815297",
+   "name": "[ 1개+1개 우븐 60W C to C 케이블 ] C타입 고속충전케이블 초고속 충전기 핸드폰 휴대폰 충전",
+   "price": 6900,
+   "base_price": 8900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/6/4/2/6/6/LChSf/9169964266_240944567_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9169964266",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T17:28:50+09:00",
+   "history": [
+    [
+     "2026-12-02T17:28:50+09:00",
+     6900
+    ]
+   ],
+   "low": 6900,
+   "high": 6900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1705,7 +1705,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-02T14:08:46+09:00",
+   "last_seen": "2026-12-02T17:28:50+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1809,6 +1809,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-23efcf96d2c7",
+   "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
+   "price": 9999,
+   "base_price": 80000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/17.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659429",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T17:28:50+09:00",
+   "history": [
+    [
+     "2026-12-02T17:28:50+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-16480b6d30fc",
    "name": "[리센느 s Pick] 나랑드사이다 345ml CAN 3종 택 1박스 오리지널/파인애플/그린애플 (총24입)",
    "price": 10400,
@@ -1834,36 +1864,6 @@
    ],
    "low": 10400,
    "high": 10400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-57d714214756",
-   "name": "1921살루트 그릭요거트 스타터 2박스, 20포/ 그리스 전통 발효",
-   "price": 11900,
-   "base_price": 17900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7904228992/B.webp?71453434",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7904228992%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T14:08:46+09:00",
-   "history": [
-    [
-     "2026-12-02T14:08:46+09:00",
-     11900
-    ]
-   ],
-   "low": 11900,
-   "high": 11900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
