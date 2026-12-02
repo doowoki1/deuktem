@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T20:18:47+09:00",
- "generated_at_label": "12.02 20:18",
+ "generated_at": "2026-12-02T23:14:11+09:00",
+ "generated_at_label": "12.02 23:14",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -201,7 +201,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-12-02T03:00:29+09:00",
+   "last_seen": "2026-12-02T23:14:11+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -381,7 +381,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-01T15:25:32+09:00",
+   "last_seen": "2026-12-02T23:14:11+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -681,7 +681,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-12-02T08:48:54+09:00",
+   "last_seen": "2026-12-02T23:14:11+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -1315,7 +1315,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-24T08:55:29+09:00",
-   "last_seen": "2026-12-02T14:08:46+09:00",
+   "last_seen": "2026-12-02T23:14:11+09:00",
    "history": [
     [
      "2026-11-23T11:59:33+09:00",
@@ -1689,6 +1689,96 @@
    "best_price": true
   },
   {
+   "id": "sdk-a02423a5d006",
+   "name": "오리온 통크 초코, 45g, 12개",
+   "price": 9900,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/product/4018336872/B.webp?204246383",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4018336872%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T23:14:11+09:00",
+   "history": [
+    [
+     "2026-12-02T23:14:11+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d8392f0ada1e",
+   "name": "파스타소스 골라담기",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D35",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T23:14:11+09:00",
+   "history": [
+    [
+     "2026-12-02T23:14:11+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d27b1afc12d9",
+   "name": "[1+1]소바바 소이허니 순살 240g",
+   "price": 9980,
+   "base_price": 19960,
+   "image": "https://img.cjthemarket.com/images/file/product/094/20260604165421930.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40216081",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T23:14:11+09:00",
+   "history": [
+    [
+     "2026-12-02T23:14:11+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-23efcf96d2c7",
    "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
    "price": 9999,
@@ -1709,6 +1799,36 @@
    "history": [
     [
      "2026-12-02T17:28:50+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6a401790d725",
+   "name": "지브라 남성 째즈인글러브 가죽장갑 (블랙)",
+   "price": 9999,
+   "base_price": 80000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/18.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659430",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T23:14:11+09:00",
+   "history": [
+    [
+     "2026-12-02T23:14:11+09:00",
      9999
     ]
    ],
@@ -1744,126 +1864,6 @@
    ],
    "low": 10400,
    "high": 10400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-69cfccc5d8c6",
-   "name": "닥터뉴트리 12시간 지속성 비타민C, 60정(60일분)",
-   "price": 12879,
-   "base_price": 15900,
-   "image": "https://img.cjthemarket.com/images/file/product/934/20261027210710989.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40229513",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T20:18:47+09:00",
-   "history": [
-    [
-     "2026-12-02T20:18:47+09:00",
-     12879
-    ]
-   ],
-   "low": 12879,
-   "high": 12879,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-52a479749b6a",
-   "name": "행복한콩 국산콩100% 두부 부침용 380g, 5개",
-   "price": 12936,
-   "base_price": 26400,
-   "image": "https://img.cjthemarket.com/images/file/product/20260227/695_133695_1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230297",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T20:18:47+09:00",
-   "history": [
-    [
-     "2026-12-02T20:18:47+09:00",
-     12936
-    ]
-   ],
-   "low": 12936,
-   "high": 12936,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6326439f8a7e",
-   "name": "*가성비* 훈훈 생새우살 31/50 500g+500g 훈훈수산",
-   "price": 20460,
-   "base_price": 22000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/2/1/1/3/3/bRplQ/7795321133_243079164_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7795321133%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T20:18:47+09:00",
-   "history": [
-    [
-     "2026-12-02T20:18:47+09:00",
-     20460
-    ]
-   ],
-   "low": 20460,
-   "high": 20460,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2770795a42c7",
-   "name": "아토베리어365 크림 2세대 80ml",
-   "price": 26400,
-   "base_price": 33000,
-   "image": "//itemimage.cjonstyle.net/goods_images/94/851/94204851L.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f66b5&url=https%3A%2F%2Fdisplay.cjonstyle.com%2Fp%2Fitem%2F94204851%3FchannelCode%3D30002002",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ온스타일",
-   "mall_name": "CJ온스타일",
-   "commission": "최대 1.4%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T20:18:47+09:00",
-   "history": [
-    [
-     "2026-12-02T20:18:47+09:00",
-     26400
-    ]
-   ],
-   "low": 26400,
-   "high": 26400,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
