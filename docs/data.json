@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T17:28:50+09:00",
- "generated_at_label": "12.02 17:28",
+ "generated_at": "2026-12-02T20:18:47+09:00",
+ "generated_at_label": "12.02 20:18",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -97,7 +97,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-02T14:08:46+09:00",
+   "last_seen": "2026-12-02T20:18:47+09:00",
    "history": [
     [
      "2026-11-30T21:08:19+09:00",
@@ -125,36 +125,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
-  },
-  {
-   "id": "sdk-f423e2d3fa4c",
-   "name": "[홈쇼핑판매상품] 더블모 어성초 샴푸 모음전",
-   "price": 159,
-   "base_price": 159,
-   "image": "http://eyoumall.godohosting.com/pages/asu/210205/b/71.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D347902",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-25T04:02:29+09:00",
-   "last_seen": "2026-11-30T17:51:19+09:00",
-   "history": [
-    [
-     "2026-11-25T02:57:45+09:00",
-     159
-    ]
-   ],
-   "low": 159,
-   "high": 159,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
   },
   {
    "id": "sdk-2b1a71232607",
@@ -351,7 +321,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-02T08:48:54+09:00",
+   "last_seen": "2026-12-02T20:18:47+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -471,7 +441,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-02T08:48:54+09:00",
+   "last_seen": "2026-12-02T20:18:47+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -560,8 +530,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T08:48:54+09:00",
+   "first_seen": "2026-12-02T20:18:47+09:00",
+   "last_seen": "2026-12-02T20:18:47+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -665,36 +635,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-22a081ee47d7",
-   "name": "[코스트코 판매상품]소스락 바싹 말린 국내산 의성마늘 80g",
-   "price": 2999,
-   "base_price": 13590,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261016/b/5.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D655104",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-24T02:07:53+09:00",
-   "last_seen": "2026-11-30T19:27:47+09:00",
-   "history": [
-    [
-     "2026-11-23T17:41:05+09:00",
-     2999
-    ]
-   ],
-   "low": 2999,
-   "high": 2999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-e1a844ec9f89",
    "name": "오멜리아 콜라겐미스트 50ml",
    "price": 2999,
@@ -750,36 +690,6 @@
    ],
    "low": 2999,
    "high": 2999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-767bdfb6ec9b",
-   "name": "백설 부침가루 1kg",
-   "price": 3177,
-   "base_price": 3380,
-   "image": "https://img.cjthemarket.com/images/file/product/20260212/131_100131_1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40134496%26ctgrId%3D%26plnId%3D400031%26giftSetEvntId%3D%26areaNum%3D1",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-30T08:51:20+09:00",
-   "last_seen": "2026-11-30T17:51:19+09:00",
-   "history": [
-    [
-     "2026-11-30T00:50:04+09:00",
-     3177
-    ]
-   ],
-   "low": 3177,
-   "high": 3177,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1015,7 +925,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T18:56:04+09:00",
-   "last_seen": "2026-12-02T00:18:42+09:00",
+   "last_seen": "2026-12-02T20:18:47+09:00",
    "history": [
     [
      "2026-11-28T08:56:15+09:00",
@@ -1165,7 +1075,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-02T14:08:46+09:00",
+   "last_seen": "2026-12-02T20:18:47+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1255,7 +1165,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T20:02:09+09:00",
-   "last_seen": "2026-12-02T11:08:46+09:00",
+   "last_seen": "2026-12-02T20:18:47+09:00",
    "history": [
     [
      "2026-11-25T15:04:26+09:00",
@@ -1539,36 +1449,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-ab5bcb2e7400",
-   "name": "스포메틱스 모이스춰라이징 코코넛 오일 바디 고보습 로션 300ml",
-   "price": 5999,
-   "base_price": 36000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/260907/b/7.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D651977",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-29T06:50:36+09:00",
-   "last_seen": "2026-11-30T19:27:47+09:00",
-   "history": [
-    [
-     "2026-11-29T00:51:42+09:00",
-     5999
-    ]
-   ],
-   "low": 5999,
-   "high": 5999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-4158702384bc",
    "name": "에이치머스 방한 스마트폰 터치 기모장갑",
    "price": 5999,
@@ -1659,36 +1539,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-86501884b77d",
-   "name": "[예일X하버드 키즈]가을 클리어런스 & 겨울 준비! / 겨울 아우터 기모 셋업 긴팔티 후드티 조거팬츠 백팩 모자 100종 모음",
-   "price": 7430,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/9/1/9/2/0/sJync/4806591920_244810310.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4806591920",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-30T19:27:47+09:00",
-   "last_seen": "2026-11-30T19:27:47+09:00",
-   "history": [
-    [
-     "2026-11-30T17:51:19+09:00",
-     7430
-    ]
-   ],
-   "low": 7430,
-   "high": 7430,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-cea307fb5676",
    "name": "떡갈비완자 골라담기",
    "price": 7680,
@@ -1705,7 +1555,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-02T17:28:50+09:00",
+   "last_seen": "2026-12-02T20:18:47+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1714,6 +1564,36 @@
    ],
    "low": 7680,
    "high": 7680,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f8124b6eb28a",
+   "name": "[더미누][할인펑펑 한파 초특가]본격겨울세일/파자마/잠옷/아동내의/유아실내복/주니어잠옷/수면조끼/상하",
+   "price": 8500,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/0/2/8/2/4/FKktx/1594102824_244345125_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fm.11st.co.kr%2Fproducts%2Fma%2F1594102824%3FpdpFrom%3Dhome",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T20:18:47+09:00",
+   "history": [
+    [
+     "2026-12-02T20:18:47+09:00",
+     8500
+    ]
+   ],
+   "low": 8500,
+   "high": 8500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1854,8 +1734,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T14:08:46+09:00",
+   "first_seen": "2026-12-02T20:18:47+09:00",
+   "last_seen": "2026-12-02T20:18:47+09:00",
    "history": [
     [
      "2026-12-02T14:08:46+09:00",
@@ -1864,6 +1744,126 @@
    ],
    "low": 10400,
    "high": 10400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-69cfccc5d8c6",
+   "name": "닥터뉴트리 12시간 지속성 비타민C, 60정(60일분)",
+   "price": 12879,
+   "base_price": 15900,
+   "image": "https://img.cjthemarket.com/images/file/product/934/20261027210710989.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40229513",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T20:18:47+09:00",
+   "history": [
+    [
+     "2026-12-02T20:18:47+09:00",
+     12879
+    ]
+   ],
+   "low": 12879,
+   "high": 12879,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-52a479749b6a",
+   "name": "행복한콩 국산콩100% 두부 부침용 380g, 5개",
+   "price": 12936,
+   "base_price": 26400,
+   "image": "https://img.cjthemarket.com/images/file/product/20260227/695_133695_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230297",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T20:18:47+09:00",
+   "history": [
+    [
+     "2026-12-02T20:18:47+09:00",
+     12936
+    ]
+   ],
+   "low": 12936,
+   "high": 12936,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6326439f8a7e",
+   "name": "*가성비* 훈훈 생새우살 31/50 500g+500g 훈훈수산",
+   "price": 20460,
+   "base_price": 22000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/2/1/1/3/3/bRplQ/7795321133_243079164_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7795321133%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T20:18:47+09:00",
+   "history": [
+    [
+     "2026-12-02T20:18:47+09:00",
+     20460
+    ]
+   ],
+   "low": 20460,
+   "high": 20460,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2770795a42c7",
+   "name": "아토베리어365 크림 2세대 80ml",
+   "price": 26400,
+   "base_price": 33000,
+   "image": "//itemimage.cjonstyle.net/goods_images/94/851/94204851L.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f66b5&url=https%3A%2F%2Fdisplay.cjonstyle.com%2Fp%2Fitem%2F94204851%3FchannelCode%3D30002002",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ온스타일",
+   "mall_name": "CJ온스타일",
+   "commission": "최대 1.4%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-02T20:18:47+09:00",
+   "history": [
+    [
+     "2026-12-02T20:18:47+09:00",
+     26400
+    ]
+   ],
+   "low": 26400,
+   "high": 26400,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
