@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T02:05:32+09:00",
- "generated_at_label": "12.03 02:05",
+ "generated_at": "2026-12-03T04:08:12+09:00",
+ "generated_at_label": "12.03 04:08",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -83,8 +83,8 @@
   {
    "id": "sdk-870d00e2bb62",
    "name": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩",
-   "price": 139,
-   "base_price": 139,
+   "price": 146,
+   "base_price": 146,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658631.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658631%26amp%253Bmode%3Devent",
    "category": "식품",
@@ -97,7 +97,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-02T20:18:47+09:00",
+   "last_seen": "2026-12-03T04:08:12+09:00",
    "history": [
     [
      "2026-11-30T21:08:19+09:00",
@@ -118,10 +118,14 @@
     [
      "2026-12-02T14:08:46+09:00",
      139
+    ],
+    [
+     "2026-12-03T04:08:12+09:00",
+     146
     ]
    ],
    "low": 120,
-   "high": 139,
+   "high": 146,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -152,6 +156,36 @@
    ],
    "low": 229,
    "high": 229,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2b1a71232607",
+   "name": "[B급] 프리차드 기버터 400g",
+   "price": 298,
+   "base_price": 298,
+   "image": "http://www.eyoumall.co.kr/shop/img/goods658960.jpeg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658960",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-03T04:08:12+09:00",
+   "history": [
+    [
+     "2026-12-03T04:08:12+09:00",
+     298
+    ]
+   ],
+   "low": 298,
+   "high": 298,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -443,7 +477,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-03T02:05:32+09:00",
+   "last_seen": "2026-12-03T04:08:12+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -473,7 +507,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-02T17:28:50+09:00",
+   "last_seen": "2026-12-03T04:08:12+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -911,36 +945,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-567b9a1f0d0b",
-   "name": "[간편용기]우동&떡볶이 골라담기",
-   "price": 4290,
-   "base_price": 4290,
-   "image": "https://img.cjthemarket.com/images/file/product/301/20261112135905965.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005838",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-01T03:09:12+09:00",
-   "history": [
-    [
-     "2026-11-30T15:21:38+09:00",
-     4290
-    ]
-   ],
-   "low": 4290,
-   "high": 4290,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-f0e4aba505f0",
    "name": "햇반솥반 골라담기",
    "price": 4480,
@@ -1001,6 +1005,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-e0dbac5c25c0",
+   "name": "삼호 꼬치어묵 324g",
+   "price": 4963,
+   "base_price": 5980,
+   "image": "https://img.cjthemarket.com/images/file/product/315/20260727103311304.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40174564",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-03T04:08:12+09:00",
+   "history": [
+    [
+     "2026-12-03T04:08:12+09:00",
+     4963
+    ]
+   ],
+   "low": 4963,
+   "high": 4963,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-8153c6f04cb3",
    "name": "햇반 죽 골라담기",
    "price": 4980,
@@ -1017,7 +1051,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-25T20:02:09+09:00",
-   "last_seen": "2026-12-02T20:18:47+09:00",
+   "last_seen": "2026-12-03T04:08:12+09:00",
    "history": [
     [
      "2026-11-25T15:04:26+09:00",
@@ -1721,6 +1755,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "가전",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-03T04:08:12+09:00",
+   "history": [
+    [
+     "2026-12-03T04:08:12+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-16480b6d30fc",
    "name": "[리센느 s Pick] 나랑드사이다 345ml CAN 3종 택 1박스 오리지널/파인애플/그린애플 (총24입)",
    "price": 10400,
@@ -1776,66 +1840,6 @@
    ],
    "low": 10980,
    "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a2f007c5e793",
-   "name": "[플루] 테라피 바디로션 200ml 2개 향 골라담기",
-   "price": 12580,
-   "base_price": 29600,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/3/1/7/2/7/uHsCD/4100031727_244255016_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4100031727%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-03T02:05:32+09:00",
-   "history": [
-    [
-     "2026-12-03T02:05:32+09:00",
-     12580
-    ]
-   ],
-   "low": 12580,
-   "high": 12580,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-913a9d6265b5",
-   "name": "[플루] 프레스티지 바디스크럽 테라피 에디션 180g 2개",
-   "price": 13520,
-   "base_price": 31800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/8/1/0/7/2/FifGN/7798481072_244255011_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7798481072%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-03T02:05:32+09:00",
-   "history": [
-    [
-     "2026-12-03T02:05:32+09:00",
-     13520
-    ]
-   ],
-   "low": 13520,
-   "high": 13520,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
