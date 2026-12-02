@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T23:14:11+09:00",
- "generated_at_label": "12.02 23:14",
+ "generated_at": "2026-12-03T02:05:32+09:00",
+ "generated_at_label": "12.03 02:05",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -127,64 +127,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-2b1a71232607",
-   "name": "[B급] 프리차드 기버터 400g",
-   "price": 188,
-   "base_price": 188,
-   "image": "http://www.eyoumall.co.kr/shop/img/goods658960.jpeg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658960",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-29T04:57:33+09:00",
-   "last_seen": "2026-11-30T23:33:11+09:00",
-   "history": [
-    [
-     "2026-11-29T02:50:08+09:00",
-     155
-    ],
-    [
-     "2026-11-29T13:00:01+09:00",
-     160
-    ],
-    [
-     "2026-11-29T16:16:27+09:00",
-     163
-    ],
-    [
-     "2026-11-29T19:56:21+09:00",
-     164
-    ],
-    [
-     "2026-11-29T23:10:24+09:00",
-     167
-    ],
-    [
-     "2026-11-30T02:51:20+09:00",
-     168
-    ],
-    [
-     "2026-11-30T15:21:38+09:00",
-     186
-    ],
-    [
-     "2026-11-30T23:33:11+09:00",
-     188
-    ]
-   ],
-   "low": 155,
-   "high": 188,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": false
-  },
-  {
    "id": "sdk-2d645f3ff38c",
    "name": "이코지오투새부리형에이황사방역용마스크 (KF94) 소형 2종",
    "price": 229,
@@ -240,36 +182,6 @@
    ],
    "low": 421,
    "high": 421,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f78f01a219ac",
-   "name": "비비 화이트 미라클 물티슈 100매",
-   "price": 899,
-   "base_price": 2500,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261118/b/18.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658860",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-25T10:18:04+09:00",
-   "last_seen": "2026-12-01T01:11:17+09:00",
-   "history": [
-    [
-     "2026-11-25T05:07:18+09:00",
-     899
-    ]
-   ],
-   "low": 899,
-   "high": 899,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -531,7 +443,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-02T20:18:47+09:00",
+   "last_seen": "2026-12-03T02:05:32+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -635,36 +547,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-e1a844ec9f89",
-   "name": "오멜리아 콜라겐미스트 50ml",
-   "price": 2999,
-   "base_price": 19000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/24.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659436",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-25T10:18:04+09:00",
-   "last_seen": "2026-12-01T01:11:17+09:00",
-   "history": [
-    [
-     "2026-11-25T02:57:45+09:00",
-     2999
-    ]
-   ],
-   "low": 2999,
-   "high": 2999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-a15f94c29b5e",
    "name": "하리보 골드베렌 젤리 200g",
    "price": 2999,
@@ -711,7 +593,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T01:07:50+09:00",
-   "last_seen": "2026-12-01T13:04:55+09:00",
+   "last_seen": "2026-12-03T02:05:32+09:00",
    "history": [
     [
      "2026-11-27T22:19:56+09:00",
@@ -1089,36 +971,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-98c65afa51af",
-   "name": "햇반솥반 골라담기",
-   "price": 4480,
-   "base_price": 4480,
-   "image": "https://img.cjthemarket.com/images/file/product/288/20260318111550965.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002292%26code%3DLP1",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-01T01:11:17+09:00",
-   "history": [
-    [
-     "2026-12-01T01:11:17+09:00",
-     4480
-    ]
-   ],
-   "low": 4480,
-   "high": 4480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-4218673d7acc",
    "name": "삼립 미니 미니 꿀호떡 요요 192g  SSG.COM",
    "price": 4480,
@@ -1465,7 +1317,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-02T17:28:50+09:00",
+   "last_seen": "2026-12-03T02:05:32+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -1689,6 +1541,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-65d24aa6b0e7",
+   "name": "[유한양행]유한락스 찌든때 세정젤 스프레이 600ml+600ml",
+   "price": 9780,
+   "base_price": 11500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/5/7/0/6/9/wcqXs/8403557069_239556866.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8403557069",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-03T02:05:32+09:00",
+   "history": [
+    [
+     "2026-12-03T02:05:32+09:00",
+     9780
+    ]
+   ],
+   "low": 9780,
+   "high": 9780,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-a02423a5d006",
    "name": "오리온 통크 초코, 45g, 12개",
    "price": 9900,
@@ -1864,6 +1746,96 @@
    ],
    "low": 10400,
    "high": 10400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6be2b95355b2",
+   "name": "치킨 골라담기",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D17",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-03T02:05:32+09:00",
+   "history": [
+    [
+     "2026-12-03T02:05:32+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-a2f007c5e793",
+   "name": "[플루] 테라피 바디로션 200ml 2개 향 골라담기",
+   "price": 12580,
+   "base_price": 29600,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/3/1/7/2/7/uHsCD/4100031727_244255016_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4100031727%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-03T02:05:32+09:00",
+   "history": [
+    [
+     "2026-12-03T02:05:32+09:00",
+     12580
+    ]
+   ],
+   "low": 12580,
+   "high": 12580,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-913a9d6265b5",
+   "name": "[플루] 프레스티지 바디스크럽 테라피 에디션 180g 2개",
+   "price": 13520,
+   "base_price": 31800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/8/1/0/7/2/FifGN/7798481072_244255011_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7798481072%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-03T02:05:32+09:00",
+   "history": [
+    [
+     "2026-12-03T02:05:32+09:00",
+     13520
+    ]
+   ],
+   "low": 13520,
+   "high": 13520,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
