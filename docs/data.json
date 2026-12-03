@@ -1,17 +1,51 @@
 {
- "generated_at": "2026-12-03T14:14:20+09:00",
- "generated_at_label": "12.03 14:14",
+ "generated_at": "2026-12-03T17:33:40+09:00",
+ "generated_at_label": "12.03 17:33",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 60,
   "rocket": 0,
-  "drops": 0,
-  "avg_drop": 0,
+  "drops": 1,
+  "avg_drop": 40,
   "min_price": 130,
   "cheapest": "천수봉의 맛가득 된장 우거지/시래기 140g (교차가능)"
  },
  "items": [
+  {
+   "id": "sdk-23efcf96d2c7",
+   "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
+   "price": 5999,
+   "base_price": 80000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/17.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659429",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-03T17:33:40+09:00",
+   "last_seen": "2026-12-03T17:33:40+09:00",
+   "history": [
+    [
+     "2026-12-02T17:28:50+09:00",
+     9999
+    ],
+    [
+     "2026-12-03T17:33:40+09:00",
+     5999
+    ]
+   ],
+   "low": 5999,
+   "high": 9999,
+   "drop": 4000,
+   "drop_pct": 40,
+   "best_price": true
+  },
   {
    "id": "sdk-04830e23e1f2",
    "name": "천수봉의 맛가득 된장 우거지/시래기 140g (교차가능)",
@@ -424,8 +458,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-03T14:14:20+09:00",
+   "first_seen": "2026-12-03T17:33:40+09:00",
+   "last_seen": "2026-12-03T17:33:40+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -455,7 +489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-02T20:18:47+09:00",
+   "last_seen": "2026-12-03T17:33:40+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -494,6 +528,36 @@
    ],
    "low": 2180,
    "high": 2180,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f73fd3627641",
+   "name": "크리넥스 마이비데 클린케어 카카오프렌즈 물티슈 40매  SSG.COM",
+   "price": 2200,
+   "base_price": 2200,
+   "image": "https://sitem.ssgcdn.com/66/24/24/item/1000053242466_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000053242466%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-03T17:33:40+09:00",
+   "history": [
+    [
+     "2026-12-03T17:33:40+09:00",
+     2200
+    ]
+   ],
+   "low": 2200,
+   "high": 2200,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -635,7 +699,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T16:40:46+09:00",
-   "last_seen": "2026-12-03T11:24:47+09:00",
+   "last_seen": "2026-12-03T17:33:40+09:00",
    "history": [
     [
      "2026-11-22T15:41:25+09:00",
@@ -743,36 +807,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-edd33a3c1519",
-   "name": "줄리오 콜라겐 아이크림 40ml",
-   "price": 3999,
-   "base_price": 28000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/260909/b/8.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D652188",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-27T21:00:22+09:00",
-   "last_seen": "2026-12-01T15:25:32+09:00",
-   "history": [
-    [
-     "2026-11-26T21:06:12+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-61ec8ff55f05",
    "name": "오브맘 프로틴메이트 단백질 쉐이크 19g x 14포",
    "price": 3999,
@@ -789,7 +823,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-03T08:59:20+09:00",
+   "last_seen": "2026-12-03T17:33:40+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1299,7 +1333,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-03T11:24:47+09:00",
+   "last_seen": "2026-12-03T17:33:40+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -1523,6 +1557,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-ba2c8b94a7ad",
+   "name": "1+1 블루본 아이노우 니트릴 장갑 박스당 100매",
+   "price": 8900,
+   "base_price": 8900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/1/8/8/2/7/GWBPw/9573818827_244336578_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9573818827%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-03T17:33:40+09:00",
+   "history": [
+    [
+     "2026-12-03T17:33:40+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-65d24aa6b0e7",
    "name": "[유한양행]유한락스 찌든때 세정젤 스프레이 600ml+600ml",
    "price": 9780,
@@ -1598,8 +1662,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T23:14:11+09:00",
+   "first_seen": "2026-12-03T17:33:40+09:00",
+   "last_seen": "2026-12-03T17:33:40+09:00",
    "history": [
     [
      "2026-12-02T23:14:11+09:00",
@@ -1668,36 +1732,6 @@
    ],
    "low": 9980,
    "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-23efcf96d2c7",
-   "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
-   "price": 9999,
-   "base_price": 80000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/17.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659429",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T17:28:50+09:00",
-   "history": [
-    [
-     "2026-12-02T17:28:50+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1818,36 +1852,6 @@
    ],
    "low": 10400,
    "high": 10400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6be2b95355b2",
-   "name": "치킨 골라담기",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D17",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-03T11:24:47+09:00",
-   "history": [
-    [
-     "2026-12-03T02:05:32+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
