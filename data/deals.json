@@ -1,51 +1,17 @@
 {
- "generated_at": "2026-12-04T04:08:46+09:00",
- "generated_at_label": "12.04 04:08",
+ "generated_at": "2026-12-04T06:58:21+09:00",
+ "generated_at_label": "12.04 06:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 60,
   "rocket": 0,
-  "drops": 1,
-  "avg_drop": 40,
+  "drops": 0,
+  "avg_drop": 0,
   "min_price": 130,
   "cheapest": "천수봉의 맛가득 된장 우거지/시래기 140g (교차가능)"
  },
  "items": [
-  {
-   "id": "sdk-23efcf96d2c7",
-   "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
-   "price": 5999,
-   "base_price": 80000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/17.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659429",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-03T17:33:40+09:00",
-   "history": [
-    [
-     "2026-12-02T17:28:50+09:00",
-     9999
-    ],
-    [
-     "2026-12-03T17:33:40+09:00",
-     5999
-    ]
-   ],
-   "low": 5999,
-   "high": 9999,
-   "drop": 4000,
-   "drop_pct": 40,
-   "best_price": true
-  },
   {
    "id": "sdk-04830e23e1f2",
    "name": "천수봉의 맛가득 된장 우거지/시래기 140g (교차가능)",
@@ -347,7 +313,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-04T04:08:46+09:00",
+   "last_seen": "2026-12-04T06:58:21+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -587,7 +553,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-03T14:14:20+09:00",
+   "last_seen": "2026-12-04T06:58:21+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -771,7 +737,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-04T04:08:46+09:00",
+   "last_seen": "2026-12-04T06:58:21+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -921,7 +887,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-02T20:18:47+09:00",
+   "last_seen": "2026-12-04T06:58:21+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1055,36 +1021,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-22a21be46340",
-   "name": "황토 세라믹호일 (재사용가능)",
-   "price": 4999,
-   "base_price": 17000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261123/b/6.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659503",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-26T19:57:41+09:00",
-   "last_seen": "2026-12-02T05:02:33+09:00",
-   "history": [
-    [
-     "2026-11-26T19:50:43+09:00",
-     4999
-    ]
-   ],
-   "low": 4999,
-   "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-0d4b495db4ed",
    "name": "저렴한 재활용 분리수거 비닐봉투 50매입",
    "price": 4999,
@@ -1130,8 +1066,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T04:08:46+09:00",
+   "first_seen": "2026-12-04T06:58:21+09:00",
+   "last_seen": "2026-12-04T06:58:21+09:00",
    "history": [
     [
      "2026-12-04T04:08:46+09:00",
@@ -1371,7 +1307,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-02T20:18:47+09:00",
+   "last_seen": "2026-12-04T06:58:21+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1410,36 +1346,6 @@
    ],
    "low": 8500,
    "high": 8500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e63c5848b82a",
-   "name": "고급형 심리스 핀턱 여성 기모 레깅스 바지 팬츠",
-   "price": 8610,
-   "base_price": 14800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/1/0/7/9/7/AWAPo/2265810797_241365403_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2265810797%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T05:02:33+09:00",
-   "history": [
-    [
-     "2026-12-02T05:02:33+09:00",
-     8610
-    ]
-   ],
-   "low": 8610,
-   "high": 8610,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1715,6 +1621,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-4e2976665bd2",
+   "name": "[품질보장] 호정가 오란다세트 (20개입) / 말랑말랑 바사삭 촉촉한 명인오란다",
+   "price": 9900,
+   "base_price": 13200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/7/0/8/9/6/1/CnQsF/3275708961_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3275708961%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T06:58:21+09:00",
+   "history": [
+    [
+     "2026-12-04T06:58:21+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-d8392f0ada1e",
    "name": "파스타소스 골라담기",
    "price": 9980,
@@ -1805,6 +1741,44 @@
    "best_price": true
   },
   {
+   "id": "sdk-23efcf96d2c7",
+   "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
+   "price": 9999,
+   "base_price": 80000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/17.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659429",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-03T17:33:40+09:00",
+   "last_seen": "2026-12-04T06:58:21+09:00",
+   "history": [
+    [
+     "2026-12-02T17:28:50+09:00",
+     9999
+    ],
+    [
+     "2026-12-03T17:33:40+09:00",
+     5999
+    ],
+    [
+     "2026-12-04T06:58:21+09:00",
+     9999
+    ]
+   ],
+   "low": 5999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
+  },
+  {
    "id": "sdk-6a401790d725",
    "name": "지브라 남성 째즈인글러브 가죽장갑 (블랙)",
    "price": 9999,
@@ -1860,6 +1834,36 @@
    ],
    "low": 9999,
    "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f15ba94d8127",
+   "name": "이스트밸리 자연치즈 트리플 슈레드 피자치즈 1kg",
+   "price": 13920,
+   "base_price": 17400,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/7/1/3/0/1/lGyzk/9212271301_242028678_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9212271301%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T06:58:21+09:00",
+   "history": [
+    [
+     "2026-12-04T06:58:21+09:00",
+     13920
+    ]
+   ],
+   "low": 13920,
+   "high": 13920,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
