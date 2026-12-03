@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T23:17:01+09:00",
- "generated_at_label": "12.03 23:17",
+ "generated_at": "2026-12-04T02:06:00+09:00",
+ "generated_at_label": "12.04 02:06",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -83,36 +83,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
-  },
-  {
-   "id": "sdk-a9c2b991b0db",
-   "name": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)",
-   "price": 134,
-   "base_price": 134,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240311/b/141.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D509782",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-28T08:00:07+09:00",
-   "last_seen": "2026-12-02T00:18:42+09:00",
-   "history": [
-    [
-     "2026-11-28T06:01:51+09:00",
-     134
-    ]
-   ],
-   "low": 134,
-   "high": 134,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
   },
   {
    "id": "sdk-870d00e2bb62",
@@ -339,7 +309,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-03T23:17:01+09:00",
+   "last_seen": "2026-12-04T02:06:00+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -793,7 +763,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-03T23:17:01+09:00",
+   "last_seen": "2026-12-04T02:06:00+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1123,7 +1093,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-12-03T20:26:39+09:00",
+   "last_seen": "2026-12-04T02:06:00+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1282,6 +1252,36 @@
    ],
    "low": 5999,
    "high": 5999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-a081fd1de94b",
+   "name": "[더주] 결대로 찢어먹는 한마리 땅콩버터 오징어 100g",
+   "price": 6470,
+   "base_price": 7610,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/4/5/7/3/AQnar/7825134573_239635562_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7825134573",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T02:06:00+09:00",
+   "history": [
+    [
+     "2026-12-04T02:06:00+09:00",
+     6470
+    ]
+   ],
+   "low": 6470,
+   "high": 6470,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1647,6 +1647,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-541491d662d9",
+   "name": "[품질보장] 호정가 우리쌀약과 1KG / 국내산 쌀가루로 겉바속촉 식감",
+   "price": 9900,
+   "base_price": 13200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/4/6/3/5/3/4/nkXFj/6344463534_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6344463534%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T02:06:00+09:00",
+   "history": [
+    [
+     "2026-12-04T02:06:00+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-d8392f0ada1e",
    "name": "파스타소스 골라담기",
    "price": 9980,
@@ -1783,7 +1813,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T08:59:20+09:00",
-   "last_seen": "2026-12-03T23:17:01+09:00",
+   "last_seen": "2026-12-04T02:06:00+09:00",
    "history": [
     [
      "2026-12-03T04:08:12+09:00",
@@ -1822,36 +1852,6 @@
    ],
    "low": 10000,
    "high": 10000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-16480b6d30fc",
-   "name": "[리센느 s Pick] 나랑드사이다 345ml CAN 3종 택 1박스 오리지널/파인애플/그린애플 (총24입)",
-   "price": 10400,
-   "base_price": 13050,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/1/0/9/1/2/KnldU/4061610912_242804741.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4061610912",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-02T20:18:47+09:00",
-   "history": [
-    [
-     "2026-12-02T14:08:46+09:00",
-     10400
-    ]
-   ],
-   "low": 10400,
-   "high": 10400,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
