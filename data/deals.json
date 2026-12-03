@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T06:58:21+09:00",
- "generated_at_label": "12.04 06:58",
+ "generated_at": "2026-12-04T08:52:17+09:00",
+ "generated_at_label": "12.04 08:52",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -141,8 +141,8 @@
   {
    "id": "sdk-2b1a71232607",
    "name": "[B급] 프리차드 기버터 400g",
-   "price": 358,
-   "base_price": 358,
+   "price": 361,
+   "base_price": 361,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658960.jpeg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658960",
    "category": "식품",
@@ -155,7 +155,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-04T04:08:46+09:00",
+   "last_seen": "2026-12-04T08:52:17+09:00",
    "history": [
     [
      "2026-12-03T04:08:12+09:00",
@@ -168,10 +168,14 @@
     [
      "2026-12-04T04:08:46+09:00",
      358
+    ],
+    [
+     "2026-12-04T08:52:17+09:00",
+     361
     ]
    ],
    "low": 298,
-   "high": 358,
+   "high": 361,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -207,6 +211,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-1a83c456e9b6",
+   "name": "실속정란(절란) 1kg",
+   "price": 581,
+   "base_price": 581,
+   "image": "https://eyoumall.godohosting.com/pages/asu/220218/b/100.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D973",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T08:52:17+09:00",
+   "history": [
+    [
+     "2026-12-04T08:52:17+09:00",
+     581
+    ]
+   ],
+   "low": 581,
+   "high": 581,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-d664dfc9f71c",
    "name": "팽이버섯 (봉)  SSG.COM",
    "price": 1380,
@@ -237,36 +271,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-06a92aeb85ad",
-   "name": "LOVE 러브 핸드폰 줄 스트랩 목 어깨끈",
-   "price": 1400,
-   "base_price": 2500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/4/0/1/6/fWlGS/6703054016_244845931_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6703054016%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T06:59:08+09:00",
-   "history": [
-    [
-     "2026-12-02T06:59:08+09:00",
-     1400
-    ]
-   ],
-   "low": 1400,
-   "high": 1400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-8355c6051321",
    "name": "[다향] 담백하고 쫄깃한 베이컨 300g",
    "price": 1699,
@@ -283,7 +287,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-04T02:06:00+09:00",
+   "last_seen": "2026-12-04T08:52:17+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -343,7 +347,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-02T23:14:11+09:00",
+   "last_seen": "2026-12-04T08:52:17+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -567,36 +571,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-787879dbf144",
-   "name": "요리재료 골라담기",
-   "price": 2810,
-   "base_price": 2810,
-   "image": "https://img.cjthemarket.com/images/file/product/139/20260708181533369.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005639%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D31",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-25T08:53:35+09:00",
-   "last_seen": "2026-12-02T06:59:08+09:00",
-   "history": [
-    [
-     "2026-11-25T08:00:42+09:00",
-     2810
-    ]
-   ],
-   "low": 2810,
-   "high": 2810,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-4cd36cea70a4",
    "name": "치즈 99.99프로 스모크향 스트링치즈 140g",
    "price": 2980,
@@ -643,7 +617,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-12-03T20:26:39+09:00",
+   "last_seen": "2026-12-04T08:52:17+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -857,10 +831,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-04T04:08:46+09:00",
+   "last_seen": "2026-12-04T08:52:17+09:00",
    "history": [
     [
      "2026-12-03T08:59:20+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-261077b8a18b",
+   "name": "(더행사)영광 민물 장어집 장어진액 70ml*30포",
+   "price": 3999,
+   "base_price": 45000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261104/b/7.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D656650",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T08:52:17+09:00",
+   "history": [
+    [
+     "2026-12-04T08:52:17+09:00",
      3999
     ]
    ],
@@ -891,36 +895,6 @@
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
-     4480
-    ]
-   ],
-   "low": 4480,
-   "high": 4480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4218673d7acc",
-   "name": "삼립 미니 미니 꿀호떡 요요 192g  SSG.COM",
-   "price": 4480,
-   "base_price": 4480,
-   "image": "https://sitem.ssgcdn.com/33/61/30/item/0000008306133_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008306133",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T06:59:08+09:00",
-   "history": [
-    [
-     "2026-12-02T06:59:08+09:00",
      4480
     ]
    ],
@@ -1127,7 +1101,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-12-03T07:00:25+09:00",
+   "last_seen": "2026-12-04T08:52:17+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
@@ -1205,7 +1179,7 @@
    "name": "[더주] 결대로 찢어먹는 한마리 땅콩버터 오징어 100g",
    "price": 6470,
    "base_price": 7610,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/4/5/7/3/AQnar/7825134573_239635562_05.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/4/5/7/3/AmhGv/7825134573_244851390_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7825134573",
    "category": "기타",
    "keyword": "",
@@ -1216,8 +1190,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T02:06:00+09:00",
+   "first_seen": "2026-12-04T08:52:17+09:00",
+   "last_seen": "2026-12-04T08:52:17+09:00",
    "history": [
     [
      "2026-12-04T02:06:00+09:00",
@@ -1376,36 +1350,6 @@
    ],
    "low": 8780,
    "high": 8780,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-711f34c4c2ec",
-   "name": "[심야마트] 메디케이 혀 클리너 2p + 2p",
-   "price": 8900,
-   "base_price": 11410,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6438117701/B.webp?440429145",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6438117701",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T08:48:54+09:00",
-   "history": [
-    [
-     "2026-12-02T08:48:54+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1864,6 +1808,66 @@
    ],
    "low": 13920,
    "high": 13920,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-7fe1bd3cdd34",
+   "name": "김치 골라담기",
+   "price": 15900,
+   "base_price": 15900,
+   "image": "https://img.cjthemarket.com/images/file/product/827/20260318111849046.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002733",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T08:52:17+09:00",
+   "history": [
+    [
+     "2026-12-04T08:52:17+09:00",
+     15900
+    ]
+   ],
+   "low": 15900,
+   "high": 15900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-7d23ee28f912",
+   "name": "[프링글스] 치즈맛 110g, 12개",
+   "price": 19900,
+   "base_price": 39960,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/9e30c0bcf11747201163.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8152067740",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T08:52:17+09:00",
+   "history": [
+    [
+     "2026-12-04T08:52:17+09:00",
+     19900
+    ]
+   ],
+   "low": 19900,
+   "high": 19900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
