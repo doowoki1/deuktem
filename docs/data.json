@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T06:56:36+09:00",
- "generated_at_label": "12.05 06:56",
+ "generated_at": "2026-12-05T07:58:39+09:00",
+ "generated_at_label": "12.05 07:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -219,7 +219,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-12-05T04:14:05+09:00",
+   "last_seen": "2026-12-05T07:58:39+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -955,36 +955,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-062447cdfd9e",
-   "name": "세레니끄 콜라겐 크림 50ml (캐비어함유)",
-   "price": 3999,
-   "base_price": 94000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261125/b/18.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659877%26amp%253Bmode%3Devent",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-30T21:08:19+09:00",
-   "last_seen": "2026-12-03T07:00:25+09:00",
-   "history": [
-    [
-     "2026-11-30T07:53:35+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-dc7fc67ea0f9",
    "name": "나나비 줄기세포 & EGF 레티놀 수분크림 100ml",
    "price": 3999,
@@ -1001,7 +971,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-04T23:26:05+09:00",
+   "last_seen": "2026-12-05T07:58:39+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -1271,7 +1241,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-05T04:14:05+09:00",
+   "last_seen": "2026-12-05T07:58:39+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1586,10 +1556,10 @@
   },
   {
    "id": "sdk-a676ef4805f2",
-   "name": "비비고 진한 고기만두 327gX2개",
+   "name": "[1+1]비비고 진한 고기만두 327g",
    "price": 7980,
    "base_price": 15960,
-   "image": "https://img.cjthemarket.com/images/file/product/098/20260312103723816.jpg",
+   "image": "https://img.cjthemarket.com/images/file/product/552/20260619142634676.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40212680%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D17",
    "category": "식품",
    "keyword": "",
@@ -1601,7 +1571,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T05:56:54+09:00",
-   "last_seen": "2026-12-05T05:56:54+09:00",
+   "last_seen": "2026-12-05T07:58:39+09:00",
    "history": [
     [
      "2026-12-05T01:09:00+09:00",
@@ -1610,6 +1580,36 @@
    ],
    "low": 7980,
    "high": 7980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-8c1dc582b4d2",
+   "name": "도브 포밍 핸드워시 딥너리싱 본품 240ml + 리필 430ml",
+   "price": 8420,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/4/7/8/2/3/jFWWx/7825747823_244893476_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7825747823",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-05T07:58:39+09:00",
+   "history": [
+    [
+     "2026-12-05T07:58:39+09:00",
+     8420
+    ]
+   ],
+   "low": 8420,
+   "high": 8420,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1661,7 +1661,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-05T01:09:00+09:00",
+   "last_seen": "2026-12-05T07:58:39+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
