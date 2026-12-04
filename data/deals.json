@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T21:11:15+09:00",
- "generated_at_label": "12.04 21:11",
+ "generated_at": "2026-12-04T23:26:05+09:00",
+ "generated_at_label": "12.04 23:26",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -79,8 +79,8 @@
   {
    "id": "sdk-870d00e2bb62",
    "name": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩",
-   "price": 149,
-   "base_price": 149,
+   "price": 150,
+   "base_price": 150,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658631.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658631%26amp%253Bmode%3Devent",
    "category": "식품",
@@ -93,7 +93,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-04T21:11:15+09:00",
+   "last_seen": "2026-12-04T23:26:05+09:00",
    "history": [
     [
      "2026-11-30T21:08:19+09:00",
@@ -130,10 +130,14 @@
     [
      "2026-12-04T21:11:15+09:00",
      149
+    ],
+    [
+     "2026-12-04T23:26:05+09:00",
+     150
     ]
    ],
    "low": 120,
-   "high": 149,
+   "high": 150,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -185,7 +189,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-12-04T15:06:52+09:00",
+   "last_seen": "2026-12-04T23:26:05+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -201,8 +205,8 @@
   {
    "id": "sdk-2b1a71232607",
    "name": "[B급] 프리차드 기버터 400g",
-   "price": 396,
-   "base_price": 396,
+   "price": 404,
+   "base_price": 404,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658960.jpeg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658960",
    "category": "식품",
@@ -215,7 +219,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-04T21:11:15+09:00",
+   "last_seen": "2026-12-04T23:26:05+09:00",
    "history": [
     [
      "2026-12-03T04:08:12+09:00",
@@ -244,10 +248,14 @@
     [
      "2026-12-04T21:11:15+09:00",
      396
+    ],
+    [
+     "2026-12-04T23:26:05+09:00",
+     404
     ]
    ],
    "low": 298,
-   "high": 396,
+   "high": 404,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -809,7 +817,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-04T18:15:57+09:00",
+   "last_seen": "2026-12-04T23:26:05+09:00",
    "history": [
     [
      "2026-11-30T10:20:35+09:00",
@@ -933,7 +941,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-04T04:08:46+09:00",
+   "last_seen": "2026-12-04T23:26:05+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -1022,8 +1030,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T16:36:42+09:00",
+   "first_seen": "2026-12-04T23:26:05+09:00",
+   "last_seen": "2026-12-04T23:26:05+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1293,7 +1301,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-12-04T20:04:23+09:00",
+   "last_seen": "2026-12-04T23:26:05+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
@@ -1383,7 +1391,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T18:15:57+09:00",
-   "last_seen": "2026-12-04T18:15:57+09:00",
+   "last_seen": "2026-12-04T23:26:05+09:00",
    "history": [
     [
      "2026-12-04T04:08:46+09:00",
@@ -1461,7 +1469,7 @@
    "name": "1+  1 홈365 국산 과부하차단 개별스위치 고용량 멀티탭 콘센트",
    "price": 7700,
    "base_price": 10050,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4235645489/B.webp?547552118",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/4/5/4/8/9/tjmyB/4235645489_244894843_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4235645489%3FtrTypeCd%3DPW23%26trCtgrNo%3D585021%26checkCtlgPrd%3Dtrue",
    "category": "식품",
    "keyword": "",
@@ -1472,8 +1480,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T20:04:23+09:00",
+   "first_seen": "2026-12-04T23:26:05+09:00",
+   "last_seen": "2026-12-04T23:26:05+09:00",
    "history": [
     [
      "2026-12-04T20:04:23+09:00",
@@ -1757,36 +1765,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-a02423a5d006",
-   "name": "오리온 통크 초코, 45g, 12개",
-   "price": 9900,
-   "base_price": 13900,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/product/4018336872/B.webp?204246383",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4018336872%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T23:14:11+09:00",
-   "history": [
-    [
-     "2026-12-02T23:14:11+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-541491d662d9",
    "name": "[품질보장] 호정가 우리쌀약과 1KG / 국내산 쌀가루로 겉바속촉 식감",
    "price": 9900,
@@ -1872,6 +1850,36 @@
    ],
    "low": 9900,
    "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-cecfe79af58a",
+   "name": "상신 바삭한 허니간장맛 스틱돈까스 500g x 2팩 (1kg)",
+   "price": 16580,
+   "base_price": 19500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/4/3/1/7/7/phIRR/2929043177_244789925_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fm.11st.co.kr%2Fproducts%2Fma%2F2929043177%3FpdpFrom%3Dhome",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T23:26:05+09:00",
+   "history": [
+    [
+     "2026-12-04T23:26:05+09:00",
+     16580
+    ]
+   ],
+   "low": 16580,
+   "high": 16580,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
