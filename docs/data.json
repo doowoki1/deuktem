@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T01:09:00+09:00",
- "generated_at_label": "12.05 01:09",
+ "generated_at": "2026-12-05T03:04:09+09:00",
+ "generated_at_label": "12.05 03:04",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -397,7 +397,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-04T06:58:21+09:00",
+   "last_seen": "2026-12-05T03:04:09+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -801,6 +801,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-f1ed6894dd07",
+   "name": "[10%+~10%+T11%]리르 뽑아쓰는 퀵마스크팩 체험특가 외 베스트1+1&메이크업/스킨케어/헤어바디 득템찬스",
+   "price": 3510,
+   "base_price": 3900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/1/1/4/6/1/pPgjp/4017611461_242738336.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4017611461",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-05T03:04:09+09:00",
+   "history": [
+    [
+     "2026-12-05T03:04:09+09:00",
+     3510
+    ]
+   ],
+   "low": 3510,
+   "high": 3510,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-b5dcef4a3f38",
    "name": "올가드 이염방지 세탁시트 100매",
    "price": 3999,
@@ -851,7 +881,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-04T20:04:23+09:00",
+   "last_seen": "2026-12-05T03:04:09+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1790,36 +1820,6 @@
    ],
    "low": 9720,
    "high": 9720,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-65d24aa6b0e7",
-   "name": "[유한양행]유한락스 찌든때 세정젤 스프레이 600ml+600ml",
-   "price": 9780,
-   "base_price": 11500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/5/7/0/6/9/wcqXs/8403557069_239556866.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8403557069",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-03T02:05:32+09:00",
-   "history": [
-    [
-     "2026-12-03T02:05:32+09:00",
-     9780
-    ]
-   ],
-   "low": 9780,
-   "high": 9780,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
