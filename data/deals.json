@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T20:04:23+09:00",
- "generated_at_label": "12.04 20:04",
+ "generated_at": "2026-12-04T21:11:15+09:00",
+ "generated_at_label": "12.04 21:11",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -79,8 +79,8 @@
   {
    "id": "sdk-870d00e2bb62",
    "name": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩",
-   "price": 148,
-   "base_price": 148,
+   "price": 149,
+   "base_price": 149,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658631.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658631%26amp%253Bmode%3Devent",
    "category": "식품",
@@ -93,7 +93,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-04T04:08:46+09:00",
+   "last_seen": "2026-12-04T21:11:15+09:00",
    "history": [
     [
      "2026-11-30T21:08:19+09:00",
@@ -126,10 +126,14 @@
     [
      "2026-12-04T04:08:46+09:00",
      148
+    ],
+    [
+     "2026-12-04T21:11:15+09:00",
+     149
     ]
    ],
    "low": 120,
-   "high": 148,
+   "high": 149,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -197,8 +201,8 @@
   {
    "id": "sdk-2b1a71232607",
    "name": "[B급] 프리차드 기버터 400g",
-   "price": 387,
-   "base_price": 387,
+   "price": 396,
+   "base_price": 396,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658960.jpeg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658960",
    "category": "식품",
@@ -211,7 +215,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-04T18:15:57+09:00",
+   "last_seen": "2026-12-04T21:11:15+09:00",
    "history": [
     [
      "2026-12-03T04:08:12+09:00",
@@ -236,10 +240,14 @@
     [
      "2026-12-04T18:15:57+09:00",
      387
+    ],
+    [
+     "2026-12-04T21:11:15+09:00",
+     396
     ]
    ],
    "low": 298,
-   "high": 387,
+   "high": 396,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -501,7 +509,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-04T16:36:42+09:00",
+   "last_seen": "2026-12-04T21:11:15+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -650,8 +658,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T15:06:52+09:00",
+   "first_seen": "2026-12-04T21:11:15+09:00",
+   "last_seen": "2026-12-04T21:11:15+09:00",
    "history": [
     [
      "2026-12-04T15:06:52+09:00",
@@ -740,8 +748,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T11:20:57+09:00",
+   "first_seen": "2026-12-04T21:11:15+09:00",
+   "last_seen": "2026-12-04T21:11:15+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -865,7 +873,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T18:56:04+09:00",
-   "last_seen": "2026-12-04T15:06:52+09:00",
+   "last_seen": "2026-12-04T21:11:15+09:00",
    "history": [
     [
      "2026-11-28T08:56:15+09:00",
@@ -1509,36 +1517,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-f8124b6eb28a",
-   "name": "[더미누][할인펑펑 한파 초특가]본격겨울세일/파자마/잠옷/아동내의/유아실내복/주니어잠옷/수면조끼/상하",
-   "price": 8500,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/0/2/8/2/4/FKktx/1594102824_244345125_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fm.11st.co.kr%2Fproducts%2Fma%2F1594102824%3FpdpFrom%3Dhome",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T20:18:47+09:00",
-   "history": [
-    [
-     "2026-12-02T20:18:47+09:00",
-     8500
-    ]
-   ],
-   "low": 8500,
-   "high": 8500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-756abd585223",
    "name": "만두 골라담기",
    "price": 8780,
@@ -1859,6 +1837,36 @@
    "history": [
     [
      "2026-12-04T06:58:21+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c2adec717e51",
+   "name": "[한정수량] 바겐슈타이거 크리스마스 에디션 기프트세트",
+   "price": 9900,
+   "base_price": 12500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/5/1/9/0/0/FEHEY/9727751900_244849226_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9727751900",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T21:11:15+09:00",
+   "history": [
+    [
+     "2026-12-04T21:11:15+09:00",
      9900
     ]
    ],
