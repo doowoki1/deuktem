@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T04:14:05+09:00",
- "generated_at_label": "12.05 04:14",
+ "generated_at": "2026-12-05T05:56:54+09:00",
+ "generated_at_label": "12.05 05:56",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -141,6 +141,36 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
+  },
+  {
+   "id": "sdk-f423e2d3fa4c",
+   "name": "[홈쇼핑판매상품] 더블모 어성초 샴푸 모음전",
+   "price": 162,
+   "base_price": 162,
+   "image": "http://eyoumall.godohosting.com/pages/asu/210205/b/71.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D347902",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-05T05:56:54+09:00",
+   "history": [
+    [
+     "2026-12-05T05:56:54+09:00",
+     162
+    ]
+   ],
+   "low": 162,
+   "high": 162,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
   },
   {
    "id": "sdk-04830e23e1f2",
@@ -757,7 +787,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-05T04:14:05+09:00",
+   "last_seen": "2026-12-05T05:56:54+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -787,7 +817,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T01:07:50+09:00",
-   "last_seen": "2026-12-04T13:21:54+09:00",
+   "last_seen": "2026-12-05T05:56:54+09:00",
    "history": [
     [
      "2026-11-27T22:19:56+09:00",
@@ -881,7 +911,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-05T04:14:05+09:00",
+   "last_seen": "2026-12-05T05:56:54+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1030,8 +1060,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T08:52:17+09:00",
+   "first_seen": "2026-12-05T05:56:54+09:00",
+   "last_seen": "2026-12-05T05:56:54+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -1061,7 +1091,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-05T01:09:00+09:00",
+   "last_seen": "2026-12-05T05:56:54+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1570,8 +1600,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-05T01:09:00+09:00",
+   "first_seen": "2026-12-05T05:56:54+09:00",
+   "last_seen": "2026-12-05T05:56:54+09:00",
    "history": [
     [
      "2026-12-05T01:09:00+09:00",
@@ -1850,36 +1880,6 @@
    ],
    "low": 9800,
    "high": 9800,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-541491d662d9",
-   "name": "[품질보장] 호정가 우리쌀약과 1KG / 국내산 쌀가루로 겉바속촉 식감",
-   "price": 9900,
-   "base_price": 13200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/4/6/3/5/3/4/nkXFj/6344463534_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6344463534%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T02:06:00+09:00",
-   "history": [
-    [
-     "2026-12-04T02:06:00+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
