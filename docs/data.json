@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T07:58:39+09:00",
- "generated_at_label": "12.05 07:58",
+ "generated_at": "2026-12-05T08:58:27+09:00",
+ "generated_at_label": "12.05 08:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -517,7 +517,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-05T01:09:00+09:00",
+   "last_seen": "2026-12-05T08:58:27+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -787,7 +787,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-05T05:56:54+09:00",
+   "last_seen": "2026-12-05T08:58:27+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -1061,7 +1061,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-05T06:56:36+09:00",
+   "last_seen": "2026-12-05T08:58:27+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1310,6 +1310,36 @@
    ],
    "low": 4999,
    "high": 4999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-cfe27319676f",
+   "name": "냉장 생선구이 골라담기",
+   "price": 5315,
+   "base_price": 5480,
+   "image": "https://img.cjthemarket.com/images/file/product/356/20260827142147591.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002294%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D18",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-05T08:58:27+09:00",
+   "history": [
+    [
+     "2026-12-05T08:58:27+09:00",
+     5315
+    ]
+   ],
+   "low": 5315,
+   "high": 5315,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1661,7 +1691,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-05T07:58:39+09:00",
+   "last_seen": "2026-12-05T08:58:27+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1795,6 +1825,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-65af3da75d8e",
+   "name": "[쿠폰할인] 코디아이 36종 긴팔실내복 8,900원 균일특가",
+   "price": 8900,
+   "base_price": 25900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4169/P400130978/2_P400130978_basic_1787902981314.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F400130978",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-05T08:58:27+09:00",
+   "history": [
+    [
+     "2026-12-05T08:58:27+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c5a182b36265",
    "name": "화이트 스테이쿨 날개형, 중형, 18매, 2개",
    "price": 9500,
@@ -1820,66 +1880,6 @@
    ],
    "low": 9500,
    "high": 9500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-32b7b7efc49b",
-   "name": "[더사랑이] 겨울신상업데 가을 시즌오프! 아동복 한방에 잇템!!",
-   "price": 9720,
-   "base_price": 10900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/7/1/7/8/8/pZBuv/2219671788_242863136.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2219671788",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-03T20:26:39+09:00",
-   "history": [
-    [
-     "2026-12-03T20:26:39+09:00",
-     9720
-    ]
-   ],
-   "low": 9720,
-   "high": 9720,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8dc4bb9d60ca",
-   "name": "오리온 고래송이미니 20입, 1개",
-   "price": 9800,
-   "base_price": 13900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8509988086/B.webp?286635676",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8509988086%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-03T23:17:01+09:00",
-   "history": [
-    [
-     "2026-12-03T23:17:01+09:00",
-     9800
-    ]
-   ],
-   "low": 9800,
-   "high": 9800,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
