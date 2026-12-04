@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T18:15:57+09:00",
- "generated_at_label": "12.04 18:15",
+ "generated_at": "2026-12-04T20:04:23+09:00",
+ "generated_at_label": "12.04 20:04",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -835,7 +835,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-04T16:36:42+09:00",
+   "last_seen": "2026-12-04T20:04:23+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1225,7 +1225,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-12-04T02:06:00+09:00",
+   "last_seen": "2026-12-04T20:04:23+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1285,7 +1285,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-12-04T16:36:42+09:00",
+   "last_seen": "2026-12-04T20:04:23+09:00",
    "history": [
     [
      "2026-11-29T00:51:42+09:00",
@@ -1393,7 +1393,7 @@
    "name": "리버티 에디션 입는.오버나이트 4PX6팩 외 생리대 중형/대형/팬티라이너 모음",
    "price": 6930,
    "base_price": 7700,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/8/2/4/5/ukZga/3672248245_244248270_05.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/8/2/4/5/UkbKh/3672248245_244885361_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3672248245%3FtrTypeCd%3D42",
    "category": "기타",
    "keyword": "",
@@ -1404,8 +1404,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T16:36:42+09:00",
+   "first_seen": "2026-12-04T20:04:23+09:00",
+   "last_seen": "2026-12-04T20:04:23+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1444,6 +1444,36 @@
    ],
    "low": 7680,
    "high": 7680,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f8cf2831a630",
+   "name": "1+  1 홈365 국산 과부하차단 개별스위치 고용량 멀티탭 콘센트",
+   "price": 7700,
+   "base_price": 10050,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4235645489/B.webp?547552118",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4235645489%3FtrTypeCd%3DPW23%26trCtgrNo%3D585021%26checkCtlgPrd%3Dtrue",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T20:04:23+09:00",
+   "history": [
+    [
+     "2026-12-04T20:04:23+09:00",
+     7700
+    ]
+   ],
+   "low": 7700,
+   "high": 7700,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1629,6 +1659,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-2e322f536e6c",
+   "name": "[품질보장] 100% 국내산 깻잎 사용! 전라도 손맛 깻잎김치 500g",
+   "price": 8900,
+   "base_price": 9670,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/8/6/4/7/1/zIdCz/7969686471_242464402_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7969686471",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T20:04:23+09:00",
+   "history": [
+    [
+     "2026-12-04T20:04:23+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-32b7b7efc49b",
    "name": "[더사랑이] 겨울신상업데 가을 시즌오프! 아동복 한방에 잇템!!",
    "price": 9720,
@@ -1804,66 +1864,6 @@
    ],
    "low": 9900,
    "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-bb2c4451a54d",
-   "name": "켈로그 프로틴 그래놀라 제로슈거 350g, 2개",
-   "price": 9900,
-   "base_price": 19160,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8276024108/B.webp?731107226",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8276024108%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T16:36:42+09:00",
-   "last_seen": "2026-12-04T16:36:42+09:00",
-   "history": [
-    [
-     "2026-12-04T13:21:54+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d8392f0ada1e",
-   "name": "파스타소스 골라담기",
-   "price": 9980,
-   "base_price": 9980,
-   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D35",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-04T13:21:54+09:00",
-   "history": [
-    [
-     "2026-12-02T23:14:11+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
