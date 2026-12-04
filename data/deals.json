@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T16:36:42+09:00",
- "generated_at_label": "12.04 16:36",
+ "generated_at": "2026-12-04T18:15:57+09:00",
+ "generated_at_label": "12.04 18:15",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T13:21:54+09:00",
-   "last_seen": "2026-12-04T13:21:54+09:00",
+   "last_seen": "2026-12-04T18:15:57+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -135,6 +135,36 @@
    "best_price": false
   },
   {
+   "id": "sdk-04830e23e1f2",
+   "name": "천수봉의 맛가득 된장 우거지/시래기 140g (교차가능)",
+   "price": 188,
+   "base_price": 188,
+   "image": "https://www.eyoumall.co.kr/shop/img/goods/659938.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659938",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-04T18:15:57+09:00",
+   "history": [
+    [
+     "2026-12-04T18:15:57+09:00",
+     188
+    ]
+   ],
+   "low": 188,
+   "high": 188,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-2d645f3ff38c",
    "name": "이코지오투새부리형에이황사방역용마스크 (KF94) 소형 2종",
    "price": 229,
@@ -167,8 +197,8 @@
   {
    "id": "sdk-2b1a71232607",
    "name": "[B급] 프리차드 기버터 400g",
-   "price": 371,
-   "base_price": 371,
+   "price": 387,
+   "base_price": 387,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658960.jpeg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658960",
    "category": "식품",
@@ -181,7 +211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-04T11:20:57+09:00",
+   "last_seen": "2026-12-04T18:15:57+09:00",
    "history": [
     [
      "2026-12-03T04:08:12+09:00",
@@ -202,10 +232,14 @@
     [
      "2026-12-04T11:20:57+09:00",
      371
+    ],
+    [
+     "2026-12-04T18:15:57+09:00",
+     387
     ]
    ],
    "low": 298,
-   "high": 371,
+   "high": 387,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -317,7 +351,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-04T08:52:17+09:00",
+   "last_seen": "2026-12-04T18:15:57+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -526,8 +560,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-03T17:33:40+09:00",
+   "first_seen": "2026-12-04T18:15:57+09:00",
+   "last_seen": "2026-12-04T18:15:57+09:00",
    "history": [
     [
      "2026-12-03T17:33:40+09:00",
@@ -587,7 +621,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-04T06:58:21+09:00",
+   "last_seen": "2026-12-04T18:15:57+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -767,7 +801,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-03T08:59:20+09:00",
+   "last_seen": "2026-12-04T18:15:57+09:00",
    "history": [
     [
      "2026-11-30T10:20:35+09:00",
@@ -1011,7 +1045,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-04T06:58:21+09:00",
+   "last_seen": "2026-12-04T18:15:57+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1329,7 +1363,7 @@
    "name": "[더주] 결대로 찢어먹는 한마리 철판구이 오징어 100g",
    "price": 6470,
    "base_price": 7610,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/2/2/2/7/0/3/uvpJr/2752222703_B.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/2/2/7/0/3/thaIN/2752222703_244851392_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2752222703",
    "category": "기타",
    "keyword": "",
@@ -1340,8 +1374,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T04:08:46+09:00",
+   "first_seen": "2026-12-04T18:15:57+09:00",
+   "last_seen": "2026-12-04T18:15:57+09:00",
    "history": [
     [
      "2026-12-04T04:08:46+09:00",
@@ -1350,36 +1384,6 @@
    ],
    "low": 6470,
    "high": 6470,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c4001a815297",
-   "name": "[ 1개+1개 우븐 60W C to C 케이블 ] C타입 고속충전케이블 초고속 충전기 핸드폰 휴대폰 충전",
-   "price": 6900,
-   "base_price": 8900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/6/4/2/6/6/LChSf/9169964266_240944567_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9169964266",
-   "category": "디지털",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-02T17:28:50+09:00",
-   "history": [
-    [
-     "2026-12-02T17:28:50+09:00",
-     6900
-    ]
-   ],
-   "low": 6900,
-   "high": 6900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1446,10 +1450,10 @@
   },
   {
    "id": "sdk-22a50d3b279a",
-   "name": "이기순 명인의 순 프리미엄 깍두기 2kg 국내산 전재료 국산100%",
+   "name": "이기순 명인의 순 깍두기 2kg 국산 100% 우리 농산물",
    "price": 7910,
    "base_price": 9300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/4/3/5/9/7/yDotr/9478343597_237746011.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/4/3/5/9/7/hAYxv/9478343597_244880771.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9478343597",
    "category": "기타",
    "keyword": "",
@@ -1460,8 +1464,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T16:36:42+09:00",
+   "first_seen": "2026-12-04T18:15:57+09:00",
+   "last_seen": "2026-12-04T18:15:57+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
