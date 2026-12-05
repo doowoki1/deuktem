@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T00:51:35+09:00",
- "generated_at_label": "12.06 00:51",
+ "generated_at": "2026-12-06T01:54:32+09:00",
+ "generated_at_label": "12.06 01:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -253,7 +253,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-12-06T00:51:35+09:00",
+   "last_seen": "2026-12-06T01:54:32+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -585,7 +585,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-05T18:58:52+09:00",
+   "last_seen": "2026-12-06T01:54:32+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -675,7 +675,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-06T00:51:35+09:00",
+   "last_seen": "2026-12-06T01:54:32+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -949,7 +949,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-05T23:53:19+09:00",
+   "last_seen": "2026-12-06T01:54:32+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -1848,8 +1848,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T00:51:35+09:00",
+   "first_seen": "2026-12-06T01:54:32+09:00",
+   "last_seen": "2026-12-06T01:54:32+09:00",
    "history": [
     [
      "2026-12-06T00:51:35+09:00",
@@ -1863,31 +1863,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-18b11fb9afc8",
-   "name": "[1+1]백설 토마토 파스타소스 600G",
-   "price": 9980,
-   "base_price": 19960,
-   "image": "https://img.cjthemarket.com/images/file/product/830/20260616104431346.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230019%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D8",
+   "id": "sdk-af5ce16800e1",
+   "name": "[매일유업] 헬로엔요 플레인 200ml, 24팩, 1개",
+   "price": 9900,
+   "base_price": 18900,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9222554000/B.webp?596772828",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9222554000%3FtrTypeCd%3D42",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-05T23:53:19+09:00",
+   "last_seen": "2026-12-06T01:54:32+09:00",
    "history": [
     [
-     "2026-12-05T23:53:19+09:00",
-     9980
+     "2026-12-06T01:54:32+09:00",
+     9900
     ]
    ],
-   "low": 9980,
-   "high": 9980,
+   "low": 9900,
+   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
