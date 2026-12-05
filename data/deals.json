@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T22:07:15+09:00",
- "generated_at_label": "12.05 22:07",
+ "generated_at": "2026-12-05T23:53:19+09:00",
+ "generated_at_label": "12.05 23:53",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -127,7 +127,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-05T13:09:39+09:00",
+   "last_seen": "2026-12-05T23:53:19+09:00",
    "history": [
     [
      "2026-11-30T21:08:19+09:00",
@@ -435,7 +435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-05T18:58:52+09:00",
+   "last_seen": "2026-12-05T23:53:19+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -495,7 +495,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-05T15:04:24+09:00",
+   "last_seen": "2026-12-05T23:53:19+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -675,7 +675,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-05T17:57:01+09:00",
+   "last_seen": "2026-12-05T23:53:19+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -825,7 +825,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T19:59:03+09:00",
-   "last_seen": "2026-12-05T19:59:03+09:00",
+   "last_seen": "2026-12-05T23:53:19+09:00",
    "history": [
     [
      "2026-12-05T03:04:09+09:00",
@@ -949,7 +949,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-05T16:18:41+09:00",
+   "last_seen": "2026-12-05T23:53:19+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -1143,36 +1143,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-e0dbac5c25c0",
-   "name": "삼호 꼬치어묵 324g",
-   "price": 4963,
-   "base_price": 5980,
-   "image": "https://img.cjthemarket.com/images/file/product/315/20260727103311304.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40174564",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-03T23:17:01+09:00",
-   "last_seen": "2026-12-03T23:17:01+09:00",
-   "history": [
-    [
-     "2026-12-03T04:08:12+09:00",
-     4963
-    ]
-   ],
-   "low": 4963,
-   "high": 4963,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-8153c6f04cb3",
    "name": "햇반 죽 골라담기",
    "price": 4980,
@@ -1219,7 +1189,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-05T18:58:52+09:00",
+   "last_seen": "2026-12-05T23:53:19+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1743,36 +1713,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-64228f0fdf60",
-   "name": "1+1 블루본 아이노우 니트릴 장갑 박스당 100매",
-   "price": 8900,
-   "base_price": 8900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/1/8/8/2/7/GWBPw/9573818827_244336578_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9573818827",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-03T23:17:01+09:00",
-   "history": [
-    [
-     "2026-12-03T23:17:01+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-e38f3045cd4c",
    "name": "[품질보장] 호정가 찹쌀약과세트 1KG / 달콤한 전통과자세트",
    "price": 8900,
@@ -1888,6 +1828,66 @@
    ],
    "low": 9900,
    "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-18b11fb9afc8",
+   "name": "[1+1]백설 토마토 파스타소스 600G",
+   "price": 9980,
+   "base_price": 19960,
+   "image": "https://img.cjthemarket.com/images/file/product/830/20260616104431346.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230019%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D8",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-05T23:53:19+09:00",
+   "history": [
+    [
+     "2026-12-05T23:53:19+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6a401790d725",
+   "name": "지브라 남성 째즈인글러브 가죽장갑 (블랙)",
+   "price": 9999,
+   "base_price": 80000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/18.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659430",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-05T23:53:19+09:00",
+   "history": [
+    [
+     "2026-12-05T23:53:19+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
