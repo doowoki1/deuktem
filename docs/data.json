@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T05:54:13+09:00",
- "generated_at_label": "12.06 05:54",
+ "generated_at": "2026-12-06T06:52:32+09:00",
+ "generated_at_label": "12.06 06:52",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -649,7 +649,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-05T06:56:36+09:00",
+   "last_seen": "2026-12-06T06:52:32+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -923,7 +923,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T18:56:04+09:00",
-   "last_seen": "2026-12-05T22:07:15+09:00",
+   "last_seen": "2026-12-06T06:52:32+09:00",
    "history": [
     [
      "2026-11-28T08:56:15+09:00",
@@ -1013,7 +1013,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T05:56:54+09:00",
-   "last_seen": "2026-12-06T03:56:20+09:00",
+   "last_seen": "2026-12-06T06:52:32+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -1043,7 +1043,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-05T22:07:15+09:00",
+   "last_seen": "2026-12-06T06:52:32+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1327,6 +1327,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-038952e6b5c4",
+   "name": "1분링 골라담기",
+   "price": 5480,
+   "base_price": 5480,
+   "image": "https://img.cjthemarket.com/images/file/product/349/20261116095822126.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005839%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D14",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T06:52:32+09:00",
+   "history": [
+    [
+     "2026-12-06T06:52:32+09:00",
+     5480
+    ]
+   ],
+   "low": 5480,
+   "high": 5480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-a081fd1de94b",
    "name": "[더주] 결대로 찢어먹는 한마리 땅콩버터 오징어 100g",
    "price": 6470,
@@ -1463,7 +1493,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-05T20:57:05+09:00",
+   "last_seen": "2026-12-06T06:52:32+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1673,7 +1703,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-06T04:59:00+09:00",
+   "last_seen": "2026-12-06T06:52:32+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1862,36 +1892,6 @@
    ],
    "low": 8910,
    "high": 8910,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d554117ecaca",
-   "name": "좋은느낌 입는 데이팬티 대형, 8매, 1개 + 오버나이트 대형, 8매, 1개",
-   "price": 9900,
-   "base_price": 25800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/6/9/3/4/2/9/cfZsx/7014693429_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7014693429%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-05T20:57:05+09:00",
-   "history": [
-    [
-     "2026-12-05T20:57:05+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
