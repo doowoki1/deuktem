@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T06:52:32+09:00",
- "generated_at_label": "12.06 06:52",
+ "generated_at": "2026-12-06T07:50:46+09:00",
+ "generated_at_label": "12.06 07:50",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -127,7 +127,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-06T05:54:13+09:00",
+   "last_seen": "2026-12-06T07:50:46+09:00",
    "history": [
     [
      "2026-11-30T21:08:19+09:00",
@@ -1013,7 +1013,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T05:56:54+09:00",
-   "last_seen": "2026-12-06T06:52:32+09:00",
+   "last_seen": "2026-12-06T07:50:46+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -1043,7 +1043,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-06T06:52:32+09:00",
+   "last_seen": "2026-12-06T07:50:46+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1197,6 +1197,36 @@
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
+     4980
+    ]
+   ],
+   "low": 4980,
+   "high": 4980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-bcaf80b15cca",
+   "name": "햇반 죽 골라담기",
+   "price": 4980,
+   "base_price": 4980,
+   "image": "https://img.cjthemarket.com/images/file/product/147/20260318111716348.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0003574",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T07:50:46+09:00",
+   "history": [
+    [
+     "2026-12-06T07:50:46+09:00",
      4980
     ]
    ],
@@ -1703,7 +1733,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-06T06:52:32+09:00",
+   "last_seen": "2026-12-06T07:50:46+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1862,36 +1892,6 @@
    ],
    "low": 8900,
    "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-9db2bdf96d74",
-   "name": "[이지드롭] 변기크리너 플러스핸들 세트·리필 2팩+케이스 (8개입 추가)",
-   "price": 8910,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/3/4/9/0/9/1/qPmQa/1600349091_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1600349091",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T04:59:00+09:00",
-   "history": [
-    [
-     "2026-12-06T04:59:00+09:00",
-     8910
-    ]
-   ],
-   "low": 8910,
-   "high": 8910,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
