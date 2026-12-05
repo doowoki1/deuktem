@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T04:59:00+09:00",
- "generated_at_label": "12.06 04:59",
+ "generated_at": "2026-12-06T05:54:13+09:00",
+ "generated_at_label": "12.06 05:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -113,8 +113,8 @@
   {
    "id": "sdk-870d00e2bb62",
    "name": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩",
-   "price": 150,
-   "base_price": 150,
+   "price": 151,
+   "base_price": 151,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658631.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658631%26amp%253Bmode%3Devent",
    "category": "식품",
@@ -127,7 +127,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-05T23:53:19+09:00",
+   "last_seen": "2026-12-06T05:54:13+09:00",
    "history": [
     [
      "2026-11-30T21:08:19+09:00",
@@ -168,10 +168,14 @@
     [
      "2026-12-04T23:26:05+09:00",
      150
+    ],
+    [
+     "2026-12-06T05:54:13+09:00",
+     151
     ]
    ],
    "low": 120,
-   "high": 150,
+   "high": 151,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -435,7 +439,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-06T00:51:35+09:00",
+   "last_seen": "2026-12-06T05:54:13+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -675,7 +679,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-06T04:59:00+09:00",
+   "last_seen": "2026-12-06T05:54:13+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -735,7 +739,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-12-06T04:59:00+09:00",
+   "last_seen": "2026-12-06T05:54:13+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -1713,6 +1717,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-a2126402e398",
+   "name": "[1+1+1/교차선택]블리스텍스 스테디 립케어 컬렉션 +기프트백 증정(립 메덱스 립밤/딥리뉴얼/립릴리프크림/센시티브/립바이브런스)",
+   "price": 8800,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/9/6/5/2/5/sFROL/7831396525_244808854_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7831396525",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T05:54:13+09:00",
+   "history": [
+    [
+     "2026-12-06T05:54:13+09:00",
+     8800
+    ]
+   ],
+   "low": 8800,
+   "high": 8800,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-e38f3045cd4c",
    "name": "[품질보장] 호정가 찹쌀약과세트 1KG / 달콤한 전통과자세트",
    "price": 8900,
@@ -1853,36 +1887,6 @@
    "history": [
     [
      "2026-12-05T20:57:05+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3f71e3ff6416",
-   "name": "[본사직영] 덴트릭스 가글액 플러스 250ml 3개",
-   "price": 9900,
-   "base_price": 23300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/7/0/4/9/7/aOUMl/7799170497_244249456_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7799170497",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-06T01:54:32+09:00",
-   "last_seen": "2026-12-06T01:54:32+09:00",
-   "history": [
-    [
-     "2026-12-06T00:51:35+09:00",
      9900
     ]
    ],
