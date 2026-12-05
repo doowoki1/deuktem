@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T23:53:19+09:00",
- "generated_at_label": "12.05 23:53",
+ "generated_at": "2026-12-06T00:51:35+09:00",
+ "generated_at_label": "12.06 00:51",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -253,7 +253,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-12-05T19:59:03+09:00",
+   "last_seen": "2026-12-06T00:51:35+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -435,7 +435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-05T23:53:19+09:00",
+   "last_seen": "2026-12-06T00:51:35+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -675,7 +675,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-05T23:53:19+09:00",
+   "last_seen": "2026-12-06T00:51:35+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -795,7 +795,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T01:07:50+09:00",
-   "last_seen": "2026-12-05T16:18:41+09:00",
+   "last_seen": "2026-12-06T00:51:35+09:00",
    "history": [
     [
      "2026-11-27T22:19:56+09:00",
@@ -1279,7 +1279,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-05T16:18:41+09:00",
+   "last_seen": "2026-12-06T00:51:35+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1833,6 +1833,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-3f71e3ff6416",
+   "name": "[본사직영] 덴트릭스 가글액 플러스 250ml 3개",
+   "price": 9900,
+   "base_price": 23300,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/7/0/4/9/7/aOUMl/7799170497_244249456_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7799170497",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T00:51:35+09:00",
+   "history": [
+    [
+     "2026-12-06T00:51:35+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-18b11fb9afc8",
    "name": "[1+1]백설 토마토 파스타소스 600G",
    "price": 9980,
@@ -1858,36 +1888,6 @@
    ],
    "low": 9980,
    "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6a401790d725",
-   "name": "지브라 남성 째즈인글러브 가죽장갑 (블랙)",
-   "price": 9999,
-   "base_price": 80000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/18.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659430",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-05T23:53:19+09:00",
-   "history": [
-    [
-     "2026-12-05T23:53:19+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
