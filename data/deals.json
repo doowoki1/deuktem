@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T19:59:03+09:00",
- "generated_at_label": "12.05 19:59",
+ "generated_at": "2026-12-05T20:57:05+09:00",
+ "generated_at_label": "12.05 20:57",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -193,7 +193,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T18:58:52+09:00",
-   "last_seen": "2026-12-05T19:59:03+09:00",
+   "last_seen": "2026-12-05T20:57:05+09:00",
    "history": [
     [
      "2026-12-05T05:56:54+09:00",
@@ -765,7 +765,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-05T13:09:39+09:00",
+   "last_seen": "2026-12-05T20:57:05+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -889,7 +889,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-05T05:56:54+09:00",
+   "last_seen": "2026-12-05T20:57:05+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -919,7 +919,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T18:56:04+09:00",
-   "last_seen": "2026-12-04T21:11:15+09:00",
+   "last_seen": "2026-12-05T20:57:05+09:00",
    "history": [
     [
      "2026-11-28T08:56:15+09:00",
@@ -1428,8 +1428,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-05T15:04:24+09:00",
+   "first_seen": "2026-12-05T20:57:05+09:00",
+   "last_seen": "2026-12-05T20:57:05+09:00",
    "history": [
     [
      "2026-12-05T15:04:24+09:00",
@@ -1489,7 +1489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-05T16:18:41+09:00",
+   "last_seen": "2026-12-05T20:57:05+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1863,31 +1863,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-18b11fb9afc8",
-   "name": "[1+1]백설 토마토 파스타소스 600G",
-   "price": 9980,
-   "base_price": 19960,
-   "image": "https://img.cjthemarket.com/images/file/product/830/20260616104431346.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230019%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D8",
+   "id": "sdk-d554117ecaca",
+   "name": "좋은느낌 입는 데이팬티 대형, 8매, 1개 + 오버나이트 대형, 8매, 1개",
+   "price": 9900,
+   "base_price": 25800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/6/9/3/4/2/9/cfZsx/7014693429_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7014693429%3FtrTypeCd%3D42",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-05T17:57:01+09:00",
+   "last_seen": "2026-12-05T20:57:05+09:00",
    "history": [
     [
-     "2026-12-05T17:57:01+09:00",
-     9980
+     "2026-12-05T20:57:05+09:00",
+     9900
     ]
    ],
-   "low": 9980,
-   "high": 9980,
+   "low": 9900,
+   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
