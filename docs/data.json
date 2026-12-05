@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T07:50:46+09:00",
- "generated_at_label": "12.06 07:50",
+ "generated_at": "2026-12-06T08:48:43+09:00",
+ "generated_at_label": "12.06 08:48",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -379,7 +379,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-04T11:20:57+09:00",
+   "last_seen": "2026-12-06T08:48:43+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -953,7 +953,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-06T01:54:32+09:00",
+   "last_seen": "2026-12-06T08:48:43+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -1043,7 +1043,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-06T07:50:46+09:00",
+   "last_seen": "2026-12-06T08:48:43+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1142,6 +1142,36 @@
    ],
    "low": 4690,
    "high": 4690,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-87a69b04b449",
+   "name": "안심어묵 도톰사각 240g, 2개",
+   "price": 4949,
+   "base_price": 5380,
+   "image": "https://img.cjthemarket.com/images/file/product/20260212/119_137119_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40152252",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T08:48:43+09:00",
+   "history": [
+    [
+     "2026-12-06T08:48:43+09:00",
+     4949
+    ]
+   ],
+   "low": 4949,
+   "high": 4949,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1733,7 +1763,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-06T07:50:46+09:00",
+   "last_seen": "2026-12-06T08:48:43+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1857,36 +1887,6 @@
    "history": [
     [
      "2026-12-04T20:04:23+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-65af3da75d8e",
-   "name": "[쿠폰할인] 코디아이 36종 긴팔실내복 8,900원 균일특가",
-   "price": 8900,
-   "base_price": 25900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A4169/P400130978/2_P400130978_basic_1787902981314.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F400130978",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-05T13:09:39+09:00",
-   "last_seen": "2026-12-05T13:09:39+09:00",
-   "history": [
-    [
-     "2026-12-05T08:58:27+09:00",
      8900
     ]
    ],
