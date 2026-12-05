@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T16:18:41+09:00",
- "generated_at_label": "12.05 16:18",
+ "generated_at": "2026-12-05T17:57:01+09:00",
+ "generated_at_label": "12.05 17:57",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -405,7 +405,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T06:56:36+09:00",
-   "last_seen": "2026-12-05T06:56:36+09:00",
+   "last_seen": "2026-12-05T17:57:01+09:00",
    "history": [
     [
      "2026-12-03T08:59:20+09:00",
@@ -675,7 +675,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-05T12:03:42+09:00",
+   "last_seen": "2026-12-05T17:57:01+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -714,36 +714,6 @@
    ],
    "low": 2810,
    "high": 2810,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4cd36cea70a4",
-   "name": "치즈 99.99프로 스모크향 스트링치즈 140g",
-   "price": 2980,
-   "base_price": 8000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261116/b/101.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658695",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-22T16:40:46+09:00",
-   "last_seen": "2026-12-03T17:33:40+09:00",
-   "history": [
-    [
-     "2026-11-22T15:41:25+09:00",
-     2980
-    ]
-   ],
-   "low": 2980,
-   "high": 2980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1743,13 +1713,13 @@
    "best_price": true
   },
   {
-   "id": "sdk-ba2c8b94a7ad",
-   "name": "1+1 블루본 아이노우 니트릴 장갑 박스당 100매",
-   "price": 8900,
-   "base_price": 8900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/1/8/8/2/7/GWBPw/9573818827_244336578_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9573818827%3FtrTypeCd%3D42",
-   "category": "패션",
+   "id": "sdk-9c44f182cb3f",
+   "name": "허글리 데일리핏v2 KF94 새부리형 컬러 마스크 100매",
+   "price": 8800,
+   "base_price": 10400,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/2/1/7/2/3/VUHzM/8545921723_244451855_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8545921723",
+   "category": "생활",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
@@ -1759,15 +1729,15 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-03T17:33:40+09:00",
+   "last_seen": "2026-12-05T17:57:01+09:00",
    "history": [
     [
-     "2026-12-03T17:33:40+09:00",
-     8900
+     "2026-12-05T17:57:01+09:00",
+     8800
     ]
    ],
-   "low": 8900,
-   "high": 8900,
+   "low": 8800,
+   "high": 8800,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1888,6 +1858,36 @@
    ],
    "low": 8900,
    "high": 8900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-18b11fb9afc8",
+   "name": "[1+1]백설 토마토 파스타소스 600G",
+   "price": 9980,
+   "base_price": 19960,
+   "image": "https://img.cjthemarket.com/images/file/product/830/20260616104431346.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230019%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D8",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-05T17:57:01+09:00",
+   "history": [
+    [
+     "2026-12-05T17:57:01+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
