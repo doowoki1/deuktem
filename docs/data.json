@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T20:53:31+09:00",
- "generated_at_label": "12.06 20:53",
+ "generated_at": "2026-12-06T22:02:06+09:00",
+ "generated_at_label": "12.06 22:02",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -551,7 +551,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-06T05:54:13+09:00",
+   "last_seen": "2026-12-06T22:02:06+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -580,8 +580,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T20:53:31+09:00",
+   "first_seen": "2026-12-06T22:02:06+09:00",
+   "last_seen": "2026-12-06T22:02:06+09:00",
    "history": [
     [
      "2026-12-06T20:53:31+09:00",
@@ -611,7 +611,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-06T17:56:52+09:00",
+   "last_seen": "2026-12-06T22:02:06+09:00",
    "history": [
     [
      "2026-12-04T15:06:52+09:00",
@@ -1005,7 +1005,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T10:13:39+09:00",
-   "last_seen": "2026-12-06T14:09:34+09:00",
+   "last_seen": "2026-12-06T22:02:06+09:00",
    "history": [
     [
      "2026-12-06T08:48:43+09:00",
@@ -1184,8 +1184,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T06:52:32+09:00",
+   "first_seen": "2026-12-06T22:02:06+09:00",
+   "last_seen": "2026-12-06T22:02:06+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1343,7 +1343,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T13:00:33+09:00",
-   "last_seen": "2026-12-06T17:56:52+09:00",
+   "last_seen": "2026-12-06T22:02:06+09:00",
    "history": [
     [
      "2026-12-06T10:13:39+09:00",
@@ -1792,8 +1792,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T18:58:17+09:00",
+   "first_seen": "2026-12-06T22:02:06+09:00",
+   "last_seen": "2026-12-06T22:02:06+09:00",
    "history": [
     [
      "2026-12-06T18:58:17+09:00",
@@ -1852,8 +1852,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T20:53:31+09:00",
+   "first_seen": "2026-12-06T22:02:06+09:00",
+   "last_seen": "2026-12-06T22:02:06+09:00",
    "history": [
     [
      "2026-12-06T20:53:31+09:00",
