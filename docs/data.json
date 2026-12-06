@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T17:56:52+09:00",
- "generated_at_label": "12.06 17:56",
+ "generated_at": "2026-12-06T18:58:17+09:00",
+ "generated_at_label": "12.06 18:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -143,36 +143,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-04830e23e1f2",
-   "name": "천수봉의 맛가득 된장 우거지/시래기 140g (교차가능)",
-   "price": 188,
-   "base_price": 188,
-   "image": "https://www.eyoumall.co.kr/shop/img/goods/659938.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659938",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T18:15:57+09:00",
-   "history": [
-    [
-     "2026-12-04T18:15:57+09:00",
-     188
-    ]
-   ],
-   "low": 188,
-   "high": 188,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-2d645f3ff38c",
    "name": "이코지오투새부리형에이황사방역용마스크 (KF94) 소형 2종",
    "price": 229,
@@ -281,7 +251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-06T11:56:12+09:00",
+   "last_seen": "2026-12-06T18:58:17+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -431,7 +401,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-06T16:16:30+09:00",
+   "last_seen": "2026-12-06T18:58:17+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -461,7 +431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-06T14:09:34+09:00",
+   "last_seen": "2026-12-06T18:58:17+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -530,36 +500,6 @@
    ],
    "low": 2180,
    "high": 2180,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f73fd3627641",
-   "name": "크리넥스 마이비데 클린케어 카카오프렌즈 물티슈 40매  SSG.COM",
-   "price": 2200,
-   "base_price": 2200,
-   "image": "https://sitem.ssgcdn.com/66/24/24/item/1000053242466_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000053242466%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T18:15:57+09:00",
-   "last_seen": "2026-12-04T18:15:57+09:00",
-   "history": [
-    [
-     "2026-12-03T17:33:40+09:00",
-     2200
-    ]
-   ],
-   "low": 2200,
-   "high": 2200,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1125,7 +1065,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-06T04:59:00+09:00",
+   "last_seen": "2026-12-06T18:58:17+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1477,36 +1417,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-22a50d3b279a",
-   "name": "이기순 명인의 순 깍두기 2kg 국산 100% 우리 농산물",
-   "price": 7910,
-   "base_price": 9300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/4/3/5/9/7/hAYxv/9478343597_244880771.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9478343597",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T18:15:57+09:00",
-   "last_seen": "2026-12-04T18:15:57+09:00",
-   "history": [
-    [
-     "2026-12-04T16:36:42+09:00",
-     7910
-    ]
-   ],
-   "low": 7910,
-   "high": 7910,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-a676ef4805f2",
    "name": "[1+1]비비고 진한 고기만두 327g",
    "price": 7980,
@@ -1807,6 +1717,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-e9e1c165cda7",
+   "name": "오리온 예감 오리지널 64g, 5개 + 예감 치즈 64g, 5개",
+   "price": 10400,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8614044937/B.webp?241251230",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8614044937%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T18:58:17+09:00",
+   "history": [
+    [
+     "2026-12-06T18:58:17+09:00",
+     10400
+    ]
+   ],
+   "low": 10400,
+   "high": 10400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-a8c19626f528",
    "name": "[누적판매 150만개] 제이베럴즈 칫솔 8+8 (총16개)",
    "price": 10880,
@@ -1822,8 +1762,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T14:09:34+09:00",
+   "first_seen": "2026-12-06T18:58:17+09:00",
+   "last_seen": "2026-12-06T18:58:17+09:00",
    "history": [
     [
      "2026-12-06T14:09:34+09:00",
@@ -1892,6 +1832,66 @@
    ],
    "low": 15100,
    "high": 15100,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-93de70329211",
+   "name": "매일우유 멸균 오리지널 200ml, 24개",
+   "price": 16900,
+   "base_price": 23900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/4/5/5/1/0/EYUgl/4245845510_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4245845510",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T18:58:17+09:00",
+   "history": [
+    [
+     "2026-12-06T18:58:17+09:00",
+     16900
+    ]
+   ],
+   "low": 16900,
+   "high": 16900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-5e0a4b5430be",
+   "name": "[TV홈쇼핑]순간건조기 고블린 스타일러",
+   "price": 17599,
+   "base_price": 49800,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240708/b/128.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D529888",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T18:58:17+09:00",
+   "history": [
+    [
+     "2026-12-06T18:58:17+09:00",
+     17599
+    ]
+   ],
+   "low": 17599,
+   "high": 17599,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
