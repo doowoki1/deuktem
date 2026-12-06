@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T00:52:13+09:00",
- "generated_at_label": "12.07 00:52",
+ "generated_at": "2026-12-07T01:53:55+09:00",
+ "generated_at_label": "12.07 01:53",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -341,7 +341,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-06T20:53:31+09:00",
+   "last_seen": "2026-12-07T01:53:55+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -641,7 +641,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-12-06T16:16:30+09:00",
+   "last_seen": "2026-12-07T01:53:55+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -911,7 +911,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-07T00:52:13+09:00",
+   "last_seen": "2026-12-07T01:53:55+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1211,7 +1211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-06T22:02:06+09:00",
+   "last_seen": "2026-12-07T01:53:55+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1339,7 +1339,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T13:00:33+09:00",
-   "last_seen": "2026-12-06T22:02:06+09:00",
+   "last_seen": "2026-12-07T01:53:55+09:00",
    "history": [
     [
      "2026-12-06T10:13:39+09:00",
@@ -1503,36 +1503,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-3d2e75b6f821",
-   "name": "코디 뽑아쓰는 키친타월, 150매, 4입, 1개",
-   "price": 8500,
-   "base_price": 14900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8126309541/B.jpg?533003597",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8126309541%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-05T01:09:00+09:00",
-   "history": [
-    [
-     "2026-12-05T01:09:00+09:00",
-     8500
-    ]
-   ],
-   "low": 8500,
-   "high": 8500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-756abd585223",
    "name": "만두 골라담기",
    "price": 8780,
@@ -1549,7 +1519,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-06T19:57:26+09:00",
+   "last_seen": "2026-12-07T01:53:55+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1669,10 +1639,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T17:56:52+09:00",
-   "last_seen": "2026-12-06T20:53:31+09:00",
+   "last_seen": "2026-12-07T01:53:55+09:00",
    "history": [
     [
      "2026-12-06T14:09:34+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-0a9b66124cba",
+   "name": "[1+1]소바바 양념허니 순살 240g",
+   "price": 9980,
+   "base_price": 19960,
+   "image": "https://img.cjthemarket.com/images/file/product/640/20260604165750322.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40216080",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T01:53:55+09:00",
+   "history": [
+    [
+     "2026-12-07T01:53:55+09:00",
      9980
     ]
    ],
@@ -1863,13 +1863,13 @@
    "best_price": true
   },
   {
-   "id": "sdk-6e75a1804d0b",
-   "name": "오리온 비쵸비 125g, 3개 +통크 초코 45g,10개",
-   "price": 14900,
-   "base_price": 20900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9161341328/B.webp?761002183",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9161341328%3FtrTypeCd%3D42",
-   "category": "기타",
+   "id": "sdk-2eca4262653b",
+   "name": "1+1 매일 바꿔쓰는 피그먼트 베개커버",
+   "price": 10900,
+   "base_price": 13620,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/5/0/3/8/0/eUNqF/7899250380_244287608.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7899250380%3FtrTypeCd%3D42",
+   "category": "생활",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
@@ -1879,15 +1879,15 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-07T00:52:13+09:00",
+   "last_seen": "2026-12-07T01:53:55+09:00",
    "history": [
     [
-     "2026-12-07T00:52:13+09:00",
-     14900
+     "2026-12-07T01:53:55+09:00",
+     10900
     ]
    ],
-   "low": 14900,
-   "high": 14900,
+   "low": 10900,
+   "high": 10900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
