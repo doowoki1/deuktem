@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T03:55:56+09:00",
- "generated_at_label": "12.07 03:55",
+ "generated_at": "2026-12-07T04:58:38+09:00",
+ "generated_at_label": "12.07 04:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -551,7 +551,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-06T23:08:12+09:00",
+   "last_seen": "2026-12-07T04:58:38+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -641,7 +641,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-12-07T01:53:55+09:00",
+   "last_seen": "2026-12-07T04:58:38+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -791,7 +791,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-07T03:55:56+09:00",
+   "last_seen": "2026-12-07T04:58:38+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -821,7 +821,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T18:56:04+09:00",
-   "last_seen": "2026-12-07T02:51:16+09:00",
+   "last_seen": "2026-12-07T04:58:38+09:00",
    "history": [
     [
      "2026-11-28T08:56:15+09:00",
@@ -1211,7 +1211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-07T01:53:55+09:00",
+   "last_seen": "2026-12-07T04:58:38+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1443,6 +1443,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-2bb38d87d511",
+   "name": "CJ 김치왕교자 315g  SSG.COM",
+   "price": 7980,
+   "base_price": 7980,
+   "image": "https://sitem.ssgcdn.com/33/75/41/item/1000544417533_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000544417533%26siteNo%3D7009%26salestrNo%3D2551",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T04:58:38+09:00",
+   "history": [
+    [
+     "2026-12-07T04:58:38+09:00",
+     7980
+    ]
+   ],
+   "low": 7980,
+   "high": 7980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-d28caf24789b",
    "name": "코디 메가 키친타월 165*6  SSG.COM",
    "price": 8100,
@@ -1498,6 +1528,36 @@
    ],
    "low": 8420,
    "high": 8420,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1b01b3bc09e4",
+   "name": "칼칼한 매력의 알싸한 파김치1kg",
+   "price": 8670,
+   "base_price": 9500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/1/4/0/2/2/UQwvY/4171414022_244851688_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4171414022",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T04:58:38+09:00",
+   "history": [
+    [
+     "2026-12-07T04:58:38+09:00",
+     8670
+    ]
+   ],
+   "low": 8670,
+   "high": 8670,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1638,8 +1698,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T03:55:56+09:00",
+   "first_seen": "2026-12-07T04:58:38+09:00",
+   "last_seen": "2026-12-07T04:58:38+09:00",
    "history": [
     [
      "2026-12-07T03:55:56+09:00",
@@ -1729,7 +1789,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T16:16:30+09:00",
-   "last_seen": "2026-12-06T16:16:30+09:00",
+   "last_seen": "2026-12-07T04:58:38+09:00",
    "history": [
     [
      "2026-12-06T11:56:12+09:00",
@@ -1823,66 +1883,6 @@
    "history": [
     [
      "2026-12-06T18:58:17+09:00",
-     10400
-    ]
-   ],
-   "low": 10400,
-   "high": 10400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-0f279e476efa",
-   "name": "오리온 예감 오리지널 64g, 10개",
-   "price": 10400,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167337169/B.webp?714901762",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167337169",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T20:53:31+09:00",
-   "history": [
-    [
-     "2026-12-06T20:53:31+09:00",
-     10400
-    ]
-   ],
-   "low": 10400,
-   "high": 10400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-56e758f70a0b",
-   "name": "오리온 치즈크림 샌드 나 77g, 10개",
-   "price": 10400,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/4/3/8/8/1/6/JrAYF/9167438816_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167438816%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-06T22:02:06+09:00",
-   "history": [
-    [
-     "2026-12-06T20:53:31+09:00",
      10400
     ]
    ],
