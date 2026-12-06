@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T18:58:17+09:00",
- "generated_at_label": "12.06 18:58",
+ "generated_at": "2026-12-06T19:57:26+09:00",
+ "generated_at_label": "12.06 19:57",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -461,7 +461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-04T21:11:15+09:00",
+   "last_seen": "2026-12-06T19:57:26+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -675,6 +675,36 @@
    "history": [
     [
      "2026-11-27T22:19:56+09:00",
+     3480
+    ]
+   ],
+   "low": 3480,
+   "high": 3480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1cabc097d2c4",
+   "name": "닭가슴살 골라담기",
+   "price": 3480,
+   "base_price": 3480,
+   "image": "https://img.cjthemarket.com/images/file/product/997/20260511173124599.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002450%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D19",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T19:57:26+09:00",
+   "history": [
+    [
+     "2026-12-06T19:57:26+09:00",
      3480
     ]
    ],
@@ -1447,6 +1477,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-d28caf24789b",
+   "name": "코디 메가 키친타월 165*6  SSG.COM",
+   "price": 8100,
+   "base_price": 8100,
+   "image": "https://sitem.ssgcdn.com/02/39/49/item/1000052493902_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000052493902%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T19:57:26+09:00",
+   "history": [
+    [
+     "2026-12-06T19:57:26+09:00",
+     8100
+    ]
+   ],
+   "low": 8100,
+   "high": 8100,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-8c1dc582b4d2",
    "name": "도브 포밍 핸드워시 딥너리싱 본품 240ml + 리필 430ml",
    "price": 8420,
@@ -1523,7 +1583,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-06T16:16:30+09:00",
+   "last_seen": "2026-12-06T19:57:26+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1622,6 +1682,36 @@
    ],
    "low": 8900,
    "high": 8900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c302ad3e9637",
+   "name": "오리온 고소미, 70g, 10개",
+   "price": 9900,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167511417/B.webp?437878526",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167511417",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T19:57:26+09:00",
+   "history": [
+    [
+     "2026-12-06T19:57:26+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1802,96 +1892,6 @@
    ],
    "low": 11980,
    "high": 11980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2926ae4c722d",
-   "name": "[매일] 아몬드브리즈 오리지널, 190ml, 24개",
-   "price": 15100,
-   "base_price": 26900,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/9e30c0bcf11747201163.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8017909809%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T16:16:30+09:00",
-   "history": [
-    [
-     "2026-12-06T16:16:30+09:00",
-     15100
-    ]
-   ],
-   "low": 15100,
-   "high": 15100,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-93de70329211",
-   "name": "매일우유 멸균 오리지널 200ml, 24개",
-   "price": 16900,
-   "base_price": 23900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/4/5/5/1/0/EYUgl/4245845510_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4245845510",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T18:58:17+09:00",
-   "history": [
-    [
-     "2026-12-06T18:58:17+09:00",
-     16900
-    ]
-   ],
-   "low": 16900,
-   "high": 16900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5e0a4b5430be",
-   "name": "[TV홈쇼핑]순간건조기 고블린 스타일러",
-   "price": 17599,
-   "base_price": 49800,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240708/b/128.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D529888",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T18:58:17+09:00",
-   "history": [
-    [
-     "2026-12-06T18:58:17+09:00",
-     17599
-    ]
-   ],
-   "low": 17599,
-   "high": 17599,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
