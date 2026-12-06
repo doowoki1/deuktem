@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T14:09:34+09:00",
- "generated_at_label": "12.06 14:09",
+ "generated_at": "2026-12-06T16:16:30+09:00",
+ "generated_at_label": "12.06 16:16",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -129,7 +129,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T18:58:52+09:00",
-   "last_seen": "2026-12-06T02:52:46+09:00",
+   "last_seen": "2026-12-06T16:16:30+09:00",
    "history": [
     [
      "2026-12-05T05:56:54+09:00",
@@ -431,7 +431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-06T13:00:33+09:00",
+   "last_seen": "2026-12-06T16:16:30+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -581,7 +581,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-06T10:13:39+09:00",
+   "last_seen": "2026-12-06T16:16:30+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -671,7 +671,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-12-06T05:54:13+09:00",
+   "last_seen": "2026-12-06T16:16:30+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -984,66 +984,6 @@
    ],
    "low": 4480,
    "high": 4480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1c18fdfc2905",
-   "name": "[박미경장인]갈비 호떡쌀군만두960g(3無첨가/국산돈육) 국내산쌀100% 신제품",
-   "price": 4690,
-   "base_price": 5510,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/7/0/6/3/7/moTlo/7865470637_235239225.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7865470637",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T15:06:52+09:00",
-   "history": [
-    [
-     "2026-12-04T15:06:52+09:00",
-     4690
-    ]
-   ],
-   "low": 4690,
-   "high": 4690,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f0a820240def",
-   "name": "[박미경장인]산둥고기만두 924g 33개입 3無첨가/국산돈육 육즙가득",
-   "price": 4690,
-   "base_price": 5510,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/8/6/3/2/9/RMUBl/8016386329_244886065_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8016386329",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T15:06:52+09:00",
-   "history": [
-    [
-     "2026-12-04T15:06:52+09:00",
-     4690
-    ]
-   ],
-   "low": 4690,
-   "high": 4690,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1463,7 +1403,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-06T06:52:32+09:00",
+   "last_seen": "2026-12-06T16:16:30+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1673,7 +1613,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-06T10:13:39+09:00",
+   "last_seen": "2026-12-06T16:16:30+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1822,8 +1762,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T11:56:12+09:00",
+   "first_seen": "2026-12-06T16:16:30+09:00",
+   "last_seen": "2026-12-06T16:16:30+09:00",
    "history": [
     [
      "2026-12-06T11:56:12+09:00",
@@ -1832,6 +1772,36 @@
    ],
    "low": 9999,
    "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-68708106c302",
+   "name": "오리온 예감 치즈 64g, 10개",
+   "price": 10400,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167340841/B.webp?495650262",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167340841",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T16:16:30+09:00",
+   "history": [
+    [
+     "2026-12-06T16:16:30+09:00",
+     10400
+    ]
+   ],
+   "low": 10400,
+   "high": 10400,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1892,6 +1862,36 @@
    ],
    "low": 11980,
    "high": 11980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2926ae4c722d",
+   "name": "[매일] 아몬드브리즈 오리지널, 190ml, 24개",
+   "price": 15100,
+   "base_price": 26900,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/9e30c0bcf11747201163.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8017909809%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T16:16:30+09:00",
+   "history": [
+    [
+     "2026-12-06T16:16:30+09:00",
+     15100
+    ]
+   ],
+   "low": 15100,
+   "high": 15100,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
