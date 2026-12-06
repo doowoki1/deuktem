@@ -1,51 +1,17 @@
 {
- "generated_at": "2026-12-06T11:56:12+09:00",
- "generated_at_label": "12.06 11:56",
+ "generated_at": "2026-12-06T13:00:33+09:00",
+ "generated_at_label": "12.06 13:00",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 60,
   "rocket": 0,
-  "drops": 1,
-  "avg_drop": 33,
+  "drops": 0,
+  "avg_drop": 0,
   "min_price": 134,
   "cheapest": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)"
  },
  "items": [
-  {
-   "id": "sdk-4158702384bc",
-   "name": "에이치머스 방한 스마트폰 터치 기모장갑",
-   "price": 3999,
-   "base_price": 19000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261127/b/7.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D661575",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-05T16:18:41+09:00",
-   "history": [
-    [
-     "2026-11-30T15:21:38+09:00",
-     5999
-    ],
-    [
-     "2026-12-05T16:18:41+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 5999,
-   "drop": 2000,
-   "drop_pct": 33,
-   "best_price": true
-  },
   {
    "id": "sdk-a9c2b991b0db",
    "name": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)",
@@ -465,7 +431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-06T10:13:39+09:00",
+   "last_seen": "2026-12-06T13:00:33+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -495,7 +461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-06T04:59:00+09:00",
+   "last_seen": "2026-12-06T13:00:33+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -919,7 +885,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-06T08:48:43+09:00",
+   "last_seen": "2026-12-06T13:00:33+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -949,7 +915,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T05:56:54+09:00",
-   "last_seen": "2026-12-06T10:13:39+09:00",
+   "last_seen": "2026-12-06T13:00:33+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -1099,7 +1065,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T10:13:39+09:00",
-   "last_seen": "2026-12-06T10:13:39+09:00",
+   "last_seen": "2026-12-06T13:00:33+09:00",
    "history": [
     [
      "2026-12-06T08:48:43+09:00",
@@ -1323,6 +1289,44 @@
    "best_price": true
   },
   {
+   "id": "sdk-4158702384bc",
+   "name": "에이치머스 방한 스마트폰 터치 기모장갑",
+   "price": 5999,
+   "base_price": 19000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261127/b/7.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D661575",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-11-30T17:51:19+09:00",
+   "last_seen": "2026-12-06T13:00:33+09:00",
+   "history": [
+    [
+     "2026-11-30T15:21:38+09:00",
+     5999
+    ],
+    [
+     "2026-12-05T16:18:41+09:00",
+     3999
+    ],
+    [
+     "2026-12-06T13:00:33+09:00",
+     5999
+    ]
+   ],
+   "low": 3999,
+   "high": 5999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
+  },
+  {
    "id": "sdk-a081fd1de94b",
    "name": "[더주] 결대로 찢어먹는 한마리 땅콩버터 오징어 100g",
    "price": 6470,
@@ -1428,8 +1432,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T11:56:12+09:00",
+   "first_seen": "2026-12-06T13:00:33+09:00",
+   "last_seen": "2026-12-06T13:00:33+09:00",
    "history": [
     [
      "2026-12-06T11:56:12+09:00",
@@ -1488,8 +1492,8 @@
    "commission": "최대 1.4%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T10:13:39+09:00",
+   "first_seen": "2026-12-06T13:00:33+09:00",
+   "last_seen": "2026-12-06T13:00:33+09:00",
    "history": [
     [
      "2026-12-06T10:13:39+09:00",
