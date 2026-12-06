@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T23:08:12+09:00",
- "generated_at_label": "12.06 23:08",
+ "generated_at": "2026-12-07T00:52:13+09:00",
+ "generated_at_label": "12.07 00:52",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -251,7 +251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-06T18:58:17+09:00",
+   "last_seen": "2026-12-07T00:52:13+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -431,7 +431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-06T18:58:17+09:00",
+   "last_seen": "2026-12-07T00:52:13+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -775,40 +775,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-b5dcef4a3f38",
-   "name": "올가드 이염방지 세탁시트 100매",
-   "price": 3999,
-   "base_price": 19000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/26.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659438",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-04T23:26:05+09:00",
-   "history": [
-    [
-     "2026-11-30T10:20:35+09:00",
-     2999
-    ],
-    [
-     "2026-12-01T07:02:20+09:00",
-     3999
-    ]
-   ],
-   "low": 2999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": false
-  },
-  {
    "id": "sdk-61ec8ff55f05",
    "name": "오브맘 프로틴메이트 단백질 쉐이크 19g x 14포",
    "price": 3999,
@@ -945,10 +911,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-06T10:13:39+09:00",
+   "last_seen": "2026-12-07T00:52:13+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f846c3be9b7f",
+   "name": "카리브 화이트 플레이크 컴파운드 초콜릿 1kg",
+   "price": 3999,
+   "base_price": 19000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/3.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662122",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T00:52:13+09:00",
+   "history": [
+    [
+     "2026-12-07T00:52:13+09:00",
      3999
     ]
    ],
@@ -984,6 +980,36 @@
    ],
    "low": 4480,
    "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d309b6f3a7fc",
+   "name": "[품질보장] 곱이고운 소곱창 160g+(참소스20g) 외 모음전",
+   "price": 4890,
+   "base_price": 6900,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/8/0/1/3/4/3/LQysq/2413801343_239756406_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2413801343%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T00:52:13+09:00",
+   "history": [
+    [
+     "2026-12-07T00:52:13+09:00",
+     4890
+    ]
+   ],
+   "low": 4890,
+   "high": 4890,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1237,36 +1263,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-c197f8fd4b84",
-   "name": "[더주] 결대로 찢어먹는 한마리 철판구이 오징어 100g",
-   "price": 6470,
-   "base_price": 7610,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/2/2/7/0/3/thaIN/2752222703_244851392_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2752222703",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T18:15:57+09:00",
-   "last_seen": "2026-12-04T23:26:05+09:00",
-   "history": [
-    [
-     "2026-12-04T04:08:46+09:00",
-     6470
-    ]
-   ],
-   "low": 6470,
-   "high": 6470,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-332309b385bd",
    "name": "[깜짝특가] 코디아이 실내복수면조끼상하복아우터 단독최저가 할인",
    "price": 6900,
@@ -1373,7 +1369,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-06T16:16:30+09:00",
+   "last_seen": "2026-12-07T00:52:13+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1382,36 +1378,6 @@
    ],
    "low": 7680,
    "high": 7680,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f8cf2831a630",
-   "name": "1+  1 홈365 국산 과부하차단 개별스위치 고용량 멀티탭 콘센트",
-   "price": 7700,
-   "base_price": 10050,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/4/5/4/8/9/tjmyB/4235645489_244894843_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4235645489%3FtrTypeCd%3DPW23%26trCtgrNo%3D585021%26checkCtlgPrd%3Dtrue",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-04T23:26:05+09:00",
-   "history": [
-    [
-     "2026-12-04T20:04:23+09:00",
-     7700
-    ]
-   ],
-   "low": 7700,
-   "high": 7700,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1892,6 +1858,36 @@
    ],
    "low": 10880,
    "high": 10880,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6e75a1804d0b",
+   "name": "오리온 비쵸비 125g, 3개 +통크 초코 45g,10개",
+   "price": 14900,
+   "base_price": 20900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9161341328/B.webp?761002183",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9161341328%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T00:52:13+09:00",
+   "history": [
+    [
+     "2026-12-07T00:52:13+09:00",
+     14900
+    ]
+   ],
+   "low": 14900,
+   "high": 14900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
