@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T13:00:33+09:00",
- "generated_at_label": "12.06 13:00",
+ "generated_at": "2026-12-06T14:09:34+09:00",
+ "generated_at_label": "12.06 14:09",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -371,7 +371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-06T05:54:13+09:00",
+   "last_seen": "2026-12-06T14:09:34+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -461,7 +461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-06T13:00:33+09:00",
+   "last_seen": "2026-12-06T14:09:34+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -701,7 +701,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-05T20:57:05+09:00",
+   "last_seen": "2026-12-06T14:09:34+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -1065,7 +1065,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T10:13:39+09:00",
-   "last_seen": "2026-12-06T13:00:33+09:00",
+   "last_seen": "2026-12-06T14:09:34+09:00",
    "history": [
     [
      "2026-12-06T08:48:43+09:00",
@@ -1074,36 +1074,6 @@
    ],
    "low": 4949,
    "high": 4949,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8153c6f04cb3",
-   "name": "햇반 죽 골라담기",
-   "price": 4980,
-   "base_price": 4980,
-   "image": "https://img.cjthemarket.com/images/file/product/147/20260318111716348.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0003574%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D43",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-25T20:02:09+09:00",
-   "last_seen": "2026-12-04T13:21:54+09:00",
-   "history": [
-    [
-     "2026-11-25T15:04:26+09:00",
-     4980
-    ]
-   ],
-   "low": 4980,
-   "high": 4980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1325,36 +1295,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
-  },
-  {
-   "id": "sdk-a081fd1de94b",
-   "name": "[더주] 결대로 찢어먹는 한마리 땅콩버터 오징어 100g",
-   "price": 6470,
-   "base_price": 7610,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/4/5/7/3/AmhGv/7825134573_244851390_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7825134573",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T08:52:17+09:00",
-   "last_seen": "2026-12-04T13:21:54+09:00",
-   "history": [
-    [
-     "2026-12-04T02:06:00+09:00",
-     6470
-    ]
-   ],
-   "low": 6470,
-   "high": 6470,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
   },
   {
    "id": "sdk-c197f8fd4b84",
@@ -1807,36 +1747,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-e38f3045cd4c",
-   "name": "[품질보장] 호정가 찹쌀약과세트 1KG / 달콤한 전통과자세트",
-   "price": 8900,
-   "base_price": 11860,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/7/1/0/5/3/1/FgUbC/3152710531_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3152710531%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T13:21:54+09:00",
-   "history": [
-    [
-     "2026-12-04T13:21:54+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-2e322f536e6c",
    "name": "[품질보장] 100% 국내산 깻잎 사용! 전라도 손맛 깻잎김치 500g",
    "price": 8900,
@@ -1867,6 +1777,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-270d2c9a8df9",
+   "name": "파스타소스 골라담기",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D29",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T14:09:34+09:00",
+   "history": [
+    [
+     "2026-12-06T14:09:34+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6a401790d725",
    "name": "지브라 남성 째즈인글러브 가죽장갑 (블랙)",
    "price": 9999,
@@ -1892,6 +1832,66 @@
    ],
    "low": 9999,
    "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-a8c19626f528",
+   "name": "[누적판매 150만개] 제이베럴즈 칫솔 8+8 (총16개)",
+   "price": 10880,
+   "base_price": 12800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/1/7/6/2/4/agPUp/3881517624_244865502_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3881517624%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T14:09:34+09:00",
+   "history": [
+    [
+     "2026-12-06T14:09:34+09:00",
+     10880
+    ]
+   ],
+   "low": 10880,
+   "high": 10880,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d018e3fc7071",
+   "name": "[1+1]백설 베이컨머쉬룸크림 파스타소스 430G",
+   "price": 11980,
+   "base_price": 23960,
+   "image": "https://img.cjthemarket.com/images/file/product/611/20260616110058093.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230022%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D8",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T14:09:34+09:00",
+   "history": [
+    [
+     "2026-12-06T14:09:34+09:00",
+     11980
+    ]
+   ],
+   "low": 11980,
+   "high": 11980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
