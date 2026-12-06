@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T19:57:26+09:00",
- "generated_at_label": "12.06 19:57",
+ "generated_at": "2026-12-06T20:53:31+09:00",
+ "generated_at_label": "12.06 20:53",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -341,7 +341,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T17:32:56+09:00",
-   "last_seen": "2026-12-06T14:09:34+09:00",
+   "last_seen": "2026-12-06T20:53:31+09:00",
    "history": [
     [
      "2026-11-27T15:08:11+09:00",
@@ -565,6 +565,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-07c0a251280f",
+   "name": "프랑스 디저트 생미쉘 마들렝 175g",
+   "price": 2699,
+   "base_price": 8900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261127/b/4.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659893",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T20:53:31+09:00",
+   "history": [
+    [
+     "2026-12-06T20:53:31+09:00",
+     2699
+    ]
+   ],
+   "low": 2699,
+   "high": 2699,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-787879dbf144",
    "name": "요리재료 골라담기",
    "price": 2810,
@@ -700,8 +730,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T19:57:26+09:00",
+   "first_seen": "2026-12-06T20:53:31+09:00",
+   "last_seen": "2026-12-06T20:53:31+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1297,36 +1327,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-fc7389ca9bfc",
-   "name": "리버티 에디션 입는.오버나이트 4PX6팩 외 생리대 중형/대형/팬티라이너 모음",
-   "price": 6930,
-   "base_price": 7700,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/8/2/4/5/UkbKh/3672248245_244885361_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3672248245%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T20:04:23+09:00",
-   "last_seen": "2026-12-04T20:04:23+09:00",
-   "history": [
-    [
-     "2026-12-04T16:36:42+09:00",
-     6930
-    ]
-   ],
-   "low": 6930,
-   "high": 6930,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-77713e8336ee",
    "name": "26년수확 해남 꿀고구마 베니하루카 3kg 한입  중량/크기별",
    "price": 7500,
@@ -1657,36 +1657,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-2e322f536e6c",
-   "name": "[품질보장] 100% 국내산 깻잎 사용! 전라도 손맛 깻잎김치 500g",
-   "price": 8900,
-   "base_price": 9670,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/8/6/4/7/1/zIdCz/7969686471_242464402_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7969686471",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-04T20:04:23+09:00",
-   "history": [
-    [
-     "2026-12-04T20:04:23+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-c302ad3e9637",
    "name": "오리온 고소미, 70g, 10개",
    "price": 9900,
@@ -1733,7 +1703,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T17:56:52+09:00",
-   "last_seen": "2026-12-06T17:56:52+09:00",
+   "last_seen": "2026-12-06T20:53:31+09:00",
    "history": [
     [
      "2026-12-06T14:09:34+09:00",
@@ -1792,8 +1762,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T16:16:30+09:00",
+   "first_seen": "2026-12-06T20:53:31+09:00",
+   "last_seen": "2026-12-06T20:53:31+09:00",
    "history": [
     [
      "2026-12-06T16:16:30+09:00",
@@ -1837,6 +1807,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-0f279e476efa",
+   "name": "오리온 예감 오리지널 64g, 10개",
+   "price": 10400,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167337169/B.webp?714901762",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167337169",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T20:53:31+09:00",
+   "history": [
+    [
+     "2026-12-06T20:53:31+09:00",
+     10400
+    ]
+   ],
+   "low": 10400,
+   "high": 10400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-56e758f70a0b",
+   "name": "오리온 치즈크림 샌드 나 77g, 10개",
+   "price": 10400,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/4/3/8/8/1/6/JrAYF/9167438816_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167438816%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-06T20:53:31+09:00",
+   "history": [
+    [
+     "2026-12-06T20:53:31+09:00",
+     10400
+    ]
+   ],
+   "low": 10400,
+   "high": 10400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-a8c19626f528",
    "name": "[누적판매 150만개] 제이베럴즈 칫솔 8+8 (총16개)",
    "price": 10880,
@@ -1862,36 +1892,6 @@
    ],
    "low": 10880,
    "high": 10880,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d018e3fc7071",
-   "name": "[1+1]백설 베이컨머쉬룸크림 파스타소스 430G",
-   "price": 11980,
-   "base_price": 23960,
-   "image": "https://img.cjthemarket.com/images/file/product/611/20260616110058093.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230022%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D8",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T14:09:34+09:00",
-   "history": [
-    [
-     "2026-12-06T14:09:34+09:00",
-     11980
-    ]
-   ],
-   "low": 11980,
-   "high": 11980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
