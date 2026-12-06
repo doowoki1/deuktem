@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T05:54:29+09:00",
- "generated_at_label": "12.07 05:54",
+ "generated_at": "2026-12-07T06:53:30+09:00",
+ "generated_at_label": "12.07 06:53",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -251,7 +251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-07T03:55:56+09:00",
+   "last_seen": "2026-12-07T06:53:30+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -521,7 +521,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-07T05:54:29+09:00",
+   "last_seen": "2026-12-07T06:53:30+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -671,7 +671,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-06T14:09:34+09:00",
+   "last_seen": "2026-12-07T06:53:30+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -1653,6 +1653,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-42fa1ea7ee97",
+   "name": "[품질보장] 호정가 옛날도나스 (16개입) / 달콤하고 부드러운 추억의 전통과자",
+   "price": 8900,
+   "base_price": 11860,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/3/4/0/5/2/TXClk/6704334052_244295233.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6704334052%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T06:53:30+09:00",
+   "history": [
+    [
+     "2026-12-07T06:53:30+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c302ad3e9637",
    "name": "오리온 고소미, 70g, 10개",
    "price": 9900,
@@ -1699,7 +1729,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T04:58:38+09:00",
-   "last_seen": "2026-12-07T04:58:38+09:00",
+   "last_seen": "2026-12-07T06:53:30+09:00",
    "history": [
     [
      "2026-12-07T03:55:56+09:00",
@@ -1853,36 +1883,6 @@
    "history": [
     [
      "2026-12-06T16:16:30+09:00",
-     10400
-    ]
-   ],
-   "low": 10400,
-   "high": 10400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e9e1c165cda7",
-   "name": "오리온 예감 오리지널 64g, 5개 + 예감 치즈 64g, 5개",
-   "price": 10400,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8614044937/B.webp?241251230",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8614044937%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-06T22:02:06+09:00",
-   "history": [
-    [
-     "2026-12-06T18:58:17+09:00",
      10400
     ]
    ],
