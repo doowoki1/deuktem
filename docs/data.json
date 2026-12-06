@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T06:53:30+09:00",
- "generated_at_label": "12.07 06:53",
+ "generated_at": "2026-12-07T07:52:20+09:00",
+ "generated_at_label": "12.07 07:52",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -371,7 +371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-07T03:55:56+09:00",
+   "last_seen": "2026-12-07T07:52:20+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -851,7 +851,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-07T05:54:29+09:00",
+   "last_seen": "2026-12-07T07:52:20+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -881,7 +881,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T05:56:54+09:00",
-   "last_seen": "2026-12-06T23:08:12+09:00",
+   "last_seen": "2026-12-07T07:52:20+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -1061,7 +1061,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-07T03:55:56+09:00",
+   "last_seen": "2026-12-07T07:52:20+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1160,6 +1160,36 @@
    ],
    "low": 5315,
    "high": 5315,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1e74b465dd27",
+   "name": "델몬트 오렌지주스 1.5L  SSG.COM",
+   "price": 5380,
+   "base_price": 5380,
+   "image": "https://sitem.ssgcdn.com/75/38/61/item/0000006613875_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000006613875",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T07:52:20+09:00",
+   "history": [
+    [
+     "2026-12-07T07:52:20+09:00",
+     5380
+    ]
+   ],
+   "low": 5380,
+   "high": 5380,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1369,7 +1399,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-07T00:52:13+09:00",
+   "last_seen": "2026-12-07T07:52:20+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1743,6 +1773,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-1f37b1e929eb",
+   "name": "오리온 미쯔 황치즈 222g, 3개",
+   "price": 9900,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9476001569/B.webp?668585459",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9476001569%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T07:52:20+09:00",
+   "history": [
+    [
+     "2026-12-07T07:52:20+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-270d2c9a8df9",
    "name": "파스타소스 골라담기",
    "price": 9980,
@@ -1828,66 +1888,6 @@
    ],
    "low": 9999,
    "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1f84fc1be4c5",
-   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
-   "price": 9999,
-   "base_price": 33000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
-   "category": "가전",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-07T05:54:29+09:00",
-   "last_seen": "2026-12-07T05:54:29+09:00",
-   "history": [
-    [
-     "2026-12-07T03:55:56+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-68708106c302",
-   "name": "오리온 예감 치즈 64g, 10개",
-   "price": 10400,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167340841/B.webp?495650262",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167340841",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-06T20:53:31+09:00",
-   "history": [
-    [
-     "2026-12-06T16:16:30+09:00",
-     10400
-    ]
-   ],
-   "low": 10400,
-   "high": 10400,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
