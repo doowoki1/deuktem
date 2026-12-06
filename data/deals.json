@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T02:51:16+09:00",
- "generated_at_label": "12.07 02:51",
+ "generated_at": "2026-12-07T03:55:56+09:00",
+ "generated_at_label": "12.07 03:55",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -251,7 +251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-07T00:52:13+09:00",
+   "last_seen": "2026-12-07T03:55:56+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -371,7 +371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-06T11:56:12+09:00",
+   "last_seen": "2026-12-07T03:55:56+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -461,7 +461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-06T19:57:26+09:00",
+   "last_seen": "2026-12-07T03:55:56+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -491,7 +491,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-06T11:56:12+09:00",
+   "last_seen": "2026-12-07T03:55:56+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -611,7 +611,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-07T02:51:16+09:00",
+   "last_seen": "2026-12-07T03:55:56+09:00",
    "history": [
     [
      "2026-12-04T15:06:52+09:00",
@@ -791,7 +791,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-05T20:57:05+09:00",
+   "last_seen": "2026-12-07T03:55:56+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -851,7 +851,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-06T13:00:33+09:00",
+   "last_seen": "2026-12-07T03:55:56+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -1061,7 +1061,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-05T23:53:19+09:00",
+   "last_seen": "2026-12-07T03:55:56+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1121,7 +1121,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-12-06T11:56:12+09:00",
+   "last_seen": "2026-12-07T03:55:56+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1623,6 +1623,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-86df33c6e181",
+   "name": "오리온 초코송이 50g, 12개",
+   "price": 9900,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4018326702/B.webp?341030643",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4018326702",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T03:55:56+09:00",
+   "history": [
+    [
+     "2026-12-07T03:55:56+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-270d2c9a8df9",
    "name": "파스타소스 골라담기",
    "price": 9980,
@@ -1703,6 +1733,36 @@
    "history": [
     [
      "2026-12-06T11:56:12+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "가전",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T03:55:56+09:00",
+   "history": [
+    [
+     "2026-12-07T03:55:56+09:00",
      9999
     ]
    ],
@@ -1828,66 +1888,6 @@
    ],
    "low": 10400,
    "high": 10400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a8c19626f528",
-   "name": "[누적판매 150만개] 제이베럴즈 칫솔 8+8 (총16개)",
-   "price": 10880,
-   "base_price": 12800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/1/7/6/2/4/agPUp/3881517624_244865502_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3881517624%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-06T18:58:17+09:00",
-   "last_seen": "2026-12-06T18:58:17+09:00",
-   "history": [
-    [
-     "2026-12-06T14:09:34+09:00",
-     10880
-    ]
-   ],
-   "low": 10880,
-   "high": 10880,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2eca4262653b",
-   "name": "1+1 매일 바꿔쓰는 피그먼트 베개커버",
-   "price": 10900,
-   "base_price": 13620,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/5/0/3/8/0/eUNqF/7899250380_244287608.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7899250380%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T01:53:55+09:00",
-   "history": [
-    [
-     "2026-12-07T01:53:55+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
