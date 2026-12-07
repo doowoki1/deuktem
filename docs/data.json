@@ -1,17 +1,51 @@
 {
- "generated_at": "2026-12-08T02:09:00+09:00",
- "generated_at_label": "12.08 02:09",
+ "generated_at": "2026-12-08T06:00:29+09:00",
+ "generated_at_label": "12.08 06:00",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 60,
   "rocket": 0,
-  "drops": 0,
-  "avg_drop": 0,
+  "drops": 1,
+  "avg_drop": 20,
   "min_price": 134,
   "cheapest": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)"
  },
  "items": [
+  {
+   "id": "sdk-0d4b495db4ed",
+   "name": "저렴한 재활용 분리수거 비닐봉투 50매입",
+   "price": 3999,
+   "base_price": 18900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261118/b/1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658843",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-11-27T19:12:48+09:00",
+   "last_seen": "2026-12-08T06:00:29+09:00",
+   "history": [
+    [
+     "2026-11-27T17:32:56+09:00",
+     4999
+    ],
+    [
+     "2026-12-08T06:00:29+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 4999,
+   "drop": 1000,
+   "drop_pct": 20,
+   "best_price": true
+  },
   {
    "id": "sdk-a9c2b991b0db",
    "name": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)",
@@ -223,7 +257,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-07T10:17:32+09:00",
+   "last_seen": "2026-12-08T06:00:29+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -232,36 +266,6 @@
    ],
    "low": 581,
    "high": 581,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d664dfc9f71c",
-   "name": "팽이버섯 (봉)  SSG.COM",
-   "price": 1380,
-   "base_price": 1380,
-   "image": "https://sitem.ssgcdn.com/11/29/73/item/0000010732911_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000010732911%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-05T06:56:36+09:00",
-   "last_seen": "2026-12-06T04:59:00+09:00",
-   "history": [
-    [
-     "2026-12-03T08:59:20+09:00",
-     1380
-    ]
-   ],
-   "low": 1380,
-   "high": 1380,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -567,6 +571,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-576aeaffaed8",
+   "name": "강아지식기 고양이식기 2구 스텐 급식기 반려동물 밥그릇",
+   "price": 2800,
+   "base_price": 5900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/0/4/9/4/2/IKlBS/6053404942_244294436_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6053404942%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T06:00:29+09:00",
+   "history": [
+    [
+     "2026-12-08T06:00:29+09:00",
+     2800
+    ]
+   ],
+   "low": 2800,
+   "high": 2800,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-787879dbf144",
    "name": "요리재료 골라담기",
    "price": 2810,
@@ -682,36 +716,6 @@
    ],
    "low": 2999,
    "high": 2999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-96f61e56580c",
-   "name": "닭가슴살 골라담기",
-   "price": 3480,
-   "base_price": 3480,
-   "image": "https://img.cjthemarket.com/images/file/product/997/20260511173124599.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002450",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-28T01:07:50+09:00",
-   "last_seen": "2026-12-06T02:52:46+09:00",
-   "history": [
-    [
-     "2026-11-27T22:19:56+09:00",
-     3480
-    ]
-   ],
-   "low": 3480,
-   "high": 3480,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -943,7 +947,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-07T10:17:32+09:00",
+   "last_seen": "2026-12-08T06:00:29+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1107,36 +1111,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-0d4b495db4ed",
-   "name": "저렴한 재활용 분리수거 비닐봉투 50매입",
-   "price": 4999,
-   "base_price": 18900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261118/b/1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658843",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-12-07T03:55:56+09:00",
-   "history": [
-    [
-     "2026-11-27T17:32:56+09:00",
-     4999
-    ]
-   ],
-   "low": 4999,
-   "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-7df9a45f248e",
    "name": "[올리브영판매상품]페를레디솔레 레몬맛 아몬드 초콜릿 150g",
    "price": 4999,
@@ -1213,7 +1187,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-07T19:24:41+09:00",
+   "last_seen": "2026-12-08T06:00:29+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1273,7 +1247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-07T21:05:27+09:00",
+   "last_seen": "2026-12-08T06:00:29+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1595,6 +1569,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-575fc3a08fc2",
+   "name": "26FW신상 아동실내복세트/파자마/원마일웨어",
+   "price": 8180,
+   "base_price": 37900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P357819717/2_P357819717_basic_1792104049570.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F357819717",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T06:00:29+09:00",
+   "history": [
+    [
+     "2026-12-08T06:00:29+09:00",
+     8180
+    ]
+   ],
+   "low": 8180,
+   "high": 8180,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-d160c9c45b8f",
    "name": "[ 2매 풀커버 사생활보호 강화유리 ] 프라이버시 액정보호필름 아이폰 18 17 16 프로 맥스 갤럭시 S25 24 울트",
    "price": 8500,
@@ -1680,36 +1684,6 @@
    ],
    "low": 8780,
    "high": 8780,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a2126402e398",
-   "name": "[1+1+1/교차선택]블리스텍스 스테디 립케어 컬렉션 +기프트백 증정(립 메덱스 립밤/딥리뉴얼/립릴리프크림/센시티브/립바이브런스)",
-   "price": 8800,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/9/6/5/2/5/sFROL/7831396525_244808854_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7831396525",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T05:54:13+09:00",
-   "history": [
-    [
-     "2026-12-06T05:54:13+09:00",
-     8800
-    ]
-   ],
-   "low": 8800,
-   "high": 8800,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1825,6 +1799,36 @@
    "history": [
     [
      "2026-12-08T02:09:00+09:00",
+     9680
+    ]
+   ],
+   "low": 9680,
+   "high": 9680,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-cb6d47869e6f",
+   "name": "[실내복세트]디노프렌즈(26FW)",
+   "price": 9680,
+   "base_price": 32900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P436971878/2_P436971878_basic_1788496686920.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F436971878",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T06:00:29+09:00",
+   "history": [
+    [
+     "2026-12-08T06:00:29+09:00",
      9680
     ]
    ],
