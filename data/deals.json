@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T07:05:42+09:00",
- "generated_at_label": "12.08 07:05",
+ "generated_at": "2026-12-08T08:15:30+09:00",
+ "generated_at_label": "12.08 08:15",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -257,7 +257,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-08T06:00:29+09:00",
+   "last_seen": "2026-12-08T08:15:30+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -676,8 +676,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T02:09:00+09:00",
+   "first_seen": "2026-12-08T08:15:30+09:00",
+   "last_seen": "2026-12-08T08:15:30+09:00",
    "history": [
     [
      "2026-12-08T02:09:00+09:00",
@@ -767,7 +767,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-07T15:20:51+09:00",
+   "last_seen": "2026-12-08T08:15:30+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1217,7 +1217,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-08T07:05:42+09:00",
+   "last_seen": "2026-12-08T08:15:30+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1525,7 +1525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-08T07:05:42+09:00",
+   "last_seen": "2026-12-08T08:15:30+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1779,6 +1779,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-f2a230e3e683",
+   "name": "[살림의기술] 세탁하는 도트 패턴 규조토 발매트 2개세트",
+   "price": 8900,
+   "base_price": 11120,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/4/5/2/3/PvKWo/8584134523_244941079_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8584134523%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T08:15:30+09:00",
+   "history": [
+    [
+     "2026-12-08T08:15:30+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-ae7b9573c2f3",
    "name": "[실내복세트]플레이ST(26FW)",
    "price": 8930,
@@ -1834,36 +1864,6 @@
    ],
    "low": 9500,
    "high": 9500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-fa6a56a81ab9",
-   "name": "[실내복세트]베니ST(26FW)",
-   "price": 9680,
-   "base_price": 32900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P437803313/2_P437803313_basic_1789098112555.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F437803313",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T02:09:00+09:00",
-   "history": [
-    [
-     "2026-12-08T02:09:00+09:00",
-     9680
-    ]
-   ],
-   "low": 9680,
-   "high": 9680,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
