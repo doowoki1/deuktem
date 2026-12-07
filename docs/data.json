@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T00:11:45+09:00",
- "generated_at_label": "12.08 00:11",
+ "generated_at": "2026-12-08T02:09:00+09:00",
+ "generated_at_label": "12.08 02:09",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -163,7 +163,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-12-06T03:56:20+09:00",
+   "last_seen": "2026-12-08T02:09:00+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -463,7 +463,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-07T15:20:51+09:00",
+   "last_seen": "2026-12-08T02:09:00+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -597,6 +597,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-d25cecf07a72",
+   "name": "백설 찹쌀 호떡믹스 400g",
+   "price": 2945,
+   "base_price": 3980,
+   "image": "https://img.cjthemarket.com/images/file/product/20260128/597_208597_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40125301",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T02:09:00+09:00",
+   "history": [
+    [
+     "2026-12-08T02:09:00+09:00",
+     2945
+    ]
+   ],
+   "low": 2945,
+   "high": 2945,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-a15f94c29b5e",
    "name": "하리보 골드베렌 젤리 200g",
    "price": 2999,
@@ -643,7 +673,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-07T06:53:30+09:00",
+   "last_seen": "2026-12-08T02:09:00+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -1325,6 +1355,36 @@
    "best_price": false
   },
   {
+   "id": "sdk-a371594d4e63",
+   "name": "팀메이커 중형견 대형견 목줄 리드줄세트 반려동물 숏리드줄",
+   "price": 6610,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/2/1/3/4/6/HvZVT/7946921346_244217153_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7946921346%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T02:09:00+09:00",
+   "history": [
+    [
+     "2026-12-08T02:09:00+09:00",
+     6610
+    ]
+   ],
+   "low": 6610,
+   "high": 6610,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6adc8ff87aed",
    "name": "옥이네 쫄볶이 순한맛 2팩",
    "price": 6900,
@@ -1470,6 +1530,36 @@
    ],
    "low": 7999,
    "high": 7999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-25edf45ec523",
+   "name": "고급 안전 경량 거꾸로 우산 3단 자동우산 접이식 대형 튼튼한",
+   "price": 8010,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/0/7/3/0/9/XpjDD/8253807309_241517225_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8253807309%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T02:09:00+09:00",
+   "history": [
+    [
+     "2026-12-08T02:09:00+09:00",
+     8010
+    ]
+   ],
+   "low": 8010,
+   "high": 8010,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1655,6 +1745,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-ae7b9573c2f3",
+   "name": "[실내복세트]플레이ST(26FW)",
+   "price": 8930,
+   "base_price": 35900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P437513563/2_P437513563_basic_1788920172582.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F437513563",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T02:09:00+09:00",
+   "history": [
+    [
+     "2026-12-08T02:09:00+09:00",
+     8930
+    ]
+   ],
+   "low": 8930,
+   "high": 8930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-08dc11173efd",
    "name": "[뷰플10%+금액별추가쿠폰+T11%] 홀리카홀리카X11번가 2026 겨울맞이 빅세일 (NEW신상,FW메이크업,보습케어)",
    "price": 9500,
@@ -1685,6 +1805,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-fa6a56a81ab9",
+   "name": "[실내복세트]베니ST(26FW)",
+   "price": 9680,
+   "base_price": 32900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P437803313/2_P437803313_basic_1789098112555.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F437803313",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T02:09:00+09:00",
+   "history": [
+    [
+     "2026-12-08T02:09:00+09:00",
+     9680
+    ]
+   ],
+   "low": 9680,
+   "high": 9680,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c302ad3e9637",
    "name": "오리온 고소미, 70g, 10개",
    "price": 9900,
@@ -1710,156 +1860,6 @@
    ],
    "low": 9900,
    "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1f84fc1be4c5",
-   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
-   "price": 9999,
-   "base_price": 33000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
-   "category": "가전",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-08T00:11:45+09:00",
-   "last_seen": "2026-12-08T00:11:45+09:00",
-   "history": [
-    [
-     "2026-12-07T19:24:41+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-23efcf96d2c7",
-   "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
-   "price": 9999,
-   "base_price": 80000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/17.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659429",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-08T00:11:45+09:00",
-   "last_seen": "2026-12-08T00:11:45+09:00",
-   "history": [
-    [
-     "2026-12-07T21:05:27+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1177b4c33fc5",
-   "name": "오리온 초코송이 50g + 초코송이 딸기,45g  각6개 (총 12개)",
-   "price": 10900,
-   "base_price": 13900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8684367826/B.webp?463193634",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8684367826%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-07T21:05:27+09:00",
-   "last_seen": "2026-12-07T21:05:27+09:00",
-   "history": [
-    [
-     "2026-12-07T19:24:41+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f41b8ccfb260",
-   "name": "오리온 촉촉한 초코칩 320g, 3개",
-   "price": 11500,
-   "base_price": 14900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/2/7/5/3/2/6/guRlM/4018275326_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4018275326",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T00:11:45+09:00",
-   "history": [
-    [
-     "2026-12-08T00:11:45+09:00",
-     11500
-    ]
-   ],
-   "low": 11500,
-   "high": 11500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e58ca893896f",
-   "name": "T11%+ [웨스트우드] 겨울·가을 아우터 BEST 모음전 경량패딩·다운/패딩바지/기모티/다운자켓",
-   "price": 12000,
-   "base_price": 15000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/7/1/8/8/7/fzFdg/2170071887_244936831.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2170071887%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-08T00:11:45+09:00",
-   "last_seen": "2026-12-08T00:11:45+09:00",
-   "history": [
-    [
-     "2026-12-07T22:30:24+09:00",
-     12000
-    ]
-   ],
-   "low": 12000,
-   "high": 12000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
