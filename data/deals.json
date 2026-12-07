@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T22:30:24+09:00",
- "generated_at_label": "12.07 22:30",
+ "generated_at": "2026-12-08T00:11:45+09:00",
+ "generated_at_label": "12.08 00:11",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -45,8 +45,8 @@
   {
    "id": "sdk-870d00e2bb62",
    "name": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩",
-   "price": 151,
-   "base_price": 151,
+   "price": 160,
+   "base_price": 160,
    "image": "http://www.eyoumall.co.kr/shop/img/goods658631.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658631%26amp%253Bmode%3Devent",
    "category": "식품",
@@ -59,7 +59,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T01:11:17+09:00",
-   "last_seen": "2026-12-06T07:50:46+09:00",
+   "last_seen": "2026-12-08T00:11:45+09:00",
    "history": [
     [
      "2026-11-30T21:08:19+09:00",
@@ -104,10 +104,14 @@
     [
      "2026-12-06T05:54:13+09:00",
      151
+    ],
+    [
+     "2026-12-08T00:11:45+09:00",
+     160
     ]
    ],
    "low": 120,
-   "high": 151,
+   "high": 160,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -429,7 +433,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-07T12:03:47+09:00",
+   "last_seen": "2026-12-08T00:11:45+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -713,36 +717,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-f1ed6894dd07",
-   "name": "[10%+~10%+T11%]리르 뽑아쓰는 퀵마스크팩 체험특가 외 베스트1+1&메이크업/스킨케어/헤어바디 득템찬스",
-   "price": 3510,
-   "base_price": 3900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/1/1/4/6/1/pPgjp/4017611461_242738336.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4017611461",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-05T19:59:03+09:00",
-   "last_seen": "2026-12-05T23:53:19+09:00",
-   "history": [
-    [
-     "2026-12-05T03:04:09+09:00",
-     3510
-    ]
-   ],
-   "low": 3510,
-   "high": 3510,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-61ec8ff55f05",
    "name": "오브맘 프로틴메이트 단백질 쉐이크 19g x 14포",
    "price": 3999,
@@ -759,7 +733,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-07T22:30:24+09:00",
+   "last_seen": "2026-12-08T00:11:45+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1059,7 +1033,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-07T15:20:51+09:00",
+   "last_seen": "2026-12-08T00:11:45+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1427,7 +1401,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-07T13:19:52+09:00",
+   "last_seen": "2026-12-08T00:11:45+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1607,7 +1581,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-07T08:50:28+09:00",
+   "last_seen": "2026-12-08T00:11:45+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1756,8 +1730,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T19:24:41+09:00",
+   "first_seen": "2026-12-08T00:11:45+09:00",
+   "last_seen": "2026-12-08T00:11:45+09:00",
    "history": [
     [
      "2026-12-07T19:24:41+09:00",
@@ -1786,8 +1760,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T21:05:27+09:00",
+   "first_seen": "2026-12-08T00:11:45+09:00",
+   "last_seen": "2026-12-08T00:11:45+09:00",
    "history": [
     [
      "2026-12-07T21:05:27+09:00",
@@ -1831,6 +1805,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-f41b8ccfb260",
+   "name": "오리온 촉촉한 초코칩 320g, 3개",
+   "price": 11500,
+   "base_price": 14900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/2/7/5/3/2/6/guRlM/4018275326_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4018275326",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T00:11:45+09:00",
+   "history": [
+    [
+     "2026-12-08T00:11:45+09:00",
+     11500
+    ]
+   ],
+   "low": 11500,
+   "high": 11500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-e58ca893896f",
    "name": "T11%+ [웨스트우드] 겨울·가을 아우터 BEST 모음전 경량패딩·다운/패딩바지/기모티/다운자켓",
    "price": 12000,
@@ -1846,8 +1850,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T22:30:24+09:00",
+   "first_seen": "2026-12-08T00:11:45+09:00",
+   "last_seen": "2026-12-08T00:11:45+09:00",
    "history": [
     [
      "2026-12-07T22:30:24+09:00",
