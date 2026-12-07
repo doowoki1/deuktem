@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T06:00:29+09:00",
- "generated_at_label": "12.08 06:00",
+ "generated_at": "2026-12-08T07:05:42+09:00",
+ "generated_at_label": "12.08 07:05",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -197,7 +197,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-29T10:13:18+09:00",
-   "last_seen": "2026-12-08T02:09:00+09:00",
+   "last_seen": "2026-12-08T07:05:42+09:00",
    "history": [
     [
      "2026-11-28T08:00:07+09:00",
@@ -481,6 +481,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-55efe16e5a01",
+   "name": "행복한콩 부드러운 찌개용 두부 300g, 2개",
+   "price": 2240,
+   "base_price": 3200,
+   "image": "https://img.cjthemarket.com/images/file/product/949/20260619153911444.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40167568",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T07:05:42+09:00",
+   "history": [
+    [
+     "2026-12-08T07:05:42+09:00",
+     2240
+    ]
+   ],
+   "low": 2240,
+   "high": 2240,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-e1e07fbfa6e6",
    "name": "다담 양념 골라담기",
    "price": 2550,
@@ -557,7 +587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-06T22:02:06+09:00",
+   "last_seen": "2026-12-08T07:05:42+09:00",
    "history": [
     [
      "2026-12-06T20:53:31+09:00",
@@ -887,7 +917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-07T17:50:24+09:00",
+   "last_seen": "2026-12-08T07:05:42+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -947,7 +977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-08T06:00:29+09:00",
+   "last_seen": "2026-12-08T07:05:42+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1187,7 +1217,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-08T06:00:29+09:00",
+   "last_seen": "2026-12-08T07:05:42+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1494,8 +1524,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T17:50:24+09:00",
+   "first_seen": "2026-12-08T07:05:42+09:00",
+   "last_seen": "2026-12-08T07:05:42+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1594,6 +1624,36 @@
    ],
    "low": 8180,
    "high": 8180,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-75d3c3c6fa6a",
+   "name": "[살림의기술] 1+1 향균 심플 물빠짐 욕실화",
+   "price": 8400,
+   "base_price": 10500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/6/3/9/7/7/ofSfV/8237363977_244894034_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8237363977",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T07:05:42+09:00",
+   "history": [
+    [
+     "2026-12-08T07:05:42+09:00",
+     8400
+    ]
+   ],
+   "low": 8400,
+   "high": 8400,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1804,66 +1864,6 @@
    ],
    "low": 9680,
    "high": 9680,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-cb6d47869e6f",
-   "name": "[실내복세트]디노프렌즈(26FW)",
-   "price": 9680,
-   "base_price": 32900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P436971878/2_P436971878_basic_1788496686920.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F436971878",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T06:00:29+09:00",
-   "history": [
-    [
-     "2026-12-08T06:00:29+09:00",
-     9680
-    ]
-   ],
-   "low": 9680,
-   "high": 9680,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c302ad3e9637",
-   "name": "오리온 고소미, 70g, 10개",
-   "price": 9900,
-   "base_price": 13900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167511417/B.webp?437878526",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167511417",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T19:57:26+09:00",
-   "history": [
-    [
-     "2026-12-06T19:57:26+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
