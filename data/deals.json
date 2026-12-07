@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T17:50:24+09:00",
- "generated_at_label": "12.07 17:50",
+ "generated_at": "2026-12-07T19:24:41+09:00",
+ "generated_at_label": "12.07 19:24",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -278,8 +278,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T12:03:47+09:00",
+   "first_seen": "2026-12-07T19:24:41+09:00",
+   "last_seen": "2026-12-07T19:24:41+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -759,7 +759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-07T04:58:38+09:00",
+   "last_seen": "2026-12-07T19:24:41+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -789,7 +789,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T18:56:04+09:00",
-   "last_seen": "2026-12-07T04:58:38+09:00",
+   "last_seen": "2026-12-07T19:24:41+09:00",
    "history": [
     [
      "2026-11-28T08:56:15+09:00",
@@ -1179,7 +1179,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-07T15:20:51+09:00",
+   "last_seen": "2026-12-07T19:24:41+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1218,36 +1218,6 @@
    ],
    "low": 5380,
    "high": 5380,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-51b02bb9371d",
-   "name": "1분링 골라담기",
-   "price": 5480,
-   "base_price": 5480,
-   "image": "https://img.cjthemarket.com/images/file/product/349/20261116095822126.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005839%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D16",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-30T02:51:20+09:00",
-   "last_seen": "2026-12-05T18:58:52+09:00",
-   "history": [
-    [
-     "2026-11-29T00:51:42+09:00",
-     5480
-    ]
-   ],
-   "low": 5480,
-   "high": 5480,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1471,36 +1441,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-48013e27f84f",
-   "name": "맘스럽 액체세제 2.5LX5개 대용량 세탁세제 모음전, 실내건조, 일반 드럼 겸용",
-   "price": 7900,
-   "base_price": 12900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/2/1/2/0/0/4/MHZkd/8089212004_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8089212004",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-05T18:58:52+09:00",
-   "last_seen": "2026-12-05T18:58:52+09:00",
-   "history": [
-    [
-     "2026-12-05T12:03:42+09:00",
-     7900
-    ]
-   ],
-   "low": 7900,
-   "high": 7900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-a676ef4805f2",
    "name": "[1+1]비비고 진한 고기만두 327g",
    "price": 7980,
@@ -1711,36 +1651,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-9c44f182cb3f",
-   "name": "허글리 데일리핏v2 KF94 새부리형 컬러 마스크 100매",
-   "price": 8800,
-   "base_price": 10400,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/2/1/7/2/3/VUHzM/8545921723_244451855_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8545921723",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-05T17:57:01+09:00",
-   "history": [
-    [
-     "2026-12-05T17:57:01+09:00",
-     8800
-    ]
-   ],
-   "low": 8800,
-   "high": 8800,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-a2126402e398",
    "name": "[1+1+1/교차선택]블리스텍스 스테디 립케어 컬렉션 +기프트백 증정(립 메덱스 립밤/딥리뉴얼/립릴리프크림/센시티브/립바이브런스)",
    "price": 8800,
@@ -1856,6 +1766,96 @@
    ],
    "low": 9900,
    "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "가전",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T19:24:41+09:00",
+   "history": [
+    [
+     "2026-12-07T19:24:41+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1177b4c33fc5",
+   "name": "오리온 초코송이 50g + 초코송이 딸기,45g  각6개 (총 12개)",
+   "price": 10900,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8684367826/B.webp?463193634",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8684367826%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T19:24:41+09:00",
+   "history": [
+    [
+     "2026-12-07T19:24:41+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e58ca893896f",
+   "name": "T11%+ [웨스트우드] 겨울·가을 아우터 BEST 모음전 경량패딩·다운/패딩바지/기모티/다운자켓",
+   "price": 12000,
+   "base_price": 15000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/7/1/8/8/7/uPkRU/2170071887_244245644_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2170071887%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T19:24:41+09:00",
+   "history": [
+    [
+     "2026-12-07T19:24:41+09:00",
+     12000
+    ]
+   ],
+   "low": 12000,
+   "high": 12000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
