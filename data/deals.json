@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T21:05:27+09:00",
- "generated_at_label": "12.07 21:05",
+ "generated_at": "2026-12-07T22:30:24+09:00",
+ "generated_at_label": "12.07 22:30",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -489,7 +489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-07T08:50:28+09:00",
+   "last_seen": "2026-12-07T22:30:24+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -759,7 +759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-07T19:24:41+09:00",
+   "last_seen": "2026-12-07T22:30:24+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1441,36 +1441,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-a676ef4805f2",
-   "name": "[1+1]비비고 진한 고기만두 327g",
-   "price": 7980,
-   "base_price": 15960,
-   "image": "https://img.cjthemarket.com/images/file/product/552/20260619142634676.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40212680%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D17",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-05T05:56:54+09:00",
-   "last_seen": "2026-12-05T22:07:15+09:00",
-   "history": [
-    [
-     "2026-12-05T01:09:00+09:00",
-     7980
-    ]
-   ],
-   "low": 7980,
-   "high": 7980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-2bb38d87d511",
    "name": "CJ 김치왕교자 315g  SSG.COM",
    "price": 7980,
@@ -1856,6 +1826,36 @@
    ],
    "low": 10900,
    "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e58ca893896f",
+   "name": "T11%+ [웨스트우드] 겨울·가을 아우터 BEST 모음전 경량패딩·다운/패딩바지/기모티/다운자켓",
+   "price": 12000,
+   "base_price": 15000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/7/1/8/8/7/fzFdg/2170071887_244936831.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2170071887%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-07T22:30:24+09:00",
+   "history": [
+    [
+     "2026-12-07T22:30:24+09:00",
+     12000
+    ]
+   ],
+   "low": 12000,
+   "high": 12000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
