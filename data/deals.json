@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T05:15:09+09:00",
- "generated_at_label": "12.09 05:15",
+ "generated_at": "2026-12-09T07:00:52+09:00",
+ "generated_at_label": "12.09 07:00",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -651,7 +651,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-09T05:15:09+09:00",
+   "last_seen": "2026-12-09T07:00:52+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -680,8 +680,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T05:15:09+09:00",
+   "first_seen": "2026-12-09T07:00:52+09:00",
+   "last_seen": "2026-12-09T07:00:52+09:00",
    "history": [
     [
      "2026-12-09T05:15:09+09:00",
@@ -1379,7 +1379,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-08T00:11:45+09:00",
+   "last_seen": "2026-12-09T07:00:52+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1663,36 +1663,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-42fa1ea7ee97",
-   "name": "[품질보장] 호정가 옛날도나스 (16개입) / 달콤하고 부드러운 추억의 전통과자",
-   "price": 8900,
-   "base_price": 11860,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/3/4/0/5/2/TXClk/6704334052_244295233.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6704334052%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T06:53:30+09:00",
-   "history": [
-    [
-     "2026-12-07T06:53:30+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-f2a230e3e683",
    "name": "[살림의기술] 세탁하는 도트 패턴 규조토 발매트 2개세트",
    "price": 8900,
@@ -1868,6 +1838,36 @@
    ],
    "low": 9900,
    "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e46dc5b711ee",
+   "name": "[30%쿠폰] 블루레이스 겨울 신상 핫아이템 SALE! 패딩점퍼/퍼자켓/니트/셋업/기모팬츠외",
+   "price": 15000,
+   "base_price": 15000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/3/1/6/8/sQpAV/2059243168_244444928_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2059243168",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T07:00:52+09:00",
+   "history": [
+    [
+     "2026-12-09T07:00:52+09:00",
+     15000
+    ]
+   ],
+   "low": 15000,
+   "high": 15000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
