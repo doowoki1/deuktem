@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T08:15:30+09:00",
- "generated_at_label": "12.08 08:15",
+ "generated_at": "2026-12-08T10:19:48+09:00",
+ "generated_at_label": "12.08 10:19",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-12-08T06:00:29+09:00",
+   "last_seen": "2026-12-08T10:19:48+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -287,7 +287,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-07T19:24:41+09:00",
+   "last_seen": "2026-12-08T10:19:48+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -496,8 +496,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T07:05:42+09:00",
+   "first_seen": "2026-12-08T10:19:48+09:00",
+   "last_seen": "2026-12-08T10:19:48+09:00",
    "history": [
     [
      "2026-12-08T07:05:42+09:00",
@@ -557,7 +557,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-07T08:50:28+09:00",
+   "last_seen": "2026-12-08T10:19:48+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -677,7 +677,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T08:15:30+09:00",
-   "last_seen": "2026-12-08T08:15:30+09:00",
+   "last_seen": "2026-12-08T10:19:48+09:00",
    "history": [
     [
      "2026-12-08T02:09:00+09:00",
@@ -857,7 +857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-07T07:52:20+09:00",
+   "last_seen": "2026-12-08T10:19:48+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -917,7 +917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-08T07:05:42+09:00",
+   "last_seen": "2026-12-08T10:19:48+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1217,7 +1217,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-08T08:15:30+09:00",
+   "last_seen": "2026-12-08T10:19:48+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
