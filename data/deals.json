@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T23:25:35+09:00",
- "generated_at_label": "12.08 23:25",
+ "generated_at": "2026-12-09T01:11:56+09:00",
+ "generated_at_label": "12.09 01:11",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -197,7 +197,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-08T23:25:35+09:00",
+   "last_seen": "2026-12-09T01:11:56+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -227,7 +227,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-08T15:07:23+09:00",
+   "last_seen": "2026-12-09T01:11:56+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -471,7 +471,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-07T22:30:24+09:00",
+   "last_seen": "2026-12-09T01:11:56+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -711,7 +711,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-08T08:15:30+09:00",
+   "last_seen": "2026-12-09T01:11:56+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -741,7 +741,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-08T17:34:11+09:00",
+   "last_seen": "2026-12-09T01:11:56+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -935,36 +935,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-d309b6f3a7fc",
-   "name": "[품질보장] 곱이고운 소곱창 160g+(참소스20g) 외 모음전",
-   "price": 4890,
-   "base_price": 6900,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/8/0/1/3/4/3/LQysq/2413801343_239756406_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2413801343%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T00:52:13+09:00",
-   "history": [
-    [
-     "2026-12-07T00:52:13+09:00",
-     4890
-    ]
-   ],
-   "low": 4890,
-   "high": 4890,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-7c2d04c6db74",
    "name": "[ 2.5D 강화유리 ] 9H 액정 보호 필름 아이폰 17/16/15/14 미니/에어/프로/맥스 갤럭시 S25/24/2",
    "price": 4900,
@@ -1131,7 +1101,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-08T10:19:48+09:00",
+   "last_seen": "2026-12-09T01:11:56+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1868,6 +1838,36 @@
    ],
    "low": 8930,
    "high": 8930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-7e27ccbde238",
+   "name": "잘풀리는집 키친타월, 130매, 4+2롤, 2개",
+   "price": 9900,
+   "base_price": 14900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5873248195/B.jpg?152000000",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5873248195%3FtrTypeCd%3DMAS101%26trCtgrNo%3D585021%26checkCtlgPrd%3Dtrue",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T01:11:56+09:00",
+   "history": [
+    [
+     "2026-12-09T01:11:56+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
