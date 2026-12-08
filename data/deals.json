@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T17:34:11+09:00",
- "generated_at_label": "12.08 17:34",
+ "generated_at": "2026-12-08T19:16:12+09:00",
+ "generated_at_label": "12.08 19:16",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,8 +8,8 @@
   "rocket": 0,
   "drops": 1,
   "avg_drop": 20,
-  "min_price": 134,
-  "cheapest": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)"
+  "min_price": 160,
+  "cheapest": "[임박특가] 실온보관 소스 닭가슴살 양념치킨 20팩"
  },
  "items": [
   {
@@ -44,36 +44,6 @@
    "high": 4999,
    "drop": 1000,
    "drop_pct": 20,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a9c2b991b0db",
-   "name": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)",
-   "price": 134,
-   "base_price": 134,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240311/b/141.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D509782",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T13:21:54+09:00",
-   "last_seen": "2026-12-06T17:56:52+09:00",
-   "history": [
-    [
-     "2026-12-04T11:20:57+09:00",
-     134
-    ]
-   ],
-   "low": 134,
-   "high": 134,
-   "drop": 0,
-   "drop_pct": 0,
    "best_price": true
   },
   {
@@ -331,36 +301,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-44a27ecd3f9e",
-   "name": "녹차원 생글탱글 액상차 550g",
-   "price": 1999,
-   "base_price": 11900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261113/b/12.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658557",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-01T07:02:20+09:00",
-   "last_seen": "2026-12-06T18:58:17+09:00",
-   "history": [
-    [
-     "2026-11-30T15:21:38+09:00",
-     1999
-    ]
-   ],
-   "low": 1999,
-   "high": 1999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-35f52ce61975",
    "name": "파모빗 무설탕 생강 착즙 원액 100프로 500ml",
    "price": 1999,
@@ -377,7 +317,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-08T12:01:56+09:00",
+   "last_seen": "2026-12-08T19:16:12+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -1247,7 +1187,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-08T06:00:29+09:00",
+   "last_seen": "2026-12-08T19:16:12+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1839,6 +1779,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-cb6d47869e6f",
+   "name": "[실내복세트]디노프렌즈(26FW)",
+   "price": 8930,
+   "base_price": 32900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P436971878/2_P436971878_basic_1788496686920.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F436971878",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T19:16:12+09:00",
+   "history": [
+    [
+     "2026-12-08T19:16:12+09:00",
+     8930
+    ]
+   ],
+   "low": 8930,
+   "high": 8930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-11f49a744aa4",
    "name": "비비고 CJ 슈크림 붕어빵 300g",
    "price": 9980,
@@ -1854,8 +1824,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T17:34:11+09:00",
+   "first_seen": "2026-12-08T19:16:12+09:00",
+   "last_seen": "2026-12-08T19:16:12+09:00",
    "history": [
     [
      "2026-12-08T17:34:11+09:00",
@@ -1864,6 +1834,36 @@
    ],
    "low": 9980,
    "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6aa5232f4be0",
+   "name": "[실내복세트]빈티지로즈(26FW)",
+   "price": 10430,
+   "base_price": 35900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P436610660/2_P436610660_basic_1788238625271.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F436610660",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T19:16:12+09:00",
+   "history": [
+    [
+     "2026-12-08T19:16:12+09:00",
+     10430
+    ]
+   ],
+   "low": 10430,
+   "high": 10430,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
