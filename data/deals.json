@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T04:05:41+09:00",
- "generated_at_label": "12.09 04:05",
+ "generated_at": "2026-12-09T05:15:09+09:00",
+ "generated_at_label": "12.09 05:15",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -651,7 +651,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-08T02:09:00+09:00",
+   "last_seen": "2026-12-09T05:15:09+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -660,6 +660,36 @@
    ],
    "low": 2999,
    "high": 2999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ba9f2a505bf7",
+   "name": "(체험딜)리코셀 데일리 퍼퓸 미스트 250ml (화이트머스크/그린티/로즈/자몽/피치/우디 택1)살냄새 샤워코롱",
+   "price": 3000,
+   "base_price": 3000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/8/6/8/6/3/Aivrm/5531286863_244963000_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5531286863",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T05:15:09+09:00",
+   "history": [
+    [
+     "2026-12-09T05:15:09+09:00",
+     3000
+    ]
+   ],
+   "low": 3000,
+   "high": 3000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -681,7 +711,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-09T01:11:56+09:00",
+   "last_seen": "2026-12-09T05:15:09+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -921,7 +951,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-08T21:08:51+09:00",
+   "last_seen": "2026-12-09T05:15:09+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -981,7 +1011,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-08T23:25:35+09:00",
+   "last_seen": "2026-12-09T05:15:09+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1101,7 +1131,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-09T01:11:56+09:00",
+   "last_seen": "2026-12-09T05:15:09+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1161,7 +1191,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-08T21:08:51+09:00",
+   "last_seen": "2026-12-09T05:15:09+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1221,7 +1251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T04:05:41+09:00",
-   "last_seen": "2026-12-09T04:05:41+09:00",
+   "last_seen": "2026-12-09T05:15:09+09:00",
    "history": [
     [
      "2026-12-09T02:58:54+09:00",
@@ -1358,36 +1388,6 @@
    ],
    "low": 7680,
    "high": 7680,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2bb38d87d511",
-   "name": "CJ 김치왕교자 315g  SSG.COM",
-   "price": 7980,
-   "base_price": 7980,
-   "image": "https://sitem.ssgcdn.com/33/75/41/item/1000544417533_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000544417533%26siteNo%3D7009%26salestrNo%3D2551",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T04:58:38+09:00",
-   "history": [
-    [
-     "2026-12-07T04:58:38+09:00",
-     7980
-    ]
-   ],
-   "low": 7980,
-   "high": 7980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1649,7 +1649,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-09T02:58:54+09:00",
+   "last_seen": "2026-12-09T05:15:09+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
