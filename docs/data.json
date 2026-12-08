@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T13:11:24+09:00",
- "generated_at_label": "12.08 13:11",
+ "generated_at": "2026-12-08T15:07:23+09:00",
+ "generated_at_label": "12.08 15:07",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-12-08T10:19:48+09:00",
+   "last_seen": "2026-12-08T15:07:23+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -257,7 +257,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-08T13:11:24+09:00",
+   "last_seen": "2026-12-08T15:07:23+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -707,7 +707,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-12-07T12:03:47+09:00",
+   "last_seen": "2026-12-08T15:07:23+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -1097,7 +1097,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-08T00:11:45+09:00",
+   "last_seen": "2026-12-08T15:07:23+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1337,7 +1337,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-08T13:11:24+09:00",
+   "last_seen": "2026-12-08T15:07:23+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -1584,8 +1584,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T06:00:29+09:00",
+   "first_seen": "2026-12-08T15:07:23+09:00",
+   "last_seen": "2026-12-08T15:07:23+09:00",
    "history": [
     [
      "2026-12-08T06:00:29+09:00",
@@ -1839,12 +1839,12 @@
    "best_price": true
   },
   {
-   "id": "sdk-55ff10902be8",
-   "name": "26FW신상 아동실내복/파자마/원마일웨어",
-   "price": 9270,
-   "base_price": 37900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P439984356/2_P439984356_basic_1795125227070.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F439984356%3Fshare%3Dtrue",
+   "id": "sdk-edac994d5394",
+   "name": "[실내복세트]해피파티(26FW)",
+   "price": 8930,
+   "base_price": 32900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P437803317/2_P437803317_basic_1789098115577.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F437803317",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
@@ -1855,15 +1855,15 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-08T13:11:24+09:00",
+   "last_seen": "2026-12-08T15:07:23+09:00",
    "history": [
     [
-     "2026-12-08T13:11:24+09:00",
-     9270
+     "2026-12-08T15:07:23+09:00",
+     8930
     ]
    ],
-   "low": 9270,
-   "high": 9270,
+   "low": 8930,
+   "high": 8930,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
