@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T02:58:54+09:00",
- "generated_at_label": "12.09 02:58",
+ "generated_at": "2026-12-09T04:05:41+09:00",
+ "generated_at_label": "12.09 04:05",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -257,7 +257,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-08T21:08:51+09:00",
+   "last_seen": "2026-12-09T04:05:41+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -381,7 +381,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-09T02:58:54+09:00",
+   "last_seen": "2026-12-09T04:05:41+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -441,7 +441,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-09T01:11:56+09:00",
+   "last_seen": "2026-12-09T04:05:41+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -690,6 +690,36 @@
    ],
    "low": 3480,
    "high": 3480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f1ed6894dd07",
+   "name": "[10%+~10%+T11%]리르 뽑아쓰는 퀵마스크팩 체험특가 외 베스트1+1&메이크업/스킨케어/헤어바디 득템찬스",
+   "price": 3510,
+   "base_price": 3900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/1/1/4/6/1/pPgjp/4017611461_242738336.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4017611461",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T04:05:41+09:00",
+   "history": [
+    [
+     "2026-12-09T04:05:41+09:00",
+     3510
+    ]
+   ],
+   "low": 3510,
+   "high": 3510,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -981,7 +1011,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T23:08:12+09:00",
-   "last_seen": "2026-12-07T21:05:27+09:00",
+   "last_seen": "2026-12-09T04:05:41+09:00",
    "history": [
     [
      "2026-12-06T07:50:46+09:00",
@@ -1190,8 +1220,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T02:58:54+09:00",
+   "first_seen": "2026-12-09T04:05:41+09:00",
+   "last_seen": "2026-12-09T04:05:41+09:00",
    "history": [
     [
      "2026-12-09T02:58:54+09:00",
@@ -1838,36 +1868,6 @@
    ],
    "low": 9900,
    "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4ed59d2e05c0",
-   "name": "오리온 꼬북칩/포카칩/오감자/썬 각 3봉 총 12봉",
-   "price": 10900,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8580095109/B.webp?165993296",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8580095109%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T02:58:54+09:00",
-   "history": [
-    [
-     "2026-12-09T02:58:54+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
