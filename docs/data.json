@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T19:16:12+09:00",
- "generated_at_label": "12.08 19:16",
+ "generated_at": "2026-12-08T21:08:51+09:00",
+ "generated_at_label": "12.08 21:08",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -213,7 +213,7 @@
   {
    "id": "sdk-01fb1c953aa7",
    "name": "오브맘 피부건강 면역톡톡 장건강 면역력증진 2g x 30포",
-   "price": 1599,
+   "price": 1699,
    "base_price": 5000,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662127",
@@ -227,18 +227,22 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-08T10:19:48+09:00",
+   "last_seen": "2026-12-08T21:08:51+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
      1599
+    ],
+    [
+     "2026-12-08T21:08:51+09:00",
+     1699
     ]
    ],
    "low": 1599,
-   "high": 1599,
+   "high": 1699,
    "drop": 0,
    "drop_pct": 0,
-   "best_price": true
+   "best_price": false
   },
   {
    "id": "sdk-8355c6051321",
@@ -767,7 +771,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-08T12:01:56+09:00",
+   "last_seen": "2026-12-08T21:08:51+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -887,7 +891,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-08T07:05:42+09:00",
+   "last_seen": "2026-12-08T21:08:51+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1187,7 +1191,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-08T19:16:12+09:00",
+   "last_seen": "2026-12-08T21:08:51+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1405,7 +1409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-08T08:15:30+09:00",
+   "last_seen": "2026-12-08T21:08:51+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1444,36 +1448,6 @@
    ],
    "low": 8010,
    "high": 8010,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d28caf24789b",
-   "name": "코디 메가 키친타월 165*6  SSG.COM",
-   "price": 8100,
-   "base_price": 8100,
-   "image": "https://sitem.ssgcdn.com/02/39/49/item/1000052493902_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000052493902%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-06T19:57:26+09:00",
-   "history": [
-    [
-     "2026-12-06T19:57:26+09:00",
-     8100
-    ]
-   ],
-   "low": 8100,
-   "high": 8100,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1524,8 +1498,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T13:11:24+09:00",
+   "first_seen": "2026-12-08T21:08:51+09:00",
+   "last_seen": "2026-12-08T21:08:51+09:00",
    "history": [
     [
      "2026-12-08T13:11:24+09:00",
@@ -1799,6 +1773,36 @@
    "history": [
     [
      "2026-12-08T19:16:12+09:00",
+     8930
+    ]
+   ],
+   "low": 8930,
+   "high": 8930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c078c8b5882f",
+   "name": "[실내복]댄스베어(26FW)",
+   "price": 8930,
+   "base_price": 32900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P438567542/2_P438567542_basic_1789541927727.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F438567542",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T21:08:51+09:00",
+   "history": [
+    [
+     "2026-12-08T21:08:51+09:00",
      8930
     ]
    ],
