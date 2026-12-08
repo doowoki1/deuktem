@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T15:07:23+09:00",
- "generated_at_label": "12.08 15:07",
+ "generated_at": "2026-12-08T17:34:11+09:00",
+ "generated_at_label": "12.08 17:34",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -151,36 +151,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-f423e2d3fa4c",
-   "name": "[홈쇼핑판매상품] 더블모 어성초 샴푸 모음전",
-   "price": 162,
-   "base_price": 162,
-   "image": "http://eyoumall.godohosting.com/pages/asu/210205/b/71.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D347902",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-05T18:58:52+09:00",
-   "last_seen": "2026-12-06T16:16:30+09:00",
-   "history": [
-    [
-     "2026-12-05T05:56:54+09:00",
-     162
-    ]
-   ],
-   "low": 162,
-   "high": 162,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-2d645f3ff38c",
    "name": "이코지오투새부리형에이황사방역용마스크 (KF94) 소형 2종",
    "price": 229,
@@ -227,7 +197,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-08T12:01:56+09:00",
+   "last_seen": "2026-12-08T17:34:11+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -797,7 +767,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-08T12:01:56+09:00",
+   "last_seen": "2026-12-08T17:34:11+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1097,7 +1067,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-08T15:07:23+09:00",
+   "last_seen": "2026-12-08T17:34:11+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1864,6 +1834,36 @@
    ],
    "low": 8930,
    "high": 8930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-11f49a744aa4",
+   "name": "비비고 CJ 슈크림 붕어빵 300g",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://sitem.ssgcdn.com/99/49/84/item/1000554844999_i1_290.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000554844999%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T17:34:11+09:00",
+   "history": [
+    [
+     "2026-12-08T17:34:11+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
