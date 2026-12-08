@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T12:01:56+09:00",
- "generated_at_label": "12.08 12:01",
+ "generated_at": "2026-12-08T13:11:24+09:00",
+ "generated_at_label": "12.08 13:11",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -257,7 +257,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-08T08:15:30+09:00",
+   "last_seen": "2026-12-08T13:11:24+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -1337,7 +1337,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-07T17:50:24+09:00",
+   "last_seen": "2026-12-08T13:11:24+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -1384,36 +1384,6 @@
    ],
    "low": 6610,
    "high": 6610,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6adc8ff87aed",
-   "name": "옥이네 쫄볶이 순한맛 2팩",
-   "price": 6900,
-   "base_price": 8210,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/3/6/8/9/9/ZmYuD/3496336899_244089670_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3496336899%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-06T13:00:33+09:00",
-   "last_seen": "2026-12-06T13:00:33+09:00",
-   "history": [
-    [
-     "2026-12-06T11:56:12+09:00",
-     6900
-    ]
-   ],
-   "low": 6900,
-   "high": 6900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1619,6 +1589,36 @@
    "history": [
     [
      "2026-12-08T06:00:29+09:00",
+     8180
+    ]
+   ],
+   "low": 8180,
+   "high": 8180,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-565d0a53e0b1",
+   "name": "[실내복]베베체크(26FW)",
+   "price": 8180,
+   "base_price": 32900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P438567541/2_P438567541_basic_1789541921077.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F438567541",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T13:11:24+09:00",
+   "history": [
+    [
+     "2026-12-08T13:11:24+09:00",
      8180
     ]
    ],
@@ -1839,31 +1839,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-08dc11173efd",
-   "name": "[뷰플10%+금액별추가쿠폰+T11%] 홀리카홀리카X11번가 2026 겨울맞이 빅세일 (NEW신상,FW메이크업,보습케어)",
-   "price": 9500,
-   "base_price": 19000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/9/8/0/2/1/ahvqO/1539198021_244326834_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1539198021%3FtrTypeCd%3D42",
+   "id": "sdk-55ff10902be8",
+   "name": "26FW신상 아동실내복/파자마/원마일웨어",
+   "price": 9270,
+   "base_price": 37900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P439984356/2_P439984356_basic_1795125227070.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F439984356%3Fshare%3Dtrue",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "2026-12-07T21:05:27+09:00",
-   "last_seen": "2026-12-07T21:05:27+09:00",
+   "first_seen": "",
+   "last_seen": "2026-12-08T13:11:24+09:00",
    "history": [
     [
-     "2026-12-07T17:50:24+09:00",
-     9500
+     "2026-12-08T13:11:24+09:00",
+     9270
     ]
    ],
-   "low": 9500,
-   "high": 9500,
+   "low": 9270,
+   "high": 9270,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
