@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T21:08:51+09:00",
- "generated_at_label": "12.08 21:08",
+ "generated_at": "2026-12-08T23:25:35+09:00",
+ "generated_at_label": "12.08 23:25",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -121,6 +121,36 @@
    "best_price": false
   },
   {
+   "id": "sdk-f423e2d3fa4c",
+   "name": "[홈쇼핑판매상품] 더블모 어성초 샴푸 모음전",
+   "price": 162,
+   "base_price": 162,
+   "image": "http://eyoumall.godohosting.com/pages/asu/210205/b/71.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D347902",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T23:25:35+09:00",
+   "history": [
+    [
+     "2026-12-08T23:25:35+09:00",
+     162
+    ]
+   ],
+   "low": 162,
+   "high": 162,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-2d645f3ff38c",
    "name": "이코지오투새부리형에이황사방역용마스크 (KF94) 소형 2종",
    "price": 229,
@@ -167,7 +197,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-08T17:34:11+09:00",
+   "last_seen": "2026-12-08T23:25:35+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -321,7 +351,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-08T19:16:12+09:00",
+   "last_seen": "2026-12-08T23:25:35+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -965,36 +995,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-87a69b04b449",
-   "name": "안심어묵 도톰사각 240g, 2개",
-   "price": 4949,
-   "base_price": 5380,
-   "image": "https://img.cjthemarket.com/images/file/product/20260212/119_137119_1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40152252",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-06T10:13:39+09:00",
-   "last_seen": "2026-12-06T22:02:06+09:00",
-   "history": [
-    [
-     "2026-12-06T08:48:43+09:00",
-     4949
-    ]
-   ],
-   "low": 4949,
-   "high": 4949,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-c858df52d871",
    "name": "햇반컵반 골라담기",
    "price": 4980,
@@ -1011,7 +1011,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-08T17:34:11+09:00",
+   "last_seen": "2026-12-08T23:25:35+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1303,6 +1303,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-e86aa9c52df3",
+   "name": "[실내복세트]어텀(26FW)",
+   "price": 7430,
+   "base_price": 35900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P436741473/2_P436741473_basic_1788324286363.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F436741473",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T23:25:35+09:00",
+   "history": [
+    [
+     "2026-12-08T23:25:35+09:00",
+     7430
+    ]
+   ],
+   "low": 7430,
+   "high": 7430,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-77713e8336ee",
    "name": "26년수확 해남 꿀고구마 베니하루카 3kg 한입  중량/크기별",
    "price": 7500,
@@ -1393,6 +1423,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-364000b20754",
+   "name": "CJ 진한고기만두 327G  SSG.COM",
+   "price": 7980,
+   "base_price": 7980,
+   "image": "https://sitem.ssgcdn.com/01/46/05/item/1000551054601_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000551054601%26siteNo%3D7009%26salestrNo%3D2551",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-08T23:25:35+09:00",
+   "history": [
+    [
+     "2026-12-08T23:25:35+09:00",
+     7980
+    ]
+   ],
+   "low": 7980,
+   "high": 7980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-77d2cf992034",
    "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
    "price": 7999,
@@ -1409,7 +1469,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-08T21:08:51+09:00",
+   "last_seen": "2026-12-08T23:25:35+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1469,7 +1529,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T15:07:23+09:00",
-   "last_seen": "2026-12-08T15:07:23+09:00",
+   "last_seen": "2026-12-08T23:25:35+09:00",
    "history": [
     [
      "2026-12-08T06:00:29+09:00",
@@ -1798,8 +1858,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T21:08:51+09:00",
+   "first_seen": "2026-12-08T23:25:35+09:00",
+   "last_seen": "2026-12-08T23:25:35+09:00",
    "history": [
     [
      "2026-12-08T21:08:51+09:00",
@@ -1808,66 +1868,6 @@
    ],
    "low": 8930,
    "high": 8930,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-11f49a744aa4",
-   "name": "비비고 CJ 슈크림 붕어빵 300g",
-   "price": 9980,
-   "base_price": 9980,
-   "image": "https://sitem.ssgcdn.com/99/49/84/item/1000554844999_i1_290.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000554844999%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-08T19:16:12+09:00",
-   "last_seen": "2026-12-08T19:16:12+09:00",
-   "history": [
-    [
-     "2026-12-08T17:34:11+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6aa5232f4be0",
-   "name": "[실내복세트]빈티지로즈(26FW)",
-   "price": 10430,
-   "base_price": 35900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A4032/P436610660/2_P436610660_basic_1788238625271.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F436610660",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-08T19:16:12+09:00",
-   "history": [
-    [
-     "2026-12-08T19:16:12+09:00",
-     10430
-    ]
-   ],
-   "low": 10430,
-   "high": 10430,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
