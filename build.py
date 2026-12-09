@@ -447,9 +447,9 @@ def main() -> int:
     )
 
     base = _site_base(site)
-    page_title = f"{site.get('name','득템')} — {site.get('tagline','오늘의 특가')}"
-    og_desc = (f"쿠팡 골드박스와 여러 제휴몰 핫딜을 매시간 모아 하락 폭이 큰 특가부터 보여줍니다. "
-               f"{len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
+    page_title = f"{site.get('name','득템')} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
+    og_desc = (f"쿠팡 골드박스·11번가·이유몰 등 제휴몰 핫딜과 최저가 특가를 매시간 자동 수집해 "
+               f"가격 하락 폭이 큰 할인 상품부터 보여줍니다. {len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
     repl = {
         "{{CSS}}": css,
         "{{TITLE}}": ESC(page_title),
