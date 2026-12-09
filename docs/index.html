@@ -317,6 +317,24 @@
 .banner-thumb img{object-fit:contain;height:100%;width:100%}.banner-thumb{background:#fff}.card:hover .banner-thumb img{transform:none}
 
   /* ---- build-specific additions ---- */
+  /* ---- visitor card ---- */
+  .vsec{margin-top:26px}
+  .vtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+  .vtile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .vtile.hl{background:var(--green);border-color:var(--green)}
+  .vtile.hl .v{color:var(--lime)}
+  .vk{font-size:12px;font-weight:700;color:var(--faint);letter-spacing:.02em}
+  .vtile.hl .vk{color:#BFE9CF}
+  .v{font-size:30px;font-weight:800;letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums;margin-top:4px}
+  .vchart-wrap{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .vchart-head{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:var(--faint);margin-bottom:8px}
+  .vnote{font-weight:500}
+  .vchart{display:block;width:100%;height:80px}
+  .vchart polyline.vline{fill:none;stroke:var(--green);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+  .vchart polygon.vfill{fill:var(--green);opacity:.10}
+  .vchart line.vgrid{stroke:var(--line);stroke-width:1;stroke-dasharray:3 4}
+  @media (max-width:640px){.vtiles{grid-template-columns:1fr 1fr}.v{font-size:24px}}
+
   .card-link{display:flex;flex-direction:column;height:100%;color:inherit}
   .best-badge{display:inline-flex;align-items:center;height:19px;padding:0 6px;border-radius:4px;background:var(--lime-soft);color:var(--green);font-size:10.5px;font-weight:800;letter-spacing:-0.01em;border:1px solid #DCEBA8}
   .sparkrow{display:flex;align-items:center;gap:8px;margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);color:var(--faint)}
@@ -2438,6 +2456,20 @@
       <div class="step"><h4>구매하면 운영자가 수수료를 받나요? 가격이 더 비싸지나요?</h4><p>구매 링크는 쿠팡파트너스·애드픽 제휴 링크이며, 구매가 일어나면 운영자가 일정액의 수수료를 받습니다. 수수료는 <b style="color:#fff">판매처가 부담</b>하므로 방문자가 결제하는 가격은 판매처에서 직접 살 때와 동일합니다.</p></div>
     </div>
   </section>
+  <section class="vsec" id="visitors">
+    <div class="eyebrow"><span class="pip"></span>Visitors</div>
+    <h2>함께 기웃거리는 사람들</h2>
+    <div class="vtiles">
+      <div class="vtile"><div class="vk">오늘 방문</div><div class="v num" id="vToday">—</div></div>
+      <div class="vtile"><div class="vk">이번 달 방문</div><div class="v num" id="vMonth">—</div></div>
+      <div class="vtile hl"><div class="vk">누적 방문</div><div class="v num" id="vTotal">—</div></div>
+    </div>
+    <div class="vchart-wrap">
+      <div class="vchart-head"><span>최근 30일 일별 방문</span><span class="vnote">일별 기록 준비 중</span></div>
+      <svg class="vchart" viewBox="0 0 720 80" preserveAspectRatio="none" role="img" aria-label="최근 30일 일별 방문자 그래프"><line class='vgrid' x1='4' y1='76' x2='716' y2='76'/></svg>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -2647,4 +2679,23 @@
 })();
 </script>
 </body>
-</html>
+<script>
+  // ---- 방문자 카드: 라이브 카운터 동기화 ----
+  (function(){
+    var $t=document.getElementById('vToday'),$m=document.getElementById('vMonth'),$to=document.getElementById('vTotal');
+    function fmt(n){return n.toLocaleString('ko-KR')}
+    function set(el,v){if(el&&typeof v==='number'&&isFinite(v))el.textContent=fmt(v)}
+    fetch('visitors.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(hist){
+      if(!Array.isArray(hist)||!hist.length)return;
+      var last=hist[hist.length-1], base=last.total;
+      fetch('https://count.getloli.com/get/@deuktem-doowoki1',{cache:'no-store'}).then(function(r){return r.text()}).then(function(body){
+        var live=null;
+        try{var d=JSON.parse(body),c=d&&d.data&&d.data.count; if(typeof c!=='number'&&typeof c!=='string')c=d&&d.count; if(c!=null)live=parseInt(c,10);}catch(e){}
+        if(live==null){var m=body.replace(/<[^>]*>/g,' ').match(/\d[\d, ]{2,}/); if(m)live=parseInt(m[0].replace(/[^\d]/g,''),10);}
+        if(live==null||!isFinite(live))return;
+        if($to)set($to,live);
+        if($t&&base)set($t,Math.max(0,live-base));
+      }).catch(function(){});
+    }).catch(function(){});
+  })();
+</script>\n</html>
