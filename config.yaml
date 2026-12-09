@@ -20,7 +20,7 @@ collect:
   use_deeplink: true     # 상품 URL → 제휴 단축링크 일괄 변환 (1콜)
 
   per_call: 20           # 호출당 가져올 상품 수 (1~100)
-  max_items: 60          # 사이트에 노출할 최대 상품 수
+  max_items: 90          # 사이트에 노출할 최대 상품 수 (몰 다변화로 60→90)
 
   # 카테고리별 베스트. categoryId는 골드박스 응답의 categoryId 또는
   # API 문서에서 확인해 넣으세요. 모르면 비워두면 됩니다(키워드만으로 동작).
@@ -72,3 +72,21 @@ providers:
     queries:
       - { q: "무선 가습기", cp_code: "" }      # cp_code 비우면 전체 몰 (쉼표로 최대 5개)
       - { q: "수분 크림",   cp_code: "" }
+
+  # 애드픽 개인회원 '쇼핑메이트 추천상품 리스트 API' (2026-12 추가)
+  #  · 핫딜 API와 같은 affid 사용 — 키·승인 불필요. 최대 1분 1회 호출.
+  #  · 핫딜 피드에 없는 몰(트립닷컴·KKday·크몽·딜팡·알리익스프레스) 수집
+  adpick_reco:
+    enabled: true
+    affid: "6ad2b6"          # 시크릿 ADPICK_AFFID 로 덮어쓸 수 있음
+    max_items: 30
+
+  # 링크프라이스 — 광고주 조회 API + 핫딜 API (2026-12 추가)
+  #  · 가입 → 사이트 등록 → 광고주 승인 → 툴박스>광고주조회·핫딜 API 승인 필요
+  #  · site_id: 시크릿 LINKPRICE_SITE_ID 로 덮어쓸 수 있음
+  #  · hotdeal_url: 핫딜 API 승인 시 발급되는 사이트별 전용 URL (시크릿 LINKPRICE_HOTDEAL_URL)
+  linkprice:
+    enabled: false
+    site_id: ""
+    hotdeal_url: ""
+    max_items: 30

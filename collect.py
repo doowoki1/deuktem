@@ -26,7 +26,7 @@ from pathlib import Path
 import yaml
 
 from coupang import CoupangError, CoupangPartners
-from providers import adpick, adpick_sdk, toss
+from providers import adpick, adpick_reco, adpick_sdk, linkprice, toss
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -276,7 +276,7 @@ def main() -> int:
     at = now_kst()
     steps = plan(cfg)
     prov = cfg.get("providers", {}) or {}
-    prov_on = {k: bool((prov.get(k) or {}).get("enabled")) for k in ("adpick_sdk", "toss", "adpick")}
+    prov_on = {k: bool((prov.get(k) or {}).get("enabled")) for k in ("adpick_sdk", "adpick_reco", "linkprice", "toss", "adpick")}
 
     if args.demo:
         p = demo_payload(at)
@@ -355,7 +355,7 @@ def main() -> int:
         print("[skip] 쿠팡 키 미설정 — 쿠팡 수집 생략", file=sys.stderr)
 
     # ------------------------------------------------- 토스쇼핑 / 애드픽
-    for key, fn in (("adpick_sdk", adpick_sdk.collect), ("toss", toss.collect), ("adpick", adpick.collect)):
+    for key, fn in (("adpick_sdk", adpick_sdk.collect), ("adpick_reco", adpick_reco.collect), ("linkprice", linkprice.collect), ("toss", toss.collect), ("adpick", adpick.collect)):
         if not prov_on.get(key):
             continue
         try:
