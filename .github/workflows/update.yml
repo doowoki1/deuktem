@@ -52,15 +52,23 @@ jobs:
           git config user.email "deuktem-bot@users.noreply.github.com"
           git add data docs
           if ! git diff --cached --quiet; then
-            git commit -m "chore: 특가 갱신"
-            # 다른 실행이 먼저 push한 경우 rebase 후 재시도 (push 거부 방지)
+            # 다른 실행(크론 중복·수동 업로드)과 충돌 없이 저장: 최신 origin을 받아
+            # 그 위에서 다시 빌드한 뒤 push. rebase 병합 충돌(sitemap 등)이 원천적으로 없음.
             for attempt in 1 2 3; do
-              if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push; then
+              git fetch origin "${GITHUB_REF_NAME}"
+              git reset --hard "origin/${GITHUB_REF_NAME}"
+              python build.py
+              git add data docs
+              if ! git diff --cached --quiet; then
+                git commit -m "chore: 특가 갱신"
+                if git push; then
+                  break
+                fi
+              else
                 break
               fi
               echo "push 재시도 ${attempt}/3"
-              git rebase --abort || true
-              sleep 5
+              sleep 10
               if [ "$attempt" = "3" ]; then
                 echo "::error::수집 결과 push가 3회 실패했습니다."
                 exit 1
