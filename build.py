@@ -360,6 +360,72 @@ FAQS: list[tuple[str, str]] = [
 ]
 
 
+
+def visitor_card(at, base: str) -> dict:
+    """방문자 카드 플레이스홀더. data/visitors.json(일일 스냅샷)이 있으면 채운다."""
+    import re as _re
+    hist: list[dict] = []
+    vf = ROOT / "data" / "visitors.json"
+    if vf.is_file():
+        try:
+            hist = json.loads(vf.read_text(encoding="utf-8"))
+        except Exception:
+            hist = []
+    today_s = at.strftime("%Y-%m-%d")
+    month_prefix = today_s[:7]
+    rows = sorted({r.get("date"): int(r.get("total") or 0) for r in hist if str(r.get("date", "")).isdigit() is False}.items())
+    # 날짜 기준 정렬·중복 제거
+    by_date: dict[str, int] = {}
+    for r in hist:
+        d = str(r.get("date") or "")
+        if d and d != today_s:
+            by_date[d] = int(r.get("total") or 0)
+    dates = sorted(by_date)
+    dailies: list[tuple[str, int | None]] = []
+    prev: int | None = None
+    for d in dates:
+        cur = by_date[d]
+        dailies.append((d, (cur - prev) if prev is not None else None))
+        prev = cur
+    month_sum = sum(v for d, v in dailies if d.startswith(month_prefix) and v is not None)
+    if dates:
+        y_total, total_disp = by_date[dates[-1]], f"{by_date[dates[-1]]:,}"
+        today_disp = f"{max(0, by_date[dates[-1]] - (by_date[dates[-2]] if len(dates)>1 else 0)):,}" if len(dates) > 1 else "—"
+        month_disp = f"{month_sum:,}"
+        note = f"{dates[-1]}까지 기록"
+    else:
+        y_total, total_disp, today_disp, month_disp = 0, "—", "—", "—"
+        note = "일별 기록 준비 중"
+    # 30일 스파크라인 (구간 끊김 허용)
+    last30 = dailies[-30:]
+    W, H, PAD = 720.0, 80.0, 6.0
+    vals = [v for _, v in last30 if v is not None]
+    mx = max(vals) if vals else 0
+    step = (W - 2 * PAD) / max(len(last30) - 1, 1)
+    def xy(i: int, v: int) -> tuple[float, float]:
+        x = PAD + i * step
+        y = H - PAD - (0 if mx <= 0 else (v / mx) * (H - 2 * PAD))
+        return round(x, 1), round(y, 1)
+    segs, cur = [], []
+    for i, (_, v) in enumerate(last30):
+        if v is None:
+            if len(cur) > 1: segs.append(cur)
+            cur = []
+        else:
+            cur.append(xy(i, v))
+    if len(cur) > 1: segs.append(cur)
+    lines, fills = [], []
+    for seg in segs:
+        lines.append("<polyline class='vline' points='" + " ".join(f"{x},{y}" for x, y in seg) + "'/>")
+        base_y = H - PAD
+        pts = seg + [(seg[-1][0], base_y), (seg[0][0], base_y)]
+        fills.append("<polygon class='vfill' points='" + " ".join(f"{x},{y}" for x, y in pts) + "'/>")
+    chart = "<line class='vgrid' x1='4' y1='76' x2='716' y2='76'/>" + "".join(fills + lines)
+    (ROOT / "docs").mkdir(exist_ok=True)
+    (ROOT / "docs" / "visitors.json").write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {"{{V_TODAY}}": today_disp, "{{V_MONTH}}": month_disp, "{{V_TOTAL}}": total_disp, "{{V_NOTE}}": ESC(note), "{{V_CHART}}": chart}
+
+
 # --------------------------------------------------------------------- main
 def _site_base(site: dict) -> str:
     """canonical·OG에 쓸 절대 주소. config 값이 예시면 GitHub 저장소에서 유추한다."""
@@ -505,6 +571,7 @@ def main() -> int:
         "{{DATA_JSON}}": json.dumps(data, ensure_ascii=False).replace("</", "<\\/"),
     }
 
+    repl.update(visitor_card(at, base))
     page = tpl
     for k, v in repl.items():
         page = page.replace(k, v)
