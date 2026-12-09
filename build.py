@@ -347,6 +347,19 @@ def ranks(items: list[dict]) -> str:
     return "".join(cols)
 
 
+
+FAQS: list[tuple[str, str]] = [
+    ("득템은 핫딜·최저가 특가를 어떻게 모으나요?",
+     "쿠팡 골드박스와 애드픽 제휴몰(11번가·이유몰·CJ ONSTYLE·SSG·보리보리·알리익스프레스 등)의 공식 제휴 API를 통해 매시간 자동으로 수집합니다. 가격 하락 폭이 큰 상품부터 보여줍니다."),
+    ("표시된 가격이 실제 결제 금액과 다를 수 있나요?",
+     "가능합니다. 표시 가격은 수집 시점 기준이며 이후 변동될 수 있으므로, 결제 전에 각 판매처 상품 페이지에서 최종 가격을 확인하세요."),
+    ("회원가입이나 개인정보 입력이 필요한가요?",
+     "필요 없습니다. 득템은 로그인·회원가입이 없고 개인정보·이용기록을 수집하지 않습니다. 상품을 누르면 바로 해당 판매처로 이동합니다."),
+    ("구매하면 운영자가 수수료를 받나요?",
+     "구매 링크는 제휴 링크이며 구매 시 운영자가 일정액의 수수료를 받습니다. 수수료는 판매처가 부담하므로 방문자의 결제 가격은 판매처에서 직접 살 때와 동일합니다."),
+]
+
+
 # --------------------------------------------------------------------- main
 def _site_base(site: dict) -> str:
     """canonical·OG에 쓸 절대 주소. config 값이 예시면 GitHub 저장소에서 유추한다."""
@@ -361,7 +374,7 @@ def _site_base(site: dict) -> str:
     return base.rstrip("/") + "/"
 
 
-def jsonld(items: list[dict], base: str, title: str) -> str:
+def jsonld(items: list[dict], base: str, title: str, faq: list | None = None) -> str:
     """검색엔진용 구조화 데이터(WebSite + ItemList). 상위 30건만 넣어 페이지 크기를 줄인다."""
     rows = []
     for n, it in enumerate(items[:30], 1):
@@ -382,7 +395,10 @@ def jsonld(items: list[dict], base: str, title: str) -> str:
         "@graph": [
             {"@type": "WebSite", "name": title.split(" — ")[0], "url": base, "inLanguage": "ko-KR"},
             {"@type": "ItemList", "name": title, "numberOfItems": len(items), "itemListElement": rows},
-        ],
+        ] + ([{"@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                for q, a in faq
+            ]}] if faq else []),
     }
     return json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
 
@@ -458,7 +474,7 @@ def main() -> int:
         "{{CANON}}": ESC(base),
         "{{OG_DESC}}": ESC(og_desc),
         "{{OG_IMAGE}}": ESC(base + "assets/og-cover.png"),
-        "{{JSONLD}}": jsonld(items, base, page_title),
+        "{{JSONLD}}": jsonld(items, base, page_title, faq=FAQS),
         "{{UPDATED}}": at.strftime("%m.%d %H:%M"),
         "{{DATE_LABEL}}": at.strftime("%Y.%m.%d %H:%M"),
         "{{SCHEDULE}}": ESC(cfg.get("schedule_label", "매시간")),
@@ -494,6 +510,57 @@ def main() -> int:
         page = page.replace(k, v)
 
     (out / "index.html").write_text(page, encoding="utf-8")
+
+    # ---- 카테고리 페이지 자동 생성 (상위 최대 8개, 3건 이상) ----
+    cat_counts: dict[str, int] = {}
+    for i in items:
+        cat_counts[i.get("category") or "기타"] = cat_counts.get(i.get("category") or "기타", 0) + 1
+    # URL 고정 방식: config.yaml categories 목록을 그대로 사용 (건수와 무관, 항상 생성)
+    cat_pages = list(cfg.get("categories") or [])
+    cat_urls: list[str] = []
+    for cname in cat_pages:
+        slug = re.sub(r"[^\w-]", "", cname) or f"cat{abs(hash(cname)) % 1000}"
+        subset = [i for i in items if (i.get("category") or "기타") == cname]
+        sub_counts: dict[str, int] = {}
+        sub_labels: dict[str, str] = {}
+        for i in subset:
+            k = plat_key(i)
+            sub_counts[k] = sub_counts.get(k, 0) + 1
+            sub_labels.setdefault(k, plat_label(i))
+        sub_known = [p for p in PLAT_ORDER if p in sub_counts]
+        sub_malls = sorted((k for k in sub_counts if k not in sub_known), key=lambda k: -sub_counts[k])
+        sub_plats = sub_known + sub_malls
+        sub_data = dict(data)
+        sub_data["items"] = subset
+        cat_title = f"{cname} 핫딜 · 최저가 특가 — {site.get('name','득템')}"
+        cat_desc = (f"{cname} 카테고리 핫딜과 최저가 특가 {len(subset)}건. 쿠팡 골드박스·11번가·이유몰 등 제휴몰 할인 상품을 "
+                    f"매시간 자동 수집해 가격 하락 폭이 큰 순으로 보여줍니다. {at.strftime('%m.%d %H:%M')} 갱신.")
+        cat_base = base + f"cat-{slug}.html"
+        cat_repl = dict(repl)
+        cat_repl.update({
+            "{{TITLE}}": ESC(cat_title),
+            "{{CANON}}": ESC(cat_base),
+            "{{OG_DESC}}": ESC(cat_desc),
+            "{{JSONLD}}": jsonld(subset, cat_base, cat_title, faq=FAQS),
+            "{{CARD_COUNT}}": f"{len(subset)}건",
+            "{{COUNT}}": str(len(subset)),
+            "{{HERO}}": hero(subset[0]) if subset else "",
+            "{{CARDS}}": "\n".join(card(i, eager=n < 8) for n, i in enumerate(subset)) if subset else '<p class="empty">표시할 특가가 없습니다.</p>',
+            "{{RANKS}}": ranks(subset) if subset else "",
+            "{{TICKER}}": tick,
+            "{{PLAT_FILTERS}}": "".join(
+                f'<button data-plat="{ESC(pl)}" aria-pressed="false">{ESC(sub_labels[pl])}'
+                f'<span class="pcount num">{sub_counts[pl]}</span></button>'
+                for pl in sub_plats
+            ),
+            "{{CATS}}": "".join(f'<button data-filter="{ESC(c)}" aria-pressed="false">{ESC(c)}</button>' for c in [cname]),
+            "{{DATA_JSON}}": json.dumps(sub_data, ensure_ascii=False).replace("</", "<\\/"),
+        })
+        cat_page = tpl
+        for k, v in cat_repl.items():
+            cat_page = cat_page.replace(k, v)
+        (out / f"cat-{slug}.html").write_text(cat_page, encoding="utf-8")
+        cat_urls.append(f"cat-{slug}.html")
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
 
@@ -507,7 +574,12 @@ def main() -> int:
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f"  <url><loc>{base}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
         "<changefreq>hourly</changefreq><priority>1.0</priority></url>\n"
-        "</urlset>\n", encoding="utf-8")
+        + "".join(
+            f"  <url><loc>{base}{u}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
+            "<changefreq>hourly</changefreq><priority>0.8</priority></url>\n"
+            for u in cat_urls
+        )
+        + "</urlset>\n", encoding="utf-8")
     for asset in ("og-cover.png", "apple-touch-icon.png"):
         src = ROOT / "assets" / asset
         if src.is_file():
