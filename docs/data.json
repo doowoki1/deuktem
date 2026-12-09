@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T13:12:43+09:00",
- "generated_at_label": "12.09 13:12",
+ "generated_at": "2026-12-09T13:36:35+09:00",
+ "generated_at_label": "12.09 13:36",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -257,7 +257,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -351,7 +351,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-09T09:08:21+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -621,7 +621,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-06T20:53:31+09:00",
@@ -895,7 +895,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-09T09:08:21+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -925,7 +925,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1029,36 +1029,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-7df9a45f248e",
-   "name": "[올리브영판매상품]페를레디솔레 레몬맛 아몬드 초콜릿 150g",
-   "price": 4999,
-   "base_price": 12900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261127/b/9.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D661577",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T13:19:52+09:00",
-   "history": [
-    [
-     "2026-12-07T13:19:52+09:00",
-     4999
-    ]
-   ],
-   "low": 4999,
-   "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-b0211ca0a6c4",
    "name": "킹스 믹스 넛츠 500g",
    "price": 4999,
@@ -1105,7 +1075,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-09T11:23:44+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1225,7 +1195,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-09T12:33:32+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -1272,6 +1242,36 @@
    ],
    "low": 6610,
    "high": 6610,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-45fc0a93b286",
+   "name": "랩신 V3 토탈 포밍 핸드워시  SSG.COM",
+   "price": 6900,
+   "base_price": 6900,
+   "image": "https://sitem.ssgcdn.com/55/60/35/item/1000040356055_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000040356055%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T13:36:35+09:00",
+   "history": [
+    [
+     "2026-12-09T13:36:35+09:00",
+     6900
+    ]
+   ],
+   "low": 6900,
+   "high": 6900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1413,7 +1413,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1533,7 +1533,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1572,36 +1572,6 @@
    ],
    "low": 8400,
    "high": 8400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d160c9c45b8f",
-   "name": "[ 2매 풀커버 사생활보호 강화유리 ] 프라이버시 액정보호필름 아이폰 18 17 16 프로 맥스 갤럭시 S25 24 울트",
-   "price": 8500,
-   "base_price": 10500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/7/4/3/5/9/SusBn/8627874359_238913073_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8627874359%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-07T13:19:52+09:00",
-   "history": [
-    [
-     "2026-12-07T13:19:52+09:00",
-     8500
-    ]
-   ],
-   "low": 8500,
-   "high": 8500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2089,8 +2059,8 @@
   {
    "id": "reco-a499438a2ebb",
    "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12787,
-   "base_price": 12787,
+   "price": 12802,
+   "base_price": 12802,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
    "category": "여행",
@@ -2103,18 +2073,22 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
      12787
+    ],
+    [
+     "2026-12-09T13:36:35+09:00",
+     12802
     ]
    ],
    "low": 12787,
-   "high": 12787,
+   "high": 12802,
    "drop": 0,
    "drop_pct": 0,
-   "best_price": true
+   "best_price": false
   },
   {
    "id": "sdk-51752f6cca49",
@@ -2133,7 +2107,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:55:46+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:46:59+09:00",
@@ -2297,6 +2271,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-e46dc5b711ee",
+   "name": "[30%쿠폰] 블루레이스 연말룩입고! 베스트 쇼핑찬스! 퍼자켓/니트/가디건/기모팬츠외",
+   "price": 15000,
+   "base_price": 15000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/3/1/6/8/SFkgu/2059243168_244953357_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2059243168",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T13:36:35+09:00",
+   "history": [
+    [
+     "2026-12-09T13:36:35+09:00",
+     15000
+    ]
+   ],
+   "low": 15000,
+   "high": 15000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-b8b685cba1ee",
    "name": "[50박스한정] 세척사과 5kg 껍질째먹는 고당도 꿀사과 박스포함 (실중량 4.5kg)",
    "price": 16130,
@@ -2417,6 +2421,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-5e0a4b5430be",
+   "name": "[TV홈쇼핑]순간건조기 고블린 스타일러",
+   "price": 17599,
+   "base_price": 49800,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240708/b/128.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D529888",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T13:36:35+09:00",
+   "history": [
+    [
+     "2026-12-09T13:36:35+09:00",
+     17599
+    ]
+   ],
+   "low": 17599,
+   "high": 17599,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c9f05a8d15c4",
    "name": "잘풀리는집 3겹 패밀리소프트, 27m, 30롤, 2개",
    "price": 17900,
@@ -2432,8 +2466,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:33:32+09:00",
+   "first_seen": "2026-12-09T13:36:35+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2463,7 +2497,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2492,8 +2526,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "first_seen": "2026-12-09T13:36:35+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:46:59+09:00",
@@ -2502,6 +2536,66 @@
    ],
    "low": 19999,
    "high": 19999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-43018619a682",
+   "name": "[박스특가]비비고 저염 사골곰탕 500g, 18개",
+   "price": 21513,
+   "base_price": 44820,
+   "image": "https://img.cjthemarket.com/images/file/product/905/20261112104935997.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40192135%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D41",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T13:36:35+09:00",
+   "history": [
+    [
+     "2026-12-09T13:36:35+09:00",
+     21513
+    ]
+   ],
+   "low": 21513,
+   "high": 21513,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-58a0cbfbae43",
+   "name": "[박스특가]비비고 한달 김박스 더 고소한 참기름김 4.5g, 12봉x4개(총48봉)",
+   "price": 21746,
+   "base_price": 31980,
+   "image": "https://img.cjthemarket.com/images/file/product/556/20261103095813972.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40137821%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D41",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T13:36:35+09:00",
+   "history": [
+    [
+     "2026-12-09T13:36:35+09:00",
+     21746
+    ]
+   ],
+   "low": 21746,
+   "high": 21746,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2552,8 +2646,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:33:32+09:00",
+   "first_seen": "2026-12-09T13:36:35+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2583,7 +2677,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
+   "last_seen": "2026-12-09T13:36:35+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2682,96 +2776,6 @@
    ],
    "low": 24900,
    "high": 24900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4f98dd780c78",
-   "name": "[무료배송]비비고 통새우만두 200g, 6개",
-   "price": 26340,
-   "base_price": 52680,
-   "image": "https://img.cjthemarket.com/images/file/product/20260204/353_211353_1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40214656%26amp%253Bamp%253BctgrId%3D%26amp%253Bamp%253BplnId%3D300001%26amp%253Bamp%253BgiftSetEvntId%3D%26amp%253Bamp%253BareaNum%3D4",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T13:12:43+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
-   "history": [
-    [
-     "2026-12-09T12:46:59+09:00",
-     26340
-    ]
-   ],
-   "low": 26340,
-   "high": 26340,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-926afb854e56",
-   "name": "[내일도착]불스원 RainOK 메탈 그래핀 하이브리드 와이퍼 세트(운전석+조수석)",
-   "price": 26510,
-   "base_price": 46500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8452211595/B.webp?589832287",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8452211595",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T13:12:43+09:00",
-   "history": [
-    [
-     "2026-12-09T13:12:43+09:00",
-     26510
-    ]
-   ],
-   "low": 26510,
-   "high": 26510,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b2415cc2792f",
-   "name": "[무료배송]고메 샤오롱바오 141g, 3개+고메 새우하가우 135g, 3개 (총6개)",
-   "price": 27361,
-   "base_price": 55840,
-   "image": "https://img.cjthemarket.com/images/file/product/665/20261008103936151.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40227864",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:55:46+09:00",
-   "history": [
-    [
-     "2026-12-09T12:55:46+09:00",
-     27361
-    ]
-   ],
-   "low": 27361,
-   "high": 27361,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
