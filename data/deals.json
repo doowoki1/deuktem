@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T12:46:59+09:00",
- "generated_at_label": "12.09 12:46",
+ "generated_at": "2026-12-09T12:55:46+09:00",
+ "generated_at_label": "12.09 12:55",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -257,7 +257,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -560,8 +560,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T08:05:03+09:00",
+   "first_seen": "2026-12-09T12:55:46+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -1135,7 +1135,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1383,7 +1383,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-09T12:33:32+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1413,7 +1413,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1533,7 +1533,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1653,7 +1653,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-09T11:23:44+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1877,6 +1877,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-6a401790d725",
+   "name": "지브라 남성 째즈인글러브 가죽장갑 (블랙)",
+   "price": 9999,
+   "base_price": 80000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/18.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659430",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T12:55:46+09:00",
+   "history": [
+    [
+     "2026-12-09T12:55:46+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-29f88d4895a6",
    "name": "잘풀리는집 키친타월, 150매, 4+2롤, 2개",
    "price": 10500,
@@ -1902,6 +1932,36 @@
    ],
    "low": 10500,
    "high": 10500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ba25bee2f047",
+   "name": "한상궁김치 겉절이 2kg",
+   "price": 10630,
+   "base_price": 12500,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/1/1/0/5/3/0/ESgJW/2426110530_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2426110530%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T12:55:46+09:00",
+   "history": [
+    [
+     "2026-12-09T12:55:46+09:00",
+     10630
+    ]
+   ],
+   "low": 10630,
+   "high": 10630,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1937,6 +1997,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-514cac2f01aa",
+   "name": "치킨 골라담기",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D15",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T12:55:46+09:00",
+   "history": [
+    [
+     "2026-12-09T12:55:46+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-a8f34c14342f",
    "name": "퐁퐁 친환경 주방세제 리필, 코코넛, 1.2L, 3개 + 오렌지, 3개",
    "price": 12400,
@@ -1952,8 +2042,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:33:32+09:00",
+   "first_seen": "2026-12-09T12:55:46+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1983,7 +2073,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2012,8 +2102,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "first_seen": "2026-12-09T12:55:46+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:46:59+09:00",
@@ -2042,8 +2132,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "first_seen": "2026-12-09T12:55:46+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:46:59+09:00",
@@ -2052,6 +2142,36 @@
    ],
    "low": 13900,
    "high": 13900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-8fe004d31cfe",
+   "name": "[품질보장] 이순신수산 국내산 산지 통영 최상급 깐 생굴 1kg [중소]",
+   "price": 14700,
+   "base_price": 15800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/5/3/2/2/5/6/XjpNH/7617532256_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7617532256%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T12:55:46+09:00",
+   "history": [
+    [
+     "2026-12-09T12:55:46+09:00",
+     14700
+    ]
+   ],
+   "low": 14700,
+   "high": 14700,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2142,6 +2262,36 @@
    ],
    "low": 14900,
    "high": 14900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-b8b685cba1ee",
+   "name": "[50박스한정] 세척사과 5kg 껍질째먹는 고당도 꿀사과 박스포함 (실중량 4.5kg)",
+   "price": 16130,
+   "base_price": 16800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/0/0/9/2/3/NGjxc/9706600923_244342861.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9706600923%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T12:55:46+09:00",
+   "history": [
+    [
+     "2026-12-09T12:55:46+09:00",
+     16130
+    ]
+   ],
+   "low": 16130,
+   "high": 16130,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2283,7 +2433,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2403,7 +2553,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2432,8 +2582,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "first_seen": "2026-12-09T12:55:46+09:00",
+   "last_seen": "2026-12-09T12:55:46+09:00",
    "history": [
     [
      "2026-12-09T12:46:59+09:00",
@@ -2507,6 +2657,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-b2415cc2792f",
+   "name": "[무료배송]고메 샤오롱바오 141g, 3개+고메 새우하가우 135g, 3개 (총6개)",
+   "price": 27361,
+   "base_price": 55840,
+   "image": "https://img.cjthemarket.com/images/file/product/665/20261008103936151.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40227864",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T12:55:46+09:00",
+   "history": [
+    [
+     "2026-12-09T12:55:46+09:00",
+     27361
+    ]
+   ],
+   "low": 27361,
+   "high": 27361,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6ced54b3513c",
    "name": "[박스특가]햇반 윤기가득쌀밥 210g, 24개",
    "price": 28860,
@@ -2537,6 +2717,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-39aa5c15cbe3",
+   "name": "[레트로감성] 스카이 핏 에어 노이즈캔슬링 무선 헤드셋 블루투스 6.0 초경량 온이어 멀티포인트 HA1",
+   "price": 28990,
+   "base_price": 39990,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/0/5/0/1/7/mWAHq/8516505017_242982663_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8516505017%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-09T12:55:46+09:00",
+   "history": [
+    [
+     "2026-12-09T12:55:46+09:00",
+     28990
+    ]
+   ],
+   "low": 28990,
+   "high": 28990,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-73c8fecfef5f",
    "name": "테팔 블랙필 무선주전자 KO2998",
    "price": 28999,
@@ -2562,216 +2772,6 @@
    ],
    "low": 28999,
    "high": 28999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-520345ee0a56",
-   "name": "뉴케어 미니 고소한 검은깨 150ml, 24팩, 1개 + 증정(위(we)편한영양죽 40g, 1개)",
-   "price": 33900,
-   "base_price": 33900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8962943755/B.jpg?59584981",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8962943755%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:33:32+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     33900
-    ]
-   ],
-   "low": 33900,
-   "high": 33900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-579c67da5bd9",
-   "name": "[박스특가]햇반 작은공기 130g, 36개",
-   "price": 35496,
-   "base_price": 61200,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3Fprdcd%3D40182540",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:33:32+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     35496
-    ]
-   ],
-   "low": 35496,
-   "high": 35496,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-aa0d6cd0561d",
-   "name": "[햇반 30주년 기념 한정판] 햇반 30곡밥 210g, 24개(1box)",
-   "price": 38000,
-   "base_price": 76000,
-   "image": "https://img.cjthemarket.com/images/file/product/652/20261113111214881.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40240022",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
-   "history": [
-    [
-     "2026-12-09T12:46:59+09:00",
-     38000
-    ]
-   ],
-   "low": 38000,
-   "high": 38000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-bb12244e05a7",
-   "name": "2026 최단기간 한번에 합격하는 정보보안기사",
-   "price": 39000,
-   "base_price": 39000,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fd2v80xjmx68n4w.cloudfront.net%2Fgigs%2FPDx201681280006.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b3347&url=https%3A%2F%2Fkmong.com%2Fgig%2F265513",
-   "category": "서비스",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kmong",
-   "platform_label": "크몽",
-   "mall_name": "크몽",
-   "commission": "최대 3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     39000
-    ]
-   ],
-   "low": 39000,
-   "high": 39000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3e9ce9f3a6ae",
-   "name": "비스카 2in1 키높이 에어써큘레이터 기계식 화이트 VK-PE700AC",
-   "price": 39999,
-   "base_price": 109000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/210507/b/5-1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D361205",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
-   "history": [
-    [
-     "2026-12-09T12:46:59+09:00",
-     39999
-    ]
-   ],
-   "low": 39999,
-   "high": 39999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5f528f5a5b06",
-   "name": "[박스특가]햇반 라이스플랜 100%통곡물밥 130g, 36개",
-   "price": 40176,
-   "base_price": 89280,
-   "image": "https://img.cjthemarket.com/images/file/product/027/20260828163722050.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40211521",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
-   "history": [
-    [
-     "2026-12-09T12:46:59+09:00",
-     40176
-    ]
-   ],
-   "low": 40176,
-   "high": 40176,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-801b51667615",
-   "name": "[UPCYCLE]햇반 윤기가득쌀밥 210g, 36개",
-   "price": 40824,
-   "base_price": 75600,
-   "image": "https://img.cjthemarket.com/images/file/product/987/20260318155658787.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40213293",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
-   "history": [
-    [
-     "2026-12-09T12:46:59+09:00",
-     40824
-    ]
-   ],
-   "low": 40824,
-   "high": 40824,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
