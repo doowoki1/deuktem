@@ -158,7 +158,7 @@ def won(n: int) -> str:
     return f"{int(n or 0):,}"
 
 def display_price(item: dict) -> str:
-    return won(item.get("price")) + "원" if item.get("price") else "가격은 쿠팡에서 확인"
+    return won(item.get("price")) + "원" if item.get("price") else "가격은 판매처에서 확인"
 
 
 def label_for(item: dict) -> tuple[str, str]:
