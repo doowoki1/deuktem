@@ -57,6 +57,10 @@ jobs:
             for attempt in 1 2 3; do
               git fetch origin "${GITHUB_REF_NAME}"
               git reset --hard "origin/${GITHUB_REF_NAME}"
+              # 새벽(KST 00시대) 실행에만 방문자 스냅샷 기록 (하루 1건)
+              if [ "$(TZ=Asia/Seoul date +%H)" = "00" ]; then
+                python visitors.py record || true
+              fi
               python build.py
               git add data docs
               if ! git diff --cached --quiet; then
