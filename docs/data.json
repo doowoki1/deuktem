@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T12:45:45+09:00",
- "generated_at_label": "12.10 12:45",
+ "generated_at": "2026-12-10T12:54:04+09:00",
+ "generated_at_label": "12.10 12:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -153,7 +153,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-10T11:58:53+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -183,7 +183,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T12:45:45+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -371,7 +371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -401,7 +401,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-10T11:58:53+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -705,7 +705,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-10T11:58:53+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -795,7 +795,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-09T13:36:35+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1313,7 +1313,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T12:45:45+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1403,7 +1403,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T12:45:45+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1721,6 +1721,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-23efcf96d2c7",
+   "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
+   "price": 9999,
+   "base_price": 80000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/17.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659429",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T12:54:04+09:00",
+   "history": [
+    [
+     "2026-12-10T12:54:04+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-29f88d4895a6",
    "name": "잘풀리는집 키친타월, 150매, 4+2롤, 2개",
    "price": 10500,
@@ -1991,6 +2021,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-5c5b0f77048c",
+   "name": "프라카 폴란드풍 도자기 양손볼 2P 세트",
+   "price": 12240,
+   "base_price": 15300,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/8/6/6/3/7/jIDLA/8018886637_244495300.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8018886637%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T12:54:04+09:00",
+   "history": [
+    [
+     "2026-12-10T12:54:04+09:00",
+     12240
+    ]
+   ],
+   "low": 12240,
+   "high": 12240,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6e977a615887",
    "name": "[광천김] 바삭바삭 해물 모둠 김자반 40g x 10봉",
    "price": 12370,
@@ -2097,7 +2157,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T12:45:45+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2164,8 +2224,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:58:53+09:00",
+   "first_seen": "2026-12-10T12:54:04+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -2374,8 +2434,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T12:45:45+09:00",
+   "first_seen": "2026-12-10T12:54:04+09:00",
+   "last_seen": "2026-12-10T12:54:04+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -2504,6 +2564,36 @@
    ],
    "low": 15000,
    "high": 15000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2a760c64029a",
+   "name": "(3개세트) 핫썸머신상 16g 초슬림 여성 팬티 3P 세트",
+   "price": 15200,
+   "base_price": 21710,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/4/8/3/5/5/EbWRY/8365348355_204095611.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8365348355",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T12:54:04+09:00",
+   "history": [
+    [
+     "2026-12-10T12:54:04+09:00",
+     15200
+    ]
+   ],
+   "low": 15200,
+   "high": 15200,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2654,96 +2744,6 @@
    ],
    "low": 17457,
    "high": 17457,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5e0a4b5430be",
-   "name": "[TV홈쇼핑]순간건조기 고블린 스타일러",
-   "price": 17599,
-   "base_price": 49800,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240708/b/128.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D529888",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T11:33:31+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
-   "history": [
-    [
-     "2026-12-09T13:36:35+09:00",
-     17599
-    ]
-   ],
-   "low": 17599,
-   "high": 17599,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c9f05a8d15c4",
-   "name": "잘풀리는집 3겹 패밀리소프트, 27m, 30롤, 2개",
-   "price": 17900,
-   "base_price": 30900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7923534333/B.jpg?182860298",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2Fpa%2F7923534333%3FtrTypeCd%3D45",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T13:36:35+09:00",
-   "last_seen": "2026-12-09T13:36:35+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     17900
-    ]
-   ],
-   "low": 17900,
-   "high": 17900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1cb1d81fc4f8",
-   "name": "비욘드 엔젤아쿠아 포맨 올인원 에센스 200ml 더블 기획",
-   "price": 18900,
-   "base_price": 27000,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/4/0/8/3/4/8/hznQf/6848408348_243080685_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6848408348%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T12:45:45+09:00",
-   "history": [
-    [
-     "2026-12-10T12:45:45+09:00",
-     18900
-    ]
-   ],
-   "low": 18900,
-   "high": 18900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
