@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T13:15:12+09:00",
- "generated_at_label": "12.10 13:15",
+ "generated_at": "2026-12-10T13:54:01+09:00",
+ "generated_at_label": "12.10 13:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -123,7 +123,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-10T13:15:12+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -183,7 +183,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T13:15:12+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1019,6 +1019,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-725bfce1c564",
+   "name": "베베쥬 89% 겨울 창고정리 할인 끝.장.세.일./봄신상 OPEN 이벤트",
+   "price": 5520,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/1217141544/B.webp?743923089",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1217141544",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T13:54:01+09:00",
+   "history": [
+    [
+     "2026-12-10T13:54:01+09:00",
+     5520
+    ]
+   ],
+   "low": 5520,
+   "high": 5520,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-b218ebdd3a50",
    "name": "비비고 한입떡갈비 320g",
    "price": 5990,
@@ -1065,7 +1095,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-09T13:36:35+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-11-30T15:21:38+09:00",
@@ -1177,6 +1207,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-3619dafebcdd",
+   "name": "[30%+추가5%][탑텐키즈 외] 따뜻한 겨울 스웨터/점퍼/플리스/기모팬츠 외 100종",
+   "price": 6930,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/1/7/2/6/1/5/mONpk/7419172615_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7419172615%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T13:54:01+09:00",
+   "history": [
+    [
+     "2026-12-10T13:54:01+09:00",
+     6930
+    ]
+   ],
+   "low": 6930,
+   "high": 6930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-fe891331fd30",
    "name": "[다향] 훈제슬라이스오리 (200gX3개)",
    "price": 6999,
@@ -1253,7 +1313,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-09T11:23:44+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1343,7 +1403,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T13:15:12+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1433,7 +1493,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T13:15:12+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1467,7 +1527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1677,7 +1737,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:54:00+09:00",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-09T13:12:43+09:00",
@@ -1695,7 +1755,7 @@
    "name": "[전세계 호환] 스카이 필 해외 여행용 GaN 20W 멀티 플러그 어댑터 T20PD USB C타입 해외 일본 베트남 호주",
    "price": 9990,
    "base_price": 14990,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/4/8/1/9/3/huGxe/7750548193_235070802_05.jpg",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/4/8/1/9/3/KKhzO/7750548193_244874690_05.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7750548193%3FtrTypeCd%3D42",
    "category": "디지털",
    "keyword": "",
@@ -1706,8 +1766,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "first_seen": "2026-12-10T13:54:01+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-10T11:33:31+09:00",
@@ -2036,8 +2096,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T12:45:45+09:00",
+   "first_seen": "2026-12-10T13:54:01+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -2231,6 +2291,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-102dfb92bc56",
+   "name": "[신성베이커리] 행복한 호두파이 850g",
+   "price": 12400,
+   "base_price": 15500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/7/9/1/0/3/uLbjl/7988279103_244236092_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7988279103%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T13:54:01+09:00",
+   "history": [
+    [
+     "2026-12-10T13:54:01+09:00",
+     12400
+    ]
+   ],
+   "low": 12400,
+   "high": 12400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-9067bb5086a7",
    "name": "[최종 12,580원] 3M 내츄럴 옥수수 그물망사 수세미 5입x2개+고리집게",
    "price": 12560,
@@ -2277,7 +2367,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T13:15:12+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2345,7 +2435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T12:54:04+09:00",
-   "last_seen": "2026-12-10T12:54:04+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -2464,8 +2554,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "first_seen": "2026-12-10T13:54:01+09:00",
+   "last_seen": "2026-12-10T13:54:01+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -2474,6 +2564,36 @@
    ],
    "low": 13999,
    "high": 13999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-eb088386a409",
+   "name": "[최종 13,550원] 3M 베이직 그물망사 수세미 20입(색상랜덤)+고리집게",
+   "price": 14240,
+   "base_price": 17800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/6/3/5/1/4/ShWVi/8667563514_242082781_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8667563514%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T13:54:01+09:00",
+   "history": [
+    [
+     "2026-12-10T13:54:01+09:00",
+     14240
+    ]
+   ],
+   "low": 14240,
+   "high": 14240,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2624,126 +2744,6 @@
    ],
    "low": 14900,
    "high": 14900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-37bbd8f3e097",
-   "name": "오리온 무뚝뚝 고구마칩 56g,+ 눈을감자 56g  각5개 (총10개)",
-   "price": 14900,
-   "base_price": 17900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8560751274/B.webp?488247837",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8560751274",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:33:32+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     14900
-    ]
-   ],
-   "low": 14900,
-   "high": 14900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e46dc5b711ee",
-   "name": "[30%쿠폰] 블루레이스 연말룩입고! 베스트 쇼핑찬스! 퍼자켓/니트/가디건/기모팬츠외",
-   "price": 15000,
-   "base_price": 15000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/3/1/6/8/SFkgu/2059243168_244953357_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2059243168",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T13:36:35+09:00",
-   "history": [
-    [
-     "2026-12-09T13:36:35+09:00",
-     15000
-    ]
-   ],
-   "low": 15000,
-   "high": 15000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2a760c64029a",
-   "name": "(3개세트) 핫썸머신상 16g 초슬림 여성 팬티 3P 세트",
-   "price": 15200,
-   "base_price": 21710,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/4/8/3/5/5/EbWRY/8365348355_204095611.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8365348355",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T12:54:04+09:00",
-   "history": [
-    [
-     "2026-12-10T12:54:04+09:00",
-     15200
-    ]
-   ],
-   "low": 15200,
-   "high": 15200,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-782a6b2ed248",
-   "name": "[농할] 해남 햇 호박고구마 5kg 중상(60~120g)호풍미",
-   "price": 15640,
-   "base_price": 17000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/1/2/5/4/7/zyJIi/9623512547_244291929.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9623512547%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T13:15:12+09:00",
-   "history": [
-    [
-     "2026-12-10T13:15:12+09:00",
-     15640
-    ]
-   ],
-   "low": 15640,
-   "high": 15640,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
