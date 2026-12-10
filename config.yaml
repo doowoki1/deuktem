@@ -8,7 +8,7 @@ site:
   name: "득템"
   tagline: "여러 쇼핑몰 제일 싼 것만"
   # 배포 후 실제 주소 (canonical/OG 태그에 사용)
-  base_url: "https://doowoki1.github.io/deuktem/"
+  base_url: "https://deuk-tem.co.kr/"
 
 # 고정 카테고리 페이지 목록 — 여기 적힌 카테고리는 데이터 건수와 무관하게
 # 항상 같은 URL로 생성됩니다 (검색엔진 색인 안정화). 추가·삭제는 이 리스트만 수정.

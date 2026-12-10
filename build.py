@@ -531,8 +531,8 @@ def main() -> int:
 
     base = _site_base(site)
     page_title = f"{site.get('name','득템')} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
-    og_desc = (f"쿠팡 골드박스·11번가·이유몰 등 제휴몰 핫딜과 최저가 특가를 매시간 자동 수집해 "
-               f"가격 하락 폭이 큰 할인 상품부터 보여줍니다. {len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
+    og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 매시간 자동 수집해 하락폭 큰 순으로 보여줍니다. "
+               f"{len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
     repl = {
         "{{CSS}}": css,
         "{{TITLE}}": ESC(page_title),
@@ -599,8 +599,8 @@ def main() -> int:
         sub_data = dict(data)
         sub_data["items"] = subset
         cat_title = f"{cname} 핫딜 · 최저가 특가 — {site.get('name','득템')}"
-        cat_desc = (f"{cname} 카테고리 핫딜과 최저가 특가 {len(subset)}건. 쿠팡 골드박스·11번가·이유몰 등 제휴몰 할인 상품을 "
-                    f"매시간 자동 수집해 가격 하락 폭이 큰 순으로 보여줍니다. {at.strftime('%m.%d %H:%M')} 갱신.")
+        cat_desc = (f"{cname} 핫딜과 최저가 특가 {len(subset)}건을 매시간 자동 수집해 하락폭 큰 순으로 보여줍니다. "
+                    f"{at.strftime('%m.%d %H:%M')} 갱신.")
         cat_base = base + f"cat-{slug}.html"
         cat_repl = dict(repl)
         cat_repl.update({
@@ -654,11 +654,14 @@ def main() -> int:
         f"  <url><loc>{base}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
         "<changefreq>hourly</changefreq><priority>1.0</priority></url>\n"
         + "".join(
-            f"  <url><loc>{quote(base + u)}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
+            f"  <url><loc>{quote(base + u, safe=':/')}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
             "<changefreq>hourly</changefreq><priority>0.8</priority></url>\n"
             for u in cat_urls
         )
         + "</urlset>\n", encoding="utf-8")
+    _burl = str((site.get("base_url") or "")).strip()
+    if _burl and "github.io" not in _burl:
+        (out / "CNAME").write_text(_burl.replace("https://", "").replace("http://", "").strip("/"), encoding="utf-8")
     for asset in ("og-cover.png", "apple-touch-icon.png"):
         src = ROOT / "assets" / asset
         if src.is_file():
