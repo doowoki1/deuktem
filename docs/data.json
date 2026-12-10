@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T22:07:26+09:00",
- "generated_at_label": "12.10 22:07",
+ "generated_at": "2026-12-10T22:52:42+09:00",
+ "generated_at_label": "12.10 22:52",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -221,7 +221,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -435,7 +435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -769,7 +769,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-10T18:17:04+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -829,7 +829,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-10T20:09:51+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -888,8 +888,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T13:15:12+09:00",
+   "first_seen": "2026-12-10T22:52:42+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-10T13:15:12+09:00",
@@ -898,6 +898,36 @@
    ],
    "low": 4480,
    "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-fd5a3deefcbf",
+   "name": "에뛰드 2026 가을페스타 세일 중복쿠폰+묶음할인!",
+   "price": 4500,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/6/4/6/9/5/oSPOp/2278064695_240949566_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2278064695%3FtrTypeCd%3DSTP01",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T22:52:42+09:00",
+   "history": [
+    [
+     "2026-12-10T22:52:42+09:00",
+     4500
+    ]
+   ],
+   "low": 4500,
+   "high": 4500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -979,7 +1009,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1256,8 +1286,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T13:54:01+09:00",
+   "first_seen": "2026-12-10T22:52:42+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-10T13:54:01+09:00",
@@ -1497,7 +1527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1557,7 +1587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1755,6 +1785,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-7b0c4075a4b1",
+   "name": "비타그램 전자파 없는 USB 온열 보온 전기 1인용방석 그레이 단품 & 2개",
+   "price": 9900,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/4/8/6/7/7/QOoYt/3931148677_244247354_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3931148677%3FtrTypeCd%3D42",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T22:52:42+09:00",
+   "history": [
+    [
+     "2026-12-10T22:52:42+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-270d2c9a8df9",
    "name": "파스타소스 골라담기",
    "price": 9980,
@@ -1771,7 +1831,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:54:00+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-09T13:12:43+09:00",
@@ -2221,7 +2281,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T13:54:01+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -2281,7 +2341,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -2551,7 +2611,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-10T22:52:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2688,66 +2748,6 @@
    ],
    "low": 13900,
    "high": 13900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-42fddfb65945",
-   "name": "[리벤스] 사선컷팅 테이프크리너 리필 3입x5개(총 15개)",
-   "price": 13900,
-   "base_price": 17370,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/4/1/9/8/5/WjIug/2076841985_244107229_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2076841985%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T11:58:53+09:00",
-   "last_seen": "2026-12-10T11:58:53+09:00",
-   "history": [
-    [
-     "2026-12-10T11:33:31+09:00",
-     13900
-    ]
-   ],
-   "low": 13900,
-   "high": 13900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-9a37b7dc0cb7",
-   "name": "누코스 콜라겐 7000mg 콜라겐 펩타이드 30ml x 10병",
-   "price": 13999,
-   "base_price": 69900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261028/b/9-1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D655889",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T13:54:01+09:00",
-   "last_seen": "2026-12-10T20:50:02+09:00",
-   "history": [
-    [
-     "2026-12-10T11:54:00+09:00",
-     13999
-    ]
-   ],
-   "low": 13999,
-   "high": 13999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
