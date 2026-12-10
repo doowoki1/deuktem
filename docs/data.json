@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T11:33:31+09:00",
- "generated_at_label": "12.10 11:33",
+ "generated_at": "2026-12-10T11:54:00+09:00",
+ "generated_at_label": "12.10 11:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -183,7 +183,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -251,7 +251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -491,7 +491,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-09T13:36:35+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-06T20:53:31+09:00",
@@ -525,7 +525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T04:01:46+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-11-27T19:12:48+09:00",
@@ -869,6 +869,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-b0211ca0a6c4",
+   "name": "킹스 믹스 넛츠 500g",
+   "price": 4999,
+   "base_price": 15900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261016/b/20.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D655170",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:54:00+09:00",
+   "history": [
+    [
+     "2026-12-10T11:54:00+09:00",
+     4999
+    ]
+   ],
+   "low": 4999,
+   "high": 4999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-cfe27319676f",
    "name": "냉장 생선구이 골라담기",
    "price": 5315,
@@ -995,6 +1025,36 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
+  },
+  {
+   "id": "sdk-c197f8fd4b84",
+   "name": "[더주] 결대로 찢어먹는 한마리 철판구이 오징어 100g",
+   "price": 6470,
+   "base_price": 7610,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/2/2/7/0/3/thaIN/2752222703_244851392_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2752222703",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:54:00+09:00",
+   "history": [
+    [
+     "2026-12-10T11:54:00+09:00",
+     6470
+    ]
+   ],
+   "low": 6470,
+   "high": 6470,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
   },
   {
    "id": "sdk-45fc0a93b286",
@@ -1193,7 +1253,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1283,7 +1343,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1481,6 +1541,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-f3e0e1bcfa29",
+   "name": "vu.ca 고불소 구취케어 아쿠아민트향 112g 4개+치약 110g 1개 구강/치실 모음전",
+   "price": 9900,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/6/5/9/4/8/fiDnN/6657165948_245015508_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6657165948",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:54:00+09:00",
+   "history": [
+    [
+     "2026-12-10T11:54:00+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-270d2c9a8df9",
    "name": "파스타소스 골라담기",
    "price": 9980,
@@ -1496,8 +1586,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T13:12:43+09:00",
+   "first_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-09T13:12:43+09:00",
@@ -1556,8 +1646,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T08:05:03+09:00",
+   "first_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -1691,6 +1781,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-16572499f29c",
+   "name": "[광천김] 꼬소한 아몬드가 들어간 김자반 40g x 10봉",
+   "price": 10790,
+   "base_price": 11600,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/6/0/7/8/8/0/HhcRb/8863607880_238602852_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8863607880%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:54:00+09:00",
+   "history": [
+    [
+     "2026-12-10T11:54:00+09:00",
+     10790
+    ]
+   ],
+   "low": 10790,
+   "high": 10790,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-514cac2f01aa",
    "name": "치킨 골라담기",
    "price": 10980,
@@ -1707,7 +1827,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:33:31+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-09T12:55:46+09:00",
@@ -1746,6 +1866,66 @@
    ],
    "low": 11980,
    "high": 11980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-db80893cd1cc",
+   "name": "[본사운영]지도표성경김 재래 식탁김 4g 12봉 3개(총36봉)",
+   "price": 12130,
+   "base_price": 13190,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/8/4/8/1/3/KBPgB/4349384813_244897057_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4349384813",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:54:00+09:00",
+   "history": [
+    [
+     "2026-12-10T11:54:00+09:00",
+     12130
+    ]
+   ],
+   "low": 12130,
+   "high": 12130,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6e977a615887",
+   "name": "[광천김] 바삭바삭 해물 모둠 김자반 40g x 10봉",
+   "price": 12370,
+   "base_price": 13300,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/2/4/9/9/2/5/LJASl/2781249925_215716015_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2781249925%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:54:00+09:00",
+   "history": [
+    [
+     "2026-12-10T11:54:00+09:00",
+     12370
+    ]
+   ],
+   "low": 12370,
+   "high": 12370,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1797,7 +1977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1934,6 +2114,36 @@
    ],
    "low": 13900,
    "high": 13900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-9a37b7dc0cb7",
+   "name": "누코스 콜라겐 7000mg 콜라겐 펩타이드 30ml x 10병",
+   "price": 13999,
+   "base_price": 69900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261028/b/9-1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D655889",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:54:00+09:00",
+   "history": [
+    [
+     "2026-12-10T11:54:00+09:00",
+     13999
+    ]
+   ],
+   "low": 13999,
+   "high": 13999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2315,7 +2525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2434,8 +2644,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T13:36:35+09:00",
+   "first_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T11:54:00+09:00",
    "history": [
     [
      "2026-12-09T13:36:35+09:00",
@@ -2444,6 +2654,36 @@
    ],
    "low": 21746,
    "high": 21746,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-5485a354670e",
+   "name": "[무료배송]더건강한 닭가슴살 통살 페퍼 100g, 10개",
+   "price": 22410,
+   "base_price": 49800,
+   "image": "https://img.cjthemarket.com/images/file/product/658/20261014102015381.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40217048",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:54:00+09:00",
+   "history": [
+    [
+     "2026-12-10T11:54:00+09:00",
+     22410
+    ]
+   ],
+   "low": 22410,
+   "high": 22410,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2504,246 +2744,6 @@
    ],
    "low": 23920,
    "high": 23920,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-13c29b2dabef",
-   "name": "대구 아쿠아리움 입장권",
-   "price": 24000,
-   "base_price": 29000,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_21443%2F20210616073428_002Ko%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F21443",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     24000
-    ]
-   ],
-   "low": 24000,
-   "high": 24000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-829747889611",
-   "name": "그리카야 그릭요거트 100g, 6개",
-   "price": 24565,
-   "base_price": 28900,
-   "image": "https://img.cjthemarket.com/images/file/product/617/20261008174801646.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40215499",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T13:12:43+09:00",
-   "history": [
-    [
-     "2026-12-09T13:12:43+09:00",
-     24565
-    ]
-   ],
-   "low": 24565,
-   "high": 24565,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1a4e7d2f1e88",
-   "name": "[품질보장] 이순신수산 국내산 산지 통영 최상급 깐 생굴 2kg [중소]",
-   "price": 24840,
-   "base_price": 26700,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/6/3/5/6/2/uhzRL/8008963562_244239988_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8008963562%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:55:46+09:00",
-   "last_seen": "2026-12-09T12:55:46+09:00",
-   "history": [
-    [
-     "2026-12-09T12:46:59+09:00",
-     24840
-    ]
-   ],
-   "low": 24840,
-   "high": 24840,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-024d0bd1baec",
-   "name": "테팔 인덕션 티타늄1X 세이버리 후라이팬 24cm",
-   "price": 24900,
-   "base_price": 35570,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6668770396/B.webp?349816895",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6668770396%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     24900
-    ]
-   ],
-   "low": 24900,
-   "high": 24900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-bf54cdf2d7c7",
-   "name": "[무료배송]스팸 클래식 200gX10개",
-   "price": 31248,
-   "base_price": 55800,
-   "image": "https://img.cjthemarket.com/images/file/product/937/20260104153732172.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40179154%26amp%253BspclCtgrId%3D%26amp%253BctgrId%3D%26amp%253BplnId%3D300002%26amp%253BareaNum%3D5",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:33:31+09:00",
-   "history": [
-    [
-     "2026-12-10T11:33:31+09:00",
-     31248
-    ]
-   ],
-   "low": 31248,
-   "high": 31248,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4784c47859fc",
-   "name": "[핫핑] 44~110/겨울 베스트&신상/빅사이즈/겨울원피스/니트/벨벳/뷔스티에/롱.미디.미니/하객룩/연말룩/기모원피스/코듀로이",
-   "price": 31800,
-   "base_price": 31800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/6/9/0/9/1/OdNtW/1546869091_244981517_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1546869091",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:33:31+09:00",
-   "history": [
-    [
-     "2026-12-10T11:33:31+09:00",
-     31800
-    ]
-   ],
-   "low": 31800,
-   "high": 31800,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-11cbfd436976",
-   "name": "[박스특가]햇반 작은공기 130g, 36개",
-   "price": 35496,
-   "base_price": 61200,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40182540",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:33:31+09:00",
-   "history": [
-    [
-     "2026-12-10T11:33:31+09:00",
-     35496
-    ]
-   ],
-   "low": 35496,
-   "high": 35496,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6ce3640578f0",
-   "name": "독일 바이마르 케어존 PTC 오방전기히터 VMK-S190915",
-   "price": 38000,
-   "base_price": 138900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261118/b/7.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658849",
-   "category": "가전",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:33:31+09:00",
-   "history": [
-    [
-     "2026-12-10T11:33:31+09:00",
-     38000
-    ]
-   ],
-   "low": 38000,
-   "high": 38000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
