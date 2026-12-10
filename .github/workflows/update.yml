@@ -3,6 +3,7 @@ name: 특가 갱신
 on:
   schedule:
     - cron: "7 * * * *"
+    - cron: "37 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -54,9 +55,13 @@ jobs:
           if ! git diff --cached --quiet; then
             # 다른 실행(크론 중복·수동 업로드)과 충돌 없이 저장: 최신 origin을 받아
             # 그 위에서 다시 빌드한 뒤 push. rebase 병합 충돌(sitemap 등)이 원천적으로 없음.
+            # 주의: reset --hard가 방금 수집한 data/를 지우므로 /tmp에 보관했다가 복원한다.
+            rm -rf /tmp/deuktem_keep && mkdir -p /tmp/deuktem_keep
+            cp -r data /tmp/deuktem_keep/data
             for attempt in 1 2 3; do
               git fetch origin "${GITHUB_REF_NAME}"
               git reset --hard "origin/${GITHUB_REF_NAME}"
+              rm -rf data && cp -r /tmp/deuktem_keep/data data
               # 새벽(KST 00시대) 실행에만 방문자 스냅샷 기록 (하루 1건)
               if [ "$(TZ=Asia/Seoul date +%H)" = "00" ]; then
                 python visitors.py record || true
