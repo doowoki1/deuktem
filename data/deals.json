@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T03:52:42+09:00",
- "generated_at_label": "12.11 03:52",
+ "generated_at": "2026-12-11T04:30:25+09:00",
+ "generated_at_label": "12.11 04:30",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -289,7 +289,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T03:52:42+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -447,7 +447,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-11T03:52:42+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -661,7 +661,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-11T03:52:42+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -871,7 +871,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-11T00:50:56+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -901,7 +901,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-11T00:50:56+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -961,7 +961,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-11T00:50:56+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1055,36 +1055,6 @@
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
-     4980
-    ]
-   ],
-   "low": 4980,
-   "high": 4980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-bcaf80b15cca",
-   "name": "햇반 죽 골라담기",
-   "price": 4980,
-   "base_price": 4980,
-   "image": "https://img.cjthemarket.com/images/file/product/147/20260318111716348.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0003574",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-06T23:08:12+09:00",
-   "last_seen": "2026-12-09T04:05:41+09:00",
-   "history": [
-    [
-     "2026-12-06T07:50:46+09:00",
      4980
     ]
    ],
@@ -1245,36 +1215,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-b218ebdd3a50",
-   "name": "비비고 한입떡갈비 320g",
-   "price": 5990,
-   "base_price": 7680,
-   "image": "https://img.cjthemarket.com/images/file/product/249/20260115165747261.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fmo%2Fprod%2FprodDetail%3FprdCd%3D40174555",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T04:05:41+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
-   "history": [
-    [
-     "2026-12-09T02:58:54+09:00",
-     5990
-    ]
-   ],
-   "low": 5990,
-   "high": 5990,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-4158702384bc",
    "name": "에이치머스 방한 스마트폰 터치 기모장갑",
    "price": 5999,
@@ -1308,6 +1248,40 @@
    ],
    "low": 3999,
    "high": 5999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
+  },
+  {
+   "id": "sdk-b218ebdd3a50",
+   "name": "비비고 한입떡갈비 320g",
+   "price": 6144,
+   "base_price": 7680,
+   "image": "https://img.cjthemarket.com/images/file/product/249/20260115165747261.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fmo%2Fprod%2FprodDetail%3FprdCd%3D40174555",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-09T04:05:41+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
+   "history": [
+    [
+     "2026-12-09T02:58:54+09:00",
+     5990
+    ],
+    [
+     "2026-12-11T04:30:25+09:00",
+     6144
+    ]
+   ],
+   "low": 5990,
+   "high": 6144,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -1449,7 +1423,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-11T03:52:42+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1629,7 +1603,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T03:52:42+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1659,7 +1633,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T03:52:42+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2469,11 +2443,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "3%",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:33:31+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-11T04:30:25+09:00",
    "history": [
     [
      "2026-12-09T12:55:46+09:00",
@@ -2567,6 +2541,36 @@
    "history": [
     [
      "2026-12-10T11:33:31+09:00",
+     11980
+    ]
+   ],
+   "low": 11980,
+   "high": 11980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-11975438c376",
+   "name": "[1+1]백설 알리오올리오 파스타소스 430G",
+   "price": 11980,
+   "base_price": 23960,
+   "image": "https://img.cjthemarket.com/images/file/product/807/20260616105844160.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230020%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D6",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T04:30:25+09:00",
+   "history": [
+    [
+     "2026-12-11T04:30:25+09:00",
      11980
     ]
    ],
