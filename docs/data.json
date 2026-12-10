@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11T05:51:34+09:00",
- "generated_at_label": "12.11 05:51",
+ "generated_at": "2026-12-11T06:22:24+09:00",
+ "generated_at_label": "12.11 06:22",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 4,
-  "avg_drop": 55,
+  "drops": 3,
+  "avg_drop": 61,
   "min_price": 100,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
@@ -82,40 +82,6 @@
    "high": 1699,
    "drop": 1299,
    "drop_pct": 76,
-   "best_price": true
-  },
-  {
-   "id": "sdk-77d2cf992034",
-   "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
-   "price": 4999,
-   "base_price": 56000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/9.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662403",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-11T02:40:51+09:00",
-   "history": [
-    [
-     "2026-12-07T17:50:24+09:00",
-     7999
-    ],
-    [
-     "2026-12-11T02:40:51+09:00",
-     4999
-    ]
-   ],
-   "low": 4999,
-   "high": 7999,
-   "drop": 3000,
-   "drop_pct": 38,
    "best_price": true
   },
   {
@@ -289,7 +255,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T05:51:34+09:00",
+   "last_seen": "2026-12-11T06:22:24+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -327,7 +293,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-11T05:51:34+09:00",
+   "last_seen": "2026-12-11T06:22:24+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -413,11 +379,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "3%",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-10T20:09:51+09:00",
+   "last_seen": "2026-12-11T06:22:24+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -447,7 +413,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-11T04:30:25+09:00",
+   "last_seen": "2026-12-11T06:22:24+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -871,7 +837,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-11T05:51:34+09:00",
+   "last_seen": "2026-12-11T06:22:24+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1111,10 +1077,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T02:40:51+09:00",
-   "last_seen": "2026-12-11T02:40:51+09:00",
+   "last_seen": "2026-12-11T06:22:24+09:00",
    "history": [
     [
      "2026-12-11T00:20:55+09:00",
+     4999
+    ]
+   ],
+   "low": 4999,
+   "high": 4999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-868203b204ae",
+   "name": "[다향] 바비큐 통삼겹 450g",
+   "price": 4999,
+   "base_price": 18000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/230215/b/24.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D464246",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T06:22:24+09:00",
+   "history": [
+    [
+     "2026-12-11T06:22:24+09:00",
      4999
     ]
    ],
@@ -1587,6 +1583,74 @@
    "best_price": true
   },
   {
+   "id": "sdk-77d2cf992034",
+   "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
+   "price": 7999,
+   "base_price": 56000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/9.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662403",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-08T07:05:42+09:00",
+   "last_seen": "2026-12-11T06:22:24+09:00",
+   "history": [
+    [
+     "2026-12-07T17:50:24+09:00",
+     7999
+    ],
+    [
+     "2026-12-11T02:40:51+09:00",
+     4999
+    ],
+    [
+     "2026-12-11T06:22:24+09:00",
+     7999
+    ]
+   ],
+   "low": 4999,
+   "high": 7999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
+  },
+  {
+   "id": "sdk-b854ebe6a96b",
+   "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
+   "price": 7999,
+   "base_price": 32000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/19.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662426",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T06:22:24+09:00",
+   "history": [
+    [
+     "2026-12-11T06:22:24+09:00",
+     7999
+    ]
+   ],
+   "low": 7999,
+   "high": 7999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "reco-2f7bb6fb05d8",
    "name": "해운대 블루라인파크 스카이캡슐 / 해변열차 탑승권",
    "price": 8000,
@@ -1603,7 +1667,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T05:51:34+09:00",
+   "last_seen": "2026-12-11T06:22:24+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1633,7 +1697,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T05:51:34+09:00",
+   "last_seen": "2026-12-11T06:22:24+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2431,6 +2495,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-565c8fe1a11b",
+   "name": "오리온 더자일리톨 용기 102g, 1개 + 더자일리톨 리필 (1+1) 122g, 3개",
+   "price": 10900,
+   "base_price": 19900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8959708901/B.webp?532503114",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2Fpa%2F8959708901%3FtrTypeCd%3D48",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T06:22:24+09:00",
+   "history": [
+    [
+     "2026-12-11T06:22:24+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-20d8e8716a40",
    "name": "기모캐터스태그팬츠",
    "price": 10960,
@@ -2666,96 +2760,6 @@
    ],
    "low": 12130,
    "high": 12130,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5c5b0f77048c",
-   "name": "프라카 폴란드풍 도자기 양손볼 2P 세트",
-   "price": 12240,
-   "base_price": 15300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/8/6/6/3/7/jIDLA/8018886637_244495300.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8018886637%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T12:54:04+09:00",
-   "history": [
-    [
-     "2026-12-10T12:54:04+09:00",
-     12240
-    ]
-   ],
-   "low": 12240,
-   "high": 12240,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b2d98d2b9c83",
-   "name": "프라카 폴란드풍 도자기 면기 2P 세트",
-   "price": 12240,
-   "base_price": 15300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/3/4/0/8/0/hGtCe/8987734080_244495308_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8987734080%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T13:15:12+09:00",
-   "history": [
-    [
-     "2026-12-10T13:15:12+09:00",
-     12240
-    ]
-   ],
-   "low": 12240,
-   "high": 12240,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6e977a615887",
-   "name": "[광천김] 바삭바삭 해물 모둠 김자반 40g x 10봉",
-   "price": 12370,
-   "base_price": 13300,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/2/4/9/9/2/5/LJASl/2781249925_215716015_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2781249925%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T11:58:53+09:00",
-   "last_seen": "2026-12-10T11:58:53+09:00",
-   "history": [
-    [
-     "2026-12-10T11:54:00+09:00",
-     12370
-    ]
-   ],
-   "low": 12370,
-   "high": 12370,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
