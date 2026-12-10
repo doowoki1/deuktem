@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T11:54:00+09:00",
- "generated_at_label": "12.10 11:54",
+ "generated_at": "2026-12-10T11:58:53+09:00",
+ "generated_at_label": "12.10 11:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -153,7 +153,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-09T02:58:54+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -183,7 +183,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -199,6 +199,36 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
+  },
+  {
+   "id": "sdk-b2c735e56c8a",
+   "name": "팔도 아리 모던 누들 트러플불고기 130g",
+   "price": 699,
+   "base_price": 3000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261130/b/8.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662017",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:58:53+09:00",
+   "history": [
+    [
+     "2026-12-10T11:58:53+09:00",
+     699
+    ]
+   ],
+   "low": 699,
+   "high": 699,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
   },
   {
    "id": "sdk-01fb1c953aa7",
@@ -251,7 +281,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -310,8 +340,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "first_seen": "2026-12-10T11:58:53+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-10T11:33:31+09:00",
@@ -371,7 +401,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-09T04:05:41+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -431,7 +461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-09T02:58:54+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -675,7 +705,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T06:59:38+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-11-27T17:32:56+09:00",
@@ -1253,7 +1283,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1343,7 +1373,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1796,8 +1826,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "first_seen": "2026-12-10T11:58:53+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1916,8 +1946,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "first_seen": "2026-12-10T11:58:53+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1977,7 +2007,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2024,6 +2054,36 @@
    ],
    "low": 12900,
    "high": 12900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-52a479749b6a",
+   "name": "행복한콩 국산콩100% 두부 부침용 380g, 5개",
+   "price": 12936,
+   "base_price": 26400,
+   "image": "https://img.cjthemarket.com/images/file/product/20260227/695_133695_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230297",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:58:53+09:00",
+   "history": [
+    [
+     "2026-12-10T11:58:53+09:00",
+     12936
+    ]
+   ],
+   "low": 12936,
+   "high": 12936,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2104,8 +2164,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "first_seen": "2026-12-10T11:58:53+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-10T11:33:31+09:00",
@@ -2164,8 +2224,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "first_seen": "2026-12-10T11:58:53+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-10T11:33:31+09:00",
@@ -2419,6 +2479,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-fb0cfab08013",
+   "name": "[농할] 해남 햇 호박고구마 5kg 특상(100~320g)호풍미",
+   "price": 16930,
+   "base_price": 18400,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/5/1/1/7/9/7/TTilV/9623511797_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9623511797%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T11:58:53+09:00",
+   "history": [
+    [
+     "2026-12-10T11:58:53+09:00",
+     16930
+    ]
+   ],
+   "low": 16930,
+   "high": 16930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-529bd64a3732",
    "name": "[무료배송]백설 1분링 멸치디포리 200g, 2개+사골 80g",
    "price": 17457,
@@ -2525,7 +2615,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T11:58:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2654,96 +2744,6 @@
    ],
    "low": 21746,
    "high": 21746,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5485a354670e",
-   "name": "[무료배송]더건강한 닭가슴살 통살 페퍼 100g, 10개",
-   "price": 22410,
-   "base_price": 49800,
-   "image": "https://img.cjthemarket.com/images/file/product/658/20261014102015381.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40217048",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:54:00+09:00",
-   "history": [
-    [
-     "2026-12-10T11:54:00+09:00",
-     22410
-    ]
-   ],
-   "low": 22410,
-   "high": 22410,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2906672d7704",
-   "name": "[무료배송]더건강한 소스 닭가슴살 10개 세트(양념치킨 2개+핫바베큐 2개+데리야끼 2개+어니언크림+소이갈릭+떡볶이+찜닭)",
-   "price": 23904,
-   "base_price": 49800,
-   "image": "https://img.cjthemarket.com/images/file/product/429/20260515110038954.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40227736%26spclCtgrId%3D%26ctgrId%3D%26plnId%3D300002%26areaNum%3D8",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:33:32+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     23904
-    ]
-   ],
-   "low": 23904,
-   "high": 23904,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ee2dca830ce2",
-   "name": "[무료배송]그리카야 그릭요거트 100g, 5개+저당 콩포트 5개(복숭아, 2, 딸기, 블루베리, 애플망고)",
-   "price": 23920,
-   "base_price": 29900,
-   "image": "https://img.cjthemarket.com/images/file/product/243/20250724164232084.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3Fprdcd%3D40215498%26ctgrid%3D%26plnid%3D300001%26giftsetevntid%3D%26areanum%3D17",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T13:36:35+09:00",
-   "last_seen": "2026-12-09T13:36:35+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     23920
-    ]
-   ],
-   "low": 23920,
-   "high": 23920,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
