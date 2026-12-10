@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11T02:06:15+09:00",
- "generated_at_label": "12.11 02:06",
+ "generated_at": "2026-12-11T02:40:51+09:00",
+ "generated_at_label": "12.11 02:40",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 3,
-  "avg_drop": 61,
+  "drops": 4,
+  "avg_drop": 55,
   "min_price": 100,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
@@ -82,6 +82,40 @@
    "high": 1699,
    "drop": 1299,
    "drop_pct": 76,
+   "best_price": true
+  },
+  {
+   "id": "sdk-77d2cf992034",
+   "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
+   "price": 4999,
+   "base_price": 56000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/9.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662403",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-08T07:05:42+09:00",
+   "last_seen": "2026-12-11T02:40:51+09:00",
+   "history": [
+    [
+     "2026-12-07T17:50:24+09:00",
+     7999
+    ],
+    [
+     "2026-12-11T02:40:51+09:00",
+     4999
+    ]
+   ],
+   "low": 4999,
+   "high": 7999,
+   "drop": 3000,
+   "drop_pct": 38,
    "best_price": true
   },
   {
@@ -225,7 +259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
+   "last_seen": "2026-12-11T02:40:51+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -255,7 +289,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T02:06:15+09:00",
+   "last_seen": "2026-12-11T02:40:51+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -597,7 +631,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-11T00:20:55+09:00",
+   "last_seen": "2026-12-11T02:40:51+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -1106,8 +1140,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T00:20:55+09:00",
+   "first_seen": "2026-12-11T02:40:51+09:00",
+   "last_seen": "2026-12-11T02:40:51+09:00",
    "history": [
     [
      "2026-12-11T00:20:55+09:00",
@@ -1445,7 +1479,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-11T00:20:55+09:00",
+   "last_seen": "2026-12-11T02:40:51+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -1549,31 +1583,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-77d2cf992034",
-   "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
-   "price": 7999,
-   "base_price": 56000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/9.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662403",
+   "id": "sdk-e1087e70868b",
+   "name": "스파클 생수 1L 24병",
+   "price": 7930,
+   "base_price": 8900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/9/3/0/9/9/ygOxr/7529793099_243072738_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7529793099%3FtrTypeCd%3D42",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-09T12:55:46+09:00",
+   "first_seen": "",
+   "last_seen": "2026-12-11T02:40:51+09:00",
    "history": [
     [
-     "2026-12-07T17:50:24+09:00",
-     7999
+     "2026-12-11T02:40:51+09:00",
+     7930
     ]
    ],
-   "low": 7999,
-   "high": 7999,
+   "low": 7930,
+   "high": 7930,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1595,7 +1629,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T02:06:15+09:00",
+   "last_seen": "2026-12-11T02:40:51+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1625,7 +1659,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T02:06:15+09:00",
+   "last_seen": "2026-12-11T02:40:51+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1728,6 +1762,36 @@
    ],
    "low": 9020,
    "high": 9020,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-654a9c492267",
+   "name": "고메 토마토치즈 피자 345g, 2개",
+   "price": 9882,
+   "base_price": 21960,
+   "image": "https://img.cjthemarket.com/images/file/product/818/20261103102130065.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40210811%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D23",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T02:40:51+09:00",
+   "history": [
+    [
+     "2026-12-11T02:40:51+09:00",
+     9882
+    ]
+   ],
+   "low": 9882,
+   "high": 9882,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2303,6 +2367,96 @@
    "best_price": true
   },
   {
+   "id": "sdk-51a37a603302",
+   "name": "에낙 라면과자 믹스 1박스 (치킨12개+스파이시12개)",
+   "price": 10900,
+   "base_price": 14720,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9262340697/B.webp?554624926",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9262340697",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T02:40:51+09:00",
+   "history": [
+    [
+     "2026-12-11T02:40:51+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1fc97ed9f639",
+   "name": "[품질보장] 호정가 하루영양바 (20개입) / 견과류 가득 프리미엄 뉴트리션바",
+   "price": 10900,
+   "base_price": 14530,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/4/9/8/7/4/6/uyZin/7767498746_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7767498746",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T02:40:51+09:00",
+   "history": [
+    [
+     "2026-12-11T02:40:51+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-20d8e8716a40",
+   "name": "기모캐터스태그팬츠",
+   "price": 10960,
+   "base_price": 29900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A6702/P331273906/2_P331273906_basic_1792855246605.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F331273906",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T02:40:51+09:00",
+   "history": [
+    [
+     "2026-12-11T02:40:51+09:00",
+     10960
+    ]
+   ],
+   "low": 10960,
+   "high": 10960,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-514cac2f01aa",
    "name": "치킨 골라담기",
    "price": 10980,
@@ -2453,6 +2607,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-844eb25ddb97",
+   "name": "[10%중복쿠폰]동서 미떼 핫초코 강아지 마시멜로 30T/핫초코 미니 40T /제로슈거",
+   "price": 12130,
+   "base_price": 13550,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/2219483279/B.webp?905916247",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2219483279",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T02:40:51+09:00",
+   "history": [
+    [
+     "2026-12-11T02:40:51+09:00",
+     12130
+    ]
+   ],
+   "low": 12130,
+   "high": 12130,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-5c5b0f77048c",
    "name": "프라카 폴란드풍 도자기 양손볼 2P 세트",
    "price": 12240,
@@ -2568,194 +2752,6 @@
    ],
    "low": 12400,
    "high": 12400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-102dfb92bc56",
-   "name": "[신성베이커리] 행복한 호두파이 850g",
-   "price": 12400,
-   "base_price": 15500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/7/9/1/0/3/uLbjl/7988279103_244236092_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7988279103%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T15:18:08+09:00",
-   "last_seen": "2026-12-10T15:53:13+09:00",
-   "history": [
-    [
-     "2026-12-10T13:54:01+09:00",
-     12400
-    ]
-   ],
-   "low": 12400,
-   "high": 12400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4f552150b212",
-   "name": "[신성베이커리] 행복한 호두파이 850g",
-   "price": 12400,
-   "base_price": 15500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/7/9/1/0/3/uLbjl/7988279103_244236092_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7988279103",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T22:07:26+09:00",
-   "history": [
-    [
-     "2026-12-10T22:07:26+09:00",
-     12400
-    ]
-   ],
-   "low": 12400,
-   "high": 12400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-badb4abe00a0",
-   "name": "비욘드 핸드크림 3종 스페셜 기획세트 (홀리데이 에디션)",
-   "price": 12540,
-   "base_price": 16500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/2/8/2/6/0/eQqsj/9718428260_244248251_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9718428260",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T22:07:26+09:00",
-   "history": [
-    [
-     "2026-12-10T22:07:26+09:00",
-     12540
-    ]
-   ],
-   "low": 12540,
-   "high": 12540,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-9067bb5086a7",
-   "name": "[최종 12,580원] 3M 내츄럴 옥수수 그물망사 수세미 5입x2개+고리집게",
-   "price": 12560,
-   "base_price": 15700,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/5/6/6/8/7/iThVn/8672156687_244476373_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8672156687%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T12:45:45+09:00",
-   "history": [
-    [
-     "2026-12-10T12:45:45+09:00",
-     12560
-    ]
-   ],
-   "low": 12560,
-   "high": 12560,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12767,
-   "base_price": 12767,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T02:06:15+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     12787
-    ],
-    [
-     "2026-12-09T13:36:35+09:00",
-     12802
-    ],
-    [
-     "2026-12-10T11:33:31+09:00",
-     12767
-    ]
-   ],
-   "low": 12767,
-   "high": 12802,
-   "drop": 35,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-51752f6cca49",
-   "name": "[코카콜라] 토레타 240ml, 30개",
-   "price": 12900,
-   "base_price": 24630,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9053798628/B.jpg?179003208",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9053798628",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:55:46+09:00",
-   "last_seen": "2026-12-09T13:36:35+09:00",
-   "history": [
-    [
-     "2026-12-09T12:46:59+09:00",
-     12900
-    ]
-   ],
-   "low": 12900,
-   "high": 12900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
