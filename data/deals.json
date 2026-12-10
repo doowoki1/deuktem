@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T12:54:04+09:00",
- "generated_at_label": "12.10 12:54",
+ "generated_at": "2026-12-10T13:15:12+09:00",
+ "generated_at_label": "12.10 13:15",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -123,7 +123,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-09T12:33:32+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -183,7 +183,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T12:54:04+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -371,7 +371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-10T12:54:04+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -401,7 +401,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-10T12:54:04+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -585,7 +585,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-09T09:08:21+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -829,6 +829,36 @@
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
+     4480
+    ]
+   ],
+   "low": 4480,
+   "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-4218673d7acc",
+   "name": "삼립 미니 미니 꿀호떡 요요 192g  SSG.COM",
+   "price": 4480,
+   "base_price": 4480,
+   "image": "https://sitem.ssgcdn.com/33/61/30/item/0000008306133_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008306133",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T13:15:12+09:00",
+   "history": [
+    [
+     "2026-12-10T13:15:12+09:00",
      4480
     ]
    ],
@@ -1313,7 +1343,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T12:54:04+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1403,7 +1433,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T12:54:04+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1586,11 +1616,41 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "first_seen": "2026-12-10T13:15:12+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-454f2d162ca4",
+   "name": "[리벤스] 사선컷팅 돌돌이 테이프클리너 리필 9입",
+   "price": 9900,
+   "base_price": 12370,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/1/1/2/5/DCMCM/2580131125_243081989_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2580131125%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T13:15:12+09:00",
+   "history": [
+    [
+     "2026-12-10T13:15:12+09:00",
      9900
     ]
    ],
@@ -1677,7 +1737,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:54:00+09:00",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -1736,8 +1796,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T12:54:04+09:00",
+   "first_seen": "2026-12-10T13:15:12+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-10T12:54:04+09:00",
@@ -1871,6 +1931,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-30a578c673a8",
+   "name": "[연말혜택] 리벤스 빨간맛 돌돌이 사선컷팅 펫용 테이프크리너 리필 9입",
+   "price": 10900,
+   "base_price": 13620,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/5/0/7/8/9/OVeQH/393350789_244531516_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F393350789%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T13:15:12+09:00",
+   "history": [
+    [
+     "2026-12-10T13:15:12+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-514cac2f01aa",
    "name": "치킨 골라담기",
    "price": 10980,
@@ -1887,7 +1977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:33:31+09:00",
-   "last_seen": "2026-12-10T11:54:00+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-09T12:55:46+09:00",
@@ -2051,6 +2141,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-b2d98d2b9c83",
+   "name": "프라카 폴란드풍 도자기 면기 2P 세트",
+   "price": 12240,
+   "base_price": 15300,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/3/4/0/8/0/hGtCe/8987734080_244495308_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8987734080%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T13:15:12+09:00",
+   "history": [
+    [
+     "2026-12-10T13:15:12+09:00",
+     12240
+    ]
+   ],
+   "low": 12240,
+   "high": 12240,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6e977a615887",
    "name": "[광천김] 바삭바삭 해물 모둠 김자반 40g x 10봉",
    "price": 12370,
@@ -2157,7 +2277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T12:54:04+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2599,12 +2719,12 @@
    "best_price": true
   },
   {
-   "id": "sdk-b8b685cba1ee",
-   "name": "[50박스한정] 세척사과 5kg 껍질째먹는 고당도 꿀사과 박스포함 (실중량 4.5kg)",
-   "price": 16130,
-   "base_price": 16800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/0/0/9/2/3/NGjxc/9706600923_244342861.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9706600923%3FtrTypeCd%3D42",
+   "id": "sdk-782a6b2ed248",
+   "name": "[농할] 해남 햇 호박고구마 5kg 중상(60~120g)호풍미",
+   "price": 15640,
+   "base_price": 17000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/1/2/5/4/7/zyJIi/9623512547_244291929.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9623512547%3FtrTypeCd%3D42",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
@@ -2615,135 +2735,15 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-09T12:55:46+09:00",
+   "last_seen": "2026-12-10T13:15:12+09:00",
    "history": [
     [
-     "2026-12-09T12:55:46+09:00",
-     16130
+     "2026-12-10T13:15:12+09:00",
+     15640
     ]
    ],
-   "low": 16130,
-   "high": 16130,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3a7b7dc8f7f6",
-   "name": "[최종 16,320원~] 3M 표준형/대형 파스텔핑크 이지클린 막대걸레(선택)+정전기 청소포 30매",
-   "price": 16240,
-   "base_price": 20300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/5/5/8/3/7/gdVDt/1651755837_244538753_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1651755837",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:33:32+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     16240
-    ]
-   ],
-   "low": 16240,
-   "high": 16240,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-be4b891e8f42",
-   "name": "버블트리 아우터 특가전  바람막이 경량 가디건",
-   "price": 16730,
-   "base_price": 33900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A6122/P413048082/2_P413048082_basic_1765423817971.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F399996270",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
-   "history": [
-    [
-     "2026-12-09T12:46:59+09:00",
-     16730
-    ]
-   ],
-   "low": 16730,
-   "high": 16730,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-fb0cfab08013",
-   "name": "[농할] 해남 햇 호박고구마 5kg 특상(100~320g)호풍미",
-   "price": 16930,
-   "base_price": 18400,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/5/1/1/7/9/7/TTilV/9623511797_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9623511797%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T12:45:45+09:00",
-   "last_seen": "2026-12-10T12:45:45+09:00",
-   "history": [
-    [
-     "2026-12-10T11:58:53+09:00",
-     16930
-    ]
-   ],
-   "low": 16930,
-   "high": 16930,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-529bd64a3732",
-   "name": "[무료배송]백설 1분링 멸치디포리 200g, 2개+사골 80g",
-   "price": 17457,
-   "base_price": 45940,
-   "image": "https://img.cjthemarket.com/images/file/product/984/20260318223622037.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40215993%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D9",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:46:59+09:00",
-   "history": [
-    [
-     "2026-12-09T12:46:59+09:00",
-     17457
-    ]
-   ],
-   "low": 17457,
-   "high": 17457,
+   "low": 15640,
+   "high": 15640,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
