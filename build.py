@@ -14,6 +14,7 @@ import json
 import os
 import shutil
 import re
+from urllib.parse import quote
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -576,8 +577,6 @@ def main() -> int:
     for k, v in repl.items():
         page = page.replace(k, v)
 
-    (out / "index.html").write_text(page, encoding="utf-8")
-
     # ---- 카테고리 페이지 자동 생성 (상위 최대 8개, 3건 이상) ----
     cat_counts: dict[str, int] = {}
     for i in items:
@@ -628,6 +627,19 @@ def main() -> int:
             cat_page = cat_page.replace(k, v)
         (out / f"cat-{slug}.html").write_text(cat_page, encoding="utf-8")
         cat_urls.append(f"cat-{slug}.html")
+
+    # 카테고리 페이지 내부 링크 (크롤러 발견 경로 확보 — sitemap만 의존하지 않음)
+    cat_nav = "".join(
+        f'<a href="{ESC(u)}">{ESC(u[4:-5])}</a>'
+        for u in cat_urls
+    )
+    page = page.replace("{{CAT_NAV}}", cat_nav)
+    (out / "index.html").write_text(page, encoding="utf-8")
+    # 카테고리 페이지 본문에도 동일한 내부 링크 채우기
+    for u in cat_urls:
+        fp = out / u
+        if fp.is_file():
+            fp.write_text(fp.read_text(encoding="utf-8").replace("{{CAT_NAV}}", cat_nav), encoding="utf-8")
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
 
@@ -642,7 +654,7 @@ def main() -> int:
         f"  <url><loc>{base}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
         "<changefreq>hourly</changefreq><priority>1.0</priority></url>\n"
         + "".join(
-            f"  <url><loc>{base}{u}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
+            f"  <url><loc>{quote(base + u)}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
             "<changefreq>hourly</changefreq><priority>0.8</priority></url>\n"
             for u in cat_urls
         )
