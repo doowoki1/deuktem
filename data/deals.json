@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T17:45:53+09:00",
- "generated_at_label": "12.10 17:45",
+ "generated_at": "2026-12-10T18:17:04+09:00",
+ "generated_at_label": "12.10 18:17",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -221,7 +221,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -285,7 +285,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-10T15:53:13+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -465,7 +465,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -593,6 +593,36 @@
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
+     2999
+    ]
+   ],
+   "low": 2999,
+   "high": 2999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-62cb943acdf9",
+   "name": "생미쉘 코팅 도넛 180g",
+   "price": 2999,
+   "base_price": 7900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/24.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662438",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T18:17:04+09:00",
+   "history": [
+    [
+     "2026-12-10T18:17:04+09:00",
      2999
     ]
    ],
@@ -739,7 +769,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-10T15:53:13+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-01T01:11:17+09:00",
@@ -769,7 +799,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-09T13:36:35+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -829,7 +859,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-10T11:33:31+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -979,7 +1009,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1038,8 +1068,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T13:54:01+09:00",
+   "first_seen": "2026-12-10T18:17:04+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-10T13:54:01+09:00",
@@ -1437,7 +1467,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1527,7 +1557,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1630,6 +1660,36 @@
    ],
    "low": 8930,
    "high": 8930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-56a0cbe02644",
+   "name": "국산 냉장 다진마늘 1kg x 2팩",
+   "price": 9020,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/1/0/7/7/0/dENjU/9382110770_245050593_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9382110770",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T18:17:04+09:00",
+   "history": [
+    [
+     "2026-12-10T18:17:04+09:00",
+     9020
+    ]
+   ],
+   "low": 9020,
+   "high": 9020,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1935,6 +1995,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-5a5e29d613c7",
+   "name": "[바겐슈타이거] 전자렌지&오븐ok 무연마 클라 스텐 304 박스 시리즈",
+   "price": 10600,
+   "base_price": 13380,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/2/5/7/6/6/MzQJU/9220825766_242022959.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9220825766%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-10T18:17:04+09:00",
+   "history": [
+    [
+     "2026-12-10T18:17:04+09:00",
+     10600
+    ]
+   ],
+   "low": 10600,
+   "high": 10600,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-ba25bee2f047",
    "name": "한상궁김치 겉절이 2kg",
    "price": 10630,
@@ -2161,7 +2251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T12:45:45+09:00",
-   "last_seen": "2026-12-10T12:45:45+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-10T11:33:31+09:00",
@@ -2401,7 +2491,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2499,7 +2589,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:18:08+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
+   "last_seen": "2026-12-10T18:17:04+09:00",
    "history": [
     [
      "2026-12-10T11:33:31+09:00",
@@ -2658,96 +2748,6 @@
    ],
    "low": 14500,
    "high": 14500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8fe004d31cfe",
-   "name": "[품질보장] 이순신수산 국내산 산지 통영 최상급 깐 생굴 1kg [중소]",
-   "price": 14700,
-   "base_price": 15800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/5/3/2/2/5/6/XjpNH/7617532256_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7617532256%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:55:46+09:00",
-   "history": [
-    [
-     "2026-12-09T12:55:46+09:00",
-     14700
-    ]
-   ],
-   "low": 14700,
-   "high": 14700,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-dc3c85bbc3d2",
-   "name": "해피바스 플로레 블루밍 코튼 바디워시 900g + 라벤더 가든 바디워시 900g + 머스크 로즈 바디워시 900g 각1개 (총3개)",
-   "price": 14700,
-   "base_price": 17700,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9220675995/B.jpg?891174910",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9220675995%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T12:54:04+09:00",
-   "last_seen": "2026-12-10T12:54:04+09:00",
-   "history": [
-    [
-     "2026-12-10T12:45:45+09:00",
-     14700
-    ]
-   ],
-   "low": 14700,
-   "high": 14700,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8c7831856904",
-   "name": "오리온 무뚝뚝감자칩 60g,+무뚝뚝 고구마칩 56g 각5개 (총10개)",
-   "price": 14900,
-   "base_price": 17900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8560780374/B.webp?278796489",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8560780374",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:33:32+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     14900
-    ]
-   ],
-   "low": 14900,
-   "high": 14900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
