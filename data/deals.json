@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T00:50:56+09:00",
- "generated_at_label": "12.11 00:50",
+ "generated_at": "2026-12-11T02:06:15+09:00",
+ "generated_at_label": "12.11 02:06",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -195,7 +195,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-10T20:09:51+09:00",
+   "last_seen": "2026-12-11T02:06:15+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -255,7 +255,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T00:50:56+09:00",
+   "last_seen": "2026-12-11T02:06:15+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1415,7 +1415,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-11T02:06:15+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1595,7 +1595,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T00:50:56+09:00",
+   "last_seen": "2026-12-11T02:06:15+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1625,7 +1625,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T00:50:56+09:00",
+   "last_seen": "2026-12-11T02:06:15+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1655,11 +1655,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "3%",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
+   "last_seen": "2026-12-11T02:06:15+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -1668,6 +1668,36 @@
    ],
    "low": 8780,
    "high": 8780,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-b228c619ac8d",
+   "name": "리르 글로우 커버 광채쿠션 - 수분 물광 촉촉 광채 쿠션",
+   "price": 8910,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/7/8/7/6/3/LABTL/9648478763_244742030_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9648478763",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T02:06:15+09:00",
+   "history": [
+    [
+     "2026-12-11T02:06:15+09:00",
+     8910
+    ]
+   ],
+   "low": 8910,
+   "high": 8910,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1698,36 +1728,6 @@
    ],
    "low": 9020,
    "high": 9020,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-7e27ccbde238",
-   "name": "잘풀리는집 키친타월, 130매, 4+2롤, 2개",
-   "price": 9900,
-   "base_price": 14900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5873248195/B.jpg?152000000",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5873248195%3FtrTypeCd%3DMAS101%26trCtgrNo%3D585021%26checkCtlgPrd%3Dtrue",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T01:11:56+09:00",
-   "history": [
-    [
-     "2026-12-09T01:11:56+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2709,7 +2709,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T00:50:56+09:00",
+   "last_seen": "2026-12-11T02:06:15+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
