@@ -285,11 +285,13 @@ DEAL_CSS = (".dwrap{max-width:900px;margin:0 auto;padding:26px 18px 44px}"
  ".dsec{margin-top:28px;border-top:1px solid #e1e8e3;padding-top:16px;font-size:13.5px;line-height:1.75;color:#3d4a43}"
  ".dsec h2{font-size:15px;margin:0 0 8px}"
  ".dsec a{color:#0b4a3b;font-weight:700}"
- ".dfoot{margin-top:32px;border-top:1px solid #e1e8e3;padding-top:12px;font-size:11px;color:#8a948e;line-height:1.8}")
+ ".dfoot{margin-top:32px;border-top:1px solid #e1e8e3;padding-top:12px;font-size:11px;color:#8a948e;line-height:1.8}"
+ " .drel{margin:8px 0 0;padding-left:18px}.drel li{margin:5px 0}.drel a{color:#0b4a3b}")
 
 
 def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
-              cat_name: str, cat_href: str) -> str:
+              cat_name: str, cat_href: str,
+              related: list[tuple[str, str]] | None = None) -> str:
     """상품 1건짜리 랜딩 페이지. 검색 롱테일(상품명 검색) 유입용 — hotdeal.dad /deal/ID 대응."""
     name = str(item.get("name") or "")
     pricing, rate = price_panel(item)
@@ -318,6 +320,11 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     why = (f"이 상품의 현재가는 <b>{won(price)}원</b>이며 정가 {won(orig)}원 대비 {rate:g}% 내려간 시점입니다."
            if orig > price else
            f"이 상품의 현재가는 <b>{won(price)}원</b>이며, 48시간 관측 최저가는 {won(low)}원입니다.")
+    rel_html = ""
+    if related:
+        rows = "".join(f'<li><a href="{ESC(u)}">{ESC(n)}</a></li>' for n, u in related)
+        rel_html = ('  <section class="dsec"><h2>지금 많이 내려간 다른 특가</h2>'
+                    f'<ul class="drel">{rows}</ul></section>\n')
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -369,7 +376,85 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     <p>{ESC(site_name)}은 쿠팡 골드박스와 11번가·SSG·CJ ONSTYLE·알리익스프레스 등 제휴몰의 <b>핫딜·최저가 특가</b>를 매시간 자동 수집합니다. {why}</p>
     <p>가격은 수집 시점 기준이며 이후 변동될 수 있습니다. <a href="/">오늘의 핫딜 전체 보기</a> · <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a></p>
   </section>
-  <div class="dfoot">상품 링크는 제휴 링크이며 구매 시 운영자가 수수료를 받습니다(판매처 부담 — 방문자 결제가는 동일).<br>
+{rel_html}  <div class="dfoot">상품 링크는 제휴 링크이며 구매 시 운영자가 수수료를 받습니다(판매처 부담 — 방문자 결제가는 동일).<br>
+  사업자등록번호 441-06-03229 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com</div>
+</main>
+</body>
+</html>
+"""
+
+
+def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
+    """정적 콘텐츠 페이지: 정보성 롱테일 검색(핫딜 잘 사는 법 등) 유입용."""
+    title = "핫딜·최저가 쇼핑 가이드 — 잘 사는 법"
+    desc = "핫딜·최저가 특가 놓치지 않는 법 — 골드박스 활용, 할인율 구별법, 결제 전 체크리스트 정리."
+    cat_links = " · ".join(
+        f'<a href="{ESC(u)}">{ESC(c)} 핫딜</a>' for c, u in sorted(cat_href_map.items())
+    )
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{ESC(title)} — {ESC(site_name)}</title>
+<meta name="description" content="{ESC(desc)}">
+<link rel="canonical" href="{ESC(base)}guide.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B4A3B">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="{ESC(title)}">
+<meta property="og:description" content="{ESC(desc)}">
+<meta property="og:type" content="article">
+<meta property="og:url" content="{ESC(base)}guide.html">
+<meta property="og:site_name" content="{ESC(site_name)}">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="{ESC(base)}assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{ESC(title)}">
+<meta name="twitter:description" content="{ESC(desc)}">
+<meta name="google-site-verification" content="zXdcn_uuIMezFVBJylEO6_gY6u99-Y6v-V8RSkiqMLI">
+<meta name="naver-site-verification" content="df82cb86277613c4417d81f0bc88b224831c542a">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+{css}
+{DEAL_CSS}
+.gd{{max-width:760px;margin:0 auto;padding:26px 18px 44px;font-size:14px;line-height:1.85;color:#26332c}}
+.gd h1{{font-size:24px;letter-spacing:-.4px;margin:6px 0 4px}}
+.gd .up{{font-size:12px;color:#8a948e;margin-bottom:20px}}
+.gd h2{{font-size:17px;margin:26px 0 8px}}
+.gd ul{{padding-left:20px;margin:8px 0}}
+.gd li{{margin:5px 0}}
+.gd a{{color:#0b4a3b;font-weight:700}}
+.gd .cta{{display:inline-block;background:#0B4A3B;color:#fff;font-weight:800;padding:12px 18px;border-radius:10px;margin:10px 0;font-size:14px}}
+.gfoot{{margin-top:34px;border-top:1px solid #e1e8e3;padding-top:12px;font-size:11px;color:#8a948e;line-height:1.8}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><p>이 페이지의 판매처 링크 중 일부는 <b>제휴 링크</b>이며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</p></div></div>
+<main class="gd">
+  <nav class="dcrumb"><a href="/">득템 홈</a> › 쇼핑 가이드</nav>
+  <h1>핫딜·최저가 쇼핑 가이드 — 잘 사는 법</h1>
+  <div class="up">{at.strftime('%Y.%m.%d')} 기준 · {ESC(site_name)} 정리</div>
+
+  <h2>핫딜은 어디서 터지나?</h2>
+  <p>국내에서 규모가 큰 핫딜은 크게 세 곳에서 나옵니다. 첫째, <b>쿠팡 골드박스</b> — 매일 자정에 오늘의 특가로 갈아끼워지고 인기 품목은 오전~낮 사이에 소진되는 경우가 많습니다. 둘째, <b>11번가·SSG·CJ ONSTYLE 같은 제휴몰의 기획전</b> — 시즌 전환(환절기·명절·블랙프라이데이) 직전에 폭이 큰 딜이 몰립니다. 셋째, <b>브랜드 공식몰의 시즌아웃·리퍼 세일</b> — 수량이 적지만 정가 대비 하락폭이 가장 큽니다. 득템은 이 중 제휴 API로 연결된 곳을 매시간 자동 수집해, 가격이 크게 내려간 순서로 정리해 드립니다.</p>
+
+  <h2>할인율, 왜 조심해야 하나</h2>
+  <p>판매자가 표시하는 "정가"는 행사 기간에 맞춰 올려진 경우가 있습니다. 그래서 <b>같은 30% 할인이라도 실제 폭은 다를 수 있습니다</b>. 득템은 판매처가 준 정가 대신 <b>우리가 직접 관측한 최고가(48시간 이력)</b>를 기준으로 하락폭을 계산해, 마케팅용 할인율과 실제 하락을 구분해 보여줍니다. 상품마다 붙어 있는 스파크라인과 최저·최고가가 그 근거입니다.</p>
+
+  <h2>결제 전 체크리스트</h2>
+  <ul>
+    <li><b>배송비 포함 총액</b>으로 비교 — 무료배송 표기와 최종 결제액은 다를 수 있습니다.</li>
+    <li><b>카드 할인·쿠폰 중복</b> — 판매처 결제 단계에서 추가로 내려가는지 확인하면 더 싸질 때가 많습니다.</li>
+    <li><b>가격·재고 변동</b> — 핫딜은 시간 단위로 사라집니다. 득템의 표시 가격은 수집 시점 기준이며, 최종가는 판매처 페이지가 기준입니다.</li>
+    <li><b>반품·A/S 조건</b> — 특가 상품은 단순 변심 반품이 제한되는 경우가 있습니다.</li>
+  </ul>
+
+  <h2>카테고리별 특가 보기</h2>
+  <p>{cat_links}</p>
+  <a class="cta" href="/">오늘의 핫딜 전체 보기 →</a>
+
+  <div class="gfoot">이 페이지의 판매처 링크는 제휴 링크이며 구매 시 운영자가 수수료를 받습니다(판매처 부담 — 방문자 결제가는 동일).<br>
   사업자등록번호 441-06-03229 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com</div>
 </main>
 </body>
@@ -777,13 +862,27 @@ def main() -> int:
             fp.write_text(fp.read_text(encoding="utf-8").replace("{{CAT_NAV}}", cat_nav), encoding="utf-8")
     # ---- 개별 상품 페이지(딜 랜딩): 상품명 롱테일 검색 유입용 ----
     deal_urls: list[str] = []
+    pool = sorted(items, key=lambda x: (-(x.get("drop_pct") or 0), (x.get("price") or 10**12)))
     for i in items:
         slug = DEAL_MAP.get(str(i.get("id") or "")) or deal_slug(i)
         cname = i.get("category") or "기타"
+        related: list[tuple[str, str]] = []
+        for o in pool:
+            if o is i:
+                continue
+            oslug = DEAL_MAP.get(str(o.get("id") or "")) or deal_slug(o)
+            related.append((str(o.get("name") or ""), oslug))
+            if len(related) >= 6:
+                break
         (out / slug).write_text(
-            deal_page(i, base, css, at, site.get("name", "득템"), cname, cat_href_map.get(cname, "")),
+            deal_page(i, base, css, at, site.get("name", "득템"), cname,
+                      cat_href_map.get(cname, ""), related),
             encoding="utf-8")
         deal_urls.append(slug)
+
+    # ---- 쇼핑 가이드(정적 콘텐츠): 롱테일 정보성 검색 유입용 ----
+    (out / "guide.html").write_text(
+        guide_page(base, css, at, site.get("name", "득템"), cat_href_map), encoding="utf-8")
 
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
@@ -808,6 +907,7 @@ def main() -> int:
             "<changefreq>hourly</changefreq><priority>0.6</priority></url>\n"
             for u in deal_urls
         )
+        + f"  <url><loc>{quote(base + 'guide.html', safe=':/')}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>\n"
         + "</urlset>\n", encoding="utf-8")
     _burl = str((site.get("base_url") or "")).strip()
     if _burl and "github.io" not in _burl:
