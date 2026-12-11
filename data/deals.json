@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T02:00:05+09:00",
- "generated_at_label": "12.12 02:00",
+ "generated_at": "2026-12-12T02:37:03+09:00",
+ "generated_at_label": "12.12 02:37",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -71,7 +71,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-11T20:09:06+09:00",
+   "last_seen": "2026-12-12T02:37:03+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -211,7 +211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T02:00:05+09:00",
+   "last_seen": "2026-12-12T02:37:03+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -493,7 +493,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:55:46+09:00",
-   "last_seen": "2026-12-12T00:10:14+09:00",
+   "last_seen": "2026-12-12T02:37:03+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -1037,7 +1037,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-11T22:43:35+09:00",
+   "last_seen": "2026-12-12T02:37:03+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1619,7 +1619,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-11T18:54:38+09:00",
+   "last_seen": "2026-12-12T02:37:03+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -1987,7 +1987,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T02:00:05+09:00",
+   "last_seen": "2026-12-12T02:37:03+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1996,6 +1996,36 @@
    ],
    "low": 8000,
    "high": 8000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-dbe886ebfd55",
+   "name": "[농할][귤닷]2026 첫 노지조생 감귤 5kg",
+   "price": 8100,
+   "base_price": 8900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/7/2/1/2/3/xplhv/9607772123_244132645_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2F11st.co.kr%2Fproducts%2F9607772123",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T02:37:03+09:00",
+   "history": [
+    [
+     "2026-12-12T02:37:03+09:00",
+     8100
+    ]
+   ],
+   "low": 8100,
+   "high": 8100,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2017,7 +2047,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T02:00:05+09:00",
+   "last_seen": "2026-12-12T02:37:03+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2037,6 +2067,36 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
+  },
+  {
+   "id": "sdk-95b2e2eeffc4",
+   "name": "[메디케이] 국산 치간칫솔 I형 50p SS(0.8mm) 케이스 포함",
+   "price": 8500,
+   "base_price": 10890,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/4/0/2/0/6/gXJFS/8466340206_234654141_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8466340206",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T02:37:03+09:00",
+   "history": [
+    [
+     "2026-12-12T02:37:03+09:00",
+     8500
+    ]
+   ],
+   "low": 8500,
+   "high": 8500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
   },
   {
    "id": "sdk-fe4987718514",
@@ -2094,6 +2154,36 @@
    ],
    "low": 8780,
    "high": 8780,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ddb98ad028bb",
+   "name": "다다 더블포켓 2중수납 핸드폰  방수팩 대형 방수팩 IPX 8등급 물놀이 수영 수납팩",
+   "price": 8900,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/2/3/5/4/2/UHCTt/7172423542_245076411_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7172423542%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T02:37:03+09:00",
+   "history": [
+    [
+     "2026-12-12T02:37:03+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2204,8 +2294,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T02:00:05+09:00",
+   "first_seen": "2026-12-12T02:37:03+09:00",
+   "last_seen": "2026-12-12T02:37:03+09:00",
    "history": [
     [
      "2026-12-12T02:00:05+09:00",
@@ -2694,96 +2784,6 @@
    ],
    "low": 10500,
    "high": 10500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2bae1b0047c8",
-   "name": "청우 오즈랜드 유자치즈케익 608g(32봉) /국산 유자쨈듬뿍/ 촉촉상큼 디저트케익",
-   "price": 10500,
-   "base_price": 13120,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/4/3/1/2/3/uhSPT/8414743123_244872802_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8414743123%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T00:50:56+09:00",
-   "history": [
-    [
-     "2026-12-11T00:50:56+09:00",
-     10500
-    ]
-   ],
-   "low": 10500,
-   "high": 10500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5a5e29d613c7",
-   "name": "[바겐슈타이거] 전자렌지&오븐ok 무연마 클라 스텐 304 박스 시리즈",
-   "price": 10600,
-   "base_price": 13380,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/2/5/7/6/6/MzQJU/9220825766_242022959.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9220825766%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T18:17:04+09:00",
-   "history": [
-    [
-     "2026-12-10T18:17:04+09:00",
-     10600
-    ]
-   ],
-   "low": 10600,
-   "high": 10600,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-16572499f29c",
-   "name": "[광천김] 꼬소한 아몬드가 들어간 김자반 40g x 10봉",
-   "price": 10790,
-   "base_price": 11600,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/6/0/7/8/8/0/HhcRb/8863607880_238602852_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8863607880%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T11:58:53+09:00",
-   "last_seen": "2026-12-10T11:58:53+09:00",
-   "history": [
-    [
-     "2026-12-10T11:54:00+09:00",
-     10790
-    ]
-   ],
-   "low": 10790,
-   "high": 10790,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
