@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T18:54:38+09:00",
- "generated_at_label": "12.11 18:54",
+ "generated_at": "2026-12-11T20:09:06+09:00",
+ "generated_at_label": "12.11 20:09",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -57,8 +57,8 @@
   {
    "id": "sdk-01fb1c953aa7",
    "name": "오브맘 피부건강 면역톡톡 장건강 면역력증진 2g x 30포",
-   "price": 429,
-   "base_price": 429,
+   "price": 433,
+   "base_price": 433,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662127",
    "category": "기타",
@@ -71,7 +71,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-11T14:39:41+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -92,11 +92,15 @@
     [
      "2026-12-11T14:39:41+09:00",
      429
+    ],
+    [
+     "2026-12-11T20:09:06+09:00",
+     433
     ]
    ],
    "low": 400,
    "high": 1699,
-   "drop": 1270,
+   "drop": 1266,
    "drop_pct": 75,
    "best_price": false
   },
@@ -207,7 +211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T18:54:38+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -613,7 +617,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-11T15:35:22+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1093,7 +1097,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T08:29:16+09:00",
-   "last_seen": "2026-12-11T16:53:02+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -1405,7 +1409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-11T16:53:02+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1464,8 +1468,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T18:26:05+09:00",
+   "first_seen": "2026-12-11T20:09:06+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-11T18:26:05+09:00",
@@ -1525,7 +1529,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-11T15:35:22+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1743,7 +1747,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T18:54:38+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1773,7 +1777,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T18:54:38+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1931,7 +1935,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T16:11:14+09:00",
-   "last_seen": "2026-12-11T16:11:14+09:00",
+   "last_seen": "2026-12-11T20:09:06+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
