@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11T14:32:56+09:00",
- "generated_at_label": "12.11 14:32",
+ "generated_at": "2026-12-11T14:39:41+09:00",
+ "generated_at_label": "12.11 14:39",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
   "drops": 2,
-  "avg_drop": 81,
+  "avg_drop": 80,
   "min_price": 101,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
@@ -53,8 +53,8 @@
   {
    "id": "sdk-01fb1c953aa7",
    "name": "오브맘 피부건강 면역톡톡 장건강 면역력증진 2g x 30포",
-   "price": 410,
-   "base_price": 410,
+   "price": 429,
+   "base_price": 429,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662127",
    "category": "기타",
@@ -67,7 +67,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-11T10:42:21+09:00",
+   "last_seen": "2026-12-11T14:39:41+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -84,12 +84,16 @@
     [
      "2026-12-11T10:42:21+09:00",
      410
+    ],
+    [
+     "2026-12-11T14:39:41+09:00",
+     429
     ]
    ],
    "low": 400,
    "high": 1699,
-   "drop": 1289,
-   "drop_pct": 76,
+   "drop": 1270,
+   "drop_pct": 75,
    "best_price": false
   },
   {
@@ -169,7 +173,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T14:32:56+09:00",
+   "last_seen": "2026-12-11T14:39:41+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -387,7 +391,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-11T12:14:23+09:00",
+   "last_seen": "2026-12-11T14:39:41+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -721,7 +725,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "last_seen": "2026-12-11T14:39:41+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -811,7 +815,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T14:32:56+09:00",
-   "last_seen": "2026-12-11T14:32:56+09:00",
+   "last_seen": "2026-12-11T14:39:41+09:00",
    "history": [
     [
      "2026-12-11T14:12:21+09:00",
@@ -1081,7 +1085,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "last_seen": "2026-12-11T14:39:41+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1671,7 +1675,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T14:32:56+09:00",
+   "last_seen": "2026-12-11T14:39:41+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1701,7 +1705,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T14:32:56+09:00",
+   "last_seen": "2026-12-11T14:39:41+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2103,6 +2107,36 @@
    "history": [
     [
      "2026-12-11T05:51:34+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-8c0321c95622",
+   "name": "CJ 단팥 붕어빵 300g  SSG.COM",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://sitem.ssgcdn.com/01/50/84/item/1000554845001_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000554845001",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:39:41+09:00",
+   "history": [
+    [
+     "2026-12-11T14:39:41+09:00",
      9980
     ]
    ],
@@ -2533,6 +2567,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-42f26abe642b",
+   "name": "경양식돈까스 340g - SSG.COM",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/e5636c801f1771832580.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000586815976",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:39:41+09:00",
+   "history": [
+    [
+     "2026-12-11T14:39:41+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-90534e059c40",
    "name": "[농할] 해남 햇 호박고구마 5kg 한입(60g이하)",
    "price": 11500,
@@ -2699,7 +2763,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T14:32:56+09:00",
-   "last_seen": "2026-12-11T14:32:56+09:00",
+   "last_seen": "2026-12-11T14:39:41+09:00",
    "history": [
     [
      "2026-12-11T14:12:21+09:00",
@@ -2708,66 +2772,6 @@
    ],
    "low": 12857,
    "high": 12857,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-acf18b865992",
-   "name": "스파클 생수 2L 30병",
-   "price": 13350,
-   "base_price": 14990,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/8/5/8/2/5/sErfD/2619185825_220344753_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2619185825",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T14:32:56+09:00",
-   "history": [
-    [
-     "2026-12-11T14:32:56+09:00",
-     13350
-    ]
-   ],
-   "low": 13350,
-   "high": 13350,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-63d088bef03d",
-   "name": "액츠 실내건조 세탁세제 2.6L  SSG.COM",
-   "price": 13900,
-   "base_price": 13900,
-   "image": "https://sitem.ssgcdn.com/89/38/04/item/1000857043889_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000857043889%26siteNo%3D6001%26salestrNo%3D2068",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T14:12:21+09:00",
-   "history": [
-    [
-     "2026-12-11T14:12:21+09:00",
-     13900
-    ]
-   ],
-   "low": 13900,
-   "high": 13900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
