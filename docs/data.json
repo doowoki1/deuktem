@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11T12:43:52+09:00",
- "generated_at_label": "12.11 12:43",
+ "generated_at": "2026-12-11T14:12:21+09:00",
+ "generated_at_label": "12.11 14:12",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 3,
-  "avg_drop": 61,
+  "drops": 2,
+  "avg_drop": 81,
   "min_price": 100,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
@@ -89,40 +89,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-0d4b495db4ed",
-   "name": "저렴한 재활용 분리수거 비닐봉투 50매입",
-   "price": 3999,
-   "base_price": 18900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261118/b/1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D658843",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-27T19:12:48+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
-   "history": [
-    [
-     "2026-11-27T17:32:56+09:00",
-     4999
-    ],
-    [
-     "2026-12-08T06:00:29+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 4999,
-   "drop": 1000,
-   "drop_pct": 20,
-   "best_price": true
-  },
-  {
    "id": "sdk-647a83f92459",
    "name": "주방/욕실 모음전",
    "price": 499,
@@ -199,7 +165,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T12:43:52+09:00",
+   "last_seen": "2026-12-11T14:12:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -237,7 +203,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-11T06:22:24+09:00",
+   "last_seen": "2026-12-11T14:12:21+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -541,7 +507,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-11T10:42:21+09:00",
+   "last_seen": "2026-12-11T14:12:21+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -610,36 +576,6 @@
    ],
    "low": 3480,
    "high": 3480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f1ed6894dd07",
-   "name": "[10%+~10%+T11%]리르 뽑아쓰는 퀵마스크팩 체험특가 외 베스트1+1&메이크업/스킨케어/헤어바디 득템찬스",
-   "price": 3510,
-   "base_price": 3900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/1/1/4/6/1/pPgjp/4017611461_242738336.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4017611461",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T08:05:03+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
-   "history": [
-    [
-     "2026-12-09T04:05:41+09:00",
-     3510
-    ]
-   ],
-   "low": 3510,
-   "high": 3510,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -781,7 +717,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-11T12:43:52+09:00",
+   "last_seen": "2026-12-11T14:12:21+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -845,6 +781,36 @@
    "history": [
     [
      "2026-12-11T09:38:44+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d3ca670e9414",
+   "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
+   "price": 3999,
+   "base_price": 40000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/8.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662402%26amp%253Bmode%3Devent",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:12:21+09:00",
+   "history": [
+    [
+     "2026-12-11T14:12:21+09:00",
      3999
     ]
    ],
@@ -975,6 +941,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-bcaf80b15cca",
+   "name": "햇반 죽 골라담기",
+   "price": 4980,
+   "base_price": 4980,
+   "image": "https://img.cjthemarket.com/images/file/product/147/20260318111716348.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0003574",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:12:21+09:00",
+   "history": [
+    [
+     "2026-12-11T14:12:21+09:00",
+     4980
+    ]
+   ],
+   "low": 4980,
+   "high": 4980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-b0211ca0a6c4",
    "name": "킹스 믹스 넛츠 500g",
    "price": 4999,
@@ -991,7 +987,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-10T22:52:42+09:00",
+   "last_seen": "2026-12-11T14:12:21+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1081,7 +1077,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-11T12:14:23+09:00",
+   "last_seen": "2026-12-11T14:12:21+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1287,36 +1283,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-45fc0a93b286",
-   "name": "랩신 V3 토탈 포밍 핸드워시  SSG.COM",
-   "price": 6900,
-   "base_price": 6900,
-   "image": "https://sitem.ssgcdn.com/55/60/35/item/1000040356055_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000040356055%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T13:36:35+09:00",
-   "history": [
-    [
-     "2026-12-09T13:36:35+09:00",
-     6900
-    ]
-   ],
-   "low": 6900,
-   "high": 6900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-0ca2c5f3d5a2",
    "name": "[30%+추가5%][폴햄키즈 외] 블랙 프라이데이 맨투맨/베스트/점퍼/바지 외 100종",
    "price": 6930,
@@ -1393,7 +1359,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-11T09:38:44+09:00",
+   "last_seen": "2026-12-11T14:12:21+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1432,6 +1398,36 @@
    ],
    "low": 6999,
    "high": 6999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-4fe5e2df026a",
+   "name": "홈스타 욕실용 세정제 900ML 욕실청소용  SSG.COM",
+   "price": 7500,
+   "base_price": 7500,
+   "image": "https://sitem.ssgcdn.com/22/83/01/item/0000008018322_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008018322%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:12:21+09:00",
+   "history": [
+    [
+     "2026-12-11T14:12:21+09:00",
+     7500
+    ]
+   ],
+   "low": 7500,
+   "high": 7500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1671,7 +1667,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T12:43:52+09:00",
+   "last_seen": "2026-12-11T14:12:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1701,7 +1697,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T12:43:52+09:00",
+   "last_seen": "2026-12-11T14:12:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2173,36 +2169,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-6a401790d725",
-   "name": "지브라 남성 째즈인글러브 가죽장갑 (블랙)",
-   "price": 9999,
-   "base_price": 80000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261120/b/18.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659430",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T13:12:43+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
-   "history": [
-    [
-     "2026-12-09T12:55:46+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-23efcf96d2c7",
    "name": "엘르 여성 배색스웨이드 가죽장갑 (블랙)",
    "price": 9999,
@@ -2228,36 +2194,6 @@
    ],
    "low": 9999,
    "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-29f88d4895a6",
-   "name": "잘풀리는집 키친타월, 150매, 4+2롤, 2개",
-   "price": 10500,
-   "base_price": 15800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5873237737/B.jpg?879000000",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5873237737%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:33:32+09:00",
-   "last_seen": "2026-12-09T12:46:59+09:00",
-   "history": [
-    [
-     "2026-12-09T09:08:21+09:00",
-     10500
-    ]
-   ],
-   "low": 10500,
-   "high": 10500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2348,66 +2284,6 @@
    ],
    "low": 10600,
    "high": 10600,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ba25bee2f047",
-   "name": "한상궁김치 겉절이 2kg",
-   "price": 10630,
-   "base_price": 12500,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/1/1/0/5/3/0/ESgJW/2426110530_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2426110530%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-09T12:55:46+09:00",
-   "history": [
-    [
-     "2026-12-09T12:55:46+09:00",
-     10630
-    ]
-   ],
-   "low": 10630,
-   "high": 10630,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-588f06db8254",
-   "name": "썬리지 고당도 베트남 고산지 바나나 1.3kg 3봉 / 총4kg내외",
-   "price": 10710,
-   "base_price": 11640,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/9/7/1/3/8/4/GMOSV/7582971384_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7582971384",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T13:12:43+09:00",
-   "last_seen": "2026-12-09T13:12:43+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     10710
-    ]
-   ],
-   "low": 10710,
-   "high": 10710,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2553,6 +2429,36 @@
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-a9125cae51f6",
+   "name": "[품질보장] 호정가 하루영양바 (20개입) / 견과류 가득 프리미엄 뉴트리션바",
+   "price": 10900,
+   "base_price": 14530,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/4/9/8/7/4/6/uyZin/7767498746_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7767498746%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:12:21+09:00",
+   "history": [
+    [
+     "2026-12-11T14:12:21+09:00",
      10900
     ]
    ],
@@ -2768,6 +2674,96 @@
    ],
    "low": 12130,
    "high": 12130,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12857,
+   "base_price": 12857,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:12:21+09:00",
+   "history": [
+    [
+     "2026-12-11T14:12:21+09:00",
+     12857
+    ]
+   ],
+   "low": 12857,
+   "high": 12857,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-63d088bef03d",
+   "name": "액츠 실내건조 세탁세제 2.6L  SSG.COM",
+   "price": 13900,
+   "base_price": 13900,
+   "image": "https://sitem.ssgcdn.com/89/38/04/item/1000857043889_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000857043889%26siteNo%3D6001%26salestrNo%3D2068",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:12:21+09:00",
+   "history": [
+    [
+     "2026-12-11T14:12:21+09:00",
+     13900
+    ]
+   ],
+   "low": 13900,
+   "high": 13900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2784bf8255b1",
+   "name": "[리퍼상품] 비스카 저전력 스탠드 에어서큘레이터 VK-SF1000PB",
+   "price": 17900,
+   "base_price": 57200,
+   "image": "http://www.eyoumall.co.kr/shop/img/goods626742.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D626742",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:12:21+09:00",
+   "history": [
+    [
+     "2026-12-11T14:12:21+09:00",
+     17900
+    ]
+   ],
+   "low": 17900,
+   "high": 17900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
