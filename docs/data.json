@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T14:39:41+09:00",
- "generated_at_label": "12.11 14:39",
+ "generated_at": "2026-12-11T14:44:56+09:00",
+ "generated_at_label": "12.11 14:44",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -173,7 +173,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T14:39:41+09:00",
+   "last_seen": "2026-12-11T14:44:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -725,7 +725,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-11T14:39:41+09:00",
+   "last_seen": "2026-12-11T14:44:56+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -815,7 +815,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T14:32:56+09:00",
-   "last_seen": "2026-12-11T14:39:41+09:00",
+   "last_seen": "2026-12-11T14:44:56+09:00",
    "history": [
     [
      "2026-12-11T14:12:21+09:00",
@@ -964,8 +964,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "first_seen": "2026-12-11T14:44:56+09:00",
+   "last_seen": "2026-12-11T14:44:56+09:00",
    "history": [
     [
      "2026-12-11T14:12:21+09:00",
@@ -1675,7 +1675,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T14:39:41+09:00",
+   "last_seen": "2026-12-11T14:44:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1705,7 +1705,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T14:39:41+09:00",
+   "last_seen": "2026-12-11T14:44:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2747,31 +2747,31 @@
    "best_price": true
   },
   {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12857,
-   "base_price": 12857,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
+   "id": "sdk-801d9df59570",
+   "name": "[천안호두과자 본점] 수제 앙버터 우리밀 호두과자 20개 당일생산 100% 천연버터",
+   "price": 12800,
+   "base_price": 16000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/1/7/7/4/3/QHHgo/7807817743_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7807817743%3FtrTypeCd%3D42",
+   "category": "식품",
    "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "2026-12-11T14:32:56+09:00",
-   "last_seen": "2026-12-11T14:39:41+09:00",
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:44:56+09:00",
    "history": [
     [
-     "2026-12-11T14:12:21+09:00",
-     12857
+     "2026-12-11T14:44:56+09:00",
+     12800
     ]
    ],
-   "low": 12857,
-   "high": 12857,
+   "low": 12800,
+   "high": 12800,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
