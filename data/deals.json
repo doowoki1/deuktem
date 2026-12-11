@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T16:53:02+09:00",
- "generated_at_label": "12.11 16:53",
+ "generated_at": "2026-12-11T18:26:05+09:00",
+ "generated_at_label": "12.11 18:26",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -117,7 +117,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-11T16:11:14+09:00",
+   "last_seen": "2026-12-11T18:26:05+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -193,8 +193,8 @@
   {
    "id": "reco-1cfd8902a445",
    "name": "[50% 할인] 일본 eSIM 무제한 데이터｜Softbank / KDDI",
-   "price": 632,
-   "base_price": 1265,
+   "price": 639,
+   "base_price": 1279,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_121004%2F20260821090357_tL8OO%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F121004-unlimited-data-esim-japan",
    "category": "여행",
@@ -207,7 +207,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T16:53:02+09:00",
+   "last_seen": "2026-12-11T18:26:05+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -220,11 +220,15 @@
     [
      "2026-12-11T00:20:55+09:00",
      632
+    ],
+    [
+     "2026-12-11T18:26:05+09:00",
+     639
     ]
    ],
    "low": 630,
-   "high": 633,
-   "drop": 1,
+   "high": 639,
+   "drop": 0,
    "drop_pct": 0,
    "best_price": false
   },
@@ -1029,7 +1033,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "last_seen": "2026-12-11T18:26:05+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1431,7 +1435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-11T02:40:51+09:00",
+   "last_seen": "2026-12-11T18:26:05+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -1440,6 +1444,36 @@
    ],
    "low": 6999,
    "high": 6999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d0597265d307",
+   "name": "[젤리스푼] 키즈 겨울 패션 총집합 기모/스누피/디즈니/상하복/티셔츠/원피스/팬츠/바지/레깅스/점퍼/아우터/스키복/스커트/콜라보/등원룩/겨울신상",
+   "price": 7400,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/1/5/6/2/1/0/SCeOy/1007156210_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1007156210",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T18:26:05+09:00",
+   "history": [
+    [
+     "2026-12-11T18:26:05+09:00",
+     7400
+    ]
+   ],
+   "low": 7400,
+   "high": 7400,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1569,7 +1603,7 @@
    "name": "스파클 생수 1L 24병",
    "price": 7930,
    "base_price": 8900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/9/3/0/9/9/ygOxr/7529793099_243072738_05.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/9/3/0/9/9/wecpN/7529793099_244951550_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7529793099%3FtrTypeCd%3D42",
    "category": "기타",
    "keyword": "",
@@ -1580,8 +1614,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T02:40:51+09:00",
+   "first_seen": "2026-12-11T18:26:05+09:00",
+   "last_seen": "2026-12-11T18:26:05+09:00",
    "history": [
     [
      "2026-12-11T02:40:51+09:00",
@@ -1611,7 +1645,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-11T16:18:56+09:00",
+   "last_seen": "2026-12-11T18:26:05+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1709,7 +1743,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T16:53:02+09:00",
+   "last_seen": "2026-12-11T18:26:05+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1739,7 +1773,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T16:53:02+09:00",
+   "last_seen": "2026-12-11T18:26:05+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2646,8 +2680,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T14:39:41+09:00",
+   "first_seen": "2026-12-11T18:26:05+09:00",
+   "last_seen": "2026-12-11T18:26:05+09:00",
    "history": [
     [
      "2026-12-11T14:39:41+09:00",
@@ -2741,36 +2775,6 @@
    "history": [
     [
      "2026-12-10T11:33:31+09:00",
-     11980
-    ]
-   ],
-   "low": 11980,
-   "high": 11980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-11975438c376",
-   "name": "[1+1]백설 알리오올리오 파스타소스 430G",
-   "price": 11980,
-   "base_price": 23960,
-   "image": "https://img.cjthemarket.com/images/file/product/807/20260616105844160.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230020%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D6",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T12:43:52+09:00",
-   "last_seen": "2026-12-11T16:18:56+09:00",
-   "history": [
-    [
-     "2026-12-11T04:30:25+09:00",
      11980
     ]
    ],
