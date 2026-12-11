@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import os
@@ -252,6 +253,130 @@ def plat_label(item: dict) -> str:
     return item.get("platform_label") or PLAT_NAMES.get(plat, plat.upper())
 
 
+
+DEAL_MAP: dict[str, str] = {}
+
+
+def deal_slug(item: dict) -> str:
+    key = str(item.get("id") or item.get("name") or "")
+    return "deal-" + hashlib.md5(key.encode("utf-8")).hexdigest()[:12] + ".html"
+
+
+PRICE_CSS = (".reference-price{margin:7px 0 13px;padding:0;border:0;background:none;overflow:hidden}"
+ ".reference-line{display:flex;align-items:baseline;gap:7px;row-gap:3px;flex-wrap:wrap;line-height:1.45}"
+ ".reference-current{font-size:28px;font-weight:800;letter-spacing:-.7px;color:#151515;white-space:nowrap}"
+ ".reference-original{font-size:17px;font-weight:400;color:#99999e;text-decoration-thickness:1px;white-space:nowrap}"
+ ".reference-saving{font-size:16px;font-weight:600;color:#e33f43;margin-top:4px;letter-spacing:-.3px}"
+ ".reference-note{font-size:11px;line-height:1.5;color:#8a8a8f;margin-top:3px}"
+ ".sp{width:96px;height:18px;color:#8C9A91}.sp polyline{fill:none;stroke:currentColor;stroke-width:1.5;vector-effect:non-scaling-stroke}"
+ ".chg{display:inline-flex;align-items:center;font-size:11px;font-weight:800;border-radius:5px;padding:1px 5px}"
+ ".chg.down{color:#0b6b45;background:#e6f4eb}.chg.up{color:#a8482f;background:#fbeee9}")
+
+DEAL_CSS = (".dwrap{max-width:900px;margin:0 auto;padding:26px 18px 44px}"
+ ".dcrumb{font-size:12px;color:#64736b;margin-bottom:16px}.dcrumb a{color:#0b4a3b;font-weight:700}"
+ ".dgrid{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:start}"
+ "@media(max-width:640px){.dgrid{grid-template-columns:1fr}}"
+ ".dimg{border:1px solid #e1e8e3;border-radius:14px;background:#fff;overflow:hidden;min-height:220px;display:flex;align-items:center;justify-content:center}"
+ ".dimg img{max-width:100%;max-height:340px;object-fit:contain}"
+ ".dh1{font-size:20px;line-height:1.5;margin:2px 0 10px;letter-spacing:-.3px}"
+ ".dcta{display:inline-block;background:#0B4A3B;color:#fff;font-weight:800;padding:13px 20px;border-radius:10px;margin-top:8px;font-size:15px}"
+ ".dmeta{font-size:12px;color:#64736b;margin-top:10px}"
+ ".dspark{display:flex;align-items:center;gap:8px;margin-top:4px;font-size:11px;color:#64736b}"
+ ".dsec{margin-top:28px;border-top:1px solid #e1e8e3;padding-top:16px;font-size:13.5px;line-height:1.75;color:#3d4a43}"
+ ".dsec h2{font-size:15px;margin:0 0 8px}"
+ ".dsec a{color:#0b4a3b;font-weight:700}"
+ ".dfoot{margin-top:32px;border-top:1px solid #e1e8e3;padding-top:12px;font-size:11px;color:#8a948e;line-height:1.8}")
+
+
+def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
+              cat_name: str, cat_href: str) -> str:
+    """상품 1건짜리 랜딩 페이지. 검색 롱테일(상품명 검색) 유입용 — hotdeal.dad /deal/ID 대응."""
+    name = str(item.get("name") or "")
+    pricing, rate = price_panel(item)
+    price = to_int(item.get("price"))
+    mall = plat_label(item)
+    seen = (item.get("last_seen") or "")[11:16] or at.strftime("%H:%M")
+    short = name if len(name) <= 38 else name[:37] + "…"
+    title = f"{short} 최저가 특가 — {site_name}"
+    desc = (f"{short} {won(price)}원" + (f"({rate:g}% 할인)" if rate else "")
+            + f" · {mall} 핫딜 — 가격 이력·최저가는 {site_name}")
+    if len(desc) > 80:
+        desc = desc[:79] + "…"
+    img = str(item.get("image") or "")
+    og_img = img if img.startswith("https://") else base + "assets/og-cover.png"
+    url = str(item.get("url") or base)
+    canon = base + deal_slug(item)
+    low = to_int(item.get("low")) or price
+    high = to_int(item.get("high")) or to_int(item.get("base_price")) or price
+    chg = change_badge(item)
+    ld = {"@context": "https://schema.org", "@type": "Product", "name": name,
+          "image": ([og_img] if og_img.startswith("https://") else []),
+          "offers": {"@type": "Offer", "price": str(price), "priceCurrency": "KRW",
+                     "availability": "https://schema.org/InStock", "url": url}}
+    ld_s = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    orig = to_int(item.get("original_price")) or (to_int(item.get("base_price")) if item.get("source") == "adpick_sdk" else 0)
+    why = (f"이 상품의 현재가는 <b>{won(price)}원</b>이며 정가 {won(orig)}원 대비 {rate:g}% 내려간 시점입니다."
+           if orig > price else
+           f"이 상품의 현재가는 <b>{won(price)}원</b>이며, 48시간 관측 최저가는 {won(low)}원입니다.")
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{ESC(title)}</title>
+<meta name="description" content="{ESC(desc)}">
+<link rel="canonical" href="{ESC(canon)}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B4A3B">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="{ESC(title)}">
+<meta property="og:description" content="{ESC(desc)}">
+<meta property="og:type" content="product">
+<meta property="og:url" content="{ESC(canon)}">
+<meta property="og:site_name" content="{ESC(site_name)}">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="{ESC(og_img)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{ESC(title)}">
+<meta name="twitter:description" content="{ESC(desc)}">
+<meta name="twitter:image" content="{ESC(og_img)}">
+<script type="application/ld+json">{ld_s}</script>
+<meta name="google-site-verification" content="zXdcn_uuIMezFVBJylEO6_gY6u99-Y6v-V8RSkiqMLI">
+<meta name="naver-site-verification" content="df82cb86277613c4417d81f0bc88b224831c542a">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+{css}
+{PRICE_CSS}
+{DEAL_CSS}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><p>이 페이지는 <b>쿠팡파트너스 및 애드픽 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준입니다.</p></div></div>
+<main class="dwrap">
+  <nav class="dcrumb"><a href="/">득템 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a></nav>
+  <div class="dgrid">
+    <div class="dimg"><img src="{ESC(img or base + 'assets/og-cover.png')}" alt="{ESC(name)}" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>
+    <div>
+      <h1 class="dh1">{ESC(name)}</h1>
+      {pricing}
+      <div class="dspark">{spark(item.get("history"))} {chg} <span>48시간 관측 최저 {won(low)}원 · 최고 {won(high)}원</span></div>
+      <a class="dcta" href="{ESC(url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 최저가 확인하기 →</a>
+      <div class="dmeta">{ESC(mall)} · {seen} KST 확인 · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
+    </div>
+  </div>
+  <section class="dsec">
+    <h2>{ESC(short)} — 지금 얼마까지 내려왔나?</h2>
+    <p>{ESC(site_name)}은 쿠팡 골드박스와 11번가·SSG·CJ ONSTYLE·알리익스프레스 등 제휴몰의 <b>핫딜·최저가 특가</b>를 매시간 자동 수집합니다. {why}</p>
+    <p>가격은 수집 시점 기준이며 이후 변동될 수 있습니다. <a href="/">오늘의 핫딜 전체 보기</a> · <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a></p>
+  </section>
+  <div class="dfoot">상품 링크는 제휴 링크이며 구매 시 운영자가 수수료를 받습니다(판매처 부담 — 방문자 결제가는 동일).<br>
+  사업자등록번호 441-06-03229 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com</div>
+</main>
+</body>
+</html>
+"""
+
+
 def card(item: dict, eager: bool = False) -> str:
     badge, sub = label_for(item)
     plat = item.get("platform") or "coupang"
@@ -268,6 +393,9 @@ def card(item: dict, eager: bool = False) -> str:
         flags.append("<span>무료배송</span>")
     flags.append(f'<span class="mono">{seen} 확인</span>')
     meta = '<span class="sepdot"></span>'.join(flags)
+    dh = DEAL_MAP.get(str(item.get("id") or ""))
+    if dh:
+        meta += f'<span class="sepdot"></span><a class="deallink" href="{ESC(dh)}">상세·가격이력</a>'
 
     pricing, drop = price_panel(item)
     sale_badge = f'<span class="reference-badge num">{drop:g}% 특가</span>' if drop else ""
@@ -498,6 +626,11 @@ def main() -> int:
     # 고정(pinned) 수동 항목을 맨 앞에, 나머지는 API 수집분 뒤에 붙인다.
     items = [i for i in manual_items if i["pinned"]] + api_items + [i for i in manual_items if not i["pinned"]]
 
+    # 카드 렌더 전에 딜 페이지 주소를 확정 (빌드마다 id 기반 해시로 안정적)
+    DEAL_MAP.clear()
+    for _i in items:
+        DEAL_MAP[str(_i.get("id") or "")] = deal_slug(_i)
+
     if not items and not args.demo_preview:
         print("[fail] data/deals.json 에 상품이 없습니다. collect.py 를 먼저 실행하세요.")
         return 1
@@ -583,6 +716,7 @@ def main() -> int:
         cat_counts[i.get("category") or "기타"] = cat_counts.get(i.get("category") or "기타", 0) + 1
     # URL 고정 방식: config.yaml categories 목록을 그대로 사용 (건수와 무관, 항상 생성)
     cat_pages = list(cfg.get("categories") or [])
+    cat_href_map: dict[str, str] = {}
     cat_urls: list[str] = []
     for cname in cat_pages:
         slug = re.sub(r"[^\w-]", "", cname) or f"cat{abs(hash(cname)) % 1000}"
@@ -627,6 +761,7 @@ def main() -> int:
             cat_page = cat_page.replace(k, v)
         (out / f"cat-{slug}.html").write_text(cat_page, encoding="utf-8")
         cat_urls.append(f"cat-{slug}.html")
+        cat_href_map[cname] = f"cat-{slug}.html"
 
     # 카테고리 페이지 내부 링크 (크롤러 발견 경로 확보 — sitemap만 의존하지 않음)
     cat_nav = "".join(
@@ -640,6 +775,16 @@ def main() -> int:
         fp = out / u
         if fp.is_file():
             fp.write_text(fp.read_text(encoding="utf-8").replace("{{CAT_NAV}}", cat_nav), encoding="utf-8")
+    # ---- 개별 상품 페이지(딜 랜딩): 상품명 롱테일 검색 유입용 ----
+    deal_urls: list[str] = []
+    for i in items:
+        slug = DEAL_MAP.get(str(i.get("id") or "")) or deal_slug(i)
+        cname = i.get("category") or "기타"
+        (out / slug).write_text(
+            deal_page(i, base, css, at, site.get("name", "득템"), cname, cat_href_map.get(cname, "")),
+            encoding="utf-8")
+        deal_urls.append(slug)
+
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
 
@@ -657,6 +802,11 @@ def main() -> int:
             f"  <url><loc>{quote(base + u, safe=':/')}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
             "<changefreq>hourly</changefreq><priority>0.8</priority></url>\n"
             for u in cat_urls
+        )
+        + "".join(
+            f"  <url><loc>{quote(base + u, safe=':/')}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
+            "<changefreq>hourly</changefreq><priority>0.6</priority></url>\n"
+            for u in deal_urls
         )
         + "</urlset>\n", encoding="utf-8")
     _burl = str((site.get("base_url") or "")).strip()

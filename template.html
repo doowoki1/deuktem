@@ -35,6 +35,7 @@
 {{CSS}}
 
   /* ---- build-specific additions ---- */  .catnav{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.catnav a{font-size:12px;color:var(--faint);background:rgba(255,255,255,.06);padding:3px 8px;border-radius:6px}
+  .deallink{color:#0b4a3b;font-weight:700;text-decoration:underline;text-underline-offset:2px;font-size:10.5px}
   /* ---- visitor card ---- */
   .vsec{margin-top:26px}
   .vtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
@@ -210,6 +211,14 @@
       {{PLAT_FILTERS}}
     </div>
 
+    <div class="filters" id="priceFilters" role="group" aria-label="가격대">
+      <button data-prange="all" aria-pressed="true">전체 가격</button>
+      <button data-prange="0-10000" aria-pressed="false">1만원 이하</button>
+      <button data-prange="10000-30000" aria-pressed="false">1만~3만원</button>
+      <button data-prange="30000-100000" aria-pressed="false">3만~10만원</button>
+      <button data-prange="100000-0" aria-pressed="false">10만원 이상</button>
+    </div>
+
     <div class="noresult" id="noResult" hidden>조건에 맞는 특가가 없습니다. 검색어나 필터를 바꿔 보세요.</div>
     <div class="grid" id="grid">
 {{CARDS}}
@@ -295,7 +304,7 @@
   var grid = document.getElementById("grid");
   var cards = [].slice.call(grid.querySelectorAll(".card"));
   var countEl = document.getElementById("dealCount");
-  var state = {filter:"all", plat:"all", sort:"drop", q:""};
+  var state = {filter:"all", plat:"all", sort:"drop", q:"", prange:"all"};
 
   // 화면 약 900px 전부터 미리 불러오기
   function loadImage(img){
@@ -360,8 +369,12 @@
     cards.forEach(function(c){
       var okCat = state.filter === "all" || c.dataset.cat === state.filter;
       var okPlat = state.plat === "all" || c.dataset.plat === state.plat;
+      var okPrice = state.prange === "all" || (function(){
+        var t = state.prange.split("-"), mn = +t[0], mx = +t[1], v = +c.dataset.price || 0;
+        return v >= mn && (mx === 0 || v < mx);
+      })();
       var okQ = !state.q || (c.querySelector(".ctitle").textContent + " " + (c.dataset.cat||"")).toLowerCase().indexOf(state.q) > -1;
-      var show = okCat && okPlat && okQ;
+      var show = okCat && okPlat && okQ && okPrice;
       c.style.display = show ? "" : "none";
       if(show) shown++;
     });
@@ -390,6 +403,13 @@
       document.querySelectorAll("#platFilters button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
       b.setAttribute("aria-pressed","true");
       state.plat = b.dataset.plat; apply();
+    });
+  });
+  document.querySelectorAll("#priceFilters button").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll("#priceFilters button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+      b.setAttribute("aria-pressed","true");
+      state.prange = b.dataset.prange; apply();
     });
   });
   document.querySelectorAll(".sortbox button").forEach(function(b){
@@ -429,6 +449,7 @@
     if(state.filter !== "all") p.set("cat", state.filter);
     if(state.plat !== "all") p.set("plat", state.plat);
     if(state.sort !== "drop") p.set("sort", state.sort);
+    if(state.prange !== "all") p.set("price", state.prange);
     if(state.q) p.set("q", state.q);
     var qs = p.toString();
     history.replaceState(null, "", qs ? "?" + qs : location.pathname);
@@ -443,6 +464,7 @@
     pick("#catFilters button", "data-filter", p.get("cat"));
     pick("#platFilters button", "data-plat", p.get("plat"));
     pick(".sortbox button", "data-sort", p.get("sort"));
+    pick("#priceFilters button", "data-prange", p.get("price"));
     var q = p.get("q");
     if(q){ var inp = document.getElementById("q"); inp.value = q; state.q = q.toLowerCase(); }
   }
