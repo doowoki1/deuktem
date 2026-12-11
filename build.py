@@ -462,6 +462,39 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 """
 
 
+
+LP_DISC = "링크프라이스 제휴 링크이며 이용·구매 발생 시 운영자가 커미션을 받습니다(판매처 부담)."
+
+
+def partners_section(cat_order: list[str]) -> str:
+    """링크프라이스 승인 머천트(data/linkprice.json) → 제휴몰 바로가기 섹션."""
+    try:
+        rows = json.loads((ROOT / "data" / "linkprice.json").read_text(encoding="utf-8"))
+    except Exception:
+        rows = []
+    order = ["여행/티켓", "종합쇼핑몰", "가전/디지털/IT", "패션", "식품", "뷰티", "도서/문화", "금융", "생활/인테리어", "유아/아동", "교육", "건강", "기타"]
+    cats: dict[str, list[dict]] = {}
+    for r in rows:
+        cats.setdefault(r.get("cat") or "기타", []).append(r)
+    blocks = []
+    for c in order:
+        items = cats.get(c)
+        if not items:
+            continue
+        chips = "".join(
+            f'<a class="lpchip" href="{ESC(m["link"])}" target="_blank" rel="nofollow sponsored noopener">'
+            f'{ESC(m["name"])}{('<em>' + ESC(m["comm"]) + '</em>') if m.get("comm") else ""}</a>'
+            for m in items
+        )
+        blocks.append(f'<div class="lprow"><h4>{ESC(c)} <span>{len(items)}개</span></h4><div class="lpchips">{chips}</div></div>')
+    if not blocks:
+        return ""
+    return ('<section class="lpsec" id="partners"><div class="eyebrow"><span class="pip"></span>Partners</div>'
+            '<h2>제휴몰 바로가기</h2>'
+            '<p class="lpdesc">링크프라이스를 통해 공식 제휴 중인 쇼핑몰·여행 플랫폼입니다. 아래 배지를 누르면 각 판매처로 바로 이동하며, 이용·구매 발생 시 운영자가 커미션을 받습니다(방문자 결제 가격은 동일).</p>'
+            + "".join(blocks) + '</section>')
+
+
 def card(item: dict, eager: bool = False, hot: bool = False) -> str:
     badge, sub = label_for(item)
     plat = item.get("platform") or "coupang"
@@ -749,6 +782,7 @@ def main() -> int:
     )
 
     hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: -(x.get("drop_pct") or 0))[:8]}
+    lp_partners = partners_section(list(cfg.get("categories") or []))
     base = _site_base(site)
     page_title = f"{site.get('name','득템')} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
     og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 매시간 자동 수집해 하락폭 큰 순으로 보여줍니다. "
@@ -790,6 +824,7 @@ def main() -> int:
                f'<div class="k">직접 등록</div></div>' if manual_items else "")
         ),
         "{{DATA_JSON}}": json.dumps(data, ensure_ascii=False).replace("</", "<\\/"),
+        "{{PARTNERS}}": lp_partners,
     }
 
     repl.update(visitor_card(at, base))
