@@ -462,7 +462,7 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 """
 
 
-def card(item: dict, eager: bool = False) -> str:
+def card(item: dict, eager: bool = False, hot: bool = False) -> str:
     badge, sub = label_for(item)
     plat = item.get("platform") or "coupang"
     pcls = plat if plat in PLAT_CLASS else "other"
@@ -484,6 +484,7 @@ def card(item: dict, eager: bool = False) -> str:
 
     pricing, drop = price_panel(item)
     sale_badge = f'<span class="reference-badge num">{drop:g}% 특가</span>' if drop else ""
+    hot_badge = '<span class="hotbadge num">HOT</span>' if hot else ""
     if item.get("manual"):
         tail = item.get("ends_label") or "직접 확인"
         sparkrow = (
@@ -509,7 +510,7 @@ def card(item: dict, eager: bool = False) -> str:
             <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
             <img {image_attrs} alt="{ESC(item['name'])}" decoding="async" referrerpolicy="no-referrer">{fallback}
             <span class="pbadge {pcls}"><i></i>{pname}</span>
-            {sale_badge}
+            {sale_badge}{hot_badge}
           </div>
           <div class="cbody">
             <p class="ctitle">{ESC(item['name'])}</p>
@@ -747,6 +748,7 @@ def main() -> int:
         for i in items[:9]
     )
 
+    hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: -(x.get("drop_pct") or 0))[:8]}
     base = _site_base(site)
     page_title = f"{site.get('name','득템')} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
     og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 매시간 자동 수집해 하락폭 큰 순으로 보여줍니다. "
@@ -768,7 +770,7 @@ def main() -> int:
         "{{NOTE}}": ESC(data.get("note") or ""),
         "{{CARD_COUNT}}": f"{len(items)}건",
         "{{HERO}}": hero(top) if top else "",
-        "{{CARDS}}": "\n".join(card(i, eager=n < 8) for n, i in enumerate(items)) if items else '<p class="empty">표시할 특가가 없습니다. 다음 수집을 기다려 주세요.</p>',
+        "{{CARDS}}": "\n".join(card(i, eager=n < 8, hot=str(i.get("id")) in hot_ids) for n, i in enumerate(items)) if items else '<p class="empty">표시할 특가가 없습니다. 다음 수집을 기다려 주세요.</p>',
         "{{RANKS}}": ranks(items) if items else "",
         "{{TICKER}}": tick + tick if tick else "",
         "{{PLAT_FILTERS}}": "".join(
@@ -830,7 +832,7 @@ def main() -> int:
             "{{CARD_COUNT}}": f"{len(subset)}건",
             "{{COUNT}}": str(len(subset)),
             "{{HERO}}": hero(subset[0]) if subset else "",
-            "{{CARDS}}": "\n".join(card(i, eager=n < 8) for n, i in enumerate(subset)) if subset else '<p class="empty">표시할 특가가 없습니다.</p>',
+            "{{CARDS}}": "\n".join(card(i, eager=n < 8, hot=str(i.get("id")) in hot_ids) for n, i in enumerate(subset)) if subset else '<p class="empty">표시할 특가가 없습니다.</p>',
             "{{RANKS}}": ranks(subset) if subset else "",
             "{{TICKER}}": tick,
             "{{PLAT_FILTERS}}": "".join(

@@ -35,7 +35,14 @@
 {{CSS}}
 
   /* ---- build-specific additions ---- */  .catnav{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.catnav a{font-size:12px;color:var(--faint);background:rgba(255,255,255,.06);padding:3px 8px;border-radius:6px}
-  .deallink{color:#0b4a3b;font-weight:700;text-decoration:underline;text-underline-offset:2px;font-size:10.5px}
+  .deallink{display:inline-flex;align-items:center;background:#0B4A3B;color:#fff;border-radius:20px;padding:3px 9px;font-size:10px;font-weight:800;text-decoration:none;letter-spacing:-.2px}
+  .deallink:hover{background:#0d5a48}
+  .card .meta{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:10px}
+  .card .meta .sepdot{display:none}
+  .card .meta .mono,.card .meta .ship,.card .meta>span:not(.sepdot){display:inline-flex;align-items:center;background:#EFF6F1;color:#0B4A3B;border-radius:20px;padding:3px 8px;font-size:10px;font-weight:700;letter-spacing:-.1px}
+  .card .meta .mono{font-variant-numeric:tabular-nums}
+  .stat .v{color:#fff}.stat .v small{color:#fff}.stat .k{color:rgba(255,255,255,.78)}
+  .hotbadge{position:absolute;bottom:10px;right:10px;z-index:2;background:#D8F25E;color:#0B4A3B;border-radius:6px;font-size:12px;font-weight:800;padding:4px 8px;letter-spacing:-.2px;box-shadow:0 2px 6px #133c2c22}
   /* ---- visitor card ---- */
   .vsec{margin-top:26px}
   .vtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
