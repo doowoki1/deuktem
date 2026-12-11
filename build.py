@@ -468,8 +468,8 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 LP_DISC = "링크프라이스 제휴 링크이며 이용·구매 발생 시 운영자가 커미션을 받습니다(판매처 부담)."
 
 
-def partners_section(cat_order: list[str]) -> str:
-    """링크프라이스 승인 머천트(data/linkprice.json) → 제휴몰 바로가기 섹션."""
+def partners_section() -> str:
+    """링크프라이스 승인 머천트(data/linkprice.json) → 로고 타일형 제휴몰 섹션."""
     try:
         rows = json.loads((ROOT / "data" / "linkprice.json").read_text(encoding="utf-8"))
     except Exception:
@@ -478,23 +478,44 @@ def partners_section(cat_order: list[str]) -> str:
     cats: dict[str, list[dict]] = {}
     for r in rows:
         cats.setdefault(r.get("cat") or "기타", []).append(r)
+
+    def tile(m: dict) -> str:
+        name = str(m.get("name") or "")
+        site = str(m.get("site") or "")
+        dom = ""
+        mm = re.match(r"https?://([^/]+)", site)
+        if mm:
+            dom = mm.group(1).replace("www.", "")
+        initial = name[:1] if name else "?"
+        comm = ('<em>' + ESC(m["comm"]) + '</em>') if m.get("comm") else ""
+        logo = ""
+        if dom:
+            logo = "https://www.google.com/s2/favicons?domain=" + dom + "&sz=64"
+        if not logo:
+            return ('<a class="lpchip" href="' + ESC(m["link"]) + '" target="_blank" rel="nofollow sponsored noopener" title="' + ESC(name) + '">'
+                    '<span class="lplogo"><span class="lplogo-f">' + ESC(initial) + '</span></span>'
+                    '<span class="lpnm">' + ESC(name) + '</span>' + comm + '</a>')
+        onerr = "this.style.display='none';this.nextElementSibling.style.display='flex'"
+        return ('<a class="lpchip" href="' + ESC(m["link"]) + '" target="_blank" rel="nofollow sponsored noopener" title="' + ESC(name) + '">'
+                '<span class="lplogo"><img src="' + ESC(logo) + '" alt="' + ESC(name) + '" loading="lazy" decoding="async" '
+                'referrerpolicy="no-referrer" onerror="' + onerr + '">'
+                '<span class="lplogo-f" style="display:none">' + ESC(initial) + '</span></span>'
+                '<span class="lpnm">' + ESC(name) + '</span>' + comm + '</a>')
+
     blocks = []
     for c in order:
         items = cats.get(c)
         if not items:
             continue
-        chips = "".join(
-            f'<a class="lpchip" href="{ESC(m["link"])}" target="_blank" rel="nofollow sponsored noopener">'
-            f'{ESC(m["name"])}{('<em>' + ESC(m["comm"]) + '</em>') if m.get("comm") else ""}</a>'
-            for m in items
-        )
-        blocks.append(f'<div class="lprow"><h4>{ESC(c)} <span>{len(items)}개</span></h4><div class="lpchips">{chips}</div></div>')
+        tiles = "".join(tile(m) for m in items)
+        blocks.append(f'<div class="lprow"><h4>{ESC(c)} <span>{len(items)}개</span></h4><div class="lpchips">{tiles}</div></div>')
     if not blocks:
         return ""
     return ('<section class="lpsec" id="partners"><div class="eyebrow"><span class="pip"></span>Partners</div>'
-            '<h2>제휴몰 바로가기 <span class="lpcnt">'+str(len(rows))+'개</span></h2>'
-            '<p class="lpdesc">링크프라이스를 통해 공식 제휴 중인 쇼핑몰·여행 플랫폼입니다. 아래 배지를 누르면 각 판매처로 바로 이동하며, 이용·구매 발생 시 운영자가 커미션을 받습니다(방문자 결제 가격은 동일).</p>'
-            + ''.join(blocks) + '<button class="lpmore" id="lpMore" type="button">전체 제휴몰 펼치기 ▼</button></section>')
+            f'<h2>제휴몰 바로가기 <span class="lpcnt">{len(rows)}개</span></h2>'
+            '<p class="lpdesc">링크프라이스를 통해 공식 제휴 중인 쇼핑몰·여행 플랫폼입니다. 로고를 누르면 각 판매처로 바로 이동하며, 이용·구매 발생 시 운영자가 커미션을 받습니다(방문자 결제 가격은 동일).</p>'
+            + "".join(blocks)
+            + '<button class="lpmore" id="lpMore" type="button">전체 제휴몰 펼치기 ▼</button></section>')
 
 
 def card(item: dict, eager: bool = False, hot: bool = False) -> str:
@@ -788,7 +809,7 @@ def main() -> int:
     )
 
     hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: -(x.get("drop_pct") or 0))[:8]}
-    lp_partners = partners_section(list(cfg.get("categories") or []))
+    lp_partners = partners_section()
     base = _site_base(site)
     page_title = f"{site.get('name','득템')} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
     og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 매시간 자동 수집해 하락폭 큰 순으로 보여줍니다. "
