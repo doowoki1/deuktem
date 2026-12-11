@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T20:40:04+09:00",
- "generated_at_label": "12.11 20:40",
+ "generated_at": "2026-12-11T21:57:22+09:00",
+ "generated_at_label": "12.11 21:57",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -211,7 +211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T20:40:04+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -283,7 +283,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-10T22:07:26+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -433,7 +433,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-11T15:08:57+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -557,7 +557,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-11T15:57:09+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -587,7 +587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-11T20:40:04+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1067,7 +1067,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-11T18:26:05+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1166,6 +1166,36 @@
    ],
    "low": 5315,
    "high": 5315,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-513d9c51c43f",
+   "name": "델몬트 오렌지주스 1.5L  SSG.COM",
+   "price": 5380,
+   "base_price": 5380,
+   "image": "https://sitem.ssgcdn.com/75/38/61/item/0000006613875_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000006613875%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T21:57:22+09:00",
+   "history": [
+    [
+     "2026-12-11T21:57:22+09:00",
+     5380
+    ]
+   ],
+   "low": 5380,
+   "high": 5380,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1589,7 +1619,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-11T20:09:06+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1837,7 +1867,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T20:40:04+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1867,7 +1897,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T20:40:04+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2025,7 +2055,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T16:11:14+09:00",
-   "last_seen": "2026-12-11T20:09:06+09:00",
+   "last_seen": "2026-12-11T21:57:22+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -2749,36 +2779,6 @@
    "history": [
     [
      "2026-12-09T12:55:46+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-42f26abe642b",
-   "name": "경양식돈까스 340g - SSG.COM",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/e5636c801f1771832580.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000586815976",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T18:26:05+09:00",
-   "last_seen": "2026-12-11T18:26:05+09:00",
-   "history": [
-    [
-     "2026-12-11T14:39:41+09:00",
      10980
     ]
    ],
