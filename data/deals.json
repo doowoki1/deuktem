@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T15:25:00+09:00",
- "generated_at_label": "12.11 15:25",
+ "generated_at": "2026-12-11T15:35:22+09:00",
+ "generated_at_label": "12.11 15:35",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -203,7 +203,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T15:25:00+09:00",
+   "last_seen": "2026-12-11T15:35:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -605,7 +605,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-11T15:25:00+09:00",
+   "last_seen": "2026-12-11T15:35:22+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -755,7 +755,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-11T14:44:56+09:00",
+   "last_seen": "2026-12-11T15:35:22+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -845,7 +845,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T14:32:56+09:00",
-   "last_seen": "2026-12-11T15:25:00+09:00",
+   "last_seen": "2026-12-11T15:35:22+09:00",
    "history": [
     [
      "2026-12-11T14:12:21+09:00",
@@ -1085,7 +1085,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T08:29:16+09:00",
-   "last_seen": "2026-12-11T15:25:00+09:00",
+   "last_seen": "2026-12-11T15:35:22+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -1487,7 +1487,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-11T14:32:56+09:00",
+   "last_seen": "2026-12-11T15:35:22+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1705,7 +1705,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T15:25:00+09:00",
+   "last_seen": "2026-12-11T15:35:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1735,7 +1735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T15:25:00+09:00",
+   "last_seen": "2026-12-11T15:35:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1848,10 +1848,10 @@
   },
   {
    "id": "sdk-7ac05416e742",
-   "name": "[아리울떡공방] 달콤가득 굳지않는 모듬 꿀떡 1kg",
+   "name": "[아리울떡공방] 달콤가득 굳지않는 모듬 꿀떡 1kg~",
    "price": 9100,
    "base_price": 10700,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/8/7/3/4/6/YCimw/7811487346_236209358.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/8/7/3/4/6/hugMU/7811487346_245041698_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7811487346",
    "category": "기타",
    "keyword": "",
@@ -1862,8 +1862,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T12:14:23+09:00",
+   "first_seen": "2026-12-11T15:35:22+09:00",
+   "last_seen": "2026-12-11T15:35:22+09:00",
    "history": [
     [
      "2026-12-11T12:14:23+09:00",
