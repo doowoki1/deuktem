@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T08:29:16+09:00",
- "generated_at_label": "12.11 08:29",
+ "generated_at": "2026-12-11T09:38:44+09:00",
+ "generated_at_label": "12.11 09:38",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-11T00:50:56+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -225,7 +225,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T08:29:16+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -627,7 +627,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-11T08:29:16+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -851,6 +851,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-5190026b8130",
+   "name": "남녀공용 롱 와이드 소프트 프린지 목도리 아이보리",
+   "price": 3999,
+   "base_price": 30000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662120",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T09:38:44+09:00",
+   "history": [
+    [
+     "2026-12-11T09:38:44+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-f0e4aba505f0",
    "name": "햇반솥반 골라담기",
    "price": 4480,
@@ -1047,7 +1077,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T08:29:16+09:00",
-   "last_seen": "2026-12-11T08:29:16+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -1077,7 +1107,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-11T07:48:45+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1389,7 +1419,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-11T04:30:25+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1569,7 +1599,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-11T07:48:45+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1637,7 +1667,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T08:29:16+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1667,7 +1697,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T08:29:16+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1967,11 +1997,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "3%",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:54:00+09:00",
-   "last_seen": "2026-12-10T22:52:42+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-09T13:12:43+09:00",
@@ -2091,7 +2121,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:54:00+09:00",
-   "last_seen": "2026-12-10T20:50:02+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -2541,7 +2571,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:33:31+09:00",
-   "last_seen": "2026-12-11T05:51:34+09:00",
+   "last_seen": "2026-12-11T09:38:44+09:00",
    "history": [
     [
      "2026-12-09T12:55:46+09:00",
@@ -2730,36 +2760,6 @@
    ],
    "low": 12130,
    "high": 12130,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12767,
-   "base_price": 12767,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T08:29:16+09:00",
-   "history": [
-    [
-     "2026-12-11T08:29:16+09:00",
-     12767
-    ]
-   ],
-   "low": 12767,
-   "high": 12767,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
