@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T18:26:05+09:00",
- "generated_at_label": "12.11 18:26",
+ "generated_at": "2026-12-11T18:54:38+09:00",
+ "generated_at_label": "12.11 18:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -207,7 +207,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T18:26:05+09:00",
+   "last_seen": "2026-12-11T18:54:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1123,7 +1123,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-11T16:53:02+09:00",
+   "last_seen": "2026-12-11T18:54:38+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1435,7 +1435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-11T18:26:05+09:00",
+   "last_seen": "2026-12-11T18:54:38+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -1713,7 +1713,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T16:53:02+09:00",
-   "last_seen": "2026-12-11T16:53:02+09:00",
+   "last_seen": "2026-12-11T18:54:38+09:00",
    "history": [
     [
      "2026-12-11T12:43:52+09:00",
@@ -1743,7 +1743,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T18:26:05+09:00",
+   "last_seen": "2026-12-11T18:54:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1773,7 +1773,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T18:26:05+09:00",
+   "last_seen": "2026-12-11T18:54:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2291,7 +2291,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:54:00+09:00",
-   "last_seen": "2026-12-11T15:25:00+09:00",
+   "last_seen": "2026-12-11T18:54:38+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -2725,6 +2725,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-2b60bc119318",
+   "name": "천일 사누끼 우동 10인분 1세트 (면1인분10개+소스10개+건더기10개)",
+   "price": 11600,
+   "base_price": 14500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/6/6/3/0/3/FMYEH/6388266303_244217067_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6388266303",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T18:54:38+09:00",
+   "history": [
+    [
+     "2026-12-11T18:54:38+09:00",
+     11600
+    ]
+   ],
+   "low": 11600,
+   "high": 11600,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-8ecbba155870",
    "name": "맥널티 병커피 50g 3개 골라담기(에스프레소,헤이즐넛,아이리쉬크림)",
    "price": 11840,
@@ -2750,36 +2780,6 @@
    ],
    "low": 11840,
    "high": 11840,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-af2938b5f2d5",
-   "name": "[1+1]백설 미트토마토 파스타소스 430G",
-   "price": 11980,
-   "base_price": 23960,
-   "image": "https://img.cjthemarket.com/images/file/product/987/20260616105350030.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40230015%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D8",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T12:45:45+09:00",
-   "last_seen": "2026-12-10T18:17:04+09:00",
-   "history": [
-    [
-     "2026-12-10T11:33:31+09:00",
-     11980
-    ]
-   ],
-   "low": 11980,
-   "high": 11980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
