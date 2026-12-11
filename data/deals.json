@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T14:12:21+09:00",
- "generated_at_label": "12.11 14:12",
+ "generated_at": "2026-12-11T14:32:56+09:00",
+ "generated_at_label": "12.11 14:32",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,15 +8,15 @@
   "rocket": 0,
   "drops": 2,
   "avg_drop": 81,
-  "min_price": 100,
+  "min_price": 101,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
  "items": [
   {
    "id": "sdk-b2c735e56c8a",
    "name": "팔도 아리 모던 누들 트러플불고기 130g",
-   "price": 100,
-   "base_price": 100,
+   "price": 101,
+   "base_price": 101,
    "image": "https://eyoumall.godohosting.com/pages/asu/261130/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662017",
    "category": "식품",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-11T09:38:44+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -38,13 +38,17 @@
     [
      "2026-12-11T00:50:56+09:00",
      100
+    ],
+    [
+     "2026-12-11T14:32:56+09:00",
+     101
     ]
    ],
    "low": 100,
    "high": 699,
-   "drop": 599,
+   "drop": 598,
    "drop_pct": 86,
-   "best_price": true
+   "best_price": false
   },
   {
    "id": "sdk-01fb1c953aa7",
@@ -105,7 +109,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-11T12:14:23+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -165,7 +169,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -687,7 +691,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-11T12:43:52+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -806,8 +810,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "first_seen": "2026-12-11T14:32:56+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-11T14:12:21+09:00",
@@ -1047,7 +1051,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T08:29:16+09:00",
-   "last_seen": "2026-12-11T12:14:23+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -1103,11 +1107,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "3%",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-10T15:18:08+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1359,7 +1363,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1445,11 +1449,11 @@
    "platform": "other",
    "platform_label": "CJ 더 마켓",
    "mall_name": "CJ 더 마켓",
-   "commission": "3%",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T00:18:42+09:00",
-   "last_seen": "2026-12-10T13:54:01+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-01T21:18:07+09:00",
@@ -1667,7 +1671,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1697,7 +1701,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1855,7 +1859,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T10:42:21+09:00",
-   "last_seen": "2026-12-11T10:42:21+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-11T02:40:51+09:00",
@@ -2035,7 +2039,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:54:00+09:00",
-   "last_seen": "2026-12-11T09:38:44+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-09T13:12:43+09:00",
@@ -2454,8 +2458,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "first_seen": "2026-12-11T14:32:56+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-11T14:12:21+09:00",
@@ -2694,8 +2698,8 @@
    "commission": "3.5%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T14:12:21+09:00",
+   "first_seen": "2026-12-11T14:32:56+09:00",
+   "last_seen": "2026-12-11T14:32:56+09:00",
    "history": [
     [
      "2026-12-11T14:12:21+09:00",
@@ -2704,6 +2708,36 @@
    ],
    "low": 12857,
    "high": 12857,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-acf18b865992",
+   "name": "스파클 생수 2L 30병",
+   "price": 13350,
+   "base_price": 14990,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/8/5/8/2/5/sErfD/2619185825_220344753_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2619185825",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T14:32:56+09:00",
+   "history": [
+    [
+     "2026-12-11T14:32:56+09:00",
+     13350
+    ]
+   ],
+   "low": 13350,
+   "high": 13350,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2734,36 +2768,6 @@
    ],
    "low": 13900,
    "high": 13900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2784bf8255b1",
-   "name": "[리퍼상품] 비스카 저전력 스탠드 에어서큘레이터 VK-SF1000PB",
-   "price": 17900,
-   "base_price": 57200,
-   "image": "http://www.eyoumall.co.kr/shop/img/goods626742.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D626742",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T14:12:21+09:00",
-   "history": [
-    [
-     "2026-12-11T14:12:21+09:00",
-     17900
-    ]
-   ],
-   "low": 17900,
-   "high": 17900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
