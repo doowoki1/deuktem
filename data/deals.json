@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T20:09:06+09:00",
- "generated_at_label": "12.11 20:09",
+ "generated_at": "2026-12-11T20:40:04+09:00",
+ "generated_at_label": "12.11 20:40",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-11T16:11:14+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -211,7 +211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T20:09:06+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -373,7 +373,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-11T16:18:56+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -587,7 +587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-11T10:42:21+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -737,7 +737,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-11T16:53:02+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -861,6 +861,36 @@
    "history": [
     [
      "2026-12-11T14:12:21+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-99bbd7e597f4",
+   "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
+   "price": 3999,
+   "base_price": 40000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/8.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662402",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T20:40:04+09:00",
+   "history": [
+    [
+     "2026-12-11T20:40:04+09:00",
      3999
     ]
    ],
@@ -1067,7 +1097,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T02:40:51+09:00",
-   "last_seen": "2026-12-11T15:57:09+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-11T00:20:55+09:00",
@@ -1409,7 +1439,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-11T20:09:06+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1469,7 +1499,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T20:09:06+09:00",
-   "last_seen": "2026-12-11T20:09:06+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-11T18:26:05+09:00",
@@ -1478,6 +1508,36 @@
    ],
    "low": 7400,
    "high": 7400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-86501884b77d",
+   "name": "[예일X하버드 키즈]가을 클리어런스 & 겨울 준비! / 겨울 아우터 기모 셋업 긴팔티 후드티 조거팬츠 백팩 모자 100종 모음",
+   "price": 7430,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/9/1/9/2/0/sJync/4806591920_244810310.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4806591920",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T20:40:04+09:00",
+   "history": [
+    [
+     "2026-12-11T20:40:04+09:00",
+     7430
+    ]
+   ],
+   "low": 7430,
+   "high": 7430,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1633,6 +1693,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-263438508f68",
+   "name": "CJ 진한고기만두 327G  SSG.COM",
+   "price": 7980,
+   "base_price": 7980,
+   "image": "https://sitem.ssgcdn.com/01/46/05/item/1000551054601_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000551054601%26siteNo%3D7009%26sale%3D",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T20:40:04+09:00",
+   "history": [
+    [
+     "2026-12-11T20:40:04+09:00",
+     7980
+    ]
+   ],
+   "low": 7980,
+   "high": 7980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-77d2cf992034",
    "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
    "price": 7999,
@@ -1747,7 +1837,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T20:09:06+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1777,7 +1867,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T20:09:06+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2295,7 +2385,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:54:00+09:00",
-   "last_seen": "2026-12-11T18:54:38+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -2624,8 +2714,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T02:40:51+09:00",
+   "first_seen": "2026-12-11T20:40:04+09:00",
+   "last_seen": "2026-12-11T20:40:04+09:00",
    "history": [
     [
      "2026-12-11T02:40:51+09:00",
@@ -2694,96 +2784,6 @@
    ],
    "low": 10980,
    "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-90534e059c40",
-   "name": "[농할] 해남 햇 호박고구마 5kg 한입(60g이하)",
-   "price": 11500,
-   "base_price": 12500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/1/3/1/6/3/nKqyn/9623513163_244979750.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9623513163%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T17:45:53+09:00",
-   "last_seen": "2026-12-10T17:45:53+09:00",
-   "history": [
-    [
-     "2026-12-10T12:45:45+09:00",
-     11500
-    ]
-   ],
-   "low": 11500,
-   "high": 11500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2b60bc119318",
-   "name": "천일 사누끼 우동 10인분 1세트 (면1인분10개+소스10개+건더기10개)",
-   "price": 11600,
-   "base_price": 14500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/6/6/3/0/3/FMYEH/6388266303_244217067_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6388266303",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T18:54:38+09:00",
-   "history": [
-    [
-     "2026-12-11T18:54:38+09:00",
-     11600
-    ]
-   ],
-   "low": 11600,
-   "high": 11600,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8ecbba155870",
-   "name": "맥널티 병커피 50g 3개 골라담기(에스프레소,헤이즐넛,아이리쉬크림)",
-   "price": 11840,
-   "base_price": 13220,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/4/4/0/2/1/VbSAZ/8835144021_244941541.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fm.11st.co.kr%2Fproducts%2Fma%2F8835144021",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T13:54:01+09:00",
-   "last_seen": "2026-12-10T22:52:42+09:00",
-   "history": [
-    [
-     "2026-12-10T12:45:45+09:00",
-     11840
-    ]
-   ],
-   "low": 11840,
-   "high": 11840,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
