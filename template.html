@@ -538,17 +538,32 @@
     var $t=document.getElementById('vToday'),$m=document.getElementById('vMonth'),$to=document.getElementById('vTotal');
     function fmt(n){return n.toLocaleString('ko-KR')}
     function set(el,v){if(el&&typeof v==='number'&&isFinite(v))el.textContent=fmt(v)}
+    function parseCount(body){
+      var live=null;
+      try{
+        var d=JSON.parse(body),c=null;
+        if(d){ if(typeof d.value!=='undefined')c=d.value; else if(d.data&&typeof d.data.count!=='undefined')c=d.data.count; else if(typeof d.count!=='undefined')c=d.count; }
+        if(typeof c==='number'||typeof c==='string')live=parseInt(c,10);
+      }catch(e){}
+      if(live==null){var m=body.replace(/<[^>]*>/g,' ').match(/\d[\d, ]{2,}/); if(m)live=parseInt(m[0].replace(/[^\d]/g,''),10);}
+      return live;
+    }
+    function use(live,base){
+      if(live==null||!isFinite(live))return;
+      if($to)set($to,live);
+      if($t&&base)set($t,Math.max(0,live-base));
+    }
     fetch('visitors.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(hist){
       if(!Array.isArray(hist)||!hist.length)return;
-      var last=hist[hist.length-1], base=last.total;
-      fetch('https://count.getloli.com/get/@deuktem-doowoki1',{cache:'no-store'}).then(function(r){return r.text()}).then(function(body){
-        var live=null;
-        try{var d=JSON.parse(body),c=d&&d.data&&d.data.count; if(typeof c!=='number'&&typeof c!=='string')c=d&&d.count; if(c!=null)live=parseInt(c,10);}catch(e){}
-        if(live==null){var m=body.replace(/<[^>]*>/g,' ').match(/\d[\d, ]{2,}/); if(m)live=parseInt(m[0].replace(/[^\d]/g,''),10);}
-        if(live==null||!isFinite(live))return;
-        if($to)set($to,live);
-        if($t&&base)set($t,Math.max(0,live-base));
-      }).catch(function(){});
+      var base=hist[hist.length-1].total;
+      var urls=['https://count.getloli.com/get/@deuktem-doowoki1'];
+      (function next(i){
+        if(i>=urls.length)return;
+        fetch(urls[i],{cache:'no-store'}).then(function(r){return r.text()}).then(function(b){
+          var l=parseCount(b); if(l==null)throw 0; use(l,base);
+        }).catch(function(){ next(i+1); });
+      })(0);
     }).catch(function(){});
   })();
-</script>\n</html>
+</script>
+</html>
