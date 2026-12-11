@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T04:27:26+09:00",
- "generated_at_label": "12.12 04:27",
+ "generated_at": "2026-12-12T05:47:38+09:00",
+ "generated_at_label": "12.12 05:47",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -71,7 +71,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-12T03:46:30+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -211,7 +211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T04:27:26+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -493,7 +493,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:55:46+09:00",
-   "last_seen": "2026-12-12T02:37:03+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -1126,8 +1126,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T00:41:36+09:00",
+   "first_seen": "2026-12-12T05:47:38+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-12T00:41:36+09:00",
@@ -1276,8 +1276,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T21:57:22+09:00",
+   "first_seen": "2026-12-12T05:47:38+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-11T21:57:22+09:00",
@@ -1663,6 +1663,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-7ee9f1e0efc6",
+   "name": "그레이트헤어 스팀클리닉 헤어에센스 트리트먼트 100ml",
+   "price": 6999,
+   "base_price": 60000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261016/b/7.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D655106",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T05:47:38+09:00",
+   "history": [
+    [
+     "2026-12-12T05:47:38+09:00",
+     6999
+    ]
+   ],
+   "low": 6999,
+   "high": 6999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-d0597265d307",
    "name": "[젤리스푼] 키즈 겨울 패션 총집합 기모/스누피/디즈니/상하복/티셔츠/원피스/팬츠/바지/레깅스/점퍼/아우터/스키복/스커트/콜라보/등원룩/겨울신상",
    "price": 7400,
@@ -1798,8 +1828,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T03:46:30+09:00",
+   "first_seen": "2026-12-12T05:47:38+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2077,7 +2107,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T04:27:26+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2106,8 +2136,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T02:37:03+09:00",
+   "first_seen": "2026-12-12T05:47:38+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-12T02:37:03+09:00",
@@ -2137,7 +2167,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T04:27:26+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2223,7 +2253,7 @@
    "name": "전라도 할매 국내산 시원한 전라도 동치미 5kg",
    "price": 8500,
    "base_price": 9990,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/9/6/8/9/5/jGGFC/7401096895_241937105.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/9/6/8/9/5/kHQTF/7401096895_245064320.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7401096895%3FtrTypeCd%3D42",
    "category": "기타",
    "keyword": "",
@@ -2234,8 +2264,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T03:46:30+09:00",
+   "first_seen": "2026-12-12T05:47:38+09:00",
+   "last_seen": "2026-12-12T05:47:38+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2749,36 +2779,6 @@
    "history": [
     [
      "2026-12-09T13:12:43+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-11f49a744aa4",
-   "name": "비비고 CJ 슈크림 붕어빵 300g",
-   "price": 9980,
-   "base_price": 9980,
-   "image": "https://sitem.ssgcdn.com/99/49/84/item/1000554844999_i1_290.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000554844999%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T20:50:02+09:00",
-   "last_seen": "2026-12-10T20:50:02+09:00",
-   "history": [
-    [
-     "2026-12-10T15:18:08+09:00",
      9980
     ]
    ],
