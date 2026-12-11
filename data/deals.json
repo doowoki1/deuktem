@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T10:42:21+09:00",
- "generated_at_label": "12.11 10:42",
+ "generated_at": "2026-12-11T12:14:23+09:00",
+ "generated_at_label": "12.11 12:14",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -169,7 +169,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-11T02:06:15+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -229,7 +229,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T10:42:21+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -327,7 +327,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:58:53+09:00",
-   "last_seen": "2026-12-10T11:58:53+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-12-10T11:33:31+09:00",
@@ -447,7 +447,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-11T03:52:42+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -631,7 +631,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-11T09:38:44+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -901,7 +901,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-11T04:30:25+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1081,7 +1081,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T08:29:16+09:00",
-   "last_seen": "2026-12-11T09:38:44+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -1111,7 +1111,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-11T09:38:44+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1603,7 +1603,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-11T10:42:21+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1671,7 +1671,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T10:42:21+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1701,7 +1701,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-11T10:42:21+09:00",
+   "last_seen": "2026-12-11T12:14:23+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1804,6 +1804,36 @@
    ],
    "low": 9020,
    "high": 9020,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-7ac05416e742",
+   "name": "[아리울떡공방] 달콤가득 굳지않는 모듬 꿀떡 1kg",
+   "price": 9100,
+   "base_price": 10700,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/8/7/3/4/6/YCimw/7811487346_236209358.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7811487346",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-11T12:14:23+09:00",
+   "history": [
+    [
+     "2026-12-11T12:14:23+09:00",
+     9100
+    ]
+   ],
+   "low": 9100,
+   "high": 9100,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2729,36 +2759,6 @@
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
-     12130
-    ]
-   ],
-   "low": 12130,
-   "high": 12130,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-844eb25ddb97",
-   "name": "[10%중복쿠폰]동서 미떼 핫초코 강아지 마시멜로 30T/핫초코 미니 40T /제로슈거",
-   "price": 12130,
-   "base_price": 13550,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/2219483279/B.webp?905916247",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2219483279",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T05:51:34+09:00",
-   "last_seen": "2026-12-11T05:51:34+09:00",
-   "history": [
-    [
-     "2026-12-11T02:40:51+09:00",
      12130
     ]
    ],
