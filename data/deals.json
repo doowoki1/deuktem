@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T00:10:14+09:00",
- "generated_at_label": "12.12 00:10",
+ "generated_at": "2026-12-12T00:41:36+09:00",
+ "generated_at_label": "12.12 00:41",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -151,7 +151,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-11T22:43:35+09:00",
+   "last_seen": "2026-12-12T00:41:36+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -181,7 +181,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-11T07:48:45+09:00",
+   "last_seen": "2026-12-12T00:41:36+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -211,7 +211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T00:10:14+09:00",
+   "last_seen": "2026-12-12T00:41:36+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -767,7 +767,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-11T15:35:22+09:00",
+   "last_seen": "2026-12-12T00:41:36+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -917,7 +917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-11T16:18:56+09:00",
+   "last_seen": "2026-12-12T00:41:36+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1046,6 +1046,36 @@
    ],
    "low": 4980,
    "high": 4980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ab83dd90d268",
+   "name": "햇반쿡반 새우볶음밥 420g",
+   "price": 4995,
+   "base_price": 7240,
+   "image": "https://img.cjthemarket.com/images/file/product/896/20230417112250966.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40164886%26ctgrId%3D%26plnId%3D300016%26giftSetEvntId%3D%26wid1%3Dctre_meal_prd8%26areaNum%3D8",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T00:41:36+09:00",
+   "history": [
+    [
+     "2026-12-12T00:41:36+09:00",
+     4995
+    ]
+   ],
+   "low": 4995,
+   "high": 4995,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1469,7 +1499,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-12T00:10:14+09:00",
+   "last_seen": "2026-12-12T00:41:36+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1867,7 +1897,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T00:10:14+09:00",
+   "last_seen": "2026-12-12T00:41:36+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1897,7 +1927,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T00:10:14+09:00",
+   "last_seen": "2026-12-12T00:41:36+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2415,7 +2445,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T11:54:00+09:00",
-   "last_seen": "2026-12-11T20:40:04+09:00",
+   "last_seen": "2026-12-12T00:41:36+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -2579,6 +2609,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-730ac1f1a869",
+   "name": "[더마켓 ONLY]얇은피 왕교자 1.05kg",
+   "price": 10830,
+   "base_price": 11400,
+   "image": "https://img.cjthemarket.com/images/file/product/20260212/322_215322_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40218310",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T00:41:36+09:00",
+   "history": [
+    [
+     "2026-12-12T00:41:36+09:00",
+     10830
+    ]
+   ],
+   "low": 10830,
+   "high": 10830,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-30a578c673a8",
    "name": "[연말혜택] 리벤스 빨간맛 돌돌이 사선컷팅 펫용 테이프크리너 리필 9입",
    "price": 10900,
@@ -2724,66 +2784,6 @@
    ],
    "low": 10900,
    "high": 10900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-20d8e8716a40",
-   "name": "기모캐터스태그팬츠",
-   "price": 10960,
-   "base_price": 29900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A6702/P331273906/2_P331273906_basic_1792855246605.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F331273906",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T20:40:04+09:00",
-   "last_seen": "2026-12-11T22:43:35+09:00",
-   "history": [
-    [
-     "2026-12-11T02:40:51+09:00",
-     10960
-    ]
-   ],
-   "low": 10960,
-   "high": 10960,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-514cac2f01aa",
-   "name": "치킨 골라담기",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D15",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T11:33:31+09:00",
-   "last_seen": "2026-12-11T22:43:35+09:00",
-   "history": [
-    [
-     "2026-12-09T12:55:46+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
