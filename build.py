@@ -172,6 +172,8 @@ def label_for(item: dict) -> tuple[str, str]:
         return ("골드박스", "오늘의특가")
     if src == "best":
         return ("베스트", item.get("category") or "베스트")
+    if src == "linkprice":
+        return ("제휴특가", item.get("mall_name") or item.get("category") or "제휴몰")
     return ("특가", item.get("keyword") or item.get("category") or "검색")
 
 
@@ -490,9 +492,9 @@ def partners_section(cat_order: list[str]) -> str:
     if not blocks:
         return ""
     return ('<section class="lpsec" id="partners"><div class="eyebrow"><span class="pip"></span>Partners</div>'
-            '<h2>제휴몰 바로가기</h2>'
+            '<h2>제휴몰 바로가기 <span class="lpcnt">'+str(len(rows))+'개</span></h2>'
             '<p class="lpdesc">링크프라이스를 통해 공식 제휴 중인 쇼핑몰·여행 플랫폼입니다. 아래 배지를 누르면 각 판매처로 바로 이동하며, 이용·구매 발생 시 운영자가 커미션을 받습니다(방문자 결제 가격은 동일).</p>'
-            + "".join(blocks) + '</section>')
+            + ''.join(blocks) + '<button class="lpmore" id="lpMore" type="button">전체 제휴몰 펼치기 ▼</button></section>')
 
 
 def card(item: dict, eager: bool = False, hot: bool = False) -> str:
@@ -743,7 +745,11 @@ def main() -> int:
     for w in manual_warn:
         print(f"[manual] {w}")
     # 고정(pinned) 수동 항목을 맨 앞에, 나머지는 API 수집분 뒤에 붙인다.
-    items = [i for i in manual_items if i["pinned"]] + api_items + [i for i in manual_items if not i["pinned"]]
+    try:
+        feed_items = json.loads((ROOT / "data" / "feed_items.json").read_text(encoding="utf-8")) if (ROOT / "data" / "feed_items.json").is_file() else []
+    except Exception:
+        feed_items = []
+    items = [i for i in manual_items if i["pinned"]] + api_items + feed_items + [i for i in manual_items if not i["pinned"]]
 
     # 카드 렌더 전에 딜 페이지 주소를 확정 (빌드마다 id 기반 해시로 안정적)
     DEAL_MAP.clear()
