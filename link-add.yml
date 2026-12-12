@@ -1,0 +1,104 @@
+name: 링크 등록
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "상품·호텔 링크 (필수 — 여기 붙여넣기만 하면 됩니다)"
+        required: true
+      name:
+        description: "표시 이름 (비우면 페이지에서 자동 추출, 추출 실패 시 직접 입력)"
+        required: false
+        default: ""
+      price:
+        description: "가격 (숫자만 — 비우면 자동 추출, 모르면 비움)"
+        required: false
+        default: ""
+      category:
+        description: "카테고리 (여행 / 생활 / 식품 / 패션 / 기타 …)"
+        required: false
+        default: ""
+      memo:
+        description: "카드 하단 한 줄 설명 (선택)"
+        required: false
+        default: ""
+      pinned:
+        description: "목록 맨 앞 고정 (true 만 입력)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: link-add
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: true
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: 의존성 설치
+        run: pip install -r requirements.txt
+
+      - name: 링크 등록
+        env:
+          IN_URL: ${{ inputs.url }}
+          IN_NAME: ${{ inputs.name }}
+          IN_PRICE: ${{ inputs.price }}
+          IN_CATEGORY: ${{ inputs.category }}
+          IN_MEMO: ${{ inputs.memo }}
+        run: |
+          ARGS=(--url "$IN_URL")
+          if [ -n "$IN_NAME" ]; then ARGS+=(--name "$IN_NAME"); fi
+          if [ -n "$IN_PRICE" ]; then ARGS+=(--price "$IN_PRICE"); fi
+          if [ -n "$IN_CATEGORY" ]; then ARGS+=(--category "$IN_CATEGORY"); fi
+          if [ -n "$IN_MEMO" ]; then ARGS+=(--memo "$IN_MEMO"); fi
+          if [ "${{ inputs.pinned }}" = "true" ]; then ARGS+=(--pinned); fi
+          python autolink.py "${ARGS[@]}"
+
+      - name: 저장·반영
+        id: save
+        run: |
+          git config user.name "deuktem-bot"
+          git config user.email "deuktem-bot@users.noreply.github.com"
+          git add data/manual_items.json
+          if git diff --cached --quiet; then
+            echo "새로 등록된 링크가 없습니다 (이미 등록된 페이지)."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            for attempt in 1 2 3; do
+              git commit -m "chore: 링크 직접 등록" || true
+              if git push; then break; fi
+              git fetch origin "${GITHUB_REF_NAME}"
+              git rebase "origin/${GITHUB_REF_NAME}"
+              echo "push 재시도 ${attempt}/3"
+              sleep 5
+              if [ "$attempt" = "3" ]; then
+                echo "::error::push 3회 실패했습니다. Actions 탭에서 Re-run을 실행하세요."
+                exit 1
+              fi
+            done
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 등록 목록 확인
+        run: python autolink.py --list
+
+      - name: 특가 갱신 트리거 (빌드·배포)
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run update.yml --ref "${GITHUB_REF_NAME}"
+          echo "특가 갱신을 실행했습니다 — 보통 3~5분 후 사이트에 반영됩니다."

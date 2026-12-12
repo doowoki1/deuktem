@@ -38,6 +38,8 @@ except ImportError:
 KNOWN = [
     ("coupang.com", "coupang", "쿠팡", None),
     ("sharelink.toss.im", "toss", "토스쇼핑", "tossshop"),
+    ("toss.shopping", "toss", "토스쇼핑", "tossshop"),
+    ("shopping.toss.im", "toss", "토스쇼핑", "tossshop"),
     ("tossbuy", "toss", "토스쇼핑", "tossshop"),
     ("agoda.com", "other", "아고다", "agoda"),
     ("klook.com", "other", "클룩", "klook"),

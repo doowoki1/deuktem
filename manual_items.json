@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "platform": "other",
+   "mall_name": "아고다",
+   "name": "칸데오 호텔 오사카 더 타워 — 루프탑 인피니티 풀·온천 스파",
+   "url": "https://linkmoa.kr/click.php?m=agoda&a=A100711437&l=0000&u=https%3A%2F%2Fwww.agoda.com%2Fko-kr%2Fcandeo-hotels-osaka-the-tower%2Fhotel%2Fosaka-jp.html%3FcountryId%3D3%26finalPriceView%3D1%26isShowMobileAppPrice%3Dfalse%26cid%3D1729890%26numberOfBedrooms%3D%26familyMode%3Dfalse%26adults%3D1%26children%3D0%26rooms%3D1%26maxRooms%3D0%26checkIn%3D2026-12-23%26isCalendarCallout%3Dfalse%26childAges%3D%26numberOfGuest%3D0%26missingChildAges%3Dfalse%26travellerType%3D0%26showReviewSubmissionEntry%3Dfalse%26currencyCode%3DKRW%26isFreeOccSearch%3Dfalse%26tag%3D299506994mS94P6b1caf3518",
+   "price": 0,
+   "original_price": null,
+   "category": "여행",
+   "pinned": true,
+   "memo": "루프탑 인피니티 풀·온천 스파·사우나 · 도심 야경 뷰 · 쇼츠 유입용 특가 호텔"
+  },
+  {
+   "platform": "coupang",
+   "mall_name": "쿠팡",
+   "name": "블루나 본 퓨어 저자극 물티슈 캡형",
+   "url": "https://link.coupang.com/a/jpzHMZw6cC/?style=kakao_existing_ui",
+   "price": 0,
+   "original_price": null,
+   "image": "",
+   "category": "생활",
+   "pinned": false,
+   "memo": "저자극 물티슈 — 쿠팡 로켓배송",
+   "ends_at": ""
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "제주효돈 타이백 감귤 10kg (1박스)",
+   "url": "https://linkmoa.kr/click.php?m=tossshop&a=A100711437&l=0000&u=https%3A%2F%2Ftoss.shopping%2F_m%2FrWS3MqXi",
+   "price": 0,
+   "original_price": null,
+   "image": "https://shopping.toss.im/live/temp/2026-10-28/4e8c4fa0-9f14-4172-a69d-53fa890f2070.jpeg",
+   "category": "식품",
+   "pinned": false,
+   "memo": "제주 타이백 감귤 — 토스쇼핑 공유 특가",
+   "ends_at": ""
+  }
+ ],
+ "version": 1,
+ "updated_at": "2026-12-12T11:57:07+09:00"
+}

@@ -1,0 +1,98 @@
+name: 링크 등록 이슈 처리
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: link-issue
+  cancel-in-progress: false
+
+jobs:
+  reject:
+    if: github.event.issue.user.login != 'doowoki1' || !startsWith(github.event.issue.title, '[등록]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: 권한 없는 이슈 정리
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue close "${{ github.event.issue.number }}" \
+            --reason "not planned" \
+            --comment "관리자 전용 등록 창입니다. 권한이 있는 계정으로 다시 시도해 주세요." || true
+
+  add:
+    if: github.event.issue.user.login == 'doowoki1' && startsWith(github.event.issue.title, '[등록]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: true
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: 의존성 설치
+        run: pip install -r requirements.txt
+
+      - name: 링크 등록
+        id: add
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          echo "changed=false" >> "$GITHUB_OUTPUT"
+          if python issue_add.py && grep -q "✅" result.txt 2>/dev/null; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 저장·반영
+        id: save
+        if: steps.add.outputs.changed == 'true'
+        run: |
+          git config user.name "deuktem-bot"
+          git config user.email "deuktem-bot@users.noreply.github.com"
+          git add data/manual_items.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            for attempt in 1 2 3; do
+              git commit -m "chore: 이슈로 링크 등록" || true
+              if git push; then break; fi
+              git fetch origin "${GITHUB_REF_NAME}"
+              git rebase "origin/${GITHUB_REF_NAME}"
+              echo "push 재시도 ${attempt}/3"
+              sleep 5
+              if [ "$attempt" = "3" ]; then
+                echo "::error::push 3회 실패했습니다."
+                exit 1
+              fi
+            done
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 특가 갱신 트리거
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml --ref "${GITHUB_REF_NAME}"
+
+      - name: 결과 코멘트·이슈 닫기
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          MSG="📋 등록 결과"
+          if [ -s result.txt ]; then
+            MSG="$(cat result.txt)"
+          else
+            MSG="❌ 등록에 실패했습니다. Actions 탭의 실행 로그를 확인해 주세요."
+          fi
+          gh issue comment "${{ github.event.issue.number }}" --body "$MSG"
+          gh issue close "${{ github.event.issue.number }}" --reason completed

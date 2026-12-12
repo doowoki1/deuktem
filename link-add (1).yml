@@ -1,0 +1,52 @@
+name: 링크 등록
+description: 링크 하나 붙여넣으면 득템 사이트에 자동 등록됩니다 (관리자 전용)
+title: "[등록] 링크 접수"
+labels: []
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 링크
+      description: 쿠팡 상품·쉐어링크·아고다 등 호텔 링크 아무거나
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 상품명
+      description: "비우면 자동 추출 (실패하면 봇이 코멘트로 알려줍니다)"
+      placeholder: "예: 칸데오 호텔 오사카 더 타워"
+    validations:
+      required: false
+  - type: input
+    id: price
+    attributes:
+      label: 가격
+      description: "숫자만. 비우면 자동 추출, 모르면 비워두세요 ('가격은 판매처에서 확인'으로 표시)"
+      placeholder: "129000"
+    validations:
+      required: false
+  - type: dropdown
+    id: category
+    attributes:
+      label: 카테고리
+      options: ["자동", "여행", "생활", "식품", "패션", "뷰티", "디지털", "기타"]
+    validations:
+      required: true
+  - type: input
+    id: memo
+    attributes:
+      label: 한 줄 설명
+      description: 카드 하단에 표시됩니다 (선택)
+      placeholder: "예: 루프탑 인피니티 풀 · 야경 뷰"
+    validations:
+      required: false
+  - type: dropdown
+    id: pinned
+    attributes:
+      label: 맨 앞 고정
+      description: 예 선택 시 홈 그리드 맨 앞에 노출
+      options: ["아니오", "예"]
+    validations:
+      required: true
