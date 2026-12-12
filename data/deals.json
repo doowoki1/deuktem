@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T02:14:18+09:00",
- "generated_at_label": "12.13 02:14",
+ "generated_at": "2026-12-13T02:33:02+09:00",
+ "generated_at_label": "12.13 02:33",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -227,7 +227,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T02:14:18+09:00",
+   "last_seen": "2026-12-13T02:33:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -273,7 +273,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-13T02:14:18+09:00",
+   "last_seen": "2026-12-13T02:33:02+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -423,7 +423,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-13T00:10:05+09:00",
+   "last_seen": "2026-12-13T02:33:02+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -693,7 +693,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-13T02:14:18+09:00",
+   "last_seen": "2026-12-13T02:33:02+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1417,7 +1417,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-12T22:23:38+09:00",
+   "last_seen": "2026-12-13T02:33:02+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1935,7 +1935,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T02:14:18+09:00",
+   "last_seen": "2026-12-13T02:33:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2025,7 +2025,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T02:14:18+09:00",
+   "last_seen": "2026-12-13T02:33:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2479,6 +2479,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-f5f283f77701",
+   "name": "[쑥소쿰] 쑥 주방세제 750mL + 1.2L 3개",
+   "price": 9500,
+   "base_price": 12660,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/1413971567/B.webp?374869312",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1413971567",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T02:33:02+09:00",
+   "history": [
+    [
+     "2026-12-13T02:33:02+09:00",
+     9500
+    ]
+   ],
+   "low": 9500,
+   "high": 9500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-dfb2b89f0b70",
    "name": "고메 함박스테이크 152g, 4개",
    "price": 9715,
@@ -2629,6 +2659,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-66f637f354c4",
+   "name": "[내일도착] 노티드 스마일 이뮨 멀티비타민 2박스+핫팩+쇼핑백",
+   "price": 9900,
+   "base_price": 11640,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8414487509/B.webp?747207863",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8414487509%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T02:33:02+09:00",
+   "history": [
+    [
+     "2026-12-13T02:33:02+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-34b07479097a",
+   "name": "켈로그 현미후레이크, 550g, 2개",
+   "price": 9900,
+   "base_price": 19960,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4299080127/B.webp?823026288",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4299080127%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T02:33:02+09:00",
+   "history": [
+    [
+     "2026-12-13T02:33:02+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-41f584492e2a",
    "name": "파스타소스 골라담기",
    "price": 9980,
@@ -2659,6 +2749,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "가전",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T02:33:02+09:00",
+   "history": [
+    [
+     "2026-12-13T02:33:02+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-0f519551aa0e",
    "name": "켈로그 오곡 첵스초코, 570g, 2개",
    "price": 10500,
@@ -2684,126 +2804,6 @@
    ],
    "low": 10500,
    "high": 10500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-daaf49a3e137",
-   "name": "맥널티 간편하게 즐기는 산지별 핸드드립 커피 7개입 2종 골라담기+드립포트",
-   "price": 10900,
-   "base_price": 12110,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/4/2/1/2/2/xZwRm/9022742122_243138058_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9022742122%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-13T02:14:18+09:00",
-   "history": [
-    [
-     "2026-12-13T02:14:18+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-514cac2f01aa",
-   "name": "치킨 골라담기",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D15",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-13T00:37:18+09:00",
-   "last_seen": "2026-12-13T00:37:18+09:00",
-   "history": [
-    [
-     "2026-12-12T22:53:59+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d1e8083ef993",
-   "name": "[1+1]고메 크리스피 너겟 450g",
-   "price": 10980,
-   "base_price": 21960,
-   "image": "https://img.cjthemarket.com/images/file/product/799/20260511105740646.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40214659%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D5%26code%3DLP1",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-13T00:37:18+09:00",
-   "history": [
-    [
-     "2026-12-13T00:37:18+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-20affdb40d64",
-   "name": "[어가찬] 국내산 다시 멸치 1.5kg (국물용)",
-   "price": 11070,
-   "base_price": 11900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/6/7/2/5/2/lFXxV/7583567252_239130042.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7583567252",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-13T00:10:05+09:00",
-   "history": [
-    [
-     "2026-12-13T00:10:05+09:00",
-     11070
-    ]
-   ],
-   "low": 11070,
-   "high": 11070,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
