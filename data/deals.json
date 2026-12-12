@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T22:23:38+09:00",
- "generated_at_label": "12.12 22:23",
+ "generated_at": "2026-12-12T22:53:59+09:00",
+ "generated_at_label": "12.12 22:53",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -75,7 +75,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-12T22:23:38+09:00",
+   "last_seen": "2026-12-12T22:53:59+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -227,7 +227,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T22:23:38+09:00",
+   "last_seen": "2026-12-12T22:53:59+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -673,36 +673,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-dc7fc67ea0f9",
-   "name": "나나비 줄기세포 & EGF 레티놀 수분크림 100ml",
-   "price": 3999,
-   "base_price": 26000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261127/b/14.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D661582",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-01T03:09:12+09:00",
-   "last_seen": "2026-12-10T22:52:42+09:00",
-   "history": [
-    [
-     "2026-12-01T01:11:17+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-c312abdba29c",
    "name": "국내산 한우 100프로! 반골 2kg",
    "price": 3999,
@@ -869,7 +839,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T06:14:58+09:00",
-   "last_seen": "2026-12-12T22:23:38+09:00",
+   "last_seen": "2026-12-12T22:53:59+09:00",
    "history": [
     [
      "2026-12-11T20:40:04+09:00",
@@ -938,66 +908,6 @@
    ],
    "low": 4480,
    "high": 4480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4218673d7acc",
-   "name": "삼립 미니 미니 꿀호떡 요요 192g  SSG.COM",
-   "price": 4480,
-   "base_price": 4480,
-   "image": "https://sitem.ssgcdn.com/33/61/30/item/0000008306133_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008306133",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T22:52:42+09:00",
-   "last_seen": "2026-12-10T22:52:42+09:00",
-   "history": [
-    [
-     "2026-12-10T13:15:12+09:00",
-     4480
-    ]
-   ],
-   "low": 4480,
-   "high": 4480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-fd5a3deefcbf",
-   "name": "에뛰드 2026 가을페스타 세일 중복쿠폰+묶음할인!",
-   "price": 4500,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/6/4/6/9/5/oSPOp/2278064695_240949566_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2278064695%3FtrTypeCd%3DSTP01",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T22:52:42+09:00",
-   "history": [
-    [
-     "2026-12-10T22:52:42+09:00",
-     4500
-    ]
-   ],
-   "low": 4500,
-   "high": 4500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1199,7 +1109,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T08:29:16+09:00",
-   "last_seen": "2026-12-12T22:23:38+09:00",
+   "last_seen": "2026-12-12T22:53:59+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -1349,7 +1259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-12T22:23:38+09:00",
+   "last_seen": "2026-12-12T22:53:59+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1482,36 +1392,6 @@
    ],
    "low": 6900,
    "high": 6900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3619dafebcdd",
-   "name": "[30%+추가5%][탑텐키즈 외] 따뜻한 겨울 스웨터/점퍼/플리스/기모팬츠 외 100종",
-   "price": 6930,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/1/7/2/6/1/5/mONpk/7419172615_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7419172615%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T22:52:42+09:00",
-   "last_seen": "2026-12-10T22:52:42+09:00",
-   "history": [
-    [
-     "2026-12-10T13:54:01+09:00",
-     6930
-    ]
-   ],
-   "low": 6930,
-   "high": 6930,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1803,7 +1683,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-12T18:28:13+09:00",
+   "last_seen": "2026-12-12T22:53:59+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2051,7 +1931,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T22:23:38+09:00",
+   "last_seen": "2026-12-12T22:53:59+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2141,7 +2021,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T22:23:38+09:00",
+   "last_seen": "2026-12-12T22:53:59+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2715,36 +2595,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-7b0c4075a4b1",
-   "name": "비타그램 전자파 없는 USB 온열 보온 전기 1인용방석 그레이 단품 & 2개",
-   "price": 9900,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/4/8/6/7/7/QOoYt/3931148677_244247354_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3931148677%3FtrTypeCd%3D42",
-   "category": "디지털",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T22:52:42+09:00",
-   "history": [
-    [
-     "2026-12-10T22:52:42+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-a816b034fdf4",
    "name": "깨끗한나라 딥무드 크림 베이지 미용티슈, 240매, 6입, 1개",
    "price": 9900,
@@ -2800,6 +2650,156 @@
    ],
    "low": 9900,
    "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-41f584492e2a",
+   "name": "파스타소스 골라담기",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D26",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T22:53:59+09:00",
+   "history": [
+    [
+     "2026-12-12T22:53:59+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-514cac2f01aa",
+   "name": "치킨 골라담기",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D15",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T22:53:59+09:00",
+   "history": [
+    [
+     "2026-12-12T22:53:59+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12816,
+   "base_price": 12816,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T22:53:59+09:00",
+   "history": [
+    [
+     "2026-12-12T22:53:59+09:00",
+     12816
+    ]
+   ],
+   "low": 12816,
+   "high": 12816,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c62dbc836f51",
+   "name": "클린앤클리어 에센셜 훼이셜 포밍 클렌저, 150ml, 4개",
+   "price": 14900,
+   "base_price": 33600,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5679923892/B.webp?612923056",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5679923892",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T22:53:59+09:00",
+   "history": [
+    [
+     "2026-12-12T22:53:59+09:00",
+     14900
+    ]
+   ],
+   "low": 14900,
+   "high": 14900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-633800c2fd3a",
+   "name": "100채 매도 경험, 부동산 법인 투자 스킬",
+   "price": 19000,
+   "base_price": 19000,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fd2v80xjmx68n4w.cloudfront.net%2Fgigs%2FHwzA01653265732.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b3347&url=https%3A%2F%2Fkmong.com%2Fgig%2F386310",
+   "category": "서비스",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kmong",
+   "platform_label": "크몽",
+   "mall_name": "크몽",
+   "commission": "최대 3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T22:53:59+09:00",
+   "history": [
+    [
+     "2026-12-12T22:53:59+09:00",
+     19000
+    ]
+   ],
+   "low": 19000,
+   "high": 19000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
