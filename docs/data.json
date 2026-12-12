@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T12:59:39+09:00",
- "generated_at_label": "12.12 12:59",
+ "generated_at": "2026-12-12T14:33:25+09:00",
+ "generated_at_label": "12.12 14:33",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -215,7 +215,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T12:59:39+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -317,7 +317,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-12T06:14:58+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -437,7 +437,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T11:50:51+09:00",
-   "last_seen": "2026-12-12T11:50:51+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-12T02:00:05+09:00",
@@ -587,7 +587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-12T11:58:44+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -617,7 +617,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-12T04:27:26+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1067,7 +1067,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-12T11:50:51+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-12T00:41:36+09:00",
@@ -1247,7 +1247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-12T12:06:07+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1319,44 +1319,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
-  },
-  {
-   "id": "sdk-4158702384bc",
-   "name": "에이치머스 방한 스마트폰 터치 기모장갑",
-   "price": 5999,
-   "base_price": 19000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261127/b/7.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D661575",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-10T13:54:01+09:00",
-   "history": [
-    [
-     "2026-11-30T15:21:38+09:00",
-     5999
-    ],
-    [
-     "2026-12-05T16:18:41+09:00",
-     3999
-    ],
-    [
-     "2026-12-06T13:00:33+09:00",
-     5999
-    ]
-   ],
-   "low": 3999,
-   "high": 5999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": false
   },
   {
    "id": "sdk-b218ebdd3a50",
@@ -1799,7 +1761,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-12T10:17:44+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2047,7 +2009,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T12:59:39+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2137,7 +2099,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T12:59:39+09:00",
+   "last_seen": "2026-12-12T14:33:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2681,36 +2643,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-454f2d162ca4",
-   "name": "[리벤스] 사선컷팅 돌돌이 테이프클리너 리필 9입",
-   "price": 9900,
-   "base_price": 12370,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/1/1/2/5/DCMCM/2580131125_243081989_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2580131125%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-10T13:15:12+09:00",
-   "history": [
-    [
-     "2026-12-10T13:15:12+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-7b0c4075a4b1",
    "name": "비타그램 전자파 없는 USB 온열 보온 전기 1인용방석 그레이 단품 & 2개",
    "price": 9900,
@@ -2796,6 +2728,66 @@
    ],
    "low": 9900,
    "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d8e350a98675",
+   "name": "[5kg에 9,900원대] 햇 나주배 신고배 5kg 혼합과 가정용",
+   "price": 11040,
+   "base_price": 12000,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/1/2/1/2/6/8/QZFsl/9568121268_244216352_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9568121268%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T14:33:25+09:00",
+   "history": [
+    [
+     "2026-12-12T14:33:25+09:00",
+     11040
+    ]
+   ],
+   "low": 11040,
+   "high": 11040,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12816,
+   "base_price": 12816,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T14:33:25+09:00",
+   "history": [
+    [
+     "2026-12-12T14:33:25+09:00",
+     12816
+    ]
+   ],
+   "low": 12816,
+   "high": 12816,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
