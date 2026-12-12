@@ -350,6 +350,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
 <meta name="twitter:description" content="{ESC(desc)}">
 <meta name="twitter:image" content="{ESC(og_img)}">
 <script type="application/ld+json">{ld_s}</script>
+{GA_SNIPPET}
 <meta name="google-site-verification" content="zXdcn_uuIMezFVBJylEO6_gY6u99-Y6v-V8RSkiqMLI">
 <meta name="naver-site-verification" content="df82cb86277613c4417d81f0bc88b224831c542a">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
@@ -414,6 +415,7 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{ESC(title)}">
 <meta name="twitter:description" content="{ESC(desc)}">
+{GA_SNIPPET}
 <meta name="google-site-verification" content="zXdcn_uuIMezFVBJylEO6_gY6u99-Y6v-V8RSkiqMLI">
 <meta name="naver-site-verification" content="df82cb86277613c4417d81f0bc88b224831c542a">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
@@ -740,6 +742,9 @@ def jsonld(items: list[dict], base: str, title: str, faq: list | None = None) ->
     return json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
 
 
+GA_SNIPPET: str = ""
+
+
 FAVICON = (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="득템">'
     '<rect width="64" height="64" rx="15" fill="#0B4A3B"/>'
@@ -810,12 +815,14 @@ def main() -> int:
 
     hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: -(x.get("drop_pct") or 0))[:8]}
     lp_partners = partners_section()
+    global GA_SNIPPET
     ga_id = str((site.get("ga_id") or "")).strip()
     ga_snippet = ""
     if ga_id.startswith("G-"):
         ga_snippet = ('<script async src="https://www.googletagmanager.com/gtag/js?id=' + ga_id + '"></script>\n'
                       '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
                       'gtag(\'js\',new Date());gtag(\'config\',\'' + ga_id + '\');</script>')
+    GA_SNIPPET = ga_snippet
     base = _site_base(site)
     page_title = f"{site.get('name','득템')} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
     og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 매시간 자동 수집해 하락폭 큰 순으로 보여줍니다. "
