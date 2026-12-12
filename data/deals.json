@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T08:05:25+09:00",
- "generated_at_label": "12.13 08:05",
+ "generated_at": "2026-12-13T08:28:55+09:00",
+ "generated_at_label": "12.13 08:28",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -141,7 +141,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-12T20:38:34+09:00",
+   "last_seen": "2026-12-13T08:28:55+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -231,7 +231,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T08:05:25+09:00",
+   "last_seen": "2026-12-13T08:28:55+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -427,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-13T04:49:24+09:00",
+   "last_seen": "2026-12-13T08:28:55+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -637,7 +637,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-13T04:15:40+09:00",
+   "last_seen": "2026-12-13T08:28:55+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -817,7 +817,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T06:14:58+09:00",
-   "last_seen": "2026-12-13T06:09:56+09:00",
+   "last_seen": "2026-12-13T08:28:55+09:00",
    "history": [
     [
      "2026-12-11T20:40:04+09:00",
@@ -1909,7 +1909,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T08:05:25+09:00",
+   "last_seen": "2026-12-13T08:28:55+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1999,7 +1999,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T08:05:25+09:00",
+   "last_seen": "2026-12-13T08:28:55+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2208,6 +2208,36 @@
    ],
    "low": 8780,
    "high": 8780,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-85136b515183",
+   "name": "호올스 스틱 27.9g 20개(스트로베리)",
+   "price": 8880,
+   "base_price": 11100,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/0/3/3/5/4/jfBpJ/9006203354_238975944.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9006203354%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T08:28:55+09:00",
+   "history": [
+    [
+     "2026-12-13T08:28:55+09:00",
+     8880
+    ]
+   ],
+   "low": 8880,
+   "high": 8880,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2427,7 +2457,7 @@
    "name": "[쑥소쿰] 쑥 주방세제 750mL + 1.2L 3개",
    "price": 9500,
    "base_price": 12660,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/1413971567/B.webp?374869312",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/7/1/5/6/7/snKzm/1413971567_245048004_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1413971567",
    "category": "생활",
    "keyword": "",
@@ -2438,8 +2468,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-13T02:33:02+09:00",
+   "first_seen": "2026-12-13T08:28:55+09:00",
+   "last_seen": "2026-12-13T08:28:55+09:00",
    "history": [
     [
      "2026-12-13T02:33:02+09:00",
@@ -2619,7 +2649,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-13T06:09:56+09:00",
+   "last_seen": "2026-12-13T08:28:55+09:00",
    "history": [
     [
      "2026-12-13T02:33:02+09:00",
@@ -2778,36 +2808,6 @@
    ],
    "low": 10900,
    "high": 10900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-52fc914c5030",
-   "name": "켈로그 통귀리그래놀라, 500g, 2개",
-   "price": 11900,
-   "base_price": 24230,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4299066308/B.jpg?757462834",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2Fpa%2F4299066308%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-13T08:05:25+09:00",
-   "history": [
-    [
-     "2026-12-13T08:05:25+09:00",
-     11900
-    ]
-   ],
-   "low": 11900,
-   "high": 11900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
