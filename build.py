@@ -719,7 +719,9 @@ def jsonld(items: list[dict], base: str, title: str, faq: list | None = None) ->
     for n, it in enumerate(items[:30], 1):
         price = to_int(it.get("price"))
         url = str(it.get("url") or "")
-        node = {"@type": "Product", "name": str(it.get("name") or ""), "url": url}
+        dslug = DEAL_MAP.get(str(it.get("id") or ""))
+        page_url = base + dslug if dslug else url
+        node = {"@type": "Product", "name": str(it.get("name") or ""), "url": page_url}
         image = str(it.get("image") or "")
         if image.startswith("https://"):
             node["image"] = image
@@ -751,6 +753,45 @@ FAVICON = (
     '<text x="32" y="45" font-size="34" font-weight="700" text-anchor="middle" fill="#D8F25E"'
     ' font-family="system-ui,-apple-system,sans-serif">득</text></svg>'
 )
+
+
+
+def notfound_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
+    title = "페이지를 찾을 수 없습니다 — " + site_name
+    cat_links = " · ".join(
+        '<a href="' + ESC(u) + '">' + ESC(c) + ' 핫딜</a>' for c, u in sorted(cat_href_map.items())
+    )
+    return """<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>""" + ESC(title) + """</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+""" + GA_SNIPPET + """
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+""" + css + """
+.nf{max-width:560px;margin:0 auto;padding:70px 20px;text-align:center;color:#26332c}
+.nf h1{font-size:26px;letter-spacing:-.4px;margin:10px 0}
+.nf p{font-size:14px;color:#5c6b63;line-height:1.7}
+.nf a{color:#0b4a3b;font-weight:700}
+.nf .big{font-size:64px;font-weight:800;color:#0B4A3B;letter-spacing:-2px}
+.nf .cta{display:inline-block;background:#0B4A3B;color:#fff;font-weight:800;padding:13px 22px;border-radius:10px;margin:14px 0;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="nf">
+  <div class="big">404</div>
+  <h1>페이지를 찾을 수 없습니다</h1>
+  <p>핫딜은 시간이 지나면 사라지는 특성이 있습니다. 방문하신 상품이 종료되었거나 주소가 바뀌었을 수 있어요.<br>지금 떠 있는 새 特가를 대신 확인해 보세요.</p>
+  <a class="cta" href="/">오늘의 핫딜 보러가기 →</a>
+  <p style="margin-top:14px">""" + cat_links + """</p>
+</div>
+</body>
+</html>
+"""
 
 
 def main() -> int:
@@ -863,7 +904,7 @@ def main() -> int:
             + (f'<div class="stat"><div class="v num">{len(manual_items)}<small>건</small></div>'
                f'<div class="k">직접 등록</div></div>' if manual_items else "")
         ),
-        "{{DATA_JSON}}": json.dumps(data, ensure_ascii=False).replace("</", "<\\/"),
+        "{{DATA_JSON}}": json.dumps({"count": len(items), "generated_at": data.get("generated_at", ""), "note": data.get("note", "")}, ensure_ascii=False).replace("</", "<\\/"),
         "{{PARTNERS}}": lp_partners,
         "{{GA_SNIPPET}}": ga_snippet,
     }
@@ -917,7 +958,7 @@ def main() -> int:
                 for pl in sub_plats
             ),
             "{{CATS}}": "".join(f'<button data-filter="{ESC(c)}" aria-pressed="false">{ESC(c)}</button>' for c in [cname]),
-            "{{DATA_JSON}}": json.dumps(sub_data, ensure_ascii=False).replace("</", "<\\/"),
+            "{{DATA_JSON}}": json.dumps({"count": len(subset), "generated_at": data.get("generated_at", "")}, ensure_ascii=False).replace("</", "<\\/"),
         })
         cat_page = tpl
         for k, v in cat_repl.items():
@@ -961,6 +1002,8 @@ def main() -> int:
     # ---- 쇼핑 가이드(정적 콘텐츠): 롱테일 정보성 검색 유입용 ----
     (out / "guide.html").write_text(
         guide_page(base, css, at, site.get("name", "득템"), cat_href_map), encoding="utf-8")
+    (out / "404.html").write_text(
+        notfound_page(base, css, at, site.get("name", "득템"), cat_href_map), encoding="utf-8")
 
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
