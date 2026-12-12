@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T12:06:07+09:00",
- "generated_at_label": "12.12 12:06",
+ "generated_at": "2026-12-12T12:32:10+09:00",
+ "generated_at_label": "12.12 12:32",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -211,7 +211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T12:06:07+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -463,7 +463,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-12T11:50:51+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -523,7 +523,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:55:46+09:00",
-   "last_seen": "2026-12-12T06:14:58+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -553,7 +553,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-12T07:38:51+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -733,7 +733,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-12T11:16:16+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -763,7 +763,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-12T11:58:44+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1555,7 +1555,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-12T11:58:44+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1795,7 +1795,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T08:15:18+09:00",
-   "last_seen": "2026-12-12T10:31:32+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-10T20:09:51+09:00",
@@ -1929,6 +1929,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-2bb38d87d511",
+   "name": "CJ 김치왕교자 315g  SSG.COM",
+   "price": 7980,
+   "base_price": 7980,
+   "image": "https://sitem.ssgcdn.com/33/75/41/item/1000544417533_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000544417533%26siteNo%3D7009%26salestrNo%3D2551",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T12:32:10+09:00",
+   "history": [
+    [
+     "2026-12-12T12:32:10+09:00",
+     7980
+    ]
+   ],
+   "low": 7980,
+   "high": 7980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-77d2cf992034",
    "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
    "price": 7999,
@@ -1983,7 +2013,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-12T11:58:44+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -2043,7 +2073,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T12:06:07+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2103,7 +2133,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T11:50:51+09:00",
-   "last_seen": "2026-12-12T12:06:07+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-12T11:16:16+09:00",
@@ -2119,8 +2149,8 @@
   {
    "id": "reco-186b6055a2e6",
    "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8242,
-   "base_price": 8242,
+   "price": 8215,
+   "base_price": 8215,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
    "category": "여행",
@@ -2133,7 +2163,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-12T12:06:07+09:00",
+   "last_seen": "2026-12-12T12:32:10+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2154,11 +2184,15 @@
     [
      "2026-12-12T10:24:06+09:00",
      8242
+    ],
+    [
+     "2026-12-12T12:32:10+09:00",
+     8215
     ]
    ],
    "low": 8184,
    "high": 8242,
-   "drop": 0,
+   "drop": 27,
    "drop_pct": 0,
    "best_price": false
   },
@@ -2523,6 +2557,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-1880c878d377",
+   "name": "[2개] 리르 헤어 살롱 클리닉 앰플 - 손상케어 모발보호 헤어에센스 오일",
+   "price": 9810,
+   "base_price": 10900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/2/5/4/7/8/uQctd/3140825478_244487059_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3140825478",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-12T12:32:10+09:00",
+   "history": [
+    [
+     "2026-12-12T12:32:10+09:00",
+     9810
+    ]
+   ],
+   "low": 9810,
+   "high": 9810,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-5dca71c4c237",
    "name": "백설 1분링 분말스틱 60g (멸치디포리+버섯다시마+새우꽃게+마늘) 총4개",
    "price": 9864,
@@ -2728,66 +2792,6 @@
    ],
    "low": 9900,
    "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-41f584492e2a",
-   "name": "파스타소스 골라담기",
-   "price": 9980,
-   "base_price": 9980,
-   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D26",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T11:58:44+09:00",
-   "history": [
-    [
-     "2026-12-12T11:58:44+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-20affdb40d64",
-   "name": "[어가찬] 국내산 다시 멸치 1.5kg (국물용)",
-   "price": 11070,
-   "base_price": 11900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/6/7/2/5/2/lFXxV/7583567252_239130042.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7583567252",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T12:06:07+09:00",
-   "history": [
-    [
-     "2026-12-12T12:06:07+09:00",
-     11070
-    ]
-   ],
-   "low": 11070,
-   "high": 11070,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
