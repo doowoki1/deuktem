@@ -816,7 +816,7 @@ def main() -> int:
         feed_items = json.loads((ROOT / "data" / "feed_items.json").read_text(encoding="utf-8")) if (ROOT / "data" / "feed_items.json").is_file() else []
     except Exception:
         feed_items = []
-    items = [i for i in manual_items if i["pinned"]] + api_items + feed_items + [i for i in manual_items if not i["pinned"]]
+    items = [i for i in manual_items if i["pinned"]] + [i for i in manual_items if not i["pinned"]] + api_items + feed_items
 
     # 카드 렌더 전에 딜 페이지 주소를 확정 (빌드마다 id 기반 해시로 안정적)
     DEAL_MAP.clear()
