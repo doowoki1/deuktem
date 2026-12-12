@@ -1,17 +1,30 @@
 {
-  "version": 1,
-  "updated_at": "2026-11-22T14:09:44+09:00",
-  "_schema": {
-    "platform": "coupang | toss | kakao | other (필수)",
-    "name": "상품명 (필수)",
-    "price": "판매가 숫자 (필수)",
-    "base_price": "비교 기준가. 없으면 price와 동일하게 처리",
-    "image": "이미지 URL 또는 로컬 경로 assets/... (없으면 회색 박스)",
-    "url": "제휴/공유 링크 http(s) 필수",
-    "category": "사이트 필터에 그대로 노출됨",
-    "ends_at": "ISO8601. 지나면 빌드에서 자동 제외. null 가능",
-    "memo": "카드 하단에 표시할 한 줄 설명",
-    "pinned": "true면 그리드 맨 앞으로"
+ "items": [
+  {
+   "platform": "other",
+   "mall_name": "아고다",
+   "name": "칸데오 호텔 오사카 더 타워 — 루프탑 인피니티 풀·온천 스파",
+   "url": "https://linkmoa.kr/click.php?m=agoda&a=A100711437&l=0000&u=https%3A%2F%2Fwww.agoda.com%2Fko-kr%2Fcandeo-hotels-osaka-the-tower%2Fhotel%2Fosaka-jp.html%3FcountryId%3D3%26finalPriceView%3D1%26isShowMobileAppPrice%3Dfalse%26cid%3D1729890%26numberOfBedrooms%3D%26familyMode%3Dfalse%26adults%3D1%26children%3D0%26rooms%3D1%26maxRooms%3D0%26checkIn%3D2026-12-23%26isCalendarCallout%3Dfalse%26childAges%3D%26numberOfGuest%3D0%26missingChildAges%3Dfalse%26travellerType%3D0%26showReviewSubmissionEntry%3Dfalse%26currencyCode%3DKRW%26isFreeOccSearch%3Dfalse%26tag%3D299506994mS94P6b1caf3518",
+   "price": 0,
+   "original_price": null,
+   "category": "여행",
+   "pinned": true,
+   "memo": "루프탑 인피니티 풀·온천 스파·사우나 · 도심 야경 뷰 · 쇼츠 유입용 특가 호텔"
   },
-  "items": []
+  {
+   "platform": "coupang",
+   "mall_name": "쿠팡",
+   "name": "블루나 본 퓨어 저자극 물티슈 캡형",
+   "url": "https://link.coupang.com/a/jpzHMZw6cC/?style=kakao_existing_ui",
+   "price": 0,
+   "original_price": null,
+   "image": "",
+   "category": "생활",
+   "pinned": false,
+   "memo": "저자극 물티슈 — 쿠팡 로켓배송",
+   "ends_at": ""
+  }
+ ],
+ "version": 1,
+ "updated_at": "2026-12-12T11:45:16+09:00"
 }
