@@ -810,6 +810,12 @@ def main() -> int:
 
     hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: -(x.get("drop_pct") or 0))[:8]}
     lp_partners = partners_section()
+    ga_id = str((site.get("ga_id") or "")).strip()
+    ga_snippet = ""
+    if ga_id.startswith("G-"):
+        ga_snippet = ('<script async src="https://www.googletagmanager.com/gtag/js?id=' + ga_id + '"></script>\n'
+                      '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+                      'gtag(\'js\',new Date());gtag(\'config\',\'' + ga_id + '\');</script>')
     base = _site_base(site)
     page_title = f"{site.get('name','득템')} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
     og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 매시간 자동 수집해 하락폭 큰 순으로 보여줍니다. "
@@ -852,6 +858,7 @@ def main() -> int:
         ),
         "{{DATA_JSON}}": json.dumps(data, ensure_ascii=False).replace("</", "<\\/"),
         "{{PARTNERS}}": lp_partners,
+        "{{GA_SNIPPET}}": ga_snippet,
     }
 
     repl.update(visitor_card(at, base))
