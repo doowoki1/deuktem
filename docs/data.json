@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-13T06:40:43+09:00",
- "generated_at_label": "12.13 06:40",
+ "generated_at": "2026-12-13T08:05:25+09:00",
+ "generated_at_label": "12.13 08:05",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
   "drops": 2,
-  "avg_drop": 80,
-  "min_price": 104,
+  "avg_drop": 79,
+  "min_price": 110,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
  "items": [
   {
    "id": "sdk-b2c735e56c8a",
    "name": "팔도 아리 모던 누들 트러플불고기 130g",
-   "price": 104,
-   "base_price": 104,
+   "price": 110,
+   "base_price": 110,
    "image": "https://eyoumall.godohosting.com/pages/asu/261130/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662017",
    "category": "식품",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-12T20:38:34+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -50,12 +50,16 @@
     [
      "2026-12-12T17:16:42+09:00",
      104
+    ],
+    [
+     "2026-12-13T08:05:25+09:00",
+     110
     ]
    ],
    "low": 100,
    "high": 699,
-   "drop": 595,
-   "drop_pct": 85,
+   "drop": 589,
+   "drop_pct": 84,
    "best_price": false
   },
   {
@@ -227,7 +231,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T06:40:43+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -273,7 +277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-13T02:33:02+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -573,7 +577,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-13T04:49:24+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -693,7 +697,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-13T04:49:24+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1277,36 +1281,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-2e5eed12326e",
-   "name": "Coowy 큐브 후르츠 젤리  SSG.COM",
-   "price": 5480,
-   "base_price": 5480,
-   "image": "https://sitem.ssgcdn.com/76/22/22/item/1000764222276_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000764222276%26siteNo%3D6001%26salestrNo%3D2068",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T07:48:45+09:00",
-   "history": [
-    [
-     "2026-12-11T07:48:45+09:00",
-     5480
-    ]
-   ],
-   "low": 5480,
-   "high": 5480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-b218ebdd3a50",
    "name": "비비고 한입떡갈비 320g",
    "price": 6144,
@@ -1447,7 +1421,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-12T18:54:14+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -1837,7 +1811,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-12T20:10:56+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1935,7 +1909,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T06:40:43+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2025,7 +1999,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T06:40:43+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2704,8 +2678,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T22:53:59+09:00",
+   "first_seen": "2026-12-13T08:05:25+09:00",
+   "last_seen": "2026-12-13T08:05:25+09:00",
    "history": [
     [
      "2026-12-12T22:53:59+09:00",
@@ -2804,6 +2778,36 @@
    ],
    "low": 10900,
    "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-52fc914c5030",
+   "name": "켈로그 통귀리그래놀라, 500g, 2개",
+   "price": 11900,
+   "base_price": 24230,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4299066308/B.jpg?757462834",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2Fpa%2F4299066308%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T08:05:25+09:00",
+   "history": [
+    [
+     "2026-12-13T08:05:25+09:00",
+     11900
+    ]
+   ],
+   "low": 11900,
+   "high": 11900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
