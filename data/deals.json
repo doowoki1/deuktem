@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T02:34:03+09:00",
- "generated_at_label": "12.14 02:34",
+ "generated_at": "2026-12-14T03:25:42+09:00",
+ "generated_at_label": "12.14 03:25",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-14T02:34:03+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -209,7 +209,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-14T02:14:38+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -239,7 +239,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T02:34:03+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -285,7 +285,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-14T00:12:17+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -645,7 +645,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-13T20:26:02+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -825,7 +825,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T06:14:58+09:00",
-   "last_seen": "2026-12-13T21:35:31+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-11T20:40:04+09:00",
@@ -924,6 +924,36 @@
    ],
    "low": 4480,
    "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-801a0fdbc4bc",
+   "name": "전기종 갤럭시 아이폰 케이스 S26/S25/S24 플러스 울트라 18/17/16/15/14/13 프로 맥스 미니 Z플립 폴드 8/7/6/5 투명 젤리 에어범퍼 하드 카드수납 링스탠드 맥세이프 강화유리 충전기 케이블",
+   "price": 4500,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/2/9/0/8/9/Amdxn/5873729089_245075275_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5873729089",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T03:25:42+09:00",
+   "history": [
+    [
+     "2026-12-14T03:25:42+09:00",
+     4500
+    ]
+   ],
+   "low": 4500,
+   "high": 4500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1305,7 +1335,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-14T02:14:38+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1455,7 +1485,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-13T16:08:16+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -1665,7 +1695,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-14T00:12:17+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -1883,7 +1913,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T02:34:03+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1973,7 +2003,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T02:34:03+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2177,7 +2207,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-13T11:19:48+09:00",
+   "last_seen": "2026-12-14T03:25:42+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -2216,36 +2246,6 @@
    ],
    "low": 8880,
    "high": 8880,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ddb98ad028bb",
-   "name": "다다 더블포켓 2중수납 핸드폰  방수팩 대형 방수팩 IPX 8등급 물놀이 수영 수납팩",
-   "price": 8900,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/2/3/5/4/2/UHCTt/7172423542_245076411_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7172423542%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T02:37:03+09:00",
-   "history": [
-    [
-     "2026-12-12T02:37:03+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
