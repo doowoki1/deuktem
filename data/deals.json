@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T18:50:44+09:00",
- "generated_at_label": "12.13 18:50",
+ "generated_at": "2026-12-13T19:55:30+09:00",
+ "generated_at_label": "12.13 19:55",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -79,7 +79,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-13T18:50:44+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -235,7 +235,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T18:50:44+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -371,7 +371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-13T11:53:02+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -551,7 +551,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-13T16:14:03+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -731,7 +731,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T06:14:58+09:00",
-   "last_seen": "2026-12-13T18:50:44+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-11T20:40:04+09:00",
@@ -1061,7 +1061,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T00:37:18+09:00",
-   "last_seen": "2026-12-13T13:17:14+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-12T20:38:34+09:00",
@@ -1421,7 +1421,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T04:15:40+09:00",
-   "last_seen": "2026-12-13T16:14:03+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-13T00:10:05+09:00",
@@ -1789,40 +1789,10 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-13T13:17:14+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
-     7999
-    ]
-   ],
-   "low": 7999,
-   "high": 7999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2d262f76850b",
-   "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
-   "price": 7999,
-   "base_price": 32000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/19.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662426%26mode%3Devent",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T16:53:02+09:00",
-   "last_seen": "2026-12-11T18:54:38+09:00",
-   "history": [
-    [
-     "2026-12-11T12:43:52+09:00",
      7999
     ]
    ],
@@ -1849,7 +1819,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T18:50:44+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1939,7 +1909,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T18:50:44+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2623,7 +2593,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T04:15:40+09:00",
-   "last_seen": "2026-12-13T18:19:08+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-13T02:33:02+09:00",
@@ -2652,8 +2622,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-13T16:14:03+09:00",
+   "first_seen": "2026-12-13T19:55:30+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-13T16:14:03+09:00",
@@ -2743,7 +2713,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T16:08:16+09:00",
-   "last_seen": "2026-12-13T16:08:16+09:00",
+   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-13T11:53:02+09:00",
@@ -2812,6 +2782,36 @@
    ],
    "low": 10400,
    "high": 10400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6b9a09a2dbe8",
+   "name": "켈로그 오곡 첵스초코 스노우초코볼, 420g, 2개",
+   "price": 11300,
+   "base_price": 15960,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5853669194/B.jpg?93799627",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5853669194%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T19:55:30+09:00",
+   "history": [
+    [
+     "2026-12-13T19:55:30+09:00",
+     11300
+    ]
+   ],
+   "low": 11300,
+   "high": 11300,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
