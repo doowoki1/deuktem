@@ -291,6 +291,48 @@ DEAL_CSS = (".dwrap{max-width:900px;margin:0 auto;padding:26px 18px 44px}"
  " .drel{margin:8px 0 0;padding-left:18px}.drel li{margin:5px 0}.drel a{color:#0b4a3b}")
 
 
+# ------------------------------------------------------- 판매처 비교 (딜 페이지)
+_LP_CACHE: list[dict] | None = None
+SITE_AFF = "A100711437"
+
+def lp_merchants() -> list[dict]:
+    global _LP_CACHE
+    if _LP_CACHE is None:
+        try:
+            d = json.loads((ROOT / "data" / "linkprice.json").read_text(encoding="utf-8"))
+            rows = d if isinstance(d, list) else d.get("merchants") or d.get("items") or []
+            _LP_CACHE = [m for m in rows if isinstance(m, dict) and m.get("id")]
+        except Exception:
+            _LP_CACHE = []
+    return _LP_CACHE
+
+def compare_section(item: dict) -> str:
+    """딜 페이지 하단 '판매처 비교' — 같은 카테고리 제휴몰 추적 링크 타일."""
+    cat = str(item.get("category") or "")
+    rows = lp_merchants()
+    same = [m for m in rows if cat and cat[:2] in str(m.get("cat") or "")]
+    seen_ids: set[str] = set()
+    picked: list[dict] = []
+    for m in same + rows:
+        mid = str(m["id"])
+        if mid in seen_ids:
+            continue
+        seen_ids.add(mid)
+        picked.append(m)
+        if len(picked) >= 6:
+            break
+    if not picked:
+        return ""
+    chips = "".join(
+        f'<a class="lpchip" href="https://linkmoa.kr/click.php?m={ESC(mid)}&a={SITE_AFF}&l=0000" target="_blank" rel="nofollow sponsored noopener">'
+        f'<b>{ESC(str(m.get("name") or mid))}</b>'
+        + (f'<em>{ESC(str(m.get("comm")))}</em>' if m.get("comm") else "")
+        + '</a>'
+        for m in picked)
+    return ('  <section class="dsec"><h2>판매처 비교 — 다른 곳 가격도 확인</h2>'
+            '<p class="dnote">같은 상품이 판매처마다 가격이 다를 수 있습니다. 구매 전 아래 판매처에서도 가격을 비교해 보세요.</p>'
+            f'<div class="lpchips">{chips}</div></section>\n')
+
 def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
               cat_name: str, cat_href: str,
               related: list[tuple[str, str]] | None = None) -> str:
@@ -327,6 +369,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
         rows = "".join(f'<li><a href="{ESC(u)}">{ESC(n)}</a></li>' for n, u in related)
         rel_html = ('  <section class="dsec"><h2>지금 많이 내려간 다른 특가</h2>'
                     f'<ul class="drel">{rows}</ul></section>\n')
+    rel_html = compare_section(item) + rel_html
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
