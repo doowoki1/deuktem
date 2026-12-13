@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T09:34:40+09:00",
- "generated_at_label": "12.13 09:34",
+ "generated_at": "2026-12-13T11:19:48+09:00",
+ "generated_at_label": "12.13 11:19",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -231,7 +231,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T09:34:40+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -337,7 +337,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-12T14:33:25+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -547,7 +547,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:55:46+09:00",
-   "last_seen": "2026-12-13T09:13:06+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -741,36 +741,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-5190026b8130",
-   "name": "남녀공용 롱 와이드 소프트 프린지 목도리 아이보리",
-   "price": 3999,
-   "base_price": 30000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662120",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T09:38:44+09:00",
-   "history": [
-    [
-     "2026-12-11T09:38:44+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-d3ca670e9414",
    "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
    "price": 3999,
@@ -817,7 +787,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T06:14:58+09:00",
-   "last_seen": "2026-12-13T09:34:40+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-11T20:40:04+09:00",
@@ -1421,7 +1391,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-13T09:13:06+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1511,7 +1481,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T04:15:40+09:00",
-   "last_seen": "2026-12-13T04:15:40+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-13T00:10:05+09:00",
@@ -1969,7 +1939,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T09:34:40+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2045,7 +2015,7 @@
   {
    "id": "reco-186b6055a2e6",
    "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8215,
+   "price": 8212,
    "base_price": 8215,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
@@ -2059,7 +2029,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T09:34:40+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2084,11 +2054,15 @@
     [
      "2026-12-12T12:32:10+09:00",
      8215
+    ],
+    [
+     "2026-12-13T11:19:48+09:00",
+     8212
     ]
    ],
    "low": 8184,
    "high": 8242,
-   "drop": 27,
+   "drop": 30,
    "drop_pct": 0,
    "best_price": false
   },
@@ -2259,7 +2233,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-13T00:37:18+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -2277,7 +2251,7 @@
    "name": "호올스 스틱 27.9g 20개(스트로베리)",
    "price": 8880,
    "base_price": 11100,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/0/3/3/5/4/jfBpJ/9006203354_238975944.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/0/3/3/5/4/ZnlAp/9006203354_245064818_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9006203354%3FtrTypeCd%3D42",
    "category": "기타",
    "keyword": "",
@@ -2288,8 +2262,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-13T08:28:55+09:00",
+   "first_seen": "2026-12-13T11:19:48+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-13T08:28:55+09:00",
@@ -2448,6 +2422,36 @@
    ],
    "low": 8910,
    "high": 8910,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-46d253998a17",
+   "name": "[본사직영] 데일리 심플핏 텀블러 350ML / 480ML",
+   "price": 9000,
+   "base_price": 9000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/0/9/6/7/9/yQFnz/7795009679_242748061_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7795009679%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T11:19:48+09:00",
+   "history": [
+    [
+     "2026-12-13T11:19:48+09:00",
+     9000
+    ]
+   ],
+   "low": 9000,
+   "high": 9000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2799,7 +2803,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T04:15:40+09:00",
-   "last_seen": "2026-12-13T09:34:40+09:00",
+   "last_seen": "2026-12-13T11:19:48+09:00",
    "history": [
     [
      "2026-12-13T02:33:02+09:00",
