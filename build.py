@@ -530,6 +530,9 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
     high = item.get("high") or item.get("base_price") or item.get("price")
     seen = (item.get("last_seen") or "")[11:16]
     flags = []
+    today_str = datetime.now(KST).strftime("%Y-%m-%d")
+    if (item.get("last_seen") or "")[:10] == today_str:
+        flags.append('<span class="fresh">오늘 업데이트</span>')
     if item.get("rocket"):
         flags.append('<span class="ship">로켓배송</span>')
     if item.get("free_shipping"):
@@ -555,7 +558,7 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
             '<div class="sparkrow">'
             f'{spark(item.get("history"))}'
             f'{change_badge(item)}'
-            f'<span class="sparklab">{won(item.get("low") or item["price"])}원 최저</span>'
+            f'<span class="sparklab{"" if not (item.get("history") or []) or not item.get("price") or item["price"] > min(p for _, p in item["history"][-20:]) else " lowlab"}">{won(item.get("low") or item["price"])}원 {"역대 최저" if (item.get("history") or []) and item.get("price") and item["price"] <= min(p for _, p in item["history"][-20:]) else "최저"}</span>'
             '</div>'
         )
     image_url = img_src(item.get('image'))
