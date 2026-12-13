@@ -1042,6 +1042,9 @@ def main() -> int:
         shutil.copy2(ROOT / "admin.html", out / "admin.html")
     if Path(args.manual).is_file():
         shutil.copy2(Path(args.manual), out / "manual_items.json")
+    # IndexNow 키 파일 (Bing·Yandex 즉시 색인용) — 매 빌드마다 docs에 유지
+        key = Path(ROOT / "indexnow-key.txt").read_text(encoding="utf-8").strip()
+        (out / (key + ".txt")).write_text(key + "\n", encoding="utf-8")
 
     demo_assets = ROOT / "assets" / "demo"
     if demo_assets.is_dir():
