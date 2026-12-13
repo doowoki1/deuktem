@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T02:14:38+09:00",
- "generated_at_label": "12.14 02:14",
+ "generated_at": "2026-12-14T02:34:03+09:00",
+ "generated_at_label": "12.14 02:34",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,15 +8,15 @@
   "rocket": 0,
   "drops": 2,
   "avg_drop": 79,
-  "min_price": 110,
+  "min_price": 111,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
  "items": [
   {
    "id": "sdk-b2c735e56c8a",
    "name": "팔도 아리 모던 누들 트러플불고기 130g",
-   "price": 110,
-   "base_price": 110,
+   "price": 111,
+   "base_price": 111,
    "image": "https://eyoumall.godohosting.com/pages/asu/261130/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662017",
    "category": "식품",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-13T22:26:45+09:00",
+   "last_seen": "2026-12-14T02:34:03+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -54,11 +54,15 @@
     [
      "2026-12-13T08:05:25+09:00",
      110
+    ],
+    [
+     "2026-12-14T02:34:03+09:00",
+     111
     ]
    ],
    "low": 100,
    "high": 699,
-   "drop": 589,
+   "drop": 588,
    "drop_pct": 84,
    "best_price": false
   },
@@ -235,7 +239,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T02:14:38+09:00",
+   "last_seen": "2026-12-14T02:34:03+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -581,7 +585,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:55:46+09:00",
-   "last_seen": "2026-12-13T22:26:45+09:00",
+   "last_seen": "2026-12-14T02:34:03+09:00",
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
@@ -1091,7 +1095,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-14T02:14:38+09:00",
+   "last_seen": "2026-12-14T02:34:03+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1879,7 +1883,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T02:14:38+09:00",
+   "last_seen": "2026-12-14T02:34:03+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1969,7 +1973,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T02:14:38+09:00",
+   "last_seen": "2026-12-14T02:34:03+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2577,6 +2581,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-155bda904a8e",
+   "name": "유나네농장 제주 초고당도 조생귤 10kg",
+   "price": 9590,
+   "base_price": 9800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/6/0/2/7/4/XHrrv/3707460274_244659592_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3707460274",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T02:34:03+09:00",
+   "history": [
+    [
+     "2026-12-14T02:34:03+09:00",
+     9590
+    ]
+   ],
+   "low": 9590,
+   "high": 9590,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-dfb2b89f0b70",
    "name": "고메 함박스테이크 152g, 4개",
    "price": 9715,
@@ -2782,36 +2816,6 @@
    ],
    "low": 9920,
    "high": 9920,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-41f584492e2a",
-   "name": "파스타소스 골라담기",
-   "price": 9980,
-   "base_price": 9980,
-   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D26",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T02:14:38+09:00",
-   "history": [
-    [
-     "2026-12-14T02:14:38+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
