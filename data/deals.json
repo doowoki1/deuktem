@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T22:26:45+09:00",
- "generated_at_label": "12.13 22:26",
+ "generated_at": "2026-12-13T22:58:41+09:00",
+ "generated_at_label": "12.13 22:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -235,7 +235,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T22:26:45+09:00",
+   "last_seen": "2026-12-13T22:58:41+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -461,7 +461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-13T13:55:34+09:00",
+   "last_seen": "2026-12-13T22:58:41+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -1495,36 +1495,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-d0597265d307",
-   "name": "[젤리스푼] 키즈 겨울 패션 총집합 기모/스누피/디즈니/상하복/티셔츠/원피스/팬츠/바지/레깅스/점퍼/아우터/스키복/스커트/콜라보/등원룩/겨울신상",
-   "price": 7400,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/1/5/6/2/1/0/SCeOy/1007156210_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1007156210",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T20:09:06+09:00",
-   "last_seen": "2026-12-11T22:43:35+09:00",
-   "history": [
-    [
-     "2026-12-11T18:26:05+09:00",
-     7400
-    ]
-   ],
-   "low": 7400,
-   "high": 7400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-4fe5e2df026a",
    "name": "홈스타 욕실용 세정제 900ML 욕실청소용  SSG.COM",
    "price": 7500,
@@ -1759,7 +1729,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-13T22:26:45+09:00",
+   "last_seen": "2026-12-13T22:58:41+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -1789,7 +1759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T22:26:45+09:00",
+   "last_seen": "2026-12-13T22:58:41+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1879,7 +1849,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T22:26:45+09:00",
+   "last_seen": "2026-12-13T22:58:41+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2807,6 +2777,36 @@
    "history": [
     [
      "2026-12-13T20:26:02+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d1e8083ef993",
+   "name": "[1+1]고메 크리스피 너겟 450g",
+   "price": 10980,
+   "base_price": 21960,
+   "image": "https://img.cjthemarket.com/images/file/product/799/20260511105740646.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40214659%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D5%26code%3DLP1",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T22:58:41+09:00",
+   "history": [
+    [
+     "2026-12-13T22:58:41+09:00",
      10980
     ]
    ],
