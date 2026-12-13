@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T20:26:02+09:00",
- "generated_at_label": "12.13 20:26",
+ "generated_at": "2026-12-13T21:35:31+09:00",
+ "generated_at_label": "12.13 21:35",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -235,7 +235,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T20:26:02+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -341,7 +341,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T17:33:40+09:00",
-   "last_seen": "2026-12-13T18:50:44+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-03T14:14:20+09:00",
@@ -671,7 +671,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-13T18:19:08+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -731,7 +731,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T06:14:58+09:00",
-   "last_seen": "2026-12-13T20:26:02+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-11T20:40:04+09:00",
@@ -971,7 +971,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-13T13:55:34+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1151,7 +1151,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-13T18:50:44+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1211,7 +1211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-13T00:10:05+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1331,7 +1331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-13T20:26:02+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -1460,36 +1460,6 @@
    ],
    "low": 7400,
    "high": 7400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-86501884b77d",
-   "name": "[예일X하버드 키즈]가을 클리어런스 & 겨울 준비! / 겨울 아우터 기모 셋업 긴팔티 후드티 조거팬츠 백팩 모자 100종 모음",
-   "price": 7430,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/9/1/9/2/0/sJync/4806591920_244810310.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4806591920",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T20:40:04+09:00",
-   "history": [
-    [
-     "2026-12-11T20:40:04+09:00",
-     7430
-    ]
-   ],
-   "low": 7430,
-   "high": 7430,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1675,36 +1645,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-263438508f68",
-   "name": "CJ 진한고기만두 327G  SSG.COM",
-   "price": 7980,
-   "base_price": 7980,
-   "image": "https://sitem.ssgcdn.com/01/46/05/item/1000551054601_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000551054601%26siteNo%3D7009%26sale%3D",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-11T20:40:04+09:00",
-   "history": [
-    [
-     "2026-12-11T20:40:04+09:00",
-     7980
-    ]
-   ],
-   "low": 7980,
-   "high": 7980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-2bb38d87d511",
    "name": "CJ 김치왕교자 315g  SSG.COM",
    "price": 7980,
@@ -1819,7 +1759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T20:26:02+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1909,7 +1849,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-13T20:26:02+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2323,7 +2263,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T16:08:16+09:00",
-   "last_seen": "2026-12-13T16:08:16+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-13T11:19:48+09:00",
@@ -2683,7 +2623,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T08:05:25+09:00",
-   "last_seen": "2026-12-13T18:50:44+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-12T22:53:59+09:00",
@@ -2772,8 +2712,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-13T18:50:44+09:00",
+   "first_seen": "2026-12-13T21:35:31+09:00",
+   "last_seen": "2026-12-13T21:35:31+09:00",
    "history": [
     [
      "2026-12-13T18:50:44+09:00",
@@ -2782,6 +2722,36 @@
    ],
    "low": 10400,
    "high": 10400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-daaf49a3e137",
+   "name": "맥널티 간편하게 즐기는 산지별 핸드드립 커피 7개입 2종 골라담기+드립포트",
+   "price": 10900,
+   "base_price": 12110,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/4/2/1/2/2/xZwRm/9022742122_243138058_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9022742122%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T21:35:31+09:00",
+   "history": [
+    [
+     "2026-12-13T21:35:31+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2807,6 +2777,36 @@
    "history": [
     [
      "2026-12-13T20:26:02+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-514cac2f01aa",
+   "name": "치킨 골라담기",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D15",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-13T21:35:31+09:00",
+   "history": [
+    [
+     "2026-12-13T21:35:31+09:00",
      10980
     ]
    ],
