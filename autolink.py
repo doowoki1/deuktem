@@ -80,8 +80,11 @@ def detect(url: str) -> tuple[str, str, str | None, str]:
     for mid, m in load_merchants().items():
         site = str(m.get("site") or "")
         for token in re.split(r"[,\s]+", site):
-            token = token.strip().lower().removeprefix("www.")
-            if len(token) > 4 and token in host:
+            token = token.strip().lower()
+            if "://" in token:  # 전체 URL 형태 — 호스트만 추출
+                token = urllib.parse.urlparse(token).netloc
+            token = token.removeprefix("www.")
+            if len(token) > 4 and (host == token or host.endswith("." + token)):  # 도메인 경계 매칭 — cjthemarket≠themarket 방지
                 cat = str(m.get("cat") or "")
                 return "other", str(m.get("name") or mid), mid, f"링크프라이스 머천트 매칭({cat or '기타'})"
     return "other", host or "기타", None, "알 수 없는 도메인 — 링크 그대로 등록"
