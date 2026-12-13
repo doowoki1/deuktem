@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T04:46:56+09:00",
- "generated_at_label": "12.14 04:46",
+ "generated_at": "2026-12-14T06:02:10+09:00",
+ "generated_at_label": "12.14 06:02",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -83,7 +83,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-14T04:46:56+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -243,7 +243,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T04:46:56+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -289,7 +289,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-14T03:25:42+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -318,8 +318,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T00:41:47+09:00",
+   "first_seen": "2026-12-14T06:02:10+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -738,8 +738,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T00:41:47+09:00",
+   "first_seen": "2026-12-14T06:02:10+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1323,36 +1323,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-513d9c51c43f",
-   "name": "델몬트 오렌지주스 1.5L  SSG.COM",
-   "price": 5380,
-   "base_price": 5380,
-   "image": "https://sitem.ssgcdn.com/75/38/61/item/0000006613875_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000006613875%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-12T05:47:38+09:00",
-   "history": [
-    [
-     "2026-12-11T21:57:22+09:00",
-     5380
-    ]
-   ],
-   "low": 5380,
-   "high": 5380,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-038952e6b5c4",
    "name": "1분링 골라담기",
    "price": 5480,
@@ -1549,7 +1519,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T08:15:18+09:00",
-   "last_seen": "2026-12-13T02:14:18+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-12T05:47:38+09:00",
@@ -1917,7 +1887,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T04:46:56+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2007,7 +1977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T04:46:56+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2330,8 +2300,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T02:14:38+09:00",
+   "first_seen": "2026-12-14T06:02:10+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-14T02:14:38+09:00",
@@ -2571,7 +2541,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T04:15:16+09:00",
-   "last_seen": "2026-12-14T04:15:16+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-14T02:34:03+09:00",
@@ -2751,7 +2721,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T04:46:56+09:00",
-   "last_seen": "2026-12-14T04:46:56+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -2795,31 +2765,61 @@
    "best_price": true
   },
   {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12810,
-   "base_price": 12810,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
+   "id": "sdk-d88f72626ecd",
+   "name": "[1+1]CJ 크리스피치킨텐더 300g",
+   "price": 9980,
+   "base_price": 19960,
+   "image": "https://img.cjthemarket.com/images/file/product/885/20260318220546399.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223026",
+   "category": "기타",
    "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-14T04:46:56+09:00",
+   "last_seen": "2026-12-14T06:02:10+09:00",
    "history": [
     [
-     "2026-12-14T04:46:56+09:00",
-     12810
+     "2026-12-14T06:02:10+09:00",
+     9980
     ]
    ],
-   "low": 12810,
-   "high": 12810,
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-3fac4477d924",
+   "name": "CJ 크리스피 치킨텐더 300g",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://sitem.ssgcdn.com/86/42/66/item/1000772664286_i1_290.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000772664286%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T06:02:10+09:00",
+   "history": [
+    [
+     "2026-12-14T06:02:10+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
