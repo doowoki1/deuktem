@@ -86,8 +86,38 @@
    "ends_at": null,
    "rocket": true,
    "free_shipping": true
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "로로보아 내열 유리용기 6종, 정사각, 320ml, 3개 + 직사각, 400ml, 3개, 1세트",
+   "url": "https://toss.shopping/t/2670130549?referrer=affiliate&k=1de24ec0-f181-4930-b42b-046f77dc42a4",
+   "price": 11110,
+   "base_price": 59000,
+   "original_price": null,
+   "image": "https://shopping.toss.im/live/temp/2026-09-29/9b5e3e9b-dc3e-46f1-a42d-ca427024dae7.jpeg",
+   "category": "생활",
+   "pinned": false,
+   "memo": "내열유리 밀폐용기 6종(총 2.16L) · 12/14 토스쇼핑 하루특가(선착순) · 무료배송 · 내일 도착 · 평점 4.4(리뷰 564) · 정가 59,000원",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "오리온 초코파이 정, 39g, 48개입, 1박스",
+   "url": "https://toss.shopping/t/2713382743?referrer=affiliate&k=1de24ec0-f181-4930-b42b-046f77dc42a4",
+   "price": 16434,
+   "base_price": 46280,
+   "original_price": null,
+   "image": "https://shopping.toss.im/live/temp/2026-05-24/65d424eb-2695-4207-9b6f-089aa0b36017.jpeg",
+   "category": "식품",
+   "pinned": false,
+   "memo": "1.872kg(39g×48개입) · 12/14 토스쇼핑 베스트 5위 · 무료배송 · 12/17 도착 예정 · 평점 4.7(리뷰 877) · 정가 46,280원",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-14T15:08:52+09:00"
+ "updated_at": "2026-12-14T16:59:06+09:00"
 }
