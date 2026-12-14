@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T07:38:15+09:00",
- "generated_at_label": "12.14 07:38",
+ "generated_at": "2026-12-14T09:04:28+09:00",
+ "generated_at_label": "12.14 09:04",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -213,7 +213,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-14T06:33:48+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -243,7 +243,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T07:38:15+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -439,7 +439,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-14T00:12:17+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -739,7 +739,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T06:02:10+09:00",
-   "last_seen": "2026-12-14T06:02:10+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -813,36 +813,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-d3ca670e9414",
-   "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
-   "price": 3999,
-   "base_price": 40000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/8.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662402%26amp%253Bmode%3Devent",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T14:32:56+09:00",
-   "last_seen": "2026-12-12T07:38:51+09:00",
-   "history": [
-    [
-     "2026-12-11T14:12:21+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-99bbd7e597f4",
    "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
    "price": 3999,
@@ -859,7 +829,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T06:14:58+09:00",
-   "last_seen": "2026-12-14T06:33:48+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-11T20:40:04+09:00",
@@ -949,7 +919,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-13T22:26:45+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -979,7 +949,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T04:15:16+09:00",
-   "last_seen": "2026-12-14T07:13:16+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-14T03:25:42+09:00",
@@ -1309,7 +1279,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-13T22:26:45+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1549,7 +1519,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T04:15:40+09:00",
-   "last_seen": "2026-12-14T04:46:56+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-13T00:10:05+09:00",
@@ -1699,7 +1669,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-14T03:25:42+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -1833,6 +1803,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-263438508f68",
+   "name": "CJ 진한고기만두 327G  SSG.COM",
+   "price": 7980,
+   "base_price": 7980,
+   "image": "https://sitem.ssgcdn.com/01/46/05/item/1000551054601_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000551054601%26siteNo%3D7009%26sale%3D",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T09:04:28+09:00",
+   "history": [
+    [
+     "2026-12-14T09:04:28+09:00",
+     7980
+    ]
+   ],
+   "low": 7980,
+   "high": 7980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-77d2cf992034",
    "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
    "price": 7999,
@@ -1849,7 +1849,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-14T07:13:16+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -1887,7 +1887,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-14T07:13:16+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -1917,7 +1917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T07:38:15+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1926,36 +1926,6 @@
    ],
    "low": 8000,
    "high": 8000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-dbe886ebfd55",
-   "name": "[농할][귤닷]2026 첫 노지조생 감귤 5kg",
-   "price": 8100,
-   "base_price": 8900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/7/2/1/2/3/xplhv/9607772123_244132645_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2F11st.co.kr%2Fproducts%2F9607772123",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-12T08:15:18+09:00",
-   "history": [
-    [
-     "2026-12-12T02:37:03+09:00",
-     8100
-    ]
-   ],
-   "low": 8100,
-   "high": 8100,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2007,7 +1977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T07:38:15+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2691,7 +2661,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T04:46:56+09:00",
-   "last_seen": "2026-12-14T06:33:48+09:00",
+   "last_seen": "2026-12-14T09:04:28+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -2820,6 +2790,36 @@
    ],
    "low": 9980,
    "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1d63e67d05b7",
+   "name": "불스원 레인OK 빗물 발수 와이퍼 (운전석*조수석)",
+   "price": 10600,
+   "base_price": 15140,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/3/9/7/2/5/prefv/2570739725_245046992.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2570739725%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T09:04:28+09:00",
+   "history": [
+    [
+     "2026-12-14T09:04:28+09:00",
+     10600
+    ]
+   ],
+   "low": 10600,
+   "high": 10600,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
