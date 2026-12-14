@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T10:46:30+09:00",
- "generated_at_label": "12.14 10:46",
+ "generated_at": "2026-12-14T11:23:59+09:00",
+ "generated_at_label": "12.14 11:23",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 2,
-  "avg_drop": 79,
+  "drops": 3,
+  "avg_drop": 64,
   "min_price": 111,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
@@ -137,6 +137,40 @@
    "best_price": false
   },
   {
+   "id": "sdk-62cb943acdf9",
+   "name": "생미쉘 코팅 도넛 180g",
+   "price": 1999,
+   "base_price": 7900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/24.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662438",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-11T03:52:42+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
+   "history": [
+    [
+     "2026-12-10T18:17:04+09:00",
+     2999
+    ],
+    [
+     "2026-12-14T11:23:59+09:00",
+     1999
+    ]
+   ],
+   "low": 1999,
+   "high": 2999,
+   "drop": 1000,
+   "drop_pct": 33,
+   "best_price": true
+  },
+  {
    "id": "sdk-a9c2b991b0db",
    "name": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)",
    "price": 134,
@@ -243,7 +277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T10:46:30+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -409,7 +443,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-14T00:12:17+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -633,36 +667,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-62cb943acdf9",
-   "name": "생미쉘 코팅 도넛 180g",
-   "price": 2999,
-   "base_price": 7900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/24.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662438",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-14T07:13:16+09:00",
-   "history": [
-    [
-     "2026-12-10T18:17:04+09:00",
-     2999
-    ]
-   ],
-   "low": 2999,
-   "high": 2999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-1cabc097d2c4",
    "name": "닭가슴살 골라담기",
    "price": 3480,
@@ -679,7 +683,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-14T07:38:15+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -919,7 +923,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-14T09:04:28+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1039,7 +1043,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-13T22:26:45+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1609,7 +1613,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-14T09:28:10+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -1857,7 +1861,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T10:46:30+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1903,8 +1907,8 @@
   {
    "id": "reco-186b6055a2e6",
    "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8212,
-   "base_price": 8212,
+   "price": 8213,
+   "base_price": 8213,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
    "category": "여행",
@@ -1917,7 +1921,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T10:46:30+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1946,11 +1950,15 @@
     [
      "2026-12-13T11:19:48+09:00",
      8212
+    ],
+    [
+     "2026-12-14T11:23:59+09:00",
+     8213
     ]
    ],
    "low": 8184,
    "high": 8242,
-   "drop": 30,
+   "drop": 29,
    "drop_pct": 0,
    "best_price": false
   },
@@ -2220,6 +2228,36 @@
    ],
    "low": 8910,
    "high": 8910,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ae4fa1b3f636",
+   "name": "[최종 7,750] 제주 서귀포 노지감귤 4.5kg 중대과(L-2L)",
+   "price": 8920,
+   "base_price": 9800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/1/2/7/2/0/TYRbr/8792912720_242653797_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8792912720%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T11:23:59+09:00",
+   "history": [
+    [
+     "2026-12-14T11:23:59+09:00",
+     8920
+    ]
+   ],
+   "low": 8920,
+   "high": 8920,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2631,7 +2669,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T06:33:48+09:00",
-   "last_seen": "2026-12-14T06:33:48+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-12-14T06:02:10+09:00",
@@ -2705,6 +2743,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-06c3b22ed86a",
+   "name": "라벨링와이드팬츠",
+   "price": 11700,
+   "base_price": 42400,
+   "image": "https://cdn2.halfclub.com/cdn/product/A6029/P438407227/2_P438407227_basic_1789448298174.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F438407227",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T11:23:59+09:00",
+   "history": [
+    [
+     "2026-12-14T11:23:59+09:00",
+     11700
+    ]
+   ],
+   "low": 11700,
+   "high": 11700,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "reco-a499438a2ebb",
    "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
    "price": 12812,
@@ -2720,8 +2788,8 @@
    "commission": "3.5%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T10:46:30+09:00",
+   "first_seen": "2026-12-14T11:23:59+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
      "2026-12-14T10:46:30+09:00",
@@ -2735,12 +2803,12 @@
    "best_price": true
   },
   {
-   "id": "sdk-f16ffdc2eb74",
-   "name": "청정원 파스타소스, 토마토, 600g, 2개, + 아라비아따, 600g, 1개 + 스파게티면, 500g, 1개",
-   "price": 13900,
-   "base_price": 19900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6049244691/B.jpg?951586309",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6049244691%3FtrTypeCd%3D42",
+   "id": "sdk-15beccadb8bd",
+   "name": "[예스24 단독 최대 50%+10%] 어스본코리아 베스트 사운드북 특가! 우리 아기 오감발달 흰눈이 펑펑 겨울 사운드북/크리스마스 캐럴 영어 동요 사운드북/신간 백조의 호수 사운드북/동물 오케스트라 헨델 사운드북 외",
+   "price": 13300,
+   "base_price": 13300,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/8/2/6/2/1/PmOwv/1876282621_244789930_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1876282621",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
@@ -2751,75 +2819,15 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-14T10:46:30+09:00",
+   "last_seen": "2026-12-14T11:23:59+09:00",
    "history": [
     [
-     "2026-12-14T10:46:30+09:00",
-     13900
+     "2026-12-14T11:23:59+09:00",
+     13300
     ]
    ],
-   "low": 13900,
-   "high": 13900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2b9569bc8f52",
-   "name": "청정원 아라비아따 파스타소스 600g, 3개 + 스파게티면 500g, 1개",
-   "price": 13900,
-   "base_price": 19900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6052347339/B.jpg?924671840",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6052347339%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T10:46:30+09:00",
-   "history": [
-    [
-     "2026-12-14T10:46:30+09:00",
-     13900
-    ]
-   ],
-   "low": 13900,
-   "high": 13900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c4c60e3e8f9f",
-   "name": "[심야마트] 상신 튀겨나온 등심 70% 수제돈카츠 260g x 5팩 (총 10장)",
-   "price": 15980,
-   "base_price": 18800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/0/5/6/2/9/3/eVFgU/6015056293_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6015056293",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T10:46:30+09:00",
-   "history": [
-    [
-     "2026-12-14T10:46:30+09:00",
-     15980
-    ]
-   ],
-   "low": 15980,
-   "high": 15980,
+   "low": 13300,
+   "high": 13300,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
