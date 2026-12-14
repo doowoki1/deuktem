@@ -40,7 +40,7 @@
  "deal-0abd9cc70bf3.html": {
   "category": "식품",
   "image": "https://shopping.toss.im/live/temp/2026-10-28/4e8c4fa0-9f14-4172-a69d-53fa890f2070.jpeg",
-  "last_seen": "2026-12-14T14:09:09+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "제주효돈 타이백 감귤 10kg (1박스)",
   "price": 10300,
   "slug": "deal-0abd9cc70bf3.html",
@@ -58,7 +58,7 @@
  "deal-1068551d0a0e.html": {
   "category": "식품",
   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
-  "last_seen": "2026-12-14T14:09:09+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
   "price": 9999,
   "slug": "deal-1068551d0a0e.html",
@@ -91,6 +91,15 @@
   "slug": "deal-198d5183e716.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4017611461"
  },
+ "deal-1a33c7b25dc9.html": {
+  "category": "식품",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6049134025/B.jpg?273196850",
+  "last_seen": "2026-12-14T14:47:52+09:00",
+  "name": "청정원 로제파스타소스 600g, 3개 + 스파게티면 500g, 1개",
+  "price": 13900,
+  "slug": "deal-1a33c7b25dc9.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6049134025%3FtrTypeCd%3D42"
+ },
  "deal-2073d70a927d.html": {
   "category": "생활",
   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/3195999751/B.webp?630628358",
@@ -121,7 +130,7 @@
  "deal-384ddf7f2d79.html": {
   "category": "여행",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_123012%2F20230515090628_hHZTs%2Fjpg",
-  "last_seen": "2026-12-14T14:09:09+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "해운대 블루라인파크 스카이캡슐 / 해변열차 탑승권",
   "price": 8000,
   "slug": "deal-384ddf7f2d79.html",
@@ -139,7 +148,7 @@
  "deal-3c4045ac3856.html": {
   "category": "식품",
   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/6/2/7/3/4/pXFVn/2592862734_244731191_05.webp",
-  "last_seen": "2026-12-14T13:27:21+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "[4+1/6+2] 고순대 찰순대 400g 외 10종 간 허파 염통 오소리감투 돼지내장",
   "price": 3680,
   "slug": "deal-3c4045ac3856.html",
@@ -148,7 +157,7 @@
  "deal-3e27886b2d88.html": {
   "category": "식품",
   "image": "https://sitem.ssgcdn.com/01/46/05/item/1000551054601_i1_1200.jpg",
-  "last_seen": "2026-12-14T09:04:28+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "CJ 진한고기만두 327G  SSG.COM",
   "price": 7980,
   "slug": "deal-3e27886b2d88.html",
@@ -229,7 +238,7 @@
  "deal-4b8f5228022a.html": {
   "category": "여행",
   "image": "",
-  "last_seen": "2026-12-14T14:09:09+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "칸데오 호텔 오사카 더 타워 — 루프탑 인피니티 풀·온천 스파",
   "price": 0,
   "slug": "deal-4b8f5228022a.html",
@@ -238,7 +247,7 @@
  "deal-4f9a2bb49e07.html": {
   "category": "여행",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
-  "last_seen": "2026-12-14T14:09:09+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
   "price": 8213,
   "slug": "deal-4f9a2bb49e07.html",
@@ -246,6 +255,7 @@
  },
  "deal-5010d6d97b1c.html": {
   "category": "식품",
+  "ended_at": "2026-12-14T14:47:52+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/226/20260319131442498.jpg",
   "last_seen": "2026-12-12T14:33:25+09:00",
   "name": "햇반 새우 볶음밥 420g",
@@ -262,6 +272,15 @@
   "slug": "deal-54f5bac8c075.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5873729089"
  },
+ "deal-5abcfb08a8ec.html": {
+  "category": "식품",
+  "image": "https://shopping.toss.im/live/temp/2026-09-23/710346bd-e4bc-4303-86ad-bc00c2e54660.png",
+  "last_seen": "2026-12-14T14:47:52+09:00",
+  "name": "일양약품 우리가족 멀티비타민 츄어블, 60정, 2개",
+  "price": 6500,
+  "slug": "deal-5abcfb08a8ec.html",
+  "url": "https://toss.shopping/_m/d475Yfp"
+ },
  "deal-5b4e2ff59a24.html": {
   "category": "식품",
   "image": "https://eyoumall.godohosting.com/pages/asu/230215/b/24.jpg",
@@ -274,7 +293,7 @@
  "deal-5c6ec6a6c489.html": {
   "category": "식품",
   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/24.jpg",
-  "last_seen": "2026-12-14T12:43:08+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "생미쉘 코팅 도넛 180g",
   "price": 1999,
   "slug": "deal-5c6ec6a6c489.html",
@@ -346,7 +365,7 @@
  "deal-794c32d82f3d.html": {
   "category": "패션",
   "image": "https://cdn2.halfclub.com/cdn/product/A6029/P438407227/2_P438407227_basic_1789448298174.jpg",
-  "last_seen": "2026-12-14T12:43:08+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "라벨링와이드팬츠",
   "price": 11700,
   "slug": "deal-794c32d82f3d.html",
@@ -363,9 +382,9 @@
  },
  "deal-8214fbf0e181.html": {
   "category": "패션",
-  "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9497598996/B.webp?690459503",
-  "last_seen": "2026-12-14T12:43:08+09:00",
-  "name": "[로씨로씨] FW BEST 100종 티셔츠/맨투맨/니트/팬츠 외",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/9/8/9/9/6/MxarS/9497598996_245101915_05.webp",
+  "last_seen": "2026-12-14T14:47:52+09:00",
+  "name": "[30%+T멤버십5%] 로씨로씨 시즌오프 FW부터 SS까지 100종 티셔츠/맨투맨/니트/팬츠 외",
   "price": 9900,
   "slug": "deal-8214fbf0e181.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9497598996"
@@ -405,6 +424,15 @@
   "price": 8910,
   "slug": "deal-962678689a0b.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9632807479%3FtrTypeCd%3D42"
+ },
+ "deal-9a3df66ea034.html": {
+  "category": "여행",
+  "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+  "last_seen": "2026-12-14T14:47:52+09:00",
+  "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+  "price": 12812,
+  "slug": "deal-9a3df66ea034.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691"
  },
  "deal-9a57a8ce082c.html": {
   "category": "식품",
@@ -490,7 +518,7 @@
  "deal-c867373696ea.html": {
   "category": "생활",
   "image": "",
-  "last_seen": "2026-12-14T14:09:09+09:00",
+  "last_seen": "2026-12-14T14:47:52+09:00",
   "name": "블루나 본 퓨어 저자극 물티슈 캡형",
   "price": 0,
   "slug": "deal-c867373696ea.html",
@@ -570,6 +598,7 @@
  },
  "deal-ebb6f668d0f5.html": {
   "category": "식품",
+  "ended_at": "2026-12-14T14:47:52+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/949/20260619153911444.jpg",
   "last_seen": "2026-12-12T14:33:25+09:00",
   "name": "행복한콩 부드러운 찌개용 두부 300g, 2개",
