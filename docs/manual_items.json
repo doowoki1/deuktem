@@ -70,8 +70,24 @@
    "ends_at": null,
    "rocket": true,
    "free_shipping": true
+  },
+  {
+   "platform": "coupang",
+   "mall_name": "쿠팡",
+   "name": "이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개",
+   "url": "https://link.coupang.com/a/js8hOCvD4K",
+   "price": 12930,
+   "base_price": 24900,
+   "original_price": null,
+   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/24/11/3/b8488f0d-9ea2-4b22-a430-7cccd5da01e3.png",
+   "category": "식품",
+   "pinned": false,
+   "memo": "로켓배송 · 12g×100개입 · 정가 24,900원 · 12/14 골드박스 특가(와우회원 12,930원·일반 19,900원) · 평점 5.0(리뷰 1,941)",
+   "ends_at": null,
+   "rocket": true,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-14T14:56:26+09:00"
+ "updated_at": "2026-12-14T15:08:52+09:00"
 }
