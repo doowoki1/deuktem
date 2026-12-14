@@ -54,7 +54,7 @@
 
   /* ---------- top notice bar ---------- */
   .topbar{background:var(--lime);color:var(--ink)}
-  .topbar .wrap{display:flex;align-items:center;gap:16px;height:38px;font-size:12.5px}
+  .topbar .wrap{display:flex;align-items:center;gap:16px;min-height:38px;height:auto;padding-top:6px;padding-bottom:6px;font-size:12.5px;line-height:1.45}
   .topbar .dot{width:6px;height:6px;border-radius:50%;background:var(--urgent);flex:none;animation:blink 2s infinite}
   .topbar p{margin:0;display:flex;align-items:center;gap:9px;min-width:0}
   .topbar p span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -299,6 +299,18 @@
     .sec-head{flex-wrap:wrap;gap:10px}
     .fgrid{grid-template-columns:1fr}
     .topbar .right{display:none}
+    /* 고지 문구를 말줄임으로 잘라내지 않고 접어서 다 보이게 한다 */
+    .topbar .wrap{align-items:flex-start;gap:8px;padding-top:7px;padding-bottom:7px}
+    .topbar p{flex-wrap:nowrap;align-items:flex-start}
+    .topbar .dot{margin-top:5px}
+    .topbar p span{white-space:normal;overflow:visible;text-overflow:clip}
+    /* 헤더: 로고·갱신시각 한 줄, 검색창은 자기 줄 전체 폭 */
+    .head{flex-wrap:wrap;height:auto;gap:10px;padding-top:10px;padding-bottom:10px}
+    .head .search{order:3;flex:1 1 100%;max-width:none}
+    .search input{height:42px;font-size:14px;padding:0 44px 0 14px}
+    .search button{top:4px;width:34px;height:34px}
+    .head-icons{margin-left:auto}
+    .head-icons .note{font-size:10.5px}
     .cbody{padding:11px 12px}
     .disc{font-size:17px} .price{font-size:16px}
     .how{padding:26px 22px}
@@ -326,7 +338,7 @@
       <div class="dspark"><svg class="sp" viewBox="0 0 96 18" aria-hidden="true"></svg>  <span>관측 최저 4,480원 · 최고 4,480원</span></div>
       <a class="dcta" href="https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&amp;offer=b735e&amp;url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008306133" target="_blank" rel="nofollow sponsored noopener">판매처에서 최저가 확인하기 →</a>
       
-      <div class="dmeta">SSG · 3시간 전 · 12.14 14:09 KST 확인 · 카테고리 식품 · 가격·재고는 판매처에서 확인하세요</div>
+      <div class="dmeta">SSG · 4시간 전 · 12.14 14:09 KST 확인 · 카테고리 식품 · 가격·재고는 판매처에서 확인하세요</div>
     </div>
   </div>
   <section class="dsec">
