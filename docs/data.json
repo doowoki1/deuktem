@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T01:44:03+09:00",
- "generated_at_label": "12.15 01:44",
+ "generated_at": "2026-12-15T02:09:05+09:00",
+ "generated_at_label": "12.15 02:09",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 5,
-  "avg_drop": 46,
+  "drops": 4,
+  "avg_drop": 49,
   "min_price": 118,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
@@ -77,8 +77,8 @@
   {
    "id": "sdk-01fb1c953aa7",
    "name": "오브맘 피부건강 면역톡톡 장건강 면역력증진 2g x 30포",
-   "price": 457,
-   "base_price": 457,
+   "price": 462,
+   "base_price": 462,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662127",
    "category": "식품",
@@ -91,7 +91,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-14T19:12:48+09:00",
+   "last_seen": "2026-12-15T02:09:05+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -144,47 +144,17 @@
     [
      "2026-12-14T14:47:52+09:00",
      457
+    ],
+    [
+     "2026-12-15T02:09:05+09:00",
+     462
     ]
    ],
    "low": 400,
    "high": 1699,
-   "drop": 1242,
+   "drop": 1237,
    "drop_pct": 73,
    "best_price": false
-  },
-  {
-   "id": "sdk-62cb943acdf9",
-   "name": "생미쉘 코팅 도넛 180g",
-   "price": 1999,
-   "base_price": 7900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/24.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662438",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-14T19:38:10+09:00",
-   "history": [
-    [
-     "2026-12-10T18:17:04+09:00",
-     2999
-    ],
-    [
-     "2026-12-14T11:23:59+09:00",
-     1999
-    ]
-   ],
-   "low": 1999,
-   "high": 2999,
-   "drop": 1000,
-   "drop_pct": 33,
-   "best_price": true
   },
   {
    "id": "sdk-b854ebe6a96b",
@@ -301,7 +271,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-15T00:30:14+09:00",
+   "last_seen": "2026-12-15T02:09:05+09:00",
    "history": [
     [
      "2026-12-03T20:26:39+09:00",
@@ -391,7 +361,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T01:44:03+09:00",
+   "last_seen": "2026-12-15T02:09:05+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -815,6 +785,44 @@
    "best_price": true
   },
   {
+   "id": "sdk-62cb943acdf9",
+   "name": "생미쉘 코팅 도넛 180g",
+   "price": 2999,
+   "base_price": 7900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/24.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662438",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-11T03:52:42+09:00",
+   "last_seen": "2026-12-15T02:09:05+09:00",
+   "history": [
+    [
+     "2026-12-10T18:17:04+09:00",
+     2999
+    ],
+    [
+     "2026-12-14T11:23:59+09:00",
+     1999
+    ],
+    [
+     "2026-12-15T02:09:05+09:00",
+     2999
+    ]
+   ],
+   "low": 1999,
+   "high": 2999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
+  },
+  {
    "id": "sdk-dc9559008cf8",
    "name": "[메르헨트] 바디로션 바먼모겐향 300ml",
    "price": 2999,
@@ -930,6 +938,36 @@
    ],
    "low": 3680,
    "high": 3680,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2c056f216c42",
+   "name": "유리엘 롤링 아기 양말",
+   "price": 3720,
+   "base_price": 4600,
+   "image": "https://cdn2.halfclub.com/cdn/product/A7364/P369554893/2_P369554893_basic_1786674889750.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F369554893",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T02:09:05+09:00",
+   "history": [
+    [
+     "2026-12-15T02:09:05+09:00",
+     3720
+    ]
+   ],
+   "low": 3720,
+   "high": 3720,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1415,6 +1453,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-5c6fefe3523a",
+   "name": "유수프 겨울 아기 니삭스 2종세트",
+   "price": 5020,
+   "base_price": 8800,
+   "image": "https://cdn2.halfclub.com/cdn/product/A7364/P375071733/2_P375071733_basic_1728633792942.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F375071733",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T02:09:05+09:00",
+   "history": [
+    [
+     "2026-12-15T02:09:05+09:00",
+     5020
+    ]
+   ],
+   "low": 5020,
+   "high": 5020,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-cfe27319676f",
    "name": "냉장 생선구이 골라담기",
    "price": 5315,
@@ -1701,7 +1769,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T08:15:18+09:00",
-   "last_seen": "2026-12-15T01:44:03+09:00",
+   "last_seen": "2026-12-15T02:09:05+09:00",
    "history": [
     [
      "2026-12-12T05:47:38+09:00",
@@ -1941,7 +2009,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-14T21:48:19+09:00",
+   "last_seen": "2026-12-15T02:09:05+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2099,7 +2167,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T01:44:03+09:00",
+   "last_seen": "2026-12-15T02:09:05+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2129,7 +2197,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T01:44:03+09:00",
+   "last_seen": "2026-12-15T02:09:05+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2247,7 +2315,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T16:58:10+09:00",
-   "last_seen": "2026-12-15T01:44:03+09:00",
+   "last_seen": "2026-12-15T02:09:05+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2796,66 +2864,6 @@
    ],
    "low": 9920,
    "high": 9920,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d88f72626ecd",
-   "name": "[1+1]CJ 크리스피치킨텐더 300g",
-   "price": 9980,
-   "base_price": 19960,
-   "image": "https://img.cjthemarket.com/images/file/product/885/20260318220546399.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223026",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T07:38:15+09:00",
-   "last_seen": "2026-12-14T07:38:15+09:00",
-   "history": [
-    [
-     "2026-12-14T06:02:10+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3fac4477d924",
-   "name": "CJ 크리스피 치킨텐더 300g",
-   "price": 9980,
-   "base_price": 9980,
-   "image": "https://sitem.ssgcdn.com/86/42/66/item/1000772664286_i1_290.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000772664286%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T06:33:48+09:00",
-   "last_seen": "2026-12-14T14:09:09+09:00",
-   "history": [
-    [
-     "2026-12-14T06:02:10+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
