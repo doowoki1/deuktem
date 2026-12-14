@@ -20,6 +20,7 @@ import os
 import random
 import sys
 import time
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -60,6 +61,16 @@ def load_config(path: Path) -> dict:
         return yaml.safe_load(f) or {}
 
 
+def _host(url: str) -> str:
+    """URL → 소문자 호스트 (포트·사용자정보 제거). 잘못된 URL이면 빈 문자열."""
+    try:
+        parts = urllib.parse.urlsplit(url.strip())
+    except ValueError:
+        return ""
+    netloc = parts.netloc.rsplit("@", 1)[-1]
+    return netloc.split(":")[0].lower()
+
+
 # ------------------------------------------------------------------- budget
 class Budget:
     """60분 슬라이딩 윈도우 안에서 나간 API 호출 수를 추적한다."""
@@ -83,6 +94,169 @@ class Budget:
 
     def save(self) -> None:
         save_json(self.path, {"calls": self.calls})
+
+
+# --------------------------------------------------- 수동 등록 링크 변환
+# data/manual_items.json 은 사람이 직접 넣는 큐레이션 목록이다. 여기에 일반 쿠팡
+# 상품 URL(coupang.com/vp/products/...)을 그대로 넣어도 수익이 새지 않도록,
+# 수집 때 쿠팡파트너스 deeplink API 로 제휴 단축링크(link.coupang.com/...)를 만든다.
+MANUAL = DATA / "manual_items.json"
+AFFILIATE_HOSTS = ("link.coupang.com", "partners.coupang.com", "coupa.ng")
+DEEPLINK_BATCH = 100  # deeplink API 1회 최대 URL 수
+
+
+def is_affiliate_link(url: str) -> bool:
+    """이미 제휴(수익) 링크인가 — 그렇다면 변환할 필요가 없다."""
+    host = _host(url)
+    return any(host == h or host.endswith("." + h) for h in AFFILIATE_HOSTS)
+
+
+def is_coupang_host(url: str) -> bool:
+    host = _host(url)
+    return host == "coupang.com" or host.endswith(".coupang.com")
+
+
+def is_plain_coupang_url(url: str) -> bool:
+    """제휴 링크가 아닌 일반 쿠팡 상품 URL 인가."""
+    url = (url or "").strip()
+    if not url.lower().startswith(("http://", "https://")):
+        return False
+    if is_affiliate_link(url) or not is_coupang_host(url):
+        return False
+    return "/vp/products/" in urllib.parse.urlsplit(url).path
+
+
+def _manual_rows(doc) -> list | None:
+    rows = doc.get("items") if isinstance(doc, dict) else doc
+    return rows if isinstance(rows, list) else None
+
+
+def _read_manual(path: Path = MANUAL) -> tuple[list | None, str]:
+    """(항목 배열, 경고). 실패해도 예외를 올리지 않는다."""
+    if not path.is_file():
+        return None, f"{path.name} 없음 — 수동 링크 변환 건너뜀"
+    try:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as e:
+        return None, f"{path.name} 읽기 실패({type(e).__name__}) — 수동 링크 변환 건너뜀"
+    rows = _manual_rows(doc)
+    if rows is None:
+        return None, f"{path.name} 형식 오류 — items 배열이 필요합니다"
+    return rows, ""
+
+
+def pending_manual_coupang_urls(path: Path = MANUAL) -> list[str]:
+    """변환이 필요한 수동 상품 URL 목록 (중복 제거)."""
+    rows, _ = _read_manual(path)
+    out: list[str] = []
+    for r in rows or []:
+        if not isinstance(r, dict) or str(r.get("platform", "")).lower().strip() != "coupang":
+            continue
+        url = str(r.get("url") or "").strip()
+        if is_plain_coupang_url(url) and url not in out:
+            out.append(url)
+    return out
+
+
+def convert_manual_coupang_links(
+    client=None,
+    budget: Budget | None = None,
+    *,
+    path: Path = MANUAL,
+    at: datetime | None = None,
+) -> dict:
+    """manual_items.json 의 일반 쿠팡 상품 URL → 제휴 단축링크로 바꿔 저장한다.
+
+    원칙
+      · platform == "coupang" 이면서 아직 제휴 링크가 아닌 상품 URL 만 대상.
+      · 이미 변환된(link.coupang.com/coupa.ng/partners) 항목은 손대지 않는다.
+      · 예산(Budget)과 403/429 가드를 지킨다 — 예산이 없으면 다음 실행으로 미룬다.
+      · 키가 없거나 변환이 실패해도 예외를 올리지 않는다(수집·빌드는 계속, 경고만).
+
+    반환: {"candidates", "converted", "skipped", "calls", "changed", "warnings"}
+    """
+    at = at or now_kst()
+    res = {"candidates": 0, "converted": 0, "skipped": 0, "calls": 0, "changed": False, "warnings": []}
+
+    doc = None
+    if path.is_file():
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as e:
+            res["warnings"].append(f"{path.name} 읽기 실패({type(e).__name__}) — 수동 링크 변환 건너뜀")
+            return res
+    rows = _manual_rows(doc)
+    if rows is None:
+        res["warnings"].append(f"{path.name} 없음/형식 오류 — 수동 링크 변환 건너뜀")
+        return res
+
+    targets: list[str] = []
+    for n, r in enumerate(rows, 1):
+        if not isinstance(r, dict) or str(r.get("platform", "")).lower().strip() != "coupang":
+            continue
+        url = str(r.get("url") or "").strip()
+        if is_plain_coupang_url(url):
+            if url not in targets:
+                targets.append(url)
+        elif is_coupang_host(url) and not is_affiliate_link(url):
+            # 상품 페이지가 아닌 쿠팡 URL(검색·장바구니 등)은 건드리지 않고 알리기만 한다.
+            res["skipped"] += 1
+            res["warnings"].append(f"#{n} 쿠팡 상품 URL 형식이 아니라 변환 생략: {url[:80]}")
+
+    res["candidates"] = len(targets)
+    if not targets:
+        return res
+    if client is None or budget is None:
+        res["warnings"].append(f"쿠팡 API 키/예산 없음 — 제휴 링크 변환 {len(targets)}건 보류")
+        return res
+
+    mapping: dict[str, str] = {}
+    for i in range(0, len(targets), DEEPLINK_BATCH):
+        chunk = targets[i:i + DEEPLINK_BATCH]
+        if budget.remaining() <= 0:
+            res["warnings"].append(f"시간당 예산 소진 — 남은 {len(targets) - i}건은 다음 실행으로 보류")
+            break
+        budget.take()
+        try:
+            mapping.update(client.deeplink(chunk) or {})
+            res["calls"] += 1
+            print(f"[ok] manual deeplink {len(chunk)}건 요청 → 매핑 {len(mapping)}건")
+        except CoupangError as e:
+            res["warnings"].append(f"수동 링크 deeplink 실패(HTTP {e.status}) — 원본 URL 유지")
+            if e.rate_limited:
+                res["warnings"].append("쿠팡 호출 한도/차단(403·429) — 남은 변환 즉시 중단")
+            break
+        except Exception as e:  # 네트워크·응답 형식 등 어떤 오류도 수집을 멈추지 않는다
+            res["warnings"].append(f"수동 링크 deeplink 오류({type(e).__name__}) — 원본 URL 유지")
+            break
+
+    missed = [u for u in targets if u not in mapping]
+    if missed:
+        res["warnings"].append(f"단축링크를 받지 못한 {len(missed)}건은 원본 URL 유지")
+    if not mapping:
+        return res
+
+    applied: set[str] = set()  # 같은 URL 이 여러 행에 있어도 1건으로 센다
+    for r in rows:
+        if not isinstance(r, dict):
+            continue
+        url = str(r.get("url") or "").strip()
+        new = mapping.get(url)
+        if new and new != url:
+            r["url"] = new
+            res["changed"] = True
+            if url not in applied:
+                applied.add(url)
+                res["converted"] += 1
+
+    if res["changed"]:
+        if isinstance(doc, dict):
+            doc["items"] = rows
+            doc["updated_at"] = at.isoformat(timespec="seconds")
+            save_json(path, doc)
+        else:
+            save_json(path, rows)
+    return res
 
 
 # ---------------------------------------------------------------- transform
@@ -281,6 +455,9 @@ def main() -> int:
     if args.demo:
         p = demo_payload(at)
         print(f"[demo] {p['stats']['count']}건 → {CACHE}")
+        pending = pending_manual_coupang_urls()
+        if pending:
+            print(f"[demo] 수동 쿠팡 링크 변환 {len(pending)}건은 데모라 건너뜀 (원본 URL 유지)", file=sys.stderr)
         return 0
 
     if args.dry_run:
@@ -292,6 +469,8 @@ def main() -> int:
             print("  ! 예산 초과 — config.yaml 의 키워드를 줄이세요.")
         for k, on in prov_on.items():
             print(f"  · {k}: {'ON' if on else 'off'}")
+        pending = pending_manual_coupang_urls()
+        print(f"  · 수동 쿠팡 링크 변환 대기: {len(pending)}건 (dry-run 이라 호출하지 않음)")
         return 0
 
     access = os.environ.get("COUPANG_ACCESS_KEY", "")
@@ -309,6 +488,7 @@ def main() -> int:
         client = CoupangPartners(access, secret, sub_id=sub_id)
         budget = Budget(int(cfg.get("collect", {}).get("max_calls_per_hour", 8)), STATE)
         limit = int(cfg.get("collect", {}).get("per_call", 20))
+        coupang_blocked = False  # 403/429 를 만나면 deeplink 추가 호출도 하지 않는다
 
         for i, (kind, arg, cat) in enumerate(steps):
             if budget.remaining() <= 0:
@@ -335,12 +515,13 @@ def main() -> int:
                 print(f"[err] coupang:{kind}:{arg} → {e}", file=sys.stderr)
                 if e.rate_limited:
                     print("[stop] 쿠팡 호출 한도/차단 — 즉시 중단", file=sys.stderr)
+                    coupang_blocked = True
                     break
             except Exception as e:
                 errors.append(f"{kind}:{arg} {type(e).__name__}")
                 print(f"[err] coupang:{kind}:{arg} → {type(e).__name__}: {e}", file=sys.stderr)
 
-        if fresh and cfg.get("collect", {}).get("use_deeplink", True) and budget.remaining() > 0:
+        if fresh and cfg.get("collect", {}).get("use_deeplink", True) and budget.remaining() > 0 and not coupang_blocked:
             targets = [f["url"] for f in fresh if f.get("url")][:100]
             if targets:
                 try:
@@ -351,8 +532,29 @@ def main() -> int:
                     print(f"[ok] coupang deeplink {len(mapping)}/{len(targets)}")
                 except CoupangError as e:
                     print(f"[warn] deeplink 실패({e.status}) — 원본 URL 유지", file=sys.stderr)
+                    if e.rate_limited:
+                        coupang_blocked = True
+
+        # ------------------------------------------------ 수동 등록 링크 변환
+        # manual_items.json 의 일반 쿠팡 URL → 제휴 단축링크. 예산·가드는 위와 공유한다.
+        if coupang_blocked:
+            print("[manual-link] 쿠팡 차단(403·429) 직후라 수동 링크 변환은 다음 실행으로 미룸", file=sys.stderr)
+        else:
+            try:
+                conv = convert_manual_coupang_links(client, budget, at=at)
+            except Exception as e:  # 변환 실패가 수집·빌드를 멈추지 않게
+                print(f"[warn] 수동 쿠팡 링크 변환 실패 — 원본 유지: {type(e).__name__}: {e}", file=sys.stderr)
+            else:
+                for w in conv["warnings"]:
+                    print(f"[manual-link] {w}", file=sys.stderr)
+                if conv["candidates"]:
+                    print(f"[manual-link] 제휴 링크 변환 {conv['converted']}/{conv['candidates']}건"
+                          f" (deeplink {conv['calls']}콜, 예산 잔여 {budget.remaining()})")
     else:
         print("[skip] 쿠팡 키 미설정 — 쿠팡 수집 생략", file=sys.stderr)
+        pending = pending_manual_coupang_urls()
+        if pending:
+            print(f"[manual-link] 쿠팡 키 없음 — 제휴 링크 변환 {len(pending)}건 보류", file=sys.stderr)
 
     # ------------------------------------------------- 토스쇼핑 / 애드픽
     for key, fn in (("adpick_sdk", adpick_sdk.collect), ("adpick_reco", adpick_reco.collect), ("linkprice", linkprice.collect), ("toss", toss.collect), ("adpick", adpick.collect)):

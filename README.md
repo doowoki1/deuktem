@@ -383,6 +383,10 @@ python add.py --check      # 형식 검사 (경고 0건이면 정상)
 - 터미널에서: `python3 autolink.py -u "링크" --category 여행 --build`
 - 링크프라이스 승인 머천트(아고다·클룩·NOL 등)는 `linkmoa.kr` 추적 링크로 **자동 감싸집니다**.
   이미 제휴 링크(쿠팡파트너스 링크, 쉐어링크)면 그대로 등록 — 이중 감싸기 없음.
+- 쿠팡 **일반 상품 URL**(`www.coupang.com/vp/products/...`)을 그대로 넣어도 됩니다.
+  다음 "특가 갱신" 실행 때 `collect.py` 가 쿠팡파트너스 deeplink API 로 `link.coupang.com`
+  제휴 단축링크를 만들어 `data/manual_items.json` 을 갱신합니다(이미 제휴 링크면 호출 없음).
+  키가 없거나 호출 한도(403·429)에 걸리면 원본 URL 을 그대로 두고 다음 실행으로 미룹니다.
 - 미리보기: `python3 autolink.py -u "링크" --dry-run` / 목록: `--list`
 
 ## 링크 등록 폼 (가장 간단한 방법)
