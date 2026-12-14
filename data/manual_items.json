@@ -116,8 +116,36 @@
    "memo": "1.872kg(39g×48개입) · 12/14 토스쇼핑 베스트 5위 · 무료배송 · 12/17 도착 예정 · 평점 4.7(리뷰 877) · 정가 46,280원",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "도브 뷰티너리싱 바디워시, 1L, 2개 + 샤워볼 증정",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9000566970",
+   "price": 11900,
+   "base_price": 14000,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/5/6/6/9/7/0/pDVkh/9000566970_245065776.webp",
+   "category": "뷰티",
+   "pinned": false,
+   "memo": "1L×2개 + 샤워볼 증정 · 11번가 쇼킹딜(12/15 자정 마감) · 바디케어 베스트 1위 · 리뷰 1,439(4.8) · 누적 1.5만건 판매 · 100ml당 595원 · 무료배송(CJ대한통운) · 딜바고 조회 1,622(뽐뿌·아카라이브 동시 게시)",
+   "ends_at": "2026-12-15T23:59:00+09:00",
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "위드네이처 소프트 캡형 물티슈, 100매, 20팩",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2923034107",
+   "price": 12840,
+   "base_price": 14580,
+   "image": "https://gdimg.gmarket.co.kr/2923034107/still/600",
+   "category": "생활",
+   "pinned": false,
+   "memo": "100매 20팩(2,000매) · 쿠폰 적용가(기존가 14,580원) · 1매당 6원 · 딜바고 4곳 비교 중 최저가 · 무료배송(롯데택배)·오늘출발(오후 2시 전)·12/16 도착 · 국내산(제일참)",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-14T16:59:06+09:00"
+ "updated_at": "2026-12-15T07:01:41+09:00"
 }
