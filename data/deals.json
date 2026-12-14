@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T09:28:10+09:00",
- "generated_at_label": "12.14 09:28",
+ "generated_at": "2026-12-14T10:46:30+09:00",
+ "generated_at_label": "12.14 10:46",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -243,7 +243,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T09:28:10+09:00",
+   "last_seen": "2026-12-14T10:46:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -499,7 +499,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-14T09:28:10+09:00",
+   "last_seen": "2026-12-14T10:46:30+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -1023,36 +1023,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-bcaf80b15cca",
-   "name": "햇반 죽 골라담기",
-   "price": 4980,
-   "base_price": 4980,
-   "image": "https://img.cjthemarket.com/images/file/product/147/20260318111716348.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0003574",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-11T14:44:56+09:00",
-   "last_seen": "2026-12-12T10:31:32+09:00",
-   "history": [
-    [
-     "2026-12-11T14:12:21+09:00",
-     4980
-    ]
-   ],
-   "low": 4980,
-   "high": 4980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-6ecd361af345",
    "name": "햇반 죽 골라담기",
    "price": 4980,
@@ -1279,7 +1249,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-14T09:04:28+09:00",
+   "last_seen": "2026-12-14T10:46:30+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1378,36 +1348,6 @@
    ],
    "low": 5900,
    "high": 5900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b56fcbb71c60",
-   "name": "[디어스킨] 팬티라이너 슈퍼롱 30매, 3개",
-   "price": 6900,
-   "base_price": 12900,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/9e30c0bcf11747201163.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9046941226%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-12T09:27:21+09:00",
-   "last_seen": "2026-12-12T10:24:06+09:00",
-   "history": [
-    [
-     "2026-12-12T02:00:05+09:00",
-     6900
-    ]
-   ],
-   "low": 6900,
-   "high": 6900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1917,7 +1857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T09:28:10+09:00",
+   "last_seen": "2026-12-14T10:46:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1977,7 +1917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T09:28:10+09:00",
+   "last_seen": "2026-12-14T10:46:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2045,66 +1985,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-6c4b9ade4521",
-   "name": "[메디케이] 국내생산 일회용 치실 유아용160p + 일회용160p 대용량 케이스 포함",
-   "price": 8500,
-   "base_price": 10890,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/6/5/0/5/6/HlClB/5756765056_245052758.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5756765056",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-12T10:24:06+09:00",
-   "history": [
-    [
-     "2026-12-12T10:24:06+09:00",
-     8500
-    ]
-   ],
-   "low": 8500,
-   "high": 8500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-fe4987718514",
-   "name": "라운드 어깨뿔 방지 논슬립 옷걸이 50P",
-   "price": 8720,
-   "base_price": 10900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/8/2/7/8/6/iqOYC/8132782786_245045783.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8132782786%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-12T10:17:44+09:00",
-   "history": [
-    [
-     "2026-12-12T02:00:05+09:00",
-     8720
-    ]
-   ],
-   "low": 8720,
-   "high": 8720,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-756abd585223",
    "name": "만두 골라담기",
    "price": 8780,
@@ -2121,7 +2001,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-14T09:28:10+09:00",
+   "last_seen": "2026-12-14T10:46:30+09:00",
    "history": [
     [
      "2026-12-02T11:08:46+09:00",
@@ -2780,8 +2660,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T07:13:16+09:00",
+   "first_seen": "2026-12-14T10:46:30+09:00",
+   "last_seen": "2026-12-14T10:46:30+09:00",
    "history": [
     [
      "2026-12-14T07:13:16+09:00",
@@ -2810,8 +2690,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T09:04:28+09:00",
+   "first_seen": "2026-12-14T10:46:30+09:00",
+   "last_seen": "2026-12-14T10:46:30+09:00",
    "history": [
     [
      "2026-12-14T09:04:28+09:00",
@@ -2820,6 +2700,126 @@
    ],
    "low": 10600,
    "high": 10600,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12812,
+   "base_price": 12812,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T10:46:30+09:00",
+   "history": [
+    [
+     "2026-12-14T10:46:30+09:00",
+     12812
+    ]
+   ],
+   "low": 12812,
+   "high": 12812,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f16ffdc2eb74",
+   "name": "청정원 파스타소스, 토마토, 600g, 2개, + 아라비아따, 600g, 1개 + 스파게티면, 500g, 1개",
+   "price": 13900,
+   "base_price": 19900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6049244691/B.jpg?951586309",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6049244691%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T10:46:30+09:00",
+   "history": [
+    [
+     "2026-12-14T10:46:30+09:00",
+     13900
+    ]
+   ],
+   "low": 13900,
+   "high": 13900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2b9569bc8f52",
+   "name": "청정원 아라비아따 파스타소스 600g, 3개 + 스파게티면 500g, 1개",
+   "price": 13900,
+   "base_price": 19900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6052347339/B.jpg?924671840",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6052347339%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T10:46:30+09:00",
+   "history": [
+    [
+     "2026-12-14T10:46:30+09:00",
+     13900
+    ]
+   ],
+   "low": 13900,
+   "high": 13900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c4c60e3e8f9f",
+   "name": "[심야마트] 상신 튀겨나온 등심 70% 수제돈카츠 260g x 5팩 (총 10장)",
+   "price": 15980,
+   "base_price": 18800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/0/5/6/2/9/3/eVFgU/6015056293_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6015056293",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T10:46:30+09:00",
+   "history": [
+    [
+     "2026-12-14T10:46:30+09:00",
+     15980
+    ]
+   ],
+   "low": 15980,
+   "high": 15980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
