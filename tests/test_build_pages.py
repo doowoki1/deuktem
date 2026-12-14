@@ -252,7 +252,7 @@ def test_card_low_is_highlighted_only_when_current_is_lowest():
 
 
 def test_observed_drop_ignores_sale_rate_and_risen_price():
-    """'하락 폭'은 정가 대비 할인율이 아니라 관측 가격이 실제로 내려간 폭이다."""
+    """'가격 하락순'은 정가 대비 할인율이 아니라 관측 가격이 실제로 내려간 폭이다."""
     _setup()
     risen = dict(_fruit(), price=7999, original_price=56000, base_price=56000, high=7999, low=4999,
                  history=[[(NOW - timedelta(days=2)).isoformat(timespec="seconds"), 4999],
@@ -268,7 +268,7 @@ def test_observed_drop_ignores_sale_rate_and_risen_price():
     assert 'data-drop="0"' in risen_html and 'data-sale="85.7"' in risen_html, risen_html[:400]
     drop_risen = float(re.search(r'data-drop="([0-9.]+)"', risen_html).group(1))
     drop_dropped = float(re.search(r'data-drop="([0-9.]+)"', dropped_html).group(1))
-    assert drop_risen < drop_dropped, "가격이 오른 상품이 하락 폭 정렬에서 위로 올라감"
+    assert drop_risen < drop_dropped, "가격이 오른 상품이 가격 하락순에서 위로 올라감"
 
 
 def test_top3_rank_lists_only_real_price_drops():
@@ -362,33 +362,123 @@ def test_template_restores_url_state_before_first_apply():
 
 
 def test_template_hides_top3_only_in_default_view():
-    """기본 화면에서 TOP 3 중복을 빼고, 검색·필터·'하락 폭' 정렬에서는 다시 보여준다."""
+    """기본 화면에서 TOP 3 중복을 빼고, 검색·필터·'가격 하락순' 정렬에서는 다시 보여준다."""
     tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
     assert 'id="ranks"' in tpl
     assert 'c.dataset.top3 === "1"' in tpl
     assert "plain && c.dataset.top3" in tpl, "검색·필터 시 TOP 3 상품이 목록에서 계속 빠짐"
     assert "isDefaultView()" in tpl
     assert "ranksSec.style.display" in tpl
-    # '하락 폭' 정렬에서는 내려간 상품을 보여줘야 한다(전부 TOP 3 에 가리면 목록이 0건 하락만 남음)
+    # '가격 하락순' 정렬에서는 내려간 상품을 보여줘야 한다(전부 TOP 3 에 가리면 목록이 0건 하락만 남음)
     default = tpl.split("function isDefaultView(){", 1)[1].split("}", 1)[0]
-    assert 'state.sort !== "drop"' in default, "하락 폭 정렬에서도 TOP 3 상품이 빠짐"
+    assert 'state.sort !== "drop"' in default, "가격 하락순 정렬에서도 TOP 3 상품이 빠짐"
 
 
-def test_default_sort_is_recent_collection():
-    """기본 정렬은 '최근 수집' — 버튼도 맨 왼쪽, JS·주소 동기화 기본값도 ts."""
+def test_default_sort_is_recommendation():
+    """기본 정렬은 '추천순' — 버튼 4개·순서·기본 활성, JS·주소 동기화 기본값도 rec."""
     tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
     box = tpl.split('class="sortbox"', 1)[1].split("</div>", 1)[0]
-    first = box.index('data-sort="ts"')
-    assert first < box.index('data-sort="drop"') < box.index('data-sort="price"'), "정렬 버튼 순서"
-    assert 'data-sort="ts" aria-pressed="true"' in box, "기본 버튼이 눌린 상태가 아님"
-    assert 'sort:"ts"' in tpl, "JS 기본 정렬이 ts 가 아님"
-    assert 'state.sort !== "ts"' in tpl, "주소 기본값이 ts 가 아님(?sort=ts 가 붙거나 빠짐)"
+    assert re.findall(r'data-sort="([a-z]+)"', box) == ["rec", "ts", "price", "drop"], "정렬 버튼 순서"
+    labels = [re.sub(r"<[^>]+>", "", b).strip()
+              for b in re.findall(r'data-sort="[a-z]+"[^>]*>(.*?)</button>', box)]
+    assert labels == ["추천순", "최근 수집순", "낮은 가격순", "가격 하락순"], labels
+    assert "하락 폭" not in box, "'가격 하락순'으로 이름을 바꿔야 함"
+    assert 'data-sort="rec" aria-pressed="true"' in box, "기본 버튼이 추천순이 아님"
+    assert box.count('aria-pressed="true"') == 1, "눌린 버튼이 둘 이상"
+    for other in ("ts", "price", "drop"):
+        assert f'data-sort="{other}" aria-pressed="false"' in box, f"{other} 버튼이 눌린 채로 나감"
+    assert 'sort:"rec"' in tpl, "JS 기본 정렬이 추천순이 아님"
+    assert 'state.sort !== "rec"' in tpl, "주소 기본값이 추천순이 아님(?sort=rec 가 붙거나 빠짐)"
     sync = tpl.split("function syncUrl(){", 1)[1].split("function readUrl", 1)[0]
+    # ?sort=ts / ?sort=price / ?sort=drop 딥링크는 기본값이 아니므로 주소에 남는다
+    assert 'p.set("sort", state.sort)' in sync
     assert 'state.sort !== "drop"' not in sync, "주소에 ?sort=drop 이 빠짐"
+    assert 'pick(".sortbox button", "data-sort", "sort")' in tpl, "딥링크 ?sort= 복원이 없음"
 
 
-def test_server_rendered_list_is_recent_first():
-    """스크립트 없이도 목록이 최근 수집순으로 보이게 — HTML 카드 순서도 같은 기준."""
+def test_recommendation_score_combines_three_signals():
+    """추천 점수 = 최근 48시간 실제 하락 + 수집 신선도 + (0 < price <= 1만) 가점."""
+    _setup()
+
+    def item(iid, price, seen_h=0, hist=None, high=None):
+        it = dict(_fruit(), id=iid, name=iid, price=price)
+        it["last_seen"] = (NOW - timedelta(hours=seen_h)).isoformat(timespec="seconds")
+        it["high"] = price if high is None else high
+        if hist is not None:
+            it["history"] = [[(NOW - timedelta(hours=h)).isoformat(timespec="seconds"), p] for h, p in hist]
+        return it
+
+    # 1) 최근 48시간 안에 관측 최고가 대비 내려간 상품이 위로
+    dropped = item("dropped", 5000, hist=[(6, 10000)], high=10000)
+    flat = item("flat", 5000, hist=[(6, 5000)], high=5000)
+    assert build.recent_drop(dropped)[1] == 50
+    assert build.rec_score(dropped) - build.rec_score(flat) >= 90, "48시간 하락이 점수에 반영되지 않음"
+    # 가격이 최근에 올랐으면 하락 0점 (정가 할인율이 커도 소용없다)
+    risen = item("risen", 7999, hist=[(2, 4999), (1, 7999)])
+    assert build.recent_drop(risen) == (0, 0.0)
+    assert build.observed_drop(risen) == (0, 0.0)
+    # 내려간 지 48시간이 지난 상품은 '최근 하락'이 아니다
+    old = item("old", 5000, seen_h=50, hist=[(72, 10000)], high=10000)
+    assert build.recent_drop(old) == (0, 0.0), "48시간보다 오래전에 내린 가격을 최근 하락으로 셈"
+    assert build.observed_drop(old)[0] == 5000, "가격 하락순(전체 이력)까지 바뀌면 안 됨"
+    # 내린 지 얼마 안 됐으면 그 전 고가(창 밖)를 기준으로 본다 — 오늘 내린 25%는 최근 하락이다
+    fell_early = item("fell_early", 6000, hist=[(72, 8000), (12, 6000)], high=8000)
+    assert build.recent_drop(fell_early)[1] == 25.0, build.recent_drop(fell_early)
+
+
+    # 2) 수집 신선도 — 방금 확인한 상품이 47시간 전 상품보다 높다
+    fresh = item("fresh", 20000, seen_h=0)
+    stale = item("stale", 20000, seen_h=47)
+    assert build.rec_score(fresh) - build.rec_score(stale) >= 25, "신선도가 점수에 반영되지 않음"
+
+    # 3) 가격대 가점 — 1만원 이하만(0원은 가점 대상이 아니다)
+    assert build.rec_score(item("tenk", 10000)) - build.rec_score(item("over", 10001)) == 10
+    zero = dict(_fruit(), id="zero", name="가격 미상", price=0, low=0, high=0, base_price=0)
+    assert build.rec_score(zero) < 0 <= build.rec_score(item("tenk", 10000))
+    assert build.REC_CHEAP_MAX == 10000, "가점 기준이 1만원이 아님"
+
+
+def test_recommendation_puts_price_unknown_last():
+    """price <= 0 상품은 어떤 추천 점수보다 낮아 항상 맨 뒤 — 1만원 이하 가점에 걸리지 않는다."""
+    _setup()
+    zero = dict(_fruit(), id="zero", name="가격 미상 호텔", price=0, low=0, high=0, base_price=0)
+    pricey = dict(_fruit(), id="pricey", name="비싼 상품", price=50000, high=50000, low=50000,
+                  history=[[(NOW - timedelta(hours=1)).isoformat(timespec="seconds"), 50000]])
+    cheap = dict(_fruit(), id="cheap", name="만원 이하 특가", price=9900, high=9900, low=9900,
+                 history=[[(NOW - timedelta(hours=1)).isoformat(timespec="seconds"), 9900]])
+    ordered = build.rec_first([zero, pricey, cheap])
+    assert ordered[-1] is zero, "가격 미상 상품이 맨 뒤가 아님"
+    assert ordered[0] is cheap, "1만원 이하 실용 특가가 위로 오지 않음"
+    # 카드의 data-rec 로도 같은 값이 나간다 (JS 가 이 값으로 정렬)
+    assert 'data-rec="-1"' in build.card(zero), build.card(zero)[:300]
+    rec_cheap = float(re.search(r'data-rec="([-0-9.]+)"', build.card(cheap)).group(1))
+    assert rec_cheap > 0
+
+
+def test_server_list_order_is_recommendation_and_matches_js():
+    """스크립트 없이도 목록이 추천순 — HTML 카드 순서가 data-rec 내림차순과 같다."""
+    _setup()
+    zero = dict(_fruit(), id="zero", name="가격 미상", price=0, low=0, high=0, base_price=0)
+    dropped = dict(_fruit(), id="dropped", name="내린 상품", price=4000, high=10000, low=4000,
+                   history=[[(NOW - timedelta(hours=5)).isoformat(timespec="seconds"), 10000],
+                            [NOW.isoformat(timespec="seconds"), 4000]])
+    old_cheap = dict(_fruit(), id="old", name="오래된 만원 특가", price=9000, high=9000, low=9000,
+                     last_seen=(NOW - timedelta(hours=46)).isoformat(timespec="seconds"),
+                     history=[[(NOW - timedelta(hours=46)).isoformat(timespec="seconds"), 9000]])
+    ordered = build.rec_first([zero, old_cheap, dropped])
+    assert [i["name"] for i in ordered] == ["내린 상품", "오래된 만원 특가", "가격 미상"], ordered
+    recs = [float(re.search(r'data-rec="([-0-9.]+)"', build.card(i)).group(1)) for i in ordered]
+    assert recs == sorted(recs, reverse=True), "서버 카드 순서가 추천 점수 순이 아님"
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    apply_js = tpl.split('var sorted = cards.slice().sort', 1)[1]
+    assert 'dataset.rec' in apply_js, "JS 기본 정렬이 data-rec 을 쓰지 않음"
+    # 동점 문턱도 서버와 같다: 관측 하락분 → 낮은 가격 → (원래 순서 = 최근 수집)
+    rec_js = apply_js.split('key === "drop"', 1)[0]
+    assert "dataset.dropamt" in rec_js and "dataset.price" in rec_js
+
+
+def test_recent_sort_orders_by_collection_time():
+    """'최근 수집순' 정렬과 방금 수집 티커는 수집 시각 내림차순 그대로."""
     old = (NOW - timedelta(hours=5)).isoformat(timespec="seconds")
     new = NOW.isoformat(timespec="seconds")
     a = dict(_fruit(), id="old", name="오래된 상품", last_seen=old)
@@ -399,6 +489,8 @@ def test_server_rendered_list_is_recent_first():
     pinned = dict(_fruit(), id="pin", name="고정 상품", last_seen=new)
     same = build.recent_first([pinned, b])
     assert [i["name"] for i in same] == ["고정 상품", "방금 상품"]
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert 'if(key === "ts") return (b.dataset.ts||"").localeCompare(a.dataset.ts||"")' in tpl
 
 
 def test_card_has_no_nested_anchor():

@@ -191,11 +191,12 @@ def display_price(item: dict) -> str:
 
 
 def recent_first(items: list[dict]) -> list[dict]:
-    """최근 수집(등록)순 — 기본 화면 목록의 순서.
+    """최근 수집(등록)순 — '최근 수집순' 정렬과 방금 수집 티커의 순서.
 
     `last_seen` 이 늦은 것부터. 시각이 같으면 원래 순서를 그대로 둔다(안정 정렬).
     수동 등록 상품은 빌드 시각을 last_seen 으로 받으므로 '방금 등록한 특가'로
     맨 앞에 오고, 그 안에서는 고정(pinned) 항목이 먼저 온다.
+    (기본 화면은 추천순 → rec_first 참고)
     """
     return sorted(items, key=lambda i: str(i.get("last_seen") or ""), reverse=True)
 
@@ -394,7 +395,7 @@ def observed_drop(item: dict) -> tuple[int, float]:
 
     기준은 '우리가 직접 관측한 최고가'이며 판매처가 준 정가가 아니다. 직전 관측가
     보다 올랐거나(가격이 오른 상품) 관측이 한 점뿐이면 하락이 아니므로 (0, 0.0).
-    '하락 폭' 정렬·TOP 3·평균 하락은 모두 이 값을 쓴다.
+    '가격 하락순' 정렬·TOP 3·평균 하락은 모두 이 값을 쓴다.
     """
     price = to_int(item.get("price"))
     if price <= 0:
@@ -414,6 +415,103 @@ def observed_drop(item: dict) -> tuple[int, float]:
     if drop <= 0:
         return 0, 0.0
     return drop, round(drop / high * 100, 1)
+
+
+# ------------------------------------------------------------------ 추천순
+# 기본 화면의 정렬은 '추천순'이다. 세 신호(최근 실제 하락·수집 신선도·가격대
+# 가점)를 점수 하나로 합쳐 내림차순으로 세우고, 그 점수를 카드의 data-rec 로
+# 같이 내보낸다. 그래야 서버가 그린 카드 순서와 화면의 기본 정렬(JS)이 같은
+# 값으로 동작한다(둘이 다른 기준을 쓰면 스크립트를 못 읽는 크롤러만 다른 순서를 본다).
+REC_WINDOW_HOURS = 48       # '최근 가격 하락'을 볼 관측 구간
+REC_DROP_CAP = 50.0         # 하락률 만점 기준(%). 이보다 더 내려도 점수는 그대로
+REC_DROP_POINTS = 100.0     # 하락 신호 최대 점수 (하락률 1%p = 2점)
+REC_FRESH_POINTS = 30.0     # 수집 신선도 최대 점수 (방금 수집 30 → 48시간 뒤 0)
+REC_CHEAP_MAX = 10000       # '실용 소액 특가' 상한(원)
+REC_CHEAP_POINTS = 10.0     # 1만원 이하 가점
+REC_UNKNOWN_PRICE = -1.0    # 가격 미상(price <= 0) — 어떤 추천 점수(≥ 0)보다 낮다
+
+
+def recent_drop(item: dict, at: datetime | None = None,
+                hours: int = REC_WINDOW_HOURS) -> tuple[int, float]:
+    """최근 hours 시간 안에 실제로 내려간 폭 — 추천 점수의 첫 번째 신호.
+
+    observed_drop 과 같은 규칙(관측 최고가 기준, 최근 관측이 오르면 0)이되,
+    '내려간 일이 최근인가'를 본다 — 몇 주 전 가격까지 끌어와 오늘의 하락으로
+    치지 않는다. 기준 고가는 최근 구간의 관측치와 그 직전 마지막 관측값(내려가기
+    전 가격) 중 가장 높은 값이다.
+    가격 미상·관측 한 점뿐·직전 관측보다 오른 상품·내려간 지 hours 시간이 지난
+    상품은 (0, 0.0).
+    """
+    price = to_int(item.get("price"))
+    if price <= 0:
+        return 0, 0.0
+    at = at or BUILD_AT
+    cutoff = at - timedelta(hours=hours)
+    # history 는 가격이 바뀔 때만 쌓인다 → 마지막 항목의 시각이 그 가격을 처음 본 때다.
+    points: list[tuple[datetime, int]] = []
+    for d, p in (item.get("history") or []):
+        dt, v = _parse_dt(d), to_int(p)
+        if v <= 0 or not dt:
+            continue
+        if not points or points[-1][1] != v:
+            points.append((dt, v))
+    points.sort(key=lambda t: t[0])
+    if points and points[-1][1] == price:
+        cur_dt = points[-1][0]
+    else:
+        # 현재가가 이력에 없으면 이번 수집에서 처음 본 가격이다.
+        cur_dt = _parse_dt(item.get("last_seen")) or at
+        points.append((cur_dt, price))
+    if len(points) < 2:
+        return 0, 0.0
+    prev = points[-2][1]
+    if price > prev:  # 최근 관측이 올랐다 → 하락 아님
+        return 0, 0.0
+    if cur_dt < cutoff:  # 내려간 것이 hours 시간보다 오래전
+        return 0, 0.0
+    high = max([v for dt, v in points if dt >= cutoff] + [prev])
+    drop = high - price
+    if drop <= 0:
+        return 0, 0.0
+    return drop, round(drop / high * 100, 1)
+
+
+def rec_score(item: dict, at: datetime | None = None) -> float:
+    """추천순 점수 — 클수록 위. 카드의 data-rec 로 그대로 나간다.
+
+      1) 최근 48시간 실제 하락: 관측 최고가 대비 하락률 1%p당 2점, 최대 100점
+         (정가 대비 할인율은 쓰지 않고, 가격이 최근에 오른 상품은 0점)
+      2) 수집 신선도: 방금 확인한 상품 30점 → 48시간 지나면 0점
+      3) 가격대 가점: 0 < price <= 1만원 실용 소액 특가에 10점
+         (0원·가격 미상 상품이 이 가점에 걸리지 않도록 하한을 0 초과로 둔다)
+    가격 미상(price <= 0) 상품은 -1 로 고정해 항상 맨 뒤에 둔다.
+    """
+    price = to_int(item.get("price"))
+    if price <= 0:
+        return REC_UNKNOWN_PRICE
+    at = at or BUILD_AT
+    _amt, pct = recent_drop(item, at)
+    drop_pts = min(pct, REC_DROP_CAP) * (REC_DROP_POINTS / REC_DROP_CAP)
+    fresh_pts = 0.0
+    dt = _parse_dt(item.get("last_seen"))
+    if dt:
+        age_h = max(0.0, (at - dt).total_seconds() / 3600.0)
+        if age_h < REC_WINDOW_HOURS:
+            fresh_pts = (1.0 - age_h / REC_WINDOW_HOURS) * REC_FRESH_POINTS
+    cheap_pts = REC_CHEAP_POINTS if price <= REC_CHEAP_MAX else 0.0
+    return round(drop_pts + fresh_pts + cheap_pts, 2)
+
+
+def rec_first(items: list[dict]) -> list[dict]:
+    """추천순 — 기본 화면 목록의 순서.
+
+    점수 내림차순. 동점이면 관측 하락분이 큰 상품, 그다음 싼 상품, 그다음 최근
+    수집분(최근 수집순을 먼저 세워 두고 안정 정렬하므로 시각 순서가 유지된다).
+    화면 JS(`data-rec` → `data-dropamt` → `data-price` → 원래 순서)와 같은 기준.
+    """
+    return sorted(recent_first(items),
+                  key=lambda i: (-rec_score(i), -observed_drop(i)[0],
+                                 to_int(i.get("price")) or 10 ** 12))
 
 
 # ------------------------------------------------------- 카테고리 페이지 문구
@@ -997,8 +1095,10 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
 
     pricing, sale_rate = price_panel(item)
     # 정가 대비 할인율(sale_rate)과 관측 하락률(drop_pct)은 다른 값이다.
-    # 배지에는 '정가 대비'임을 밝힌 할인율만, data-drop 정렬 키에는 관측 하락률만 넣는다.
+    # 배지에는 '정가 대비'임을 밝힌 할인율만, data-drop 정렬 키와 data-rec 점수에는
+    # 우리가 직접 관측한 하락만 넣는다.
     drop_amt, drop_pct = observed_drop(item)
+    rec = rec_score(item)
     sale_badge = (f'<span class="reference-badge num" title="판매처가 제공한 정가 대비">{sale_rate:g}% 특가</span>'
                   if sale_rate else "")
     hot_badge = '<span class="hotbadge num">HOT</span>' if hot else ""
@@ -1044,7 +1144,7 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
         # 이미지 주소가 아예 없으면 빈 <img> 를 만들지 않고 대체 표시를 바로 보여준다
         img_html, fallback = "", ""
         thumb_class = ("thumb banner-thumb" if item.get("image_kind") == "affiliate_banner" else "thumb") + " img-broken"
-    return f"""      <article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-drop="{drop_pct:g}" data-dropamt="{drop_amt}" data-sale="{sale_rate:g}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1" style="display:none"' if top3 else ''}>
+    return f"""      <article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-rec="{rec:g}" data-drop="{drop_pct:g}" data-dropamt="{drop_amt}" data-sale="{sale_rate:g}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1" style="display:none"' if top3 else ''}>
         <a class="card-link" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener" aria-label="{ESC(item['name'])}">
           <div class="{thumb_class}">
             <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
@@ -1138,7 +1238,7 @@ def ranks(items: list[dict]) -> str:
 
 FAQS: list[tuple[str, str]] = [
     ("득템은 핫딜·특가를 어떻게 모으나요?",
-     "쿠팡 골드박스와 애드픽 제휴몰(11번가·이유몰·CJ ONSTYLE·SSG·보리보리·알리익스프레스 등)의 공식 제휴 API를 통해 매시간 자동으로 수집합니다. 기본은 최근 수집순으로 보여주고, 하락 폭·낮은 가격으로 다시 정렬해 볼 수 있습니다."),
+     "쿠팡 골드박스와 애드픽 제휴몰(11번가·이유몰·CJ ONSTYLE·SSG·보리보리·알리익스프레스 등)의 공식 제휴 API를 통해 매시간 자동으로 수집합니다. 기본은 최근 48시간 실제 하락·수집 신선도·1만원 이하 실용 특가를 함께 본 추천순이고, 최근 수집순·낮은 가격순·가격 하락순으로 다시 정렬해 볼 수 있습니다."),
     ("표시된 가격이 실제 결제 금액과 다를 수 있나요?",
      "가능합니다. 표시 가격은 수집 시점 기준이며 이후 변동될 수 있으므로, 결제 전에 각 판매처 상품 페이지에서 최종 가격을 확인하세요."),
     ("회원가입이나 개인정보 입력이 필요한가요?",
@@ -1563,9 +1663,9 @@ def main() -> int:
     elif (ROOT / "data" / "duplicates.json").exists():
         (ROOT / "data" / "duplicates.json").unlink()
 
-    # 기본 정렬은 '최근 수집순' — 서버가 그린 카드 순서도 수집 시각 내림차순으로 맞춘다.
+    # 기본 정렬은 '추천순' — 서버가 그린 카드 순서도 같은 점수(data-rec) 순서로 맞춘다.
     # (JS 기본 정렬과 HTML 순서가 다르면, 스크립트를 못 읽는 크롤러에게는 다른 순서가 보인다)
-    items = recent_first(items)
+    items = rec_first(items)
 
     # 카드 렌더 전에 딜 페이지 주소를 확정 (빌드마다 id 기반 해시로 안정적)
     DEAL_MAP.clear()
@@ -1607,10 +1707,11 @@ def main() -> int:
     rocket_n = sum(1 for i in items if i.get("rocket"))
 
     top = hero_pick(items)
+    # 티커는 "방금 수집된 특가"이므로 목록 순서(추천순)와 별개로 최근 수집순을 쓴다.
     tick = "".join(
         f'<span><b>{ESC((i.get("last_seen") or "")[11:16])}</b>{ESC(label_for(i)[0])} · {ESC(i["name"][:26])} '
         f'{display_price(i)}</span>'
-        for i in items[:9]
+        for i in recent_first(items)[:9]
     )
     hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: (-observed_drop(x)[1], -observed_drop(x)[0]))[:8]
                if observed_drop(i)[0] > 0}
@@ -1627,7 +1728,7 @@ def main() -> int:
     base = _site_base(site)
     schedule_label = str(cfg.get("schedule_label", "매시간"))
     page_title = f"{site_name} — 오늘의 핫딜 · 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
-    og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·특가를 {schedule_label} 자동 수집해 최근 수집순으로 보여줍니다. "
+    og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·특가를 {schedule_label} 자동 수집해 추천순으로 보여줍니다. "
                f"{len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
     upd = at.strftime("%m.%d %H:%M")
 
@@ -1650,7 +1751,7 @@ def main() -> int:
             if cname in cfg_cats:
                 print(f"[category] {cname} 0건 — 빈 페이지를 만들지 않습니다")
             continue
-        cat_sets.append((cname, cat_slug(cname), recent_first(subset)))
+        cat_sets.append((cname, cat_slug(cname), rec_first(subset)))
 
     cat_href_map = {cname: f"cat-{slug}.html" for cname, slug, _ in cat_sets}
     cat_urls = [u for u in cat_href_map.values()]
@@ -1759,7 +1860,7 @@ def main() -> int:
         sub_plats = sub_known + sub_malls
         cat_title = f"{cname} 핫딜 · 특가 — {site_name}"
         lead = seo["lead"]
-        cat_desc = (f"{cname} 핫딜 {len(subset)}건을 최근 수집순으로 정리했습니다. {upd} 갱신. {lead}")[:155]
+        cat_desc = (f"{cname} 핫딜 {len(subset)}건을 추천순으로 정리했습니다. {upd} 갱신. {lead}")[:155]
         cat_intro = (
             f'  <section class="catintro"><h2>{ESC(cname)} 특가 안내</h2>'
             f'<p>{ESC(lead)}</p>'
