@@ -299,6 +299,11 @@
     .ranks{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr}
     .sec-head{flex-wrap:wrap;gap:10px}
+    /* 정렬 버튼이 4개(추천순·최근 수집순·낮은 가격순·가격 하락순)라 좁은 화면에서
+       칸을 넘칠 수 있다 → 필터 줄처럼 가로 스크롤로 두고 글자가 잘리지 않게 한다 */
+    .sortbox{max-width:100%;overflow-x:auto;scrollbar-width:none}
+    .sortbox::-webkit-scrollbar{display:none}
+    .sortbox button{flex:none;padding:0 10px;white-space:nowrap}
     .fgrid{grid-template-columns:1fr}
     .topbar .right{display:none}
     /* 고지 문구를 말줄임으로 잘라내지 않고 접어서 다 보이게 한다 */

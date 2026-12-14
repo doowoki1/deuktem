@@ -299,6 +299,11 @@
     .ranks{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr}
     .sec-head{flex-wrap:wrap;gap:10px}
+    /* 정렬 버튼이 4개(추천순·최근 수집순·낮은 가격순·가격 하락순)라 좁은 화면에서
+       칸을 넘칠 수 있다 → 필터 줄처럼 가로 스크롤로 두고 글자가 잘리지 않게 한다 */
+    .sortbox{max-width:100%;overflow-x:auto;scrollbar-width:none}
+    .sortbox::-webkit-scrollbar{display:none}
+    .sortbox button{flex:none;padding:0 10px;white-space:nowrap}
     .fgrid{grid-template-columns:1fr}
     .topbar .right{display:none}
     /* 고지 문구를 말줄임으로 잘라내지 않고 접어서 다 보이게 한다 */
@@ -344,7 +349,7 @@
       <div class="dspark"><svg class="sp" viewBox="0 0 96 18" aria-hidden="true"></svg>  <span>관측 최저 6,999원 · 최고 6,999원</span></div>
       <a class="dcta" href="https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&amp;offer=4d9b1&amp;url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662412" target="_blank" rel="nofollow sponsored noopener">판매처에서 가격 확인하기 →</a>
       
-      <div class="dmeta">이유몰 · 방금 · 12.14 19:12 KST 확인 · 카테고리 식품 · 가격·재고는 판매처에서 확인하세요</div>
+      <div class="dmeta">이유몰 · 25분 전 · 12.14 19:12 KST 확인 · 카테고리 식품 · 가격·재고는 판매처에서 확인하세요</div>
     </div>
   </div>
   <section class="dsec">
