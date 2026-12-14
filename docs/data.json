@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T16:59:56+09:00",
- "generated_at_label": "12.14 16:59",
+ "generated_at": "2026-12-14T17:23:49+09:00",
+ "generated_at_label": "12.14 17:23",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 4,
-  "avg_drop": 54,
+  "drops": 5,
+  "avg_drop": 46,
   "min_price": 112,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
@@ -165,7 +165,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-14T14:47:52+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -214,6 +214,40 @@
    "high": 7999,
    "drop": 2000,
    "drop_pct": 25,
+   "best_price": true
+  },
+  {
+   "id": "sdk-41e5ec4d3d0f",
+   "name": "오리온 종합간식 (포장가방 색상 랜덤)",
+   "price": 5999,
+   "base_price": 35000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/22.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662265",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-10T15:53:13+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
+   "history": [
+    [
+     "2026-12-10T15:18:08+09:00",
+     6999
+    ],
+    [
+     "2026-12-14T17:23:49+09:00",
+     5999
+    ]
+   ],
+   "low": 5999,
+   "high": 6999,
+   "drop": 1000,
+   "drop_pct": 14,
    "best_price": true
   },
   {
@@ -353,7 +387,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T16:59:56+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -519,7 +553,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-14T15:09:47+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -819,7 +853,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T14:09:09+09:00",
-   "last_seen": "2026-12-14T14:09:09+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
    "history": [
     [
      "2026-12-14T04:15:16+09:00",
@@ -978,36 +1012,6 @@
    ],
    "low": 3999,
    "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f1ed6894dd07",
-   "name": "[10%+~10%+T11%]리르 뽑아쓰는 퀵마스크팩 체험특가 외 베스트1+1&메이크업/스킨케어/헤어바디 득템찬스",
-   "price": 4410,
-   "base_price": 4900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/1/1/4/6/1/pPgjp/4017611461_242738336.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4017611461",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-12T10:31:32+09:00",
-   "last_seen": "2026-12-12T17:16:42+09:00",
-   "history": [
-    [
-     "2026-12-12T04:27:26+09:00",
-     4410
-    ]
-   ],
-   "low": 4410,
-   "high": 4410,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1299,7 +1303,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T11:53:02+09:00",
-   "last_seen": "2026-12-14T15:34:34+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
    "history": [
     [
      "2026-12-13T09:13:06+09:00",
@@ -1583,36 +1587,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-41e5ec4d3d0f",
-   "name": "오리온 종합간식 (포장가방 색상 랜덤)",
-   "price": 6999,
-   "base_price": 35000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/22.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662265",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-14T16:58:10+09:00",
-   "history": [
-    [
-     "2026-12-10T15:18:08+09:00",
-     6999
-    ]
-   ],
-   "low": 6999,
-   "high": 6999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-7ee9f1e0efc6",
    "name": "그레이트헤어 스팀클리닉 헤어에센스 트리트먼트 100ml",
    "price": 6999,
@@ -1869,7 +1843,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-14T14:56:58+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2057,7 +2031,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T16:59:56+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2117,7 +2091,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T16:59:56+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2553,7 +2527,7 @@
    "name": "유나네농장 제주 초고당도 조생귤 10kg",
    "price": 9590,
    "base_price": 9800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/6/0/2/7/4/XHrrv/3707460274_244659592_05.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/6/0/2/7/4/YllnF/3707460274_245085051.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3707460274",
    "category": "식품",
    "keyword": "",
@@ -2565,7 +2539,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T04:15:16+09:00",
-   "last_seen": "2026-12-14T07:38:15+09:00",
+   "last_seen": "2026-12-14T17:23:49+09:00",
    "history": [
     [
      "2026-12-14T02:34:03+09:00",
@@ -2844,6 +2818,36 @@
    ],
    "low": 9999,
    "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12812,
+   "base_price": 12812,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T17:23:49+09:00",
+   "history": [
+    [
+     "2026-12-14T17:23:49+09:00",
+     12812
+    ]
+   ],
+   "low": 12812,
+   "high": 12812,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
