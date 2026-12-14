@@ -15,15 +15,18 @@ import json
 import os
 import shutil
 import re
-from urllib.parse import quote
+from urllib.parse import quote, urljoin
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
 
+import categories as CATS
+
 ROOT = Path(__file__).resolve().parent
 KST = timezone(timedelta(hours=9))
 ESC = lambda s: html.escape(str(s or ""), quote=True)  # noqa: E731
+BUILD_AT: datetime = datetime.now(KST)   # 이번 빌드 시각 (상대시간 표기의 기준)
 
 _IMG_CACHE: dict[str, str] = {}
 
@@ -138,8 +141,8 @@ def load_manual(path: Path = MANUAL_DEFAULT, at: datetime | None = None) -> tupl
             "memo": str(r.get("memo") or "").strip(),
             "ends_at": ends.isoformat(timespec="seconds") if ends else "",
             "ends_label": label,
-            "rocket": False,
-            "free_shipping": False,
+            "rocket": bool(r.get("rocket")),
+            "free_shipping": bool(r.get("free_shipping")),
             "first_seen": "",
             "last_seen": at.isoformat(timespec="seconds"),
             "history": [],
@@ -255,6 +258,123 @@ def plat_label(item: dict) -> str:
     return item.get("platform_label") or PLAT_NAMES.get(plat, plat.upper())
 
 
+# ------------------------------------------------------- 표시 정리 헬퍼
+# 운영자용 메모에 섞여 들어간 문구가 방문자 화면에 그대로 나가지 않게 한다.
+INTERNAL_MEMO_MARKS = ("쇼츠", "유입용", "내부", "테스트", "임시", "메모", "커미션")
+
+
+def public_memo(memo: str) -> str:
+    """수동 등록 메모 → 방문자에게 보여도 되는 문구만.
+
+    '·' 로 구분된 조각 중 운영 메모 표시가 있는 조각은 버린다.
+    남는 게 없으면 빈 문자열(호출부에서 기본 문구로 대체).
+    """
+    keep: list[str] = []
+    for part in str(memo or "").split("·"):
+        p = part.strip()
+        if not p:
+            continue
+        if any(mark in p for mark in INTERNAL_MEMO_MARKS):
+            continue
+        keep.append(p)
+    return " · ".join(keep)
+
+
+def rel_time(ts, at: datetime | None = None) -> str:
+    """수집 시각 → '방금' / '12분 전' / '3시간 전' / '2일 전'."""
+    dt = _parse_dt(ts)
+    if not dt:
+        return ""
+    at = at or BUILD_AT
+    mins = int((at - dt).total_seconds() // 60)
+    if mins < 1:
+        return "방금"
+    if mins < 60:
+        return f"{mins}분 전"
+    hours = mins // 60
+    if hours < 24:
+        return f"{hours}시간 전"
+    return f"{hours // 24}일 전"
+
+
+def ends_soon(item: dict, at: datetime | None = None, hours: int = 24) -> bool:
+    """마감이 hours 시간 안으로 다가왔는가 (마감 정보가 있을 때만)."""
+    dt = _parse_dt(item.get("ends_at"))
+    if not dt:
+        return False
+    at = at or BUILD_AT
+    return timedelta(0) <= (dt - at) <= timedelta(hours=hours)
+
+
+# ------------------------------------------------------- 카테고리 페이지 문구
+# 카테고리 페이지가 홈과 같은 제목·소개를 쓰지 않도록 페이지마다 고유 문구를 둔다.
+CAT_SEO: dict[str, dict] = {
+    "식품": {
+        "lead": "과일·간식·간편식·정육·수산까지, 마트에서 사기 전에 가격을 먼저 비교하세요. 식품은 신선도와 유통기한이 중요하므로 표시 가격과 함께 판매처의 배송 조건을 꼭 확인하세요.",
+        "faq": (
+            ("식품 특가는 얼마나 자주 바뀌나요?", "식품은 판매처 재고·행사에 따라 가격이 자주 바뀝니다. 득템은 매시간 제휴 API에서 다시 받아 오고, 이 페이지의 확인 시각을 기준으로 가격을 표시합니다."),
+            ("식품 가격에 배송비가 포함되어 있나요?", "표시 가격은 상품 가격이며 배송비는 포함되지 않을 수 있습니다. 냉장·냉동 상품은 별도 배송비가 붙는 경우가 많으니 결제 전 판매처에서 총 결제액을 확인하세요."),
+        ),
+    },
+    "뷰티": {
+        "lead": "스킨케어·메이크업·헤어·바디 제품을 할인 폭이 큰 순서로 모았습니다. 같은 제품이라도 용량·구성에 따라 단위 가격이 달라지니 함께 비교해 보세요.",
+        "faq": (
+            ("화장품 정가 할인율을 그대로 믿어도 되나요?", "브랜드 정가는 행사 때 올려 표시되는 경우가 있습니다. 득템은 정가 대신 48시간 동안 직접 관측한 최고가와 비교한 하락 폭을 함께 보여줍니다."),
+            ("뷰티 제품의 유통기한은 어디서 확인하나요?", "표시 가격·재고는 판매처 기준입니다. 제조일·유통기한·사용기한은 판매처 상품 페이지의 상세 정보에서 확인하세요."),
+        ),
+    },
+    "패션": {
+        "lead": "의류·신발·잡화 특가를 모았습니다. 사이즈와 소재는 판매처마다 표기가 다를 수 있고, 시즌오프 상품은 교환·반품이 제한되는 경우가 있으니 결제 전 약관을 확인하세요.",
+        "faq": (
+            ("패션 상품은 교환·반품이 되나요?", "판매처와 상품마다 다릅니다. 특가·시즌오프 상품은 단순 변심 반품이 제한되는 경우가 있으므로 구매 전 판매처의 교환·반품 안내를 확인하세요."),
+            ("사이즈 정보는 어디서 보나요?", "득템은 상품명·가격·판매처만 정리합니다. 실제 사이즈표와 실측 정보는 각 판매처 상품 페이지에서 확인하세요."),
+        ),
+    },
+    "디지털": {
+        "lead": "노트북·모니터·주변기기부터 생활가전까지 한 이름으로 모았습니다(예전 '가전' 카테고리를 합쳤습니다). 같은 모델이라도 리퍼·병행·정품 여부에 따라 가격과 보증이 달라집니다.",
+        "faq": (
+            ("가전·디지털은 왜 한 카테고리인가요?", "예전에 '가전'과 '디지털'로 나뉘어 있던 카테고리를 '디지털' 하나로 통일했습니다. 같은 상품이 두 페이지에 중복 노출되지 않게 하기 위해서입니다."),
+            ("리퍼·병행 상품도 포함되나요?", "포함될 수 있습니다. 보증 기간과 A/S 주체가 다를 수 있으니 상품명과 판매처의 보증 안내를 확인하세요."),
+        ),
+    },
+    "생활": {
+        "lead": "생필품·주방·욕실·세제처럼 자주 사는 물건의 특가를 모았습니다. 대용량·묶음 상품은 100g·100ml당 가격으로 환산해 비교하면 실제로 싼지 판단하기 쉽습니다.",
+        "faq": (
+            ("생필품은 묶음 구매가 유리한가요?", "항상 그렇지는 않습니다. 용량과 개수를 나눠 단위 가격을 계산하고, 보관 공간과 유통기한도 함께 고려하세요."),
+            ("배송비가 따로 붙나요?", "표시 가격은 상품 가격입니다. 묶음·대용량 상품은 배송비가 붙는 경우가 있으니 결제 전 판매처에서 총액을 확인하세요."),
+        ),
+    },
+    "여행": {
+        "lead": "호텔·항공권·투어·입장권 특가를 모았습니다. 여행 상품은 날짜·인원·환불 규정에 따라 실제 결제액이 크게 달라지므로 반드시 조건을 확인하세요.",
+        "faq": (
+            ("여행 상품 가격은 1인 기준인가요?", "상품마다 다릅니다. 1인·1박 기준인지, 세금·수수료가 포함인지 판매처 페이지에서 확인해야 합니다."),
+            ("취소·환불은 어떻게 되나요?", "상품별 취소 규정이 다릅니다. 특가 상품은 환불 불가 조건이 붙는 경우가 많으니 결제 전에 확인하세요."),
+        ),
+    },
+    "기타": {
+        "lead": "아직 카테고리를 확정하지 못한 특가를 모았습니다. 상품명에 카테고리 단서가 없는 경우가 많아, 사이트는 키워드 규칙으로 계속 분류를 개선하고 있습니다.",
+        "faq": (
+            ("'기타'에는 어떤 상품이 모이나요?", "상품명에서 카테고리를 판단하기 어려운 상품입니다. 수집원이 카테고리를 주지 않는 경우가 있어 이름의 키워드로 추정하며, 규칙은 계속 보강됩니다."),
+            ("상품이 다른 카테고리로 옮겨지는 경우가 있나요?", "분류 규칙이 바뀌면 같은 상품이 다른 카테고리 페이지에 나타날 수 있습니다. 카테고리 페이지 주소는 그대로 유지됩니다."),
+        ),
+    },
+}
+
+
+def cat_seo(cname: str) -> dict:
+    """카테고리 페이지 문구. 정의되지 않은 이름은 일반 문구로."""
+    base = CAT_SEO.get(cname)
+    if base:
+        return base
+    return {
+        "lead": f"{cname} 카테고리의 특가를 가격이 내려간 순서로 모았습니다. 표시 가격은 수집 시점 기준이며 최종 가격·재고는 판매처에서 확인하세요.",
+        "faq": (
+            (f"{cname} 특가는 언제 갱신되나요?", "매시간 제휴 API에서 새로 수집하며, 이 페이지의 확인 시각을 기준으로 가격을 표시합니다."),
+            ("표시 가격이 실제 결제액과 다른가요?", "수집 시점 기준이라 배송비·쿠폰에 따라 달라질 수 있습니다. 결제 전 판매처에서 최종 금액을 확인하세요."),
+        ),
+    }
+
+
 
 DEAL_MAP: dict[str, str] = {}
 
@@ -288,7 +408,17 @@ DEAL_CSS = (".dwrap{max-width:900px;margin:0 auto;padding:26px 18px 44px}"
  ".dsec h2{font-size:15px;margin:0 0 8px}"
  ".dsec a{color:#0b4a3b;font-weight:700}"
  ".dfoot{margin-top:32px;border-top:1px solid #e1e8e3;padding-top:12px;font-size:11px;color:#8a948e;line-height:1.8}"
- " .drel{margin:8px 0 0;padding-left:18px}.drel li{margin:5px 0}.drel a{color:#0b4a3b}")
+ " .drel{margin:8px 0 0;padding-left:18px}.drel li{margin:5px 0}.drel a{color:#0b4a3b}"
+ " .dnote{font-size:12px;line-height:1.7;color:#64736b;margin:0 0 11px}"
+ " .lpchips{display:flex;flex-wrap:wrap;gap:8px}"
+ " .lpchip{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #dce5df;border-radius:10px;padding:8px 12px;font-size:12.5px;font-weight:700;color:#0b4a3b;text-decoration:none}"
+ " .lpchip:hover{border-color:#0B4A3B;box-shadow:0 4px 10px #133c2c1a}"
+ " .dimg{position:relative}"
+ ".thumb-fallback{display:none;position:absolute;inset:0;flex-direction:column;gap:7px;align-items:center;justify-content:center;font-size:11px;font-weight:600;color:#8a9990;background:linear-gradient(145deg,#f8fbf9,#eef4f0)}"
+ ".tf-icon{width:26px;height:26px;border:1.5px solid #c6d4cb;border-radius:7px;background:radial-gradient(circle at 8px 8px,#c6d4cb 2.2px,transparent 2.6px)}"
+ ".img-broken .thumb-fallback{display:flex}.img-broken img{display:none}"
+ ".dend{font-size:12px;font-weight:700;color:#a8482f;background:#fbeee9;border-radius:8px;padding:7px 10px;margin-top:9px}"
+ ".dended{display:inline-flex;align-items:center;gap:6px;background:#f2f4f3;color:#5c6b63;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:800;margin:2px 0 8px}")
 
 
 # ------------------------------------------------------- 판매처 비교 (딜 페이지)
@@ -306,32 +436,54 @@ def lp_merchants() -> list[dict]:
             _LP_CACHE = []
     return _LP_CACHE
 
+def merchant_link(m: dict) -> str:
+    """제휴몰 추적 링크. 데이터에 링크가 있으면 그대로, 없으면 링크모아 표준 형식."""
+    link = str(m.get("link") or "").strip()
+    if link.startswith(("http://", "https://")):
+        return link
+    mid = str(m.get("id") or "").strip()
+    return f"https://linkmoa.kr/click.php?m={quote(mid)}&a={SITE_AFF}&l=0000"
+
+
 def compare_section(item: dict) -> str:
-    """딜 페이지 하단 '판매처 비교' — 같은 카테고리 제휴몰 추적 링크 타일."""
-    cat = str(item.get("category") or "")
-    rows = lp_merchants()
-    same = [m for m in rows if cat and cat[:2] in str(m.get("cat") or "")]
-    seen_ids: set[str] = set()
+    """딜 페이지 하단 '이 카테고리 제휴몰'.
+
+    예전에는 '판매처 비교'라는 제목 아래 6개 칩이 모두 같은 링크로 연결되고
+    커미션 수치까지 노출됐다(운영 계산 오류). 같은 상품을 파는 다른 판매처 목록은
+    수집 데이터에 없으므로, 같은 상품 비교로 오해되지 않도록 카테고리 단위
+    바로가기로만 안내하고 커미션 정보는 화면에 쓰지 않는다.
+    """
+    cname = str(item.get("category") or "기타")
+    allm = [m for m in lp_merchants() if m.get("id")]
+    rows = [m for m in allm if cname[:2] and cname[:2] in str(m.get("cat") or "")]
+    # 같은 카테고리 몰이 적으면 여러 품목을 취급하는 종합쇼핑몰로 보충한다.
+    if len(rows) < 6:
+        seen0 = {str(m["id"]) for m in rows}
+        rows += [m for m in allm if m not in rows
+                 and "종합쇼핑몰" in str(m.get("cat") or "") and str(m["id"]) not in seen0]
     picked: list[dict] = []
-    for m in same + rows:
+    seen: set[str] = set()
+    for m in rows:
         mid = str(m["id"])
-        if mid in seen_ids:
+        if mid in seen:
             continue
-        seen_ids.add(mid)
+        seen.add(mid)
         picked.append(m)
         if len(picked) >= 6:
             break
     if not picked:
         return ""
     chips = "".join(
-        f'<a class="lpchip" href="https://linkmoa.kr/click.php?m={ESC(mid)}&a={SITE_AFF}&l=0000" target="_blank" rel="nofollow sponsored noopener">'
-        f'<b>{ESC(str(m.get("name") or mid))}</b>'
-        + (f'<em>{ESC(str(m.get("comm")))}</em>' if m.get("comm") else "")
-        + '</a>'
+        f'<a class="lpchip" href="{ESC(merchant_link(m))}" target="_blank" '
+        f'rel="nofollow sponsored noopener" title="{ESC(str(m.get("name") or m["id"]))}">'
+        f'{ESC(str(m.get("name") or m["id"]))}</a>'
         for m in picked)
-    return ('  <section class="dsec"><h2>판매처 비교 — 다른 곳 가격도 확인</h2>'
-            '<p class="dnote">같은 상품이 판매처마다 가격이 다를 수 있습니다. 구매 전 아래 판매처에서도 가격을 비교해 보세요.</p>'
-            f'<div class="lpchips">{chips}</div></section>\n')
+    return (
+        '  <section class="dsec"><h2>제휴몰 바로가기</h2>'
+        f'<p class="dnote">같은 상품을 파는 다른 판매처의 가격 목록은 제공하지 않습니다. '
+        f'아래는 {ESC(cname)} 카테고리와 종합쇼핑몰 제휴처 바로가기이며, 이용·구매 시 운영자가 '
+        f'수수료를 받습니다(방문자 결제 가격은 동일).</p>'
+        f'<div class="lpchips">{chips}</div></section>\n')
 
 def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
               cat_name: str, cat_href: str,
@@ -341,8 +493,9 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     pricing, rate = price_panel(item)
     price = to_int(item.get("price"))
     mall = plat_label(item)
-    _ls = str(item.get("last_seen") or "")
-    seen = ((_ls[5:10].replace("-", ".") + " ") if len(_ls) >= 16 else "") + (_ls[11:16] or at.strftime("%H:%M"))
+    ls = str(item.get("last_seen") or "")
+    seen = ((ls[5:10].replace("-", ".") + " ") if len(ls) >= 16 else "") + (ls[11:16] or at.strftime("%H:%M"))
+    rel = rel_time(ls, at)
     short = name if len(name) <= 38 else name[:37] + "…"
     title = f"{short} 최저가 특가 — {site_name}"
     desc = (f"{short} {won(price)}원" + (f"({rate:g}% 할인)" if rate else "")
@@ -350,16 +503,23 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     if len(desc) > 80:
         desc = desc[:79] + "…"
     img = str(item.get("image") or "")
+    has_img = img.startswith(("http://", "https://", "data:image/"))
     og_img = img if img.startswith("https://") else base + "assets/og-cover.png"
     url = str(item.get("url") or base)
     canon = base + deal_slug(item)
     low = to_int(item.get("low")) or price
     high = to_int(item.get("high")) or to_int(item.get("base_price")) or price
     chg = change_badge(item)
-    ld = {"@context": "https://schema.org", "@type": "Product", "name": name,
-          "image": ([og_img] if og_img.startswith("https://") else []),
-          "offers": {"@type": "Offer", "price": str(price), "priceCurrency": "KRW",
-                     "availability": "https://schema.org/InStock", "url": url}}
+    product_ld: dict = {"@type": "Product", "name": name, "url": canon}
+    if og_img.startswith("https://"):
+        product_ld["image"] = [og_img]
+    if price > 0:
+        product_ld["offers"] = {"@type": "Offer", "price": str(price), "priceCurrency": "KRW",
+                                "availability": "https://schema.org/InStock", "url": url}
+    ld = {"@context": "https://schema.org",
+          "@graph": [product_ld, _breadcrumb_ld(base, [(site_name + " 홈", base),
+                                                       (f"{cat_name} 핫딜", base + cat_href if cat_href else ""),
+                                                       (short, canon)])]}
     ld_s = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     orig = to_int(item.get("original_price")) or (to_int(item.get("base_price")) if item.get("source") == "adpick_sdk" else 0)
     why = (f"이 상품의 현재가는 <b>{won(price)}원</b>이며 정가 {won(orig)}원 대비 {rate:g}% 내려간 시점입니다."
@@ -371,6 +531,9 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
         rel_html = ('  <section class="dsec"><h2>지금 많이 내려간 다른 특가</h2>'
                     f'<ul class="drel">{rows}</ul></section>\n')
     rel_html = compare_section(item) + rel_html
+    end_html = ""
+    if ends_soon(item, at, hours=72) and item.get("ends_label"):
+        end_html = f'<div class="dend">마감 {ESC(item.get("ends_label"))} — 지나면 판매처에서 내려갈 수 있습니다</div>'
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -405,17 +568,18 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><p>이 페이지는 <b>쿠팡파트너스 및 애드픽 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준입니다.</p></div></div>
+<div class="topbar"><div class="wrap"><p>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스 제휴 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준입니다.</p></div></div>
 <main class="dwrap">
-  <nav class="dcrumb"><a href="/">득템 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a></nav>
+  <nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a></nav>
   <div class="dgrid">
-    <div class="dimg"><img src="{ESC(img or base + 'assets/og-cover.png')}" alt="{ESC(name)}" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>
+    <div class="dimg{' img-broken' if not has_img else ''}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>{f'<img src="{ESC(img)}" alt="{ESC(name)}" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(&quot;img-broken&quot;)">' if has_img else ''}</div>
     <div>
       <h1 class="dh1">{ESC(name)}</h1>
       {pricing}
       <div class="dspark">{spark(item.get("history"))} {chg} <span>48시간 관측 최저 {won(low)}원 · 최고 {won(high)}원</span></div>
       <a class="dcta" href="{ESC(url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 최저가 확인하기 →</a>
-      <div class="dmeta">{ESC(mall)} · {seen} KST 확인 · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
+      {end_html}
+      <div class="dmeta">{ESC(mall)} · {rel + ' · ' if rel else ''}{seen} KST 확인 · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
     </div>
   </div>
   <section class="dsec">
@@ -424,7 +588,89 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     <p>가격은 수집 시점 기준이며 이후 변동될 수 있습니다. <a href="/">오늘의 핫딜 전체 보기</a> · <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a></p>
   </section>
 {rel_html}  <div class="dfoot">상품 링크는 제휴 링크이며 구매 시 운영자가 수수료를 받습니다(판매처 부담 — 방문자 결제가는 동일).<br>
-  사업자등록번호 441-06-03229 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com</div>
+  사업자등록번호 441-06-03229 · 통신판매업신고 제2026-경기시흥-2097호 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com<br>
+  <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></div>
+</main>
+</body>
+</html>
+"""
+
+
+def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
+               cat_href: str, related: list[tuple[str, str]] | None = None) -> str:
+    """수집에서 빠진(=판매가 끝난) 상품 페이지.
+
+    예전 빌드는 이런 페이지를 바로 지워 404가 됐다. 그러면 검색으로 들어온 방문자도
+    잃고 색인도 끊긴다. 대신 '종료' 상태를 남기고 지금 뜬 특가로 안내한다.
+    (noindex,follow — 내용이 더 이상 특가가 아니므로 색인은 하지 않고 링크만 따라가게)
+    """
+    name = str(rec.get("name") or "")
+    short = name if len(name) <= 38 else name[:37] + "…"
+    cat_name = str(rec.get("category") or "기타")
+    canon = base + str(rec.get("slug") or "")
+    last = str(rec.get("last_seen") or "")
+    seen = (last[5:10].replace("-", ".") + " " + last[11:16]) if len(last) >= 16 else ""
+    price = to_int(rec.get("price"))
+    img = str(rec.get("image") or "")
+    has_img = img.startswith(("http://", "https://", "data:image/"))
+    title = f"판매 종료 — {short} — {site_name}"
+    desc = f"{short} 특가가 종료되었습니다. 지금 뜬 비슷한 특가를 {site_name}에서 확인하세요."
+    ld = {"@context": "https://schema.org",
+          "@graph": [_breadcrumb_ld(base, [(site_name + " 홈", base),
+                                           (f"{cat_name} 핫딜", base + cat_href if cat_href else ""),
+                                           (short, canon)])]}
+    ld_s = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    rel_html = ""
+    if related:
+        rows = "".join(f'<li><a href="{ESC(u)}">{ESC(n)}</a></li>' for n, u in related)
+        rel_html = ('  <section class="dsec"><h2>지금 뜬 비슷한 특가</h2>'
+                    f'<ul class="drel">{rows}</ul></section>\n')
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{ESC(title)}</title>
+<meta name="description" content="{ESC(desc)}">
+<link rel="canonical" href="{ESC(canon)}">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0B4A3B">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="{ESC(title)}">
+<meta property="og:description" content="{ESC(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{ESC(canon)}">
+<meta property="og:site_name" content="{ESC(site_name)}">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="{ESC(base)}assets/og-cover.png">
+{GA_SNIPPET}
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<script type="application/ld+json">{ld_s}</script>
+<style>
+{css}
+{PRICE_CSS}
+{DEAL_CSS}
+.dended{{display:inline-flex;align-items:center;gap:6px;background:#f2f4f3;color:#5c6b63;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:800;margin-top:10px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><p>이 페이지는 종료된 특가를 보관한 페이지입니다. 표시 가격은 마지막으로 확인한 시점 기준입니다.</p></div></div>
+<main class="dwrap">
+  <nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a></nav>
+  <div class="dgrid">
+    <div class="dimg{' img-broken' if not has_img else ''}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 없음</span>{f'<img src="{ESC(img)}" alt="{ESC(name)}" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(&quot;img-broken&quot;)">' if has_img else ''}</div>
+    <div>
+      <div class="dended">판매 종료</div>
+      <h1 class="dh1">{ESC(name)}</h1>
+      <div class="reference-price"><div class="reference-line"><span class="reference-current num">{won(price)+'원' if price else '가격 미확인'}</span></div>
+      <div class="reference-note">마지막 확인 {ESC(seen or '기록 없음')} KST</div></div>
+      <p class="dmeta">이 특가는 수집 목록에서 내려갔습니다. 판매처에서 다시 판매되거나 가격이 바뀌었을 수 있으니 아래에서 현재 상태를 확인하세요.</p>
+      {f'<a class="dcta" href="{ESC(str(rec.get("url") or ""))}" target="_blank" rel="nofollow sponsored noopener">판매처에서 현재 가격 확인 →</a>' if str(rec.get('url') or '').startswith('http') else ''}
+      <div class="dmeta"><a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a> · <a href="/">오늘의 특가 전체 보기</a></div>
+    </div>
+  </div>
+{rel_html}  <div class="dfoot">이 페이지는 종료된 특가의 기록입니다. 사업자등록번호 441-06-03229 · 통신판매업신고 제2026-경기시흥-2097호 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com<br>
+  <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></div>
 </main>
 </body>
 </html>
@@ -511,9 +757,6 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 
 
 
-LP_DISC = "링크프라이스 제휴 링크이며 이용·구매 발생 시 운영자가 커미션을 받습니다(판매처 부담)."
-
-
 def partners_section() -> str:
     """링크프라이스 승인 머천트(data/linkprice.json) → 로고 타일형 제휴몰 섹션."""
     try:
@@ -533,20 +776,20 @@ def partners_section() -> str:
         if mm:
             dom = mm.group(1).replace("www.", "")
         initial = name[:1] if name else "?"
-        comm = ('<em>' + ESC(m["comm"]) + '</em>') if m.get("comm") else ""
+        # 커미션 수치(운영자 수익 정보)는 방문자 화면에 쓰지 않는다. 데이터에는 남겨 둔다.
         logo = ""
         if dom:
             logo = "https://www.google.com/s2/favicons?domain=" + dom + "&sz=64"
         if not logo:
             return ('<a class="lpchip" href="' + ESC(m["link"]) + '" target="_blank" rel="nofollow sponsored noopener" title="' + ESC(name) + '">'
                     '<span class="lplogo"><span class="lplogo-f">' + ESC(initial) + '</span></span>'
-                    '<span class="lpnm">' + ESC(name) + '</span>' + comm + '</a>')
+                    '<span class="lpnm">' + ESC(name) + '</span></a>')
         onerr = "this.style.display='none';this.nextElementSibling.style.display='flex'"
         return ('<a class="lpchip" href="' + ESC(m["link"]) + '" target="_blank" rel="nofollow sponsored noopener" title="' + ESC(name) + '">'
                 '<span class="lplogo"><img src="' + ESC(logo) + '" alt="' + ESC(name) + '" loading="lazy" decoding="async" '
                 'referrerpolicy="no-referrer" onerror="' + onerr + '">'
                 '<span class="lplogo-f" style="display:none">' + ESC(initial) + '</span></span>'
-                '<span class="lpnm">' + ESC(name) + '</span>' + comm + '</a>')
+                '<span class="lpnm">' + ESC(name) + '</span></a>')
 
     blocks = []
     for c in order:
@@ -559,7 +802,7 @@ def partners_section() -> str:
         return ""
     return ('<section class="lpsec" id="partners"><div class="eyebrow"><span class="pip"></span>Partners</div>'
             f'<h2>제휴몰 바로가기 <span class="lpcnt">{len(rows)}개</span></h2>'
-            '<p class="lpdesc">링크프라이스를 통해 공식 제휴 중인 쇼핑몰·여행 플랫폼입니다. 로고를 누르면 각 판매처로 바로 이동하며, 이용·구매 발생 시 운영자가 커미션을 받습니다(방문자 결제 가격은 동일).</p>'
+            '<p class="lpdesc">링크프라이스를 통해 공식 제휴 중인 쇼핑몰·여행 플랫폼입니다. 로고를 누르면 각 판매처로 바로 이동하며, 이용·구매 발생 시 운영자가 수수료를 받습니다(방문자 결제 가격은 동일).</p>'
             + "".join(blocks)
             + '<button class="lpmore" id="lpMore" type="button">전체 제휴몰 펼치기 ▼</button></section>')
 
@@ -609,18 +852,22 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
     pname = plat_label(item)
     pkey = plat_key(item)
     drop = item.get("drop_pct", 0) or 0
-    high = item.get("high") or item.get("base_price") or item.get("price")
     ls = str(item.get("last_seen") or "")
-    seen = (ls[5:10].replace("-", ".") + " " + ls[11:16]) if len(ls) >= 16 else ls[11:16]
+    seen = (ls[5:10].replace("-", ".") + " " + ls[11:16]) if len(ls) >= 16 else ""
+    rel = rel_time(item.get("last_seen"))
     flags = []
-    today_str = datetime.now(KST).strftime("%Y-%m-%d")
+    today_str = BUILD_AT.strftime("%Y-%m-%d")
     if (item.get("last_seen") or "")[:10] == today_str:
         flags.append('<span class="fresh">오늘 업데이트</span>')
     if item.get("rocket"):
         flags.append('<span class="ship">로켓배송</span>')
     if item.get("free_shipping"):
         flags.append("<span>무료배송</span>")
-    flags.append(f'<span class="mono">{seen} 확인</span>')
+    if ends_soon(item):
+        flags.append('<span class="endsoon">마감 임박</span>')
+    # 상대시간을 먼저 보여주고, 정확한 수집 시각은 title 로 남긴다.
+    when = f"{rel} 확인" if rel else f"{seen} 확인"
+    flags.append(f'<span class="mono" title="{ESC(seen)} KST 확인">{ESC(when)}</span>')
     meta = '<span class="sepdot"></span>'.join(flags)
     dh = DEAL_MAP.get(str(item.get("id") or ""))
     if dh:
@@ -630,13 +877,14 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
     sale_badge = f'<span class="reference-badge num">{drop:g}% 특가</span>' if drop else ""
     hot_badge = '<span class="hotbadge num">HOT</span>' if hot else ""
     hist48 = [p for d, p in (item.get("history") or [])[-20:]
-              if (lambda dd: dd and dd >= datetime.now(KST) - timedelta(hours=48))(_parse_dt(d))]
+              if (lambda dd: dd and dd >= BUILD_AT - timedelta(hours=48))(_parse_dt(d))]
     hist48_ok = bool(item.get("price")) and len(hist48) >= 2 and item["price"] <= min(hist48)
     if item.get("manual"):
         tail = item.get("ends_label") or "직접 확인"
+        notes = public_memo(item.get("memo")) or "직접 등록한 특가"
         sparkrow = (
             '<div class="sparkrow"><span class="manualnote">'
-            f'{ESC(item.get("memo") or "직접 등록한 특가")}</span>'
+            f'{ESC(notes)}</span>'
             f'<span class="sparklab">{ESC(tail)}</span></div>'
         )
     else:
@@ -647,15 +895,22 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
             f'<span class="sparklab{"" if not hist48_ok else " lowlab"}">{won(item.get("low") or item["price"])}원 {"최근 48시간 최저" if hist48_ok else "최저"}</span>'
             '</div>'
         )
-    image_url = img_src(item.get('image'))
-    image_attrs = f'src="{image_url}" loading="eager"' if eager else f'data-src="{image_url}" class="preload-image"'
-    fallback = '' if eager else f'<noscript><img src="{image_url}" alt="{ESC(item["name"])}" loading="lazy" decoding="async"></noscript>'
-    thumb_class = "thumb banner-thumb" if item.get("image_kind") == "affiliate_banner" else "thumb"
+    image_url = img_src(item.get("image")).strip()
+    has_image = bool(image_url) and image_url.startswith(("http://", "https://", "data:image/"))
+    if has_image:
+        image_attrs = f'src="{image_url}" loading="eager"' if eager else f'data-src="{image_url}" class="preload-image"'
+        img_html = f'<img {image_attrs} alt="{ESC(item["name"])}" decoding="async" referrerpolicy="no-referrer">'
+        fallback = '' if eager else f'<noscript><img src="{image_url}" alt="{ESC(item["name"])}" loading="lazy" decoding="async"></noscript>'
+        thumb_class = "thumb banner-thumb" if item.get("image_kind") == "affiliate_banner" else "thumb"
+    else:
+        # 이미지 주소가 아예 없으면 빈 <img> 를 만들지 않고 대체 표시를 바로 보여준다
+        img_html, fallback = "", ""
+        thumb_class = ("thumb banner-thumb" if item.get("image_kind") == "affiliate_banner" else "thumb") + " img-broken"
     return f"""      <article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-drop="{drop}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}">
         <a class="card-link" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener" aria-label="{ESC(item['name'])}">
           <div class="{thumb_class}">
             <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
-            <img {image_attrs} alt="{ESC(item['name'])}" decoding="async" referrerpolicy="no-referrer">{fallback}
+            {img_html}{fallback}
             <span class="pbadge {pcls}"><i></i>{pname}</span>
             {sale_badge}{hot_badge}
           </div>
@@ -802,19 +1057,29 @@ def _site_base(site: dict) -> str:
     return base.rstrip("/") + "/"
 
 
-def jsonld(items: list[dict], base: str, title: str, faq: list | None = None) -> str:
+def _breadcrumb_ld(base: str, crumbs: list[tuple[str, str]]) -> dict:
+    """BreadcrumbList 노드. 주소가 없는 단계는 목록에서 뺀다."""
+    items = [{"@type": "ListItem", "position": n, "name": nm, "item": u}
+             for n, (nm, u) in enumerate([(nm, u) for nm, u in crumbs if u], 1)]
+    return {"@type": "BreadcrumbList", "itemListElement": items}
+
+
+def jsonld(items: list[dict], base: str, title: str, faq: list | None = None,
+           breadcrumbs: list[tuple[str, str]] | None = None) -> str:
     """검색엔진용 구조화 데이터(WebSite + ItemList). 상위 30건만 넣어 페이지 크기를 줄인다."""
     rows = []
     for n, it in enumerate(items[:30], 1):
         price = to_int(it.get("price"))
         url = str(it.get("url") or "")
         dslug = DEAL_MAP.get(str(it.get("id") or ""))
-        page_url = base + dslug if dslug else url
+        # 카테고리 페이지에서는 base 가 '…/cat-식품.html' 이므로 그대로 이어 붙이면
+        # 'cat-식품.htmldeal-…' 처럼 깨진다 → 사이트 루트 기준으로 합친다.
+        page_url = urljoin(base, dslug) if dslug else url
         node = {"@type": "Product", "name": str(it.get("name") or ""), "url": page_url}
         image = str(it.get("image") or "")
         if image.startswith("https://"):
             node["image"] = image
-        if price > 0:
+        if price > 0 and url.startswith(("http://", "https://")):
             node["offers"] = {
                 "@type": "Offer", "price": str(price), "priceCurrency": "KRW",
                 "availability": "https://schema.org/InStock", "url": url,
@@ -828,7 +1093,8 @@ def jsonld(items: list[dict], base: str, title: str, faq: list | None = None) ->
         ] + ([{"@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                 for q, a in faq
-            ]}] if faq else []),
+            ]}] if faq else [])
+          + ([_breadcrumb_ld(base, breadcrumbs)] if breadcrumbs else []),
     }
     return json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
 
@@ -883,7 +1149,181 @@ def notfound_page(base: str, css: str, at: datetime, site_name: str, cat_href_ma
 """
 
 
+# --------------------------------------------------- 종료 상품 아카이브
+ARCHIVE_PATH = ROOT / "data" / "deal_archive.json"
+ARCHIVE_DAYS = 45     # 이 기간이 지난 종료 상품은 페이지도 지운다
+ARCHIVE_MAX = 800     # 아카이브 최대 보관 건수
+
+
+def load_archive() -> dict[str, dict]:
+    try:
+        d = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return {k: v for k, v in d.items() if isinstance(v, dict)} if isinstance(d, dict) else {}
+
+
+def save_archive(arch: dict[str, dict]) -> None:
+    ARCHIVE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    ARCHIVE_PATH.write_text(json.dumps(arch, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+
+
+# ------------------------------------------------------------------ 법적 고지 페이지
+LEGAL_CSS = (
+    ".lp{max-width:760px;margin:0 auto;padding:26px 18px 48px;font-size:13.5px;line-height:1.85;color:#26332c}"
+    ".lp h1{font-size:24px;letter-spacing:-.4px;margin:6px 0 4px}"
+    ".lp .up{font-size:12px;color:#8a948e;margin-bottom:18px}"
+    ".lp h2{font-size:16px;margin:26px 0 8px;padding-top:6px;border-top:1px solid #e1e8e3}"
+    ".lp ul{padding-left:20px;margin:8px 0}.lp li{margin:5px 0}"
+    ".lp a{color:#0b4a3b;font-weight:700}"
+    ".lp table{border-collapse:collapse;width:100%;margin:8px 0;font-size:12.5px}"
+    ".lp th,.lp td{border:1px solid #e1e8e3;padding:7px 9px;text-align:left;vertical-align:top}"
+    ".lp th{background:#f6f9f7;font-weight:700;white-space:nowrap}"
+    ".lp .box{background:#f6f9f7;border:1px solid #e1e8e3;border-radius:10px;padding:12px 14px;margin:12px 0}"
+    ".lfoot{margin-top:34px;border-top:1px solid #e1e8e3;padding-top:12px;font-size:11px;color:#8a948e;line-height:1.8}"
+)
+
+
+def _legal_page(title: str, desc: str, path: str, body: str, base: str, css: str,
+                at: datetime, site_name: str, cat_href_map: dict) -> str:
+    links = " · ".join(f'<a href="{ESC(u)}">{ESC(c)} 핫딜</a>' for c, u in sorted(cat_href_map.items()))
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{ESC(title)} — {ESC(site_name)}</title>
+<meta name="description" content="{ESC(desc)}">
+<link rel="canonical" href="{ESC(base + path)}">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0B4A3B">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="{ESC(title)} — {ESC(site_name)}">
+<meta property="og:description" content="{ESC(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{ESC(base + path)}">
+<meta property="og:site_name" content="{ESC(site_name)}">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="{ESC(base)}assets/og-cover.png">
+{GA_SNIPPET}
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+{css}
+{LEGAL_CSS}
+.dcrumbs{{font-size:12px;color:#64736b;margin-bottom:12px}}.dcrumbs a{{color:#0b4a3b;font-weight:700}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><p>이 페이지는 <b>쿠팡파트너스 및 애드픽 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</p></div></div>
+<main class="lp">
+  <nav class="dcrumbs"><a href="/">{ESC(site_name)} 홈</a> › {ESC(title)}</nav>
+  <h1>{ESC(title)}</h1>
+  <div class="up">시행일 {at.strftime('%Y년 %m월 %d일')} · {ESC(site_name)}(deuk-tem.co.kr)</div>
+{body}
+  <div class="lfoot">
+    사업자등록번호 441-06-03229 · 통신판매업신고 제2026-경기시흥-2097호 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com<br>
+    <a href="/">홈</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · <a href="guide.html">쇼핑 가이드</a><br>
+    카테고리: {links}
+  </div>
+</main>
+</body>
+</html>
+"""
+
+
+def privacy_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
+    body = f"""
+  <div class="box">{ESC(site_name)}은 회원가입 없이 쓰는 핫딜 정보 페이지입니다. 이름·전화번호·주소 같은 개인정보를 직접 받지 않으며, 방문 통계를 위한 최소한의 정보만 처리합니다. 아래에서 무엇을 어떤 목적으로 처리하는지 확인하세요.</div>
+
+  <h2>1. 처리하는 정보</h2>
+  <table>
+    <tr><th>구분</th><th>내용</th><th>목적·보유 기간</th></tr>
+    <tr><td>이용자가 직접 입력하는 정보</td><td>없음 (회원가입·로그인·댓글·주문 기능 없음)</td><td>—</td></tr>
+    <tr><td>자동으로 생성되는 정보</td><td>접속 기기·브라우저 정보, 방문한 페이지, 접속 시각, 대략적인 접속 지역, 쿠키 식별자</td><td>방문 통계·서비스 개선 / Google Analytics 보존 설정에 따름(기본 2개월·최대 14개월)</td></tr>
+    <tr><td>방문자 수 집계</td><td>일별 방문 수 합계(개별 식별 정보 아님)</td><td>사이트 운영 통계 / 계속 보관</td></tr>
+  </table>
+
+  <h2 id="cookie">2. 쿠키 사용과 거부 방법</h2>
+  <p>{ESC(site_name)}은 방문 통계를 위해 <b>Google Analytics 4(GA4)</b>를 사용합니다. GA4는 쿠키(<code>_ga</code>, <code>_ga_*</code> 등)를 이용해 방문을 구분하고, IP 주소는 통계 목적으로만 쓰입니다. 이 사이트가 별도로 광고·추적 쿠키를 심지는 않습니다.</p>
+  <ul>
+    <li>브라우저 설정에서 쿠키를 차단·삭제할 수 있습니다(Chrome: 설정 → 개인정보 및 보안 → 쿠키 및 기타 사이트 데이터).</li>
+    <li>Google Analytics 수집을 거부하려면 <a href="https://tools.google.com/dlpage/gaoptout" rel="nofollow noopener" target="_blank">Google Analytics 차단 브라우저 부가기능</a>을 설치하면 됩니다.</li>
+    <li>쿠키를 차단해도 특가 목록을 보는 데에는 지장이 없습니다.</li>
+  </ul>
+
+  <h2>3. 제3자 서비스</h2>
+  <p>페이지를 열면 아래 외부 서비스로 요청이 갈 수 있으며, 그 과정에서 접속 IP·브라우저 정보가 해당 사업자에게 전달됩니다. 이는 각 서비스의 개인정보처리방침을 따릅니다.</p>
+  <ul>
+    <li>Google Analytics (방문 통계, 사업자: Google LLC)</li>
+    <li>Google Fonts·jsDelivr (글꼴·아이콘 로딩)</li>
+    <li>상품 이미지를 제공하는 판매처의 이미지 서버</li>
+    <li>상품을 눌렀을 때 이동하는 판매처 및 제휴 서비스(쿠팡파트너스·애드픽·링크프라이스 등)</li>
+  </ul>
+
+  <h2>4. 제휴 링크 안내</h2>
+  <p>구매 링크는 제휴 링크이며, 이용·구매가 발생하면 운영자가 판매처로부터 일정액의 수수료를 받습니다. 수수료는 판매처가 부담하므로 이용자가 결제하는 가격은 판매처에서 직접 구매할 때와 같습니다.</p>
+
+  <h2>5. 이용자의 권리</h2>
+  <p>통계 정보의 열람·삭제·처리정지를 원하시면 문의 이메일(k.doowon@gmail.com)로 요청해 주세요. 본인 확인 후 지체 없이 처리합니다.</p>
+
+  <h2>6. 아동의 개인정보</h2>
+  <p>이 사이트는 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+  <h2>7. 고지 의무</h2>
+  <p>이 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 표시합니다. 문의: k.doowon@gmail.com</p>
+"""
+    return _legal_page("개인정보처리방침",
+                       "득템이 처리하는 정보, 쿠키 사용과 거부 방법, 제3자 서비스, 제휴 링크 안내를 정리했습니다.",
+                       "privacy.html", body, base, css, at, site_name, cat_href_map)
+
+
+def terms_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
+    body = f"""
+  <div class="box">{ESC(site_name)}(이하 "사이트")는 여러 쇼핑몰의 핫딜·최저가 정보를 모아 보여주는 <b>정보 제공 서비스</b>입니다. 사이트는 판매자가 아니며, 실제 거래는 이용자와 판매처 사이에서 이루어집니다.</div>
+
+  <h2>1. 서비스 내용</h2>
+  <ul>
+    <li>제휴 API로 수집한 상품명·가격·판매처·이미지를 정리해 보여줍니다.</li>
+    <li>가격은 수집 시점 기준이며, 사이트는 실시간 가격이나 재고를 보증하지 않습니다.</li>
+    <li>회원가입·로그인·댓글·직접 주문 기능은 제공하지 않습니다.</li>
+  </ul>
+
+  <h2>2. 가격과 정보의 정확성</h2>
+  <p>표시 가격은 각 판매처가 제공한 정보를 수집한 시점의 값입니다. 판매처의 가격 변경·재고 소진·행사 종료로 실제 결제 가격과 다를 수 있습니다. 결제 전 반드시 판매처 상품 페이지에서 최종 가격과 조건을 확인하세요. 사이트는 표시 정보의 오류로 생긴 손해에 대해 고의·중과실이 없는 한 책임지지 않습니다.</p>
+
+  <h2>3. 제휴 링크</h2>
+  <p>구매 링크에는 제휴 추적 파라미터가 포함될 수 있고, 이를 통해 구매가 확인되면 운영자가 판매처로부터 수수료를 받습니다. 이 수수료는 판매처가 부담하며 이용자의 결제 금액에 더해지지 않습니다.</p>
+
+  <h2>4. 외부 링크</h2>
+  <p>상품을 누르면 판매처 사이트로 이동합니다. 이동한 사이트의 내용·약관·개인정보 처리·거래 조건은 해당 사업자의 책임이며, 사이트는 이에 대해 책임지지 않습니다.</p>
+
+  <h2>5. 지식재산권</h2>
+  <p>사이트가 만든 화면 구성·문구·정리 방식에 대한 권리는 운영자에게 있습니다. 상품명·이미지·상표는 각 권리자에게 있으며, 수집 결과는 정보 제공 목적으로만 사용됩니다. 무단 복제·재배포·자동 수집(과도한 크롤링)은 금합니다.</p>
+
+  <h2>6. 금지 행위</h2>
+  <ul>
+    <li>사이트의 정보를 사실과 다르게 편집해 유포하는 행위</li>
+    <li>서비스 운영을 방해하는 과도한 요청·자동화</li>
+    <li>관련 법령을 위반하는 행위</li>
+  </ul>
+
+  <h2>7. 서비스 변경·중단</h2>
+  <p>사이트는 사전 고지 없이 수집 범위·구성을 바꾸거나 서비스를 중단할 수 있습니다. 제휴 API 정책 변경으로 일부 판매처의 상품이 표시되지 않을 수 있습니다.</p>
+
+  <h2>8. 준거법</h2>
+  <p>이 약관은 대한민국 법령에 따르며, 분쟁은 운영자의 사업장 소재지를 관할하는 법원에 제기할 수 있습니다.</p>
+
+  <h2>9. 문의</h2>
+  <p>상호 프로다팜 · 대표 김두원 · 사업자등록번호 441-06-03229 · 통신판매업신고 제2026-경기시흥-2097호 · 이메일 k.doowon@gmail.com</p>
+"""
+    return _legal_page("이용약관",
+                       "득템 이용약관 — 정보 제공 서비스의 범위, 가격 정확성, 제휴 링크, 책임 범위를 정리했습니다.",
+                       "terms.html", body, base, css, at, site_name, cat_href_map)
+
+
+# --------------------------------------------------------------------- main
 def main() -> int:
+    global BUILD_AT, GA_SNIPPET
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
     ap.add_argument("--out", default=str(ROOT / "docs"))
@@ -893,11 +1333,13 @@ def main() -> int:
 
     cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8")) or {}
     site = cfg.get("site", {})
+    site_name = site.get("name", "득템")
     data = json.loads((ROOT / "data" / "deals.json").read_text(encoding="utf-8"))
     api_items = data.get("items") or []
 
-    at_guess = datetime.fromisoformat(data["generated_at"]) if data.get("generated_at") else datetime.now(KST)
-    manual_items, manual_warn = load_manual(Path(args.manual), at=at_guess)
+    at = datetime.fromisoformat(data["generated_at"]) if data.get("generated_at") else datetime.now(KST)
+    BUILD_AT = at
+    manual_items, manual_warn = load_manual(Path(args.manual), at=at)
     for w in manual_warn:
         print(f"[manual] {w}")
     # 고정(pinned) 수동 항목을 맨 앞에, 나머지는 API 수집분 뒤에 붙인다.
@@ -906,6 +1348,19 @@ def main() -> int:
     except Exception:
         feed_items = []
     items = [i for i in manual_items if i["pinned"]] + [i for i in manual_items if not i["pinned"]] + api_items + feed_items
+
+    # 카테고리 이름 통일 — '가전'을 '디지털'로 합치고, '기타'는 상품명 키워드로 다시 분류.
+    # (같은 카테고리가 두 이름으로 갈려 빈 페이지가 생기고 JSON-LD 명칭이 어긋나던 문제)
+    recat = 0
+    for it in items:
+        old = it.get("category")
+        new = CATS.canonical(old, it.get("name"), it.get("mall_name"))
+        if new != old:
+            it["category"] = new
+            recat += 1
+    if recat:
+        print(f"[category] 카테고리 정리 {recat}건 (가전→디지털·기타 재분류)")
+
     # 데이터 품질 1단계: 비현실적 가격·단위가격 격리 (JSON-LD·sitemap 오염 원천 차단)
     ok_items, dq = [], []
     for it in items:
@@ -939,8 +1394,6 @@ def main() -> int:
     css = (ROOT / "assets" / "base.css").read_text(encoding="utf-8")
     css += "\n.banner-thumb img{object-fit:contain;height:100%;width:100%}.banner-thumb{background:#fff}.card:hover .banner-thumb img{transform:none}"
 
-    at = datetime.fromisoformat(data["generated_at"]) if data.get("generated_at") else datetime.now(KST)
-    cats = sorted({i.get("category") for i in items if i.get("category")})
     # 필터: 알려진 플랫폼을 먼저, 그 다음 애드픽 몰을 건수순으로
     counts: dict[str, int] = {}
     labels: dict[str, str] = {}
@@ -951,41 +1404,90 @@ def main() -> int:
     known = [p for p in PLAT_ORDER if p in counts]
     malls = sorted((k for k in counts if k not in known), key=lambda k: -counts[k])
     plats = known + malls
-    stats = data.get("stats") or {}
-    top = next((i for i in items if i.get("source") == "goldbox"), items[0] if items else None)
 
+    # 카테고리는 건수 많은 순(같으면 이름순), '기타'는 맨 뒤로.
+    cat_counts: dict[str, int] = {}
+    for i in items:
+        c = i.get("category") or "기타"
+        cat_counts[c] = cat_counts.get(c, 0) + 1
+    cats = sorted(cat_counts, key=lambda c: (c == "기타", -cat_counts[c], c))
+
+    # 첫 화면 통계는 실제로 화면에 뜬 목록을 기준으로 계산한다(수집 전 원본 건수 아님).
+    drops = [(i.get("drop_pct") or 0) for i in items if (i.get("drop_pct") or 0) > 0]
+    avg_drop = round(sum(drops) / len(drops)) if drops else 0
+    rocket_n = sum(1 for i in items if i.get("rocket"))
+
+    top = next((i for i in items if i.get("source") == "goldbox"), items[0] if items else None)
     tick = "".join(
         f'<span><b>{ESC((i.get("last_seen") or "")[11:16])}</b>{ESC(label_for(i)[0])} · {ESC(i["name"][:26])} '
         f'{display_price(i)}</span>'
         for i in items[:9]
     )
-
     hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: -(x.get("drop_pct") or 0))[:8]}
     lp_partners = partners_section()
-    global GA_SNIPPET
+
     ga_id = str((site.get("ga_id") or "")).strip()
-    ga_snippet = ""
+    GA_SNIPPET = ""
     if ga_id.startswith("G-"):
-        ga_snippet = ('<script async src="https://www.googletagmanager.com/gtag/js?id=' + ga_id + '"></script>\n'
+        GA_SNIPPET = ('<script async src="https://www.googletagmanager.com/gtag/js?id=' + ga_id + '"></script>\n'
                       '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
-                      'gtag(\'js\',new Date());gtag(\'config\',\'' + ga_id + '\');</script>')
-    GA_SNIPPET = ga_snippet
+                      "gtag('js',new Date());gtag('config','" + ga_id + "');</script>")
     base = _site_base(site)
-    page_title = f"{site.get('name','득템')} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
-    og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 매시간 자동 수집해 하락폭 큰 순으로 보여줍니다. "
+    schedule_label = str(cfg.get("schedule_label", "매시간"))
+    page_title = f"{site_name} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
+    og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 {schedule_label} 자동 수집해 하락폭 큰 순으로 보여줍니다. "
                f"{len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
+    upd = at.strftime("%m.%d %H:%M")
+
+    # ---- 카테고리 페이지 대상: config 순서 + 데이터에만 있는 카테고리, 0건 페이지는 만들지 않는다
+    cfg_cats: list[str] = []
+    for c in (cfg.get("categories") or []):
+        cn = CATS.canonical(str(c), "", "")
+        if cn and cn not in cfg_cats:
+            cfg_cats.append(cn)
+    # 건수 많은 순서를 따르되, config 에만 있고 데이터에 없는 카테고리는 뒤에 붙인다
+    cat_order = cats + [c for c in cfg_cats if c not in cats]
+
+    def cat_slug(cname: str) -> str:
+        return re.sub(r"[^\w-]", "", cname) or f"cat{abs(hash(cname)) % 1000}"
+
+    cat_sets: list[tuple[str, str, list[dict]]] = []
+    for cname in cat_order:
+        subset = [i for i in items if (i.get("category") or "기타") == cname]
+        if not subset:
+            if cname in cfg_cats:
+                print(f"[category] {cname} 0건 — 빈 페이지를 만들지 않습니다")
+            continue
+        cat_sets.append((cname, cat_slug(cname), subset))
+
+    cat_href_map = {cname: f"cat-{slug}.html" for cname, slug, _ in cat_sets}
+    cat_urls = [u for u in cat_href_map.values()]
+    cat_links = "".join(f'<a href="{ESC(cat_href_map[c])}">{ESC(c)}</a>' for c in cat_href_map)
+    cat_nav = "".join(f'<a href="{ESC(cat_href_map[c])}">{ESC(c)} 핫딜</a>' for c in cat_href_map)
+
+    def faq_html(pairs) -> str:
+        return "\n".join(f'      <div class="step"><h4>{ESC(q)}</h4><p>{ESC(a)}</p></div>' for q, a in pairs)
+
+    suggest_cats = [c for c in cats if c != "기타"][:6] or cats[:6]
+    suggest_html = "".join(f'<button type="button" data-suggest="{ESC(c)}">{ESC(c)} 특가 보기</button>' for c in suggest_cats)
+    placeholder = "특가 검색 — 예: " + ", ".join(suggest_cats[:2]) if suggest_cats else "특가 검색"
+
+    home_h1 = f'{ESC(site_name)} — 오늘의 핫딜,<br><span class="hl">제일 싼 것</span>만.'
+    home_sub = (f'쿠팡 골드박스와 제휴몰 핫딜을 <b style="color:#fff">{ESC(schedule_label)}</b> 모읍니다 — 크롤링이 아니라 제휴 API로. '
+                '정가 대신 <b style="color:#fff">우리가 직접 관측한 최고가</b>와 비교해, 진짜 내려간 것만 위로 올립니다.')
+
     repl = {
         "{{CSS}}": css,
         "{{TITLE}}": ESC(page_title),
-        "{{SITE}}": ESC(site.get("name", "득템")),
+        "{{SITE}}": ESC(site_name),
         "{{TAGLINE}}": ESC(site.get("tagline", "")),
         "{{CANON}}": ESC(base),
         "{{OG_DESC}}": ESC(og_desc),
         "{{OG_IMAGE}}": ESC(base + "assets/og-cover.png"),
         "{{JSONLD}}": jsonld(items, base, page_title, faq=FAQS),
-        "{{UPDATED}}": at.strftime("%m.%d %H:%M"),
+        "{{UPDATED}}": upd,
         "{{DATE_LABEL}}": at.strftime("%Y.%m.%d %H:%M"),
-        "{{SCHEDULE}}": ESC(cfg.get("schedule_label", "매시간")),
+        "{{SCHEDULE}}": ESC(schedule_label),
         "{{YEAR}}": str(at.year),
         "{{COUNT}}": str(len(items)),
         "{{NOTE}}": ESC(data.get("note") or ""),
@@ -1001,36 +1503,58 @@ def main() -> int:
         ),
         "{{CATS}}": "".join(f'<button data-filter="{ESC(c)}" aria-pressed="false">{ESC(c)}</button>' for c in cats),
         "{{STATS}}": (
-            f'<div class="stat"><div class="v num">{stats.get("count", len(items))}<small>건</small></div>'
+            f'<div class="stat"><div class="v num">{len(items)}<small>건</small></div>'
             f'<div class="k">수집된 특가</div></div>'
-            f'<div class="stat"><div class="v num">{stats.get("rocket", 0)}<small>건</small></div>'
+            f'<div class="stat"><div class="v num">{rocket_n}<small>건</small></div>'
             f'<div class="k">로켓배송</div></div>'
-            f'<div class="stat"><div class="v num">{stats.get("avg_drop", 0)}<small>%</small></div>'
+            f'<div class="stat"><div class="v num">{avg_drop}<small>%</small></div>'
             f'<div class="k">평균 가격 하락</div></div>'
             + (f'<div class="stat"><div class="v num">{len(manual_items)}<small>건</small></div>'
                f'<div class="k">직접 등록</div></div>' if manual_items else "")
         ),
         "{{DATA_JSON}}": json.dumps({"count": len(items), "generated_at": data.get("generated_at", ""), "note": data.get("note", "")}, ensure_ascii=False).replace("</", "<\\/"),
         "{{PARTNERS}}": lp_partners,
-        "{{GA_SNIPPET}}": ga_snippet,
+        "{{GA_SNIPPET}}": GA_SNIPPET,
+        "{{CAT_NAV}}": cat_nav,
+        "{{CAT_LINKS}}": cat_links,
+        "{{H1}}": home_h1,
+        "{{HERO_SUB}}": home_sub,
+        "{{HERO_EYEBROW}}": f"쿠팡 · 제휴몰 핫딜 · {upd} 수집",
+        "{{CAT_INTRO}}": "",
+        "{{FAQ_HTML}}": faq_html(FAQS),
+        "{{SEARCH_PLACEHOLDER}}": ESC(placeholder),
+        "{{SEARCH_SUGGEST}}": suggest_html,
     }
+    v_tokens = visitor_card(at, base)
+    repl.update(v_tokens)
 
-    repl.update(visitor_card(at, base))
-    page = tpl
-    for k, v in repl.items():
-        page = page.replace(k, v)
+    def finalize(page_html: str, tokens: dict) -> str:
+        """남은 토큰 정리 + 방문 통계가 없으면 빈 섹션을 통째로 뺀다."""
+        if tokens.get("{{V_TOTAL}}") == "—":
+            page_html = re.sub(r"<!--VISITOR_SECTION-->.*?<!--/VISITOR_SECTION-->", "", page_html, flags=re.S)
+        else:
+            page_html = page_html.replace("<!--VISITOR_SECTION-->", "").replace("<!--/VISITOR_SECTION-->", "")
+        # 카테고리 페이지처럼 순위 섹션이 비어 있으면 빈 블록을 남기지 않는다
+        if not str(tokens.get("{{RANKS}}") or "").strip():
+            page_html = re.sub(r"<!--RANKS_SECTION-->.*?<!--/RANKS_SECTION-->", "", page_html, flags=re.S)
+        else:
+            page_html = page_html.replace("<!--RANKS_SECTION-->", "").replace("<!--/RANKS_SECTION-->", "")
+        return page_html
 
-    # ---- 카테고리 페이지 자동 생성 (상위 최대 8개, 3건 이상) ----
-    cat_counts: dict[str, int] = {}
-    for i in items:
-        cat_counts[i.get("category") or "기타"] = cat_counts.get(i.get("category") or "기타", 0) + 1
-    # URL 고정 방식: config.yaml categories 목록을 그대로 사용 (건수와 무관, 항상 생성)
-    cat_pages = list(cfg.get("categories") or [])
-    cat_href_map: dict[str, str] = {}
-    cat_urls: list[str] = []
-    for cname in cat_pages:
-        slug = re.sub(r"[^\w-]", "", cname) or f"cat{abs(hash(cname)) % 1000}"
-        subset = [i for i in items if (i.get("category") or "기타") == cname]
+    def render(tokens: dict) -> str:
+        page_html = tpl
+        for k, v in tokens.items():
+            page_html = page_html.replace(k, str(v))
+        return finalize(page_html, tokens)
+
+    # ---- 홈
+    page = render(repl)
+    (out / "index.html").write_text(page, encoding="utf-8")
+
+    # ---- 카테고리 페이지 (고유 H1·소개·FAQ → 홈과 중복되지 않게)
+    for cname, slug, subset in cat_sets:
+        cbase = base + f"cat-{slug}.html"
+        seo = cat_seo(cname)
         sub_counts: dict[str, int] = {}
         sub_labels: dict[str, str] = {}
         for i in subset:
@@ -1040,23 +1564,44 @@ def main() -> int:
         sub_known = [p for p in PLAT_ORDER if p in sub_counts]
         sub_malls = sorted((k for k in sub_counts if k not in sub_known), key=lambda k: -sub_counts[k])
         sub_plats = sub_known + sub_malls
-        sub_data = dict(data)
-        sub_data["items"] = subset
-        cat_title = f"{cname} 핫딜 · 최저가 특가 — {site.get('name','득템')}"
-        cat_desc = (f"{cname} 핫딜과 최저가 특가 {len(subset)}건을 매시간 자동 수집해 하락폭 큰 순으로 보여줍니다. "
-                    f"{at.strftime('%m.%d %H:%M')} 갱신.")
-        cat_base = base + f"cat-{slug}.html"
+        cat_title = f"{cname} 핫딜 · 최저가 특가 — {site_name}"
+        lead = seo["lead"]
+        cat_desc = (f"{cname} 핫딜 {len(subset)}건을 하락폭 큰 순으로 정리했습니다. {upd} 갱신. {lead}")[:155]
+        cat_intro = (
+            f'  <section class="catintro"><h2>{ESC(cname)} 특가 안내</h2>'
+            f'<p>{ESC(lead)}</p>'
+            f'<p style="margin-top:8px">지금 {ESC(cname)} 특가 <b>{len(subset)}건</b> · '
+            f'{ESC(upd)} 수집 · 다른 카테고리: '
+            + " · ".join(f'<a href="{ESC(cat_href_map[c])}">{ESC(c)}</a>' for c in cat_href_map if c != cname)
+            + '</p></section>'
+        )
+        sub_drops = [(i.get("drop_pct") or 0) for i in subset if (i.get("drop_pct") or 0) > 0]
+        sub_avg = round(sum(sub_drops) / len(sub_drops)) if sub_drops else 0
+        sub_rocket = sum(1 for i in subset if i.get("rocket"))
+        sub_manual = [i for i in subset if i.get("manual")]
         cat_repl = dict(repl)
         cat_repl.update({
+            # 홈의 전체 통계를 그대로 쓰면 카테고리 페이지에서 숫자가 어긋난다 → 이 페이지 기준으로 다시 계산
+            "{{STATS}}": (
+                f'<div class="stat"><div class="v num">{len(subset)}<small>건</small></div>'
+                f'<div class="k">{ESC(cname)} 특가</div></div>'
+                f'<div class="stat"><div class="v num">{sub_rocket}<small>건</small></div>'
+                f'<div class="k">로켓배송</div></div>'
+                f'<div class="stat"><div class="v num">{sub_avg}<small>%</small></div>'
+                f'<div class="k">평균 가격 하락</div></div>'
+                + (f'<div class="stat"><div class="v num">{len(sub_manual)}<small>건</small></div>'
+                   f'<div class="k">직접 등록</div></div>' if sub_manual else "")
+            ),
             "{{TITLE}}": ESC(cat_title),
-            "{{CANON}}": ESC(cat_base),
+            "{{CANON}}": ESC(cbase),
             "{{OG_DESC}}": ESC(cat_desc),
-            "{{JSONLD}}": jsonld(subset, cat_base, cat_title, faq=FAQS),
+            "{{JSONLD}}": jsonld(subset, cbase, cat_title, faq=list(seo["faq"]),
+                                  breadcrumbs=[(f"{site_name} 홈", base), (f"{cname} 핫딜", cbase)]),
             "{{CARD_COUNT}}": f"{len(subset)}건",
             "{{COUNT}}": str(len(subset)),
             "{{HERO}}": hero(subset[0]) if subset else "",
             "{{CARDS}}": "\n".join(card(i, eager=n < 8, hot=str(i.get("id")) in hot_ids) for n, i in enumerate(subset)) if subset else '<p class="empty">표시할 특가가 없습니다.</p>',
-            "{{RANKS}}": ranks(subset) if subset else "",
+            "{{RANKS}}": "",
             "{{TICKER}}": tick,
             "{{PLAT_FILTERS}}": "".join(
                 f'<button data-plat="{ESC(pl)}" aria-pressed="false">{ESC(sub_labels[pl])}'
@@ -1065,51 +1610,88 @@ def main() -> int:
             ),
             "{{CATS}}": "".join(f'<button data-filter="{ESC(c)}" aria-pressed="false">{ESC(c)}</button>' for c in [cname]),
             "{{DATA_JSON}}": json.dumps({"count": len(subset), "generated_at": data.get("generated_at", "")}, ensure_ascii=False).replace("</", "<\\/"),
+            "{{H1}}": f'{ESC(cname)} 핫딜 — <span class="hl">오늘 제일 싼 것</span>만.',
+            "{{HERO_SUB}}": f'{ESC(cname)} 특가 <b style="color:#fff">{len(subset)}건</b>을 {ESC(schedule_label)} 다시 수집합니다. ' + ESC(lead),
+            "{{HERO_EYEBROW}}": f"{ESC(cname)} · {len(subset)}건 · {upd} 수집",
+            "{{CAT_INTRO}}": cat_intro,
+            "{{FAQ_HTML}}": faq_html(seo["faq"]),
         })
-        cat_page = tpl
-        for k, v in cat_repl.items():
-            cat_page = cat_page.replace(k, v)
-        (out / f"cat-{slug}.html").write_text(cat_page, encoding="utf-8")
-        cat_urls.append(f"cat-{slug}.html")
-        cat_href_map[cname] = f"cat-{slug}.html"
+        (out / f"cat-{slug}.html").write_text(render(cat_repl), encoding="utf-8")
 
-    # 카테고리 페이지 내부 링크 (크롤러 발견 경로 확보 — sitemap만 의존하지 않음)
-    cat_nav = "".join(
-        f'<a href="{ESC(u)}">{ESC(u[4:-5])}</a>'
-        for u in cat_urls
-    )
-    page = page.replace("{{CAT_NAV}}", cat_nav)
-    (out / "index.html").write_text(page, encoding="utf-8")
-    # 카테고리 페이지 본문에도 동일한 내부 링크 채우기
-    for u in cat_urls:
-        fp = out / u
-        if fp.is_file():
-            fp.write_text(fp.read_text(encoding="utf-8").replace("{{CAT_NAV}}", cat_nav), encoding="utf-8")
-    # ---- 개별 상품 페이지(딜 랜딩): 상품명 롱테일 검색 유입용 ----
-    deal_urls: list[str] = []
+    # ---- 개별 상품 페이지 + 종료 상품 아카이브
     pool = sorted(items, key=lambda x: (-(x.get("drop_pct") or 0), (x.get("price") or 10**12)))
+
+    def related_for(item: dict, limit: int = 6) -> list[tuple[str, str]]:
+        out_rel: list[tuple[str, str]] = []
+        for o in pool:
+            if o is item:
+                continue
+            out_rel.append((str(o.get("name") or ""), DEAL_MAP.get(str(o.get("id") or "")) or deal_slug(o)))
+            if len(out_rel) >= limit:
+                break
+        return out_rel
+
+    deal_urls: list[str] = []
+    arch = load_archive()
+    current: dict[str, dict] = {}
     for i in items:
         slug = DEAL_MAP.get(str(i.get("id") or "")) or deal_slug(i)
         cname = i.get("category") or "기타"
-        related: list[tuple[str, str]] = []
-        for o in pool:
-            if o is i:
-                continue
-            oslug = DEAL_MAP.get(str(o.get("id") or "")) or deal_slug(o)
-            related.append((str(o.get("name") or ""), oslug))
-            if len(related) >= 6:
-                break
         (out / slug).write_text(
-            deal_page(i, base, css, at, site.get("name", "득템"), cname,
-                      cat_href_map.get(cname, ""), related),
+            deal_page(i, base, css, at, site_name, cname, cat_href_map.get(cname, ""), related_for(i)),
             encoding="utf-8")
         deal_urls.append(slug)
+        img0 = str(i.get("image") or "")
+        current[slug] = {
+            "slug": slug,
+            "name": str(i.get("name") or ""),
+            "price": to_int(i.get("price")),
+            # base64 인라인 이미지는 아카이브에 넣지 않는다(파일이 수백KB로 커진다)
+            "image": img0 if img0.startswith(("http://", "https://")) else "",
+            "url": str(i.get("url") or ""),
+            "category": cname,
+            "last_seen": str(i.get("last_seen") or ""),
+        }
+    for slug, rec in current.items():
+        rec.pop("ended_at", None)
+        arch[slug] = {**arch.get(slug, {}), **rec}
 
-    # ---- 쇼핑 가이드(정적 콘텐츠): 롱테일 정보성 검색 유입용 ----
+    # 이번 수집에 없는 상품은 바로 지우지 않고 '종료' 페이지로 남긴다(404·색인 손실 방지)
+    ended: list[tuple[str, dict]] = []
+    for slug in sorted(list(arch)):
+        rec = arch[slug]
+        rec.setdefault("slug", slug)
+        if slug in current:
+            continue
+        last = _parse_dt(rec.get("last_seen"))
+        if last and (at - last) > timedelta(days=ARCHIVE_DAYS):
+            del arch[slug]      # 보관 기간이 지난 것만 실제로 삭제
+            continue
+        rec.setdefault("ended_at", at.isoformat(timespec="seconds"))
+        ended.append((slug, rec))
+    if len(arch) > ARCHIVE_MAX:
+        keep = sorted(arch.items(), key=lambda kv: str(kv[1].get("last_seen") or ""), reverse=True)[:ARCHIVE_MAX]
+        arch = dict(keep)
+        ended = [(s, r) for s, r in keep if s not in current]
+    save_archive(arch)
+
+    for slug, rec in sorted(ended, key=lambda kv: str(kv[1].get("last_seen") or ""), reverse=True)[:ARCHIVE_MAX]:
+        cname = str(rec.get("category") or "기타")
+        (out / slug).write_text(
+            ended_page(rec, base, css, at, site_name, cat_href_map.get(cname, "/"),
+                       related_for(rec)), encoding="utf-8")
+    if ended:
+        print(f"[archive] 종료 상품 페이지 {len(ended)}건 유지")
+
+    # ---- 쇼핑 가이드 · 고지 페이지
     (out / "guide.html").write_text(
-        guide_page(base, css, at, site.get("name", "득템"), cat_href_map), encoding="utf-8")
+        guide_page(base, css, at, site_name, cat_href_map), encoding="utf-8")
+    (out / "privacy.html").write_text(
+        privacy_page(base, css, at, site_name, cat_href_map), encoding="utf-8")
+    (out / "terms.html").write_text(
+        terms_page(base, css, at, site_name, cat_href_map), encoding="utf-8")
     (out / "404.html").write_text(
-        notfound_page(base, css, at, site.get("name", "득템"), cat_href_map), encoding="utf-8")
+        notfound_page(base, css, at, site_name, cat_href_map), encoding="utf-8")
 
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
@@ -1119,23 +1701,30 @@ def main() -> int:
     (out / "robots.txt").write_text(
         "User-agent: *\nAllow: /\nDisallow: /admin.html\n\n"
         f"Sitemap: {base}sitemap.xml\n", encoding="utf-8")
-    (out / "sitemap.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        f"  <url><loc>{base}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
-        "<changefreq>hourly</changefreq><priority>1.0</priority></url>\n"
-        + "".join(
-            f"  <url><loc>{quote(base + u, safe=':/')}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
-            "<changefreq>hourly</changefreq><priority>0.8</priority></url>\n"
-            for u in cat_urls
-        )
-        + "".join(
-            f"  <url><loc>{quote(base + u, safe=':/')}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod>"
-            "<changefreq>hourly</changefreq><priority>0.6</priority></url>\n"
-            for u in deal_urls
-        )
-        + f"  <url><loc>{quote(base + 'guide.html', safe=':/')}</loc><lastmod>{at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00')}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>\n"
-        + "</urlset>\n", encoding="utf-8")
+
+    # sitemap: lastmod 를 페이지마다 실제 값으로 (전부 같은 빌드 시각이면 신호가 되지 않는다)
+    def _lm(dt: datetime | None) -> str:
+        return (dt or at).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00")
+
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+          f"  <url><loc>{base}</loc><lastmod>{_lm(at)}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>"]
+    for cname, slug, subset in cat_sets:
+        sm.append(f"  <url><loc>{quote(base + f'cat-{slug}.html', safe=':/')}</loc>"
+                  f"<lastmod>{_lm(at)}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>")
+    for i in items:
+        slug = DEAL_MAP.get(str(i.get("id") or ""))
+        if not slug:
+            continue
+        sm.append(f"  <url><loc>{quote(base + slug, safe=':/')}</loc>"
+                  f"<lastmod>{_lm(_parse_dt(i.get('last_seen')))}</lastmod>"
+                  "<changefreq>daily</changefreq><priority>0.6</priority></url>")
+    for path, pri, freq in (("guide.html", "0.7", "weekly"), ("privacy.html", "0.3", "yearly"), ("terms.html", "0.3", "yearly")):
+        sm.append(f"  <url><loc>{quote(base + path, safe=':/')}</loc><lastmod>{_lm(at)}</lastmod>"
+                  f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>")
+    sm.append("</urlset>")
+    (out / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
+
     _burl = str((site.get("base_url") or "")).strip()
     if _burl and "github.io" not in _burl:
         (out / "CNAME").write_text(_burl.replace("https://", "").replace("http://", "").strip("/"), encoding="utf-8")
@@ -1146,29 +1735,38 @@ def main() -> int:
             shutil.copy2(src, out / "assets" / asset)
     if (ROOT / "admin.html").is_file():
         shutil.copy2(ROOT / "admin.html", out / "admin.html")
-    # 오래된 딜 페이지 정리 — 현재 아이템에 없는 deal 페이지 삭제
-    # (가격 격리·중복 제거로 빠진 상품의 옛 페이지가 남아 JSON-LD 오염·404 혼란을 일으키는 걸 방지)
-    expected_deals = {deal_slug(i) for i in items}
+
+    # 오래된 페이지 정리 — 현재 목록에도, 아카이브에도 없는 것만 지운다
+    keep_deals = set(current) | {slug for slug, _ in ended}
     stale_n = 0
     for old_pg in sorted(out.glob("deal-*.html")):
-        if old_pg.name not in expected_deals:
+        if old_pg.name not in keep_deals:
             old_pg.unlink()
             stale_n += 1
     if stale_n:
         print(f"[cleanup] 오래된 딜 페이지 {stale_n}건 삭제")
+    stale_cat = 0
+    for old_pg in sorted(out.glob("cat-*.html")):
+        if old_pg.name not in cat_urls:
+            old_pg.unlink()
+            stale_cat += 1
+    if stale_cat:
+        print(f"[cleanup] 비어 있는 카테고리 페이지 {stale_cat}건 삭제")
 
     if Path(args.manual).is_file():
         shutil.copy2(Path(args.manual), out / "manual_items.json")
     # IndexNow 키 파일 (Bing·Yandex 즉시 색인용) — 매 빌드마다 docs에 유지
-        key = Path(ROOT / "indexnow-key.txt").read_text(encoding="utf-8").strip()
-        (out / (key + ".txt")).write_text(key + "\n", encoding="utf-8")
+    key = Path(ROOT / "indexnow-key.txt").read_text(encoding="utf-8").strip()
+    (out / (key + ".txt")).write_text(key + "\n", encoding="utf-8")
 
     demo_assets = ROOT / "assets" / "demo"
     if demo_assets.is_dir():
         shutil.copytree(demo_assets, out / "assets" / "demo", dirs_exist_ok=True)
 
     left = ["{{"] if "{{" in page else []
-    print(f"[build] {out/'index.html'} · {len(items)}건 · {len(page)//1024}KB" + (f" · 미치환 {left}" if left else ""))
+    print(f"[build] {out/'index.html'} · {len(items)}건 · {len(page)//1024}KB"
+          f" · 카테고리 {len(cat_sets)} · 상품 {len(deal_urls)} · 종료 {len(ended)}"
+          + (f" · 미치환 {left}" if left else ""))
     return 0
 
 

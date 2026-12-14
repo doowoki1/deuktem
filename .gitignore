@@ -1,0 +1,6 @@
+# 파이썬 캐시
+__pycache__/
+*.py[cod]
+
+# 로컬 실행 산출물 (docs/ 는 Pages 배포 대상이라 커밋한다)
+.DS_Store

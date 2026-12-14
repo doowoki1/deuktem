@@ -71,13 +71,16 @@ collect:
 ```
 coupang.py            HMAC 서명 + API 클라이언트 (goldbox / search / best / deeplink)
 collect.py            수집·정규화·중복제거·가격이력·예산 가드
-build.py              data/deals.json → docs/index.html (서버렌더 + JSON 임베드)
+build.py              data/deals.json → docs/ (서버렌더 + JSON 임베드)
+categories.py         카테고리 이름 통일·키워드 분류 규칙 (단일 기준)
 template.html         사이트 템플릿 ({{...}} 치환)
 assets/base.css       스타일
 data/deals.json       현재 상품 (커밋됨 — 캐시 역할)
 data/state.json       호출 예산 기록 (커밋됨)
-docs/                 배포 산출물 (Pages 루트)
+data/deal_archive.json 종료 상품 기록 (45일 보관 → '종료' 페이지로 유지)
+docs/                 배포 산출물 (Pages 루트) — privacy.html·terms.html 포함
 tests/test_signature.py  서명 로직 테스트 (키 불필요)
+tests/test_build_pages.py 빌드 결과물 규칙 테스트 (칩 링크·필터·JSON-LD·숫자 일관성)
 ```
 
 ## 6. 반드시 해야 하는 법적 처리
@@ -98,7 +101,25 @@ tests/test_signature.py  서명 로직 테스트 (키 불필요)
 - 상품 상세 페이지·카테고리별 랜딩을 만들려면 `build.py` 를 확장해 상품별 HTML을 생성하세요(SEO 유리).
 - 방문자 분석은 GA4 또는 Cloudflare Web Analytics(무료·쿠키 없음)를 `template.html` 에 추가.
 
-## 8. 알려진 제약
+## 9. 2026-12 감사 반영 메모
+
+- **숫자 일관성**: 히어로 통계·섹션 제목·JSON-LD `numberOfItems` 는 모두 실제 렌더된 카드 수를 쓴다
+  (`data/deals.json` 의 원본 수집 건수가 아니라 가격 격리·중복 제거를 거친 뒤의 수).
+  상단 시각은 실시간 시계가 아니라 **빌드(수집) 시각 고정값**이다.
+- **카테고리**: `categories.py` 한 곳에서만 정한다. '가전'은 '디지털'로 통일하며,
+  수집원이 카테고리를 주지 않거나 '기타'로 주면 상품명 키워드로 다시 분류한다(긴 키워드 우선).
+  `config.yaml` 의 `categories` 에 있어도 **상품이 0건이면 페이지를 만들지 않는다**(빈 페이지·sitemap 낭비 방지).
+- **카테고리 페이지 SEO**: 페이지마다 고유 `<h1>`·소개 문단·FAQ 를 쓴다(`build.CAT_SEO`).
+  구조화 데이터의 상품 URL 은 `urljoin` 으로 합쳐 `cat-식품.htmldeal-…` 같은 깨짐이 없다.
+  상품 페이지에는 `BreadcrumbList` 가 함께 들어간다.
+- **종료 상품**: 48시간 지나 목록에서 빠진 상품은 삭제(404) 대신 `data/deal_archive.json` 에 기록하고
+  `noindex,follow` 종료 페이지로 남긴다. 보관 기간(45일)이 지나면 파일을 지운다.
+- **제휴몰 칩**: 상품 페이지 하단은 '같은 상품 가격 비교'가 아니라 **같은 카테고리 제휴몰 바로가기**다.
+  커미션 % 같은 운영자 수익 정보는 화면에 쓰지 않는다(`linkprice.json` 에는 남아 있음).
+- **법적 페이지**: `privacy.html`·`terms.html` 을 `build.py` 가 생성한다(`privacy_page`, `terms_page`).
+  문구·사업자 정보는 `build.py` 안에 있으니 바뀌면 거기서 고친다. GA4 쿠키 사용 사실을 함께 적었다.
+
+## 10. 알려진 제약
 
 - 골드박스/베스트 응답 필드는 쿠팡이 예고 없이 바꿀 수 있습니다. `collect.py --dry-run` 후
   첫 실행 로그의 `→ N건` 이 0이면 `normalize()` 의 필드명을 확인하세요.
