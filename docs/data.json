@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T21:48:19+09:00",
- "generated_at_label": "12.14 21:48",
+ "generated_at": "2026-12-14T22:14:42+09:00",
+ "generated_at_label": "12.14 22:14",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -203,7 +203,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-14T19:12:48+09:00",
+   "last_seen": "2026-12-14T22:14:42+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -391,7 +391,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T21:48:19+09:00",
+   "last_seen": "2026-12-14T22:14:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -561,7 +561,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T14:56:58+09:00",
-   "last_seen": "2026-12-14T19:38:10+09:00",
+   "last_seen": "2026-12-14T22:14:42+09:00",
    "history": [
     [
      "2026-12-14T14:55:11+09:00",
@@ -1041,7 +1041,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-14T18:49:09+09:00",
+   "last_seen": "2026-12-14T22:14:42+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -2069,7 +2069,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T21:48:19+09:00",
+   "last_seen": "2026-12-14T22:14:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2099,7 +2099,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T21:48:19+09:00",
+   "last_seen": "2026-12-14T22:14:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2445,7 +2445,7 @@
    "name": "샐리의법칙 입는오버나이트/입오버 5팩",
    "price": 9290,
    "base_price": 13260,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/2/8/2/9/0/4/NKFTw/8691282904_B.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/8/2/9/0/4/qUoWi/8691282904_245038859_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8691282904%3FtrTypeCd%3D42",
    "category": "생활",
    "keyword": "",
@@ -2456,8 +2456,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T00:41:47+09:00",
+   "first_seen": "2026-12-14T22:14:42+09:00",
+   "last_seen": "2026-12-14T22:14:42+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -2831,31 +2831,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-92d5aad3ea91",
-   "name": "[코코블랑]겨울완벽준비 예쁜룩단독할인/니트/가디건/아우터/팬츠/기모 외 데일리룩 출근룩 데이트룩",
-   "price": 11500,
-   "base_price": 11500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/5/9/2/6/7/BGfvG/5396359267_244894262_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5396359267",
-   "category": "패션",
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "식품",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-14T21:48:19+09:00",
+   "last_seen": "2026-12-14T22:14:42+09:00",
    "history": [
     [
-     "2026-12-14T21:48:19+09:00",
-     11500
+     "2026-12-14T22:14:42+09:00",
+     9999
     ]
    ],
-   "low": 11500,
-   "high": 11500,
+   "low": 9999,
+   "high": 9999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
