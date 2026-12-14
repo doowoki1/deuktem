@@ -209,6 +209,67 @@ def test_search_suggestions_render_for_empty_result():
     assert "{{SEARCH_PLACEHOLDER}}" in tpl
 
 
+def test_card_label_shows_48h_period():
+    """카드에 기간 없는 '최저'만 붙던 표기 — '48시간 최저'로 기간을 밝힌다."""
+    _setup()
+    html = build.card(_fruit())
+    assert "48시간 최저" in html
+    assert "원 최저</span>" not in html, "기간 표시가 없는 '최저' 표기가 남아 있음"
+
+
+def test_card_48h_low_uses_values_from_the_48h_window():
+    """48시간 밖에서 본 더 낮은 값을 '48시간 최저'로 보여주면 안 된다."""
+    _setup()
+    it = dict(
+        _fruit(),
+        price=5000, low=3000, high=5000,
+        history=[
+            [(NOW - timedelta(hours=70)).isoformat(timespec="seconds"), 3000],
+            [(NOW - timedelta(hours=10)).isoformat(timespec="seconds"), 4500],
+            [NOW.isoformat(timespec="seconds"), 5000],
+        ],
+    )
+    html = build.card(it)
+    assert "4,500원 48시간 최저" in html, html
+    assert "3,000원 48시간 최저" not in html
+
+
+def test_top3_items_are_the_ones_ranked_and_marked():
+    """TOP 3 섹션에 오른 상품은 카드에 data-top3 로 표시되어 기본 목록에서 빠진다."""
+    items = []
+    for n, (cat, drop) in enumerate([("식품", 90), ("식품", 20), ("식품", 10), ("생활", 80), ("생활", 70), ("뷰티", 60)]):
+        items.append(dict(_fruit(), id=f"id{n}", name=f"상품{n}", category=cat, drop_pct=drop))
+    ids = build.top_rank_ids(items)
+    assert ids == {"id0", "id1", "id2", "id3", "id4", "id5"}
+    html = build.ranks(items)
+    for n in range(6):
+        assert f"상품{n}" in html
+    assert 'data-top3="1"' in build.card(items[0], top3=True)
+    assert "data-top3" not in build.card(items[0])
+
+
+def test_template_restores_url_state_before_first_apply():
+    """?q=·?price= 로 들어오면 첫 apply()의 syncUrl()이 주소를 지우던 버그."""
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert "readUrl();\n  apply();" in tpl, "주소를 읽기 전에 apply()가 도는 초기화 순서"
+    assert "apply();\n  readUrl()" not in tpl
+    # readUrl 은 버튼 click() 대신 상태를 직접 채운다(클릭->apply->syncUrl 이 주소를 지움)
+    readurl = tpl.split("function readUrl(){", 1)[1].split("document.addEventListener(\"click\"", 1)[0]
+    assert ".click()" not in readurl
+    # 우리가 다루지 않는 파라미터(utm_* 등)는 남긴다
+    assert "URL_KEYS.forEach" in tpl and 'p.delete(k)' in tpl
+
+
+def test_template_hides_top3_only_in_default_view():
+    """기본 화면에서 TOP 3 중복을 빼고, 검색·필터를 걸면 다시 보여준다."""
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert 'id="ranks"' in tpl
+    assert 'c.dataset.top3 === "1"' in tpl
+    assert "plain && c.dataset.top3" in tpl, "검색·필터 시 TOP 3 상품이 목록에서 계속 빠짐"
+    assert "isDefaultView()" in tpl
+    assert "ranksSec.style.display" in tpl
+
+
 if __name__ == "__main__":
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for fn in fns:

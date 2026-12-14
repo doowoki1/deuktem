@@ -306,6 +306,33 @@ def ends_soon(item: dict, at: datetime | None = None, hours: int = 24) -> bool:
     return timedelta(0) <= (dt - at) <= timedelta(hours=hours)
 
 
+def window_low_high(item: dict, hours: int = 48, at: datetime | None = None) -> tuple[int, int]:
+    """최근 hours 시간 동안 관측된 가격의 최저·최고 (현재가 포함).
+
+    카드·상세의 '48시간 최저/최고' 표기는 기간을 명시하므로, 값도 같은 기간에서
+    계산한다. 이력이 더 오래된 값(item['low'])을 그대로 쓰면 48시간 값처럼
+    보여 사실과 어긋난다.
+    """
+    at = at or BUILD_AT
+    floor = at - timedelta(hours=hours)
+    prices: list[int] = []
+    for d, p in (item.get("history") or [])[-40:]:
+        dd = _parse_dt(d)
+        if not dd or dd < floor:
+            continue
+        v = to_int(p)
+        if v > 0:
+            prices.append(v)
+    price = to_int(item.get("price"))
+    if price > 0:
+        prices.append(price)
+    if not prices:
+        low = to_int(item.get("low")) or price
+        high = to_int(item.get("high")) or to_int(item.get("base_price")) or price
+        return low, high
+    return min(prices), max(prices)
+
+
 # ------------------------------------------------------- 카테고리 페이지 문구
 # 카테고리 페이지가 홈과 같은 제목·소개를 쓰지 않도록 페이지마다 고유 문구를 둔다.
 CAT_SEO: dict[str, dict] = {
@@ -524,7 +551,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     orig = to_int(item.get("original_price")) or (to_int(item.get("base_price")) if item.get("source") == "adpick_sdk" else 0)
     why = (f"이 상품의 현재가는 <b>{won(price)}원</b>이며 정가 {won(orig)}원 대비 {rate:g}% 내려간 시점입니다."
            if orig > price else
-           f"이 상품의 현재가는 <b>{won(price)}원</b>이며, 48시간 관측 최저가는 {won(low)}원입니다.")
+           f"이 상품의 현재가는 <b>{won(price)}원</b>이며, 지금까지 관측한 최저가는 {won(low)}원입니다.")
     rel_html = ""
     if related:
         rows = "".join(f'<li><a href="{ESC(u)}">{ESC(n)}</a></li>' for n, u in related)
@@ -576,7 +603,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     <div>
       <h1 class="dh1">{ESC(name)}</h1>
       {pricing}
-      <div class="dspark">{spark(item.get("history"))} {chg} <span>48시간 관측 최저 {won(low)}원 · 최고 {won(high)}원</span></div>
+      <div class="dspark">{spark(item.get("history"))} {chg} <span>관측 최저 {won(low)}원 · 최고 {won(high)}원</span></div>
       <a class="dcta" href="{ESC(url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 최저가 확인하기 →</a>
       {end_html}
       <div class="dmeta">{ESC(mall)} · {rel + ' · ' if rel else ''}{seen} KST 확인 · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
@@ -845,7 +872,7 @@ def dedup(items: list[dict]) -> tuple[list[dict], list[dict]]:
         removed.extend(r for r in rows if r is not best)
     return kept, removed
 
-def card(item: dict, eager: bool = False, hot: bool = False) -> str:
+def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False) -> str:
     badge, sub = label_for(item)
     plat = item.get("platform") or "coupang"
     pcls = plat if plat in PLAT_CLASS else "other"
@@ -878,7 +905,9 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
     hot_badge = '<span class="hotbadge num">HOT</span>' if hot else ""
     hist48 = [p for d, p in (item.get("history") or [])[-20:]
               if (lambda dd: dd and dd >= BUILD_AT - timedelta(hours=48))(_parse_dt(d))]
-    hist48_ok = bool(item.get("price")) and len(hist48) >= 2 and item["price"] <= min(hist48)
+    low48, _high48 = window_low_high(item)
+    # 현재가가 이 48시간 안에서 가장 낮을 때만 강조 표시한다(관측이 하나뿐이면 강조하지 않음).
+    hist48_ok = bool(item.get("price")) and len(hist48) >= 2 and item["price"] <= low48
     if item.get("manual"):
         tail = item.get("ends_label") or "직접 확인"
         notes = public_memo(item.get("memo")) or "직접 등록한 특가"
@@ -892,7 +921,7 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
             '<div class="sparkrow">'
             f'{spark(item.get("history"))}'
             f'{change_badge(item)}'
-            f'<span class="sparklab{"" if not hist48_ok else " lowlab"}">{won(item.get("low") or item["price"])}원 {"최근 48시간 최저" if hist48_ok else "최저"}</span>'
+            f'<span class="sparklab{"" if not hist48_ok else " lowlab"}">{won(low48)}원 48시간 최저</span>'
             '</div>'
         )
     image_url = img_src(item.get("image")).strip()
@@ -906,7 +935,7 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
         # 이미지 주소가 아예 없으면 빈 <img> 를 만들지 않고 대체 표시를 바로 보여준다
         img_html, fallback = "", ""
         thumb_class = ("thumb banner-thumb" if item.get("image_kind") == "affiliate_banner" else "thumb") + " img-broken"
-    return f"""      <article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-drop="{drop}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}">
+    return f"""      <article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-drop="{drop}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1"' if top3 else ''}>
         <a class="card-link" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener" aria-label="{ESC(item['name'])}">
           <div class="{thumb_class}">
             <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
@@ -942,17 +971,27 @@ def hero(item: dict) -> str:
     </a>"""
 
 
-def ranks(items: list[dict]) -> str:
+def rank_groups(items: list[dict]) -> list[tuple[str, list[dict]]]:
+    """TOP 3 섹션의 대상: 수집 물량이 많은 카테고리 3곳에서 하락폭 큰 3건씩."""
     groups: dict[str, list[dict]] = {}
     for it in items:
         groups.setdefault(it.get("category") or "기타", []).append(it)
     top = sorted(groups.items(), key=lambda kv: -len(kv[1]))[:3]
+    return [(cat, sorted(rows, key=lambda x: (-(x.get("drop_pct") or 0), (x.get("price") or float("inf"))))[:3])
+            for cat, rows in top]
+
+
+def top_rank_ids(items: list[dict]) -> set[str]:
+    """TOP 3 섹션에 오르는 상품 id — 기본 화면의 본 목록에서는 중복을 뺀다."""
+    return {str(r.get("id")) for _cat, rows in rank_groups(items) for r in rows if r.get("id")}
+
+
+def ranks(items: list[dict]) -> str:
     cols = []
     def rank_discount(r):
         rate = price_panel(r)[1]
         return f"{rate:g}% 할인" if rate else ""
-    for cat, rows in top:
-        rows = sorted(rows, key=lambda x: (-(x.get("drop_pct") or 0), (x.get("price") or float("inf"))))[:3]
+    for cat, rows in rank_groups(items):
         body = "".join(
             f"""<a class="rrow" href="{ESC(r.get('url'))}" target="_blank" rel="nofollow sponsored noopener">
             <span class="rk">{n+1}</span><img src="{img_src(r.get('image'))}" alt="" loading="lazy" decoding="async">
@@ -1424,6 +1463,8 @@ def main() -> int:
         for i in items[:9]
     )
     hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: -(x.get("drop_pct") or 0))[:8]}
+    # TOP 3 섹션에 오르는 상품 — 기본 화면의 본 목록에서는 빼고, 검색·필터를 걸면 다시 보여준다(JS).
+    rank_ids = top_rank_ids(items)
     lp_partners = partners_section()
 
     ga_id = str((site.get("ga_id") or "")).strip()
@@ -1493,7 +1534,7 @@ def main() -> int:
         "{{NOTE}}": ESC(data.get("note") or ""),
         "{{CARD_COUNT}}": f"{len(items)}건",
         "{{HERO}}": hero(top) if top else "",
-        "{{CARDS}}": "\n".join(card(i, eager=n < 8, hot=str(i.get("id")) in hot_ids) for n, i in enumerate(items)) if items else '<p class="empty">표시할 특가가 없습니다. 다음 수집을 기다려 주세요.</p>',
+        "{{CARDS}}": "\n".join(card(i, eager=n < 8, hot=str(i.get("id")) in hot_ids, top3=str(i.get("id")) in rank_ids) for n, i in enumerate(items)) if items else '<p class="empty">표시할 특가가 없습니다. 다음 수집을 기다려 주세요.</p>',
         "{{RANKS}}": ranks(items) if items else "",
         "{{TICKER}}": tick + tick if tick else "",
         "{{PLAT_FILTERS}}": "".join(

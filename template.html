@@ -279,10 +279,10 @@ nav.cats .catlinks a:first-child::after{content:none}
   </section>
 
   <!--RANKS_SECTION-->
-  <section class="block">
+  <section class="block" id="ranks">
     <div class="sec-head">
       <h2>카테고리별 많이 내려간 특가</h2>
-      <div class="desc">수집 물량이 많은 카테고리 3곳</div>
+      <div class="desc">수집 물량이 많은 카테고리 3곳 · 본 목록에서는 중복 제외</div>
     </div>
     <div class="ranks">{{RANKS}}</div>
   </section>
@@ -413,8 +413,17 @@ nav.cats .catlinks a:first-child::after{content:none}
   // 상단 카테고리 링크는 서버에서 실제 cat-*.html 로 렌더링한다(크롤 경로 확보).
 
   var noResult = document.getElementById("noResult");
+  var ranksSec = document.getElementById("ranks");
+  var top3Cards = cards.filter(function(c){ return c.dataset.top3 === "1"; });
+  // 기본 화면(검색·필터 없음)에서는 TOP 3 섹션에 오른 상품을 본 목록에서 빼서
+  // 같은 상품이 두 번 보이지 않게 한다. 검색·필터를 걸면 TOP 3 섹션을 숨기고
+  // 해당 상품도 조건에 맞으면 목록에 다시 보여준다.
+  function isDefaultView(){
+    return state.filter === "all" && state.plat === "all" && state.prange === "all" && !state.q;
+  }
   function apply(){
     var shown = 0;
+    var plain = isDefaultView();
     cards.forEach(function(c){
       var okCat = state.filter === "all" || c.dataset.cat === state.filter;
       var okPlat = state.plat === "all" || c.dataset.plat === state.plat;
@@ -425,7 +434,7 @@ nav.cats .catlinks a:first-child::after{content:none}
         return v >= mn && (mx === 0 || v < mx);
       })();
       var okQ = !state.q || (c.querySelector(".ctitle").textContent + " " + (c.dataset.cat||"")).toLowerCase().indexOf(state.q) > -1;
-      var show = okCat && okPlat && okQ && okPrice;
+      var show = okCat && okPlat && okQ && okPrice && !(plain && c.dataset.top3 === "1");
       c.style.display = show ? "" : "none";
       if(show) shown++;
     });
@@ -436,7 +445,9 @@ nav.cats .catlinks a:first-child::after{content:none}
       return (+b.dataset.drop) - (+a.dataset.drop) || (+a.dataset.price) - (+b.dataset.price);
     });
     sorted.forEach(function(c){ grid.appendChild(c); });
-    countEl.textContent = shown + "건";
+    // 기본 화면에서는 위 TOP 3 섹션에 보이는 상품까지 합쳐서 센다(페이지 전체 건수와 맞춤).
+    countEl.textContent = (shown + (plain ? top3Cards.length : 0)) + "건";
+    if(ranksSec) ranksSec.style.display = plain ? "" : "none";
     if(noResult){ noResult.hidden = shown !== 0; grid.style.display = shown === 0 ? "none" : ""; }
     prioritizeVisible();
     syncUrl();
@@ -494,29 +505,39 @@ nav.cats .catlinks a:first-child::after{content:none}
   });
 
   // ---- 필터·정렬 상태를 주소에 반영 (?cat=식품&plat=mall:11번가&sort=price&q=물티슈) ----
+  // 우리가 다루지 않는 파라미터(utm_* 등)는 그대로 둔다.
+  var URL_KEYS = ["cat", "plat", "sort", "price", "q"];
   function syncUrl(){
     if(!history.replaceState) return;
-    var p = new URLSearchParams();
+    var p = new URLSearchParams(location.search);
+    URL_KEYS.forEach(function(k){ p.delete(k); });
     if(state.filter !== "all") p.set("cat", state.filter);
     if(state.plat !== "all") p.set("plat", state.plat);
     if(state.sort !== "drop") p.set("sort", state.sort);
     if(state.prange !== "all") p.set("price", state.prange);
     if(state.q) p.set("q", state.q);
     var qs = p.toString();
-    history.replaceState(null, "", qs ? "?" + qs : location.pathname);
+    history.replaceState(null, "", (qs ? "?" + qs : location.pathname) + (location.hash || ""));
   }
+  // 주소의 값을 상태에 먼저 채운다. 버튼을 click() 하지 않는다 —
+  // 클릭은 apply() 를 불러 syncUrl() 이 아직 읽지 않은 주소를 지워 버린다.
   function readUrl(){
     var p = new URLSearchParams(location.search);
-    var pick = function(sel, attr, val){
+    var keyOf = {cat: "filter", plat: "plat", sort: "sort", price: "prange"};
+    var pick = function(sel, attr, key){
+      var val = p.get(key);
       if(!val) return;
       var b = document.querySelector(sel + '[' + attr + '="' + CSS.escape(val) + '"]');
-      if(b) b.click();
+      if(!b) return;
+      document.querySelectorAll(sel).forEach(function(x){ x.setAttribute("aria-pressed", "false"); });
+      b.setAttribute("aria-pressed", "true");
+      state[keyOf[key]] = val;
     };
-    pick("#catFilters button", "data-filter", p.get("cat"));
-    pick("#platFilters button", "data-plat", p.get("plat"));
-    pick(".sortbox button", "data-sort", p.get("sort"));
-    pick("#priceFilters button", "data-prange", p.get("price"));
-    var q = p.get("q");
+    pick("#catFilters button", "data-filter", "cat");
+    pick("#platFilters button", "data-plat", "plat");
+    pick(".sortbox button", "data-sort", "sort");
+    pick("#priceFilters button", "data-prange", "price");
+    var q = (p.get("q") || "").trim();
     if(q){ var inp = document.getElementById("q"); inp.value = q; state.q = q.toLowerCase(); }
   }
   document.addEventListener("click", function(e){
@@ -531,8 +552,10 @@ nav.cats .catlinks a:first-child::after{content:none}
   });
 
   // 시계는 더 이상 돌리지 않는다 — 화면의 시각은 실제 수집 시각(빌드 시각) 고정값이다.
+  // 주소를 먼저 읽고 한 번만 적용한다. (예전에는 apply() 가 먼저 돌면서
+  // syncUrl() 이 쿼리스트링을 지워 ?q=·?price= 로 들어온 값이 사라졌다)
+  readUrl();
   apply();
-  readUrl(); apply();
 })();
 </script>
 <script>
