@@ -1,0 +1,217 @@
+"""빌드 결과물 규칙 테스트 — 네트워크·실데이터 없이 동작.
+
+    python tests/test_build_pages.py
+
+2026-12 감사(review.md)에서 나온 버그가 다시 생기지 않게 고정하는 테스트.
+"""
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+import build  # noqa: E402
+import categories  # noqa: E402
+
+KST = timezone(timedelta(hours=9))
+NOW = datetime(2026, 12, 14, 13, 27, tzinfo=KST)
+
+MERCHANTS = [
+    {"id": "soomgo", "name": "숨고", "cat": "생활/인테리어", "link": "https://linkmoa.kr/click.php?m=soomgo&a=A100711437&l=0000", "comm": "44.1% 커미션"},
+    {"id": "pulmuone", "name": "#풀무원", "cat": "식품", "link": "https://linkmoa.kr/click.php?m=pulmuone&a=A100711437&l=0000", "comm": ""},
+    {"id": "cjbrand", "name": "CJ더마켓", "cat": "식품", "link": "https://linkmoa.kr/click.php?m=cjbrand&a=A100711437&l=0000", "comm": "0원 커미션"},
+    {"id": "wingeat", "name": "윙잇", "cat": "식품", "link": "https://linkmoa.kr/click.php?m=wingeat&a=A100711437&l=0000", "comm": "28% 커미션"},
+    {"id": "dswellife", "name": "대상웰라이프", "cat": "식품", "link": "https://linkmoa.kr/click.php?m=dswellife&a=A100711437&l=0000", "comm": "18% 커미션"},
+    {"id": "surfshark", "name": "Surfshark", "cat": "가전/디지털/IT", "link": "https://linkmoa.kr/click.php?m=surfshark&a=A100711437&l=0000", "comm": ""},
+    {"id": "woot", "name": "우트", "cat": "종합쇼핑몰", "link": "https://linkmoa.kr/click.php?m=woot&a=A100711437&l=0000", "comm": ""},
+]
+
+
+def _fruit() -> dict:
+    return {
+        "id": "sdk-fruit", "name": "제주효돈 타이백 감귤 10kg", "price": 10300, "base_price": 10300,
+        "image": "https://example.com/a.jpg", "url": "https://adpick.co.kr/x", "category": "식품",
+        "source": "adpick_sdk", "platform": "other", "platform_label": "이유몰", "mall_name": "이유몰",
+        "last_seen": NOW.isoformat(timespec="seconds"), "first_seen": NOW.isoformat(timespec="seconds"),
+        "history": [[(NOW - timedelta(hours=1)).isoformat(timespec="seconds"), 10300]],
+        "low": 10300, "high": 10300, "drop": 0, "drop_pct": 0, "rocket": False, "free_shipping": False,
+    }
+
+
+def _setup():
+    build.BUILD_AT = NOW
+    build._LP_CACHE = MERCHANTS
+    build.DEAL_MAP.clear()
+    for it in (_fruit(),):
+        build.DEAL_MAP[str(it["id"])] = build.deal_slug(it)
+
+
+def test_compare_chips_are_distinct_and_link_their_own_merchant():
+    """판매처 칩 6개가 모두 같은 링크로 가던 버그 (m= 값 하나로 통일)."""
+    _setup()
+    html = build.compare_section(_fruit())
+    hrefs = re.findall(r'class="lpchip" href="([^"]+)"', html)
+    assert hrefs, "칩이 하나도 없음"
+    assert len(hrefs) == len(set(hrefs)), f"칩 링크가 중복됨: {hrefs}"
+    for m in MERCHANTS:
+        if f"m={m['id']}" in html:
+            assert m["link"].replace("&", "&amp;") in hrefs, f"{m['name']} 링크 불일치"
+
+
+def test_compare_has_no_commission_text():
+    """'44.1% 커미션' 같은 운영자 수익률이 방문자 화면에 나가지 않아야 한다."""
+    _setup()
+    html = build.compare_section(_fruit())
+    assert "커미션" not in html and "% 커미션" not in html
+
+
+def test_compare_only_category_related_merchants():
+    """감귤 페이지에 VPN·숨고가 섞이던 문제 — 같은 카테고리(식품)+종합쇼핑몰만."""
+    _setup()
+    html = build.compare_section(_fruit())
+    assert "m=surfshark" not in html and "m=soomgo" not in html
+    assert "m=pulmuone" in html
+
+
+def test_partners_section_hides_commission():
+    _setup()
+    html = build.partners_section()
+    assert "커미션" not in html
+
+
+def test_price_unknown_card_marked_zero():
+    """가격 미상 상품은 data-price=0 → '1만원 이하' 필터에서 빠져야 한다."""
+    _setup()
+    it = dict(_fruit(), price=0, low=0, high=0)
+    html = build.card(it)
+    assert 'data-price="0"' in html
+
+
+def test_card_without_image_uses_fallback_not_empty_img():
+    _setup()
+    it = dict(_fruit(), image="")
+    html = build.card(it)
+    assert "<img" not in html, "이미지 주소가 없는데 빈 <img> 를 만듦"
+    assert "img-broken" in html and "thumb-fallback" in html
+
+
+def test_internal_memo_not_rendered():
+    """'쇼츠 유입용 특가 호텔' 같은 운영 메모는 화면에 나가지 않는다."""
+    _setup()
+    memo = "루프탑 인피니티 풀 · 쇼츠 유입용 특가 호텔"
+    it = dict(_fruit(), source="manual", manual=True, memo=memo, price=0)
+    html = build.card(it)
+    assert "쇼츠" not in html and "유입용" not in html
+    assert "루프탑 인피니티 풀" in html
+
+
+def test_public_memo_keeps_public_part():
+    assert build.public_memo("저자극 물티슈 · 내부 확인용") == "저자극 물티슈"
+    assert build.public_memo("쇼츠 유입용") == ""
+
+
+def test_rocket_badge_follows_item_flag():
+    _setup()
+    html = build.card(dict(_fruit(), rocket=True))
+    assert "로켓배송" in html
+
+
+def test_rel_time_labels():
+    assert build.rel_time((NOW - timedelta(minutes=12)).isoformat(), NOW) == "12분 전"
+    assert build.rel_time((NOW - timedelta(hours=3)).isoformat(), NOW) == "3시간 전"
+    assert build.rel_time((NOW - timedelta(days=2)).isoformat(), NOW) == "2일 전"
+
+
+def test_jsonld_deal_urls_are_absolute_and_not_broken():
+    """카테고리 페이지 ItemList URL 이 'cat-식품.htmldeal-…' 로 깨지던 버그."""
+    _setup()
+    base = "https://deuk-tem.co.kr/"
+    cat_base = base + "cat-식품.html"
+    ld = build.jsonld([_fruit()], cat_base, "식품 핫딜", faq=[("q", "a")],
+                      breadcrumbs=[("득템 홈", base), ("식품 핫딜", cat_base)])
+    assert "htmldeal-" not in ld
+    assert "cat-식품.htmlde" not in ld
+    assert f'"{base}{build.deal_slug(_fruit())}"' in ld
+    assert '"BreadcrumbList"' in ld and '"FAQPage"' in ld
+
+
+def test_category_pages_have_unique_h1_and_faq():
+    leads = {c: build.cat_seo(c)["lead"] for c in categories.CANON}
+    assert len(set(leads.values())) == len(leads), "카테고리 소개 문구가 중복됨"
+    faqs = {c: tuple(build.cat_seo(c)["faq"]) for c in categories.CANON}
+    assert len(set(faqs.values())) == len(faqs), "카테고리 FAQ 가 중복됨"
+
+
+def test_deal_page_has_breadcrumb_and_no_commission():
+    _setup()
+    html = build.deal_page(_fruit(), "https://deuk-tem.co.kr/", "", NOW, "득템", "식품", "cat-식품.html")
+    assert '"BreadcrumbList"' in html and '"@type": "Product"' in html
+    assert "커미션" not in html
+    assert "lpchip" in html and ".lpchip{" in html, "딜 페이지에 칩 스타일이 없음"
+
+
+def test_ended_page_is_archived_not_404():
+    _setup()
+    rec = {"slug": build.deal_slug(_fruit()), "name": _fruit()["name"], "price": 10300,
+           "image": "", "url": "https://adpick.co.kr/x", "category": "식품",
+           "last_seen": NOW.isoformat(timespec="seconds")}
+    html = build.ended_page(rec, "https://deuk-tem.co.kr/", "", NOW, "득템", "cat-식품.html")
+    assert "noindex,follow" in html and "판매 종료" in html
+    assert "BreadcrumbList" in html
+
+
+def test_template_price_filter_excludes_unknown_price():
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert "if (!(v > 0)) return false;" in tpl
+    assert "v >= mn && (mx === 0 || v < mx)" in tpl
+    assert "v >= 0 &&" not in tpl
+
+
+def test_template_has_no_fake_clock_and_links_categories():
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert "liveClock" not in tpl, "가짜 실시간 시계가 남아 있음"
+    assert "setInterval(tick" not in tpl
+    assert "{{CAT_LINKS}}" in tpl, "상단 카테고리 링크가 서버 렌더링이 아님"
+    assert "navCats" not in tpl
+
+
+def test_template_has_visitor_section_markers():
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert "<!--VISITOR_SECTION-->" in tpl and "<!--/VISITOR_SECTION-->" in tpl
+
+
+def test_legal_pages_have_business_info():
+    _setup()
+    base = "https://deuk-tem.co.kr/"
+    cat = {"식품": "cat-식품.html"}
+    for fn, must in ((build.privacy_page, "개인정보처리방침"), (build.terms_page, "이용약관")):
+        html = fn(base, "", NOW, "득템", cat)
+        assert must in html
+        assert "441-06-03229" in html and "제2026-경기시흥-2097호" in html
+        assert "k.doowon@gmail.com" in html
+    assert "Google Analytics" in build.privacy_page(base, "", NOW, "득템", cat)
+
+
+def test_categories_unify_jeongal_to_digital():
+    """'가전'과 '디지털'이 두 이름으로 갈리던 문제."""
+    assert categories.canonical("가전", "무선 가습기") == "디지털"
+    assert categories.canonical("디지털", "기계식 키보드") == "디지털"
+    assert categories.canonical("기타", "행복한콩 부드러운 찌개용 두부 300g") == "식품"
+    assert categories.canonical("기타", "전기종 갤럭시 아이폰 케이스") == "디지털"
+
+
+def test_search_suggestions_render_for_empty_result():
+    _setup()
+    # 빈 결과 안내 문구·추천 키워드 버튼은 템플릿 토큰으로 들어간다
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert "{{SEARCH_SUGGEST}}" in tpl and "data-suggest" in tpl
+    assert "{{SEARCH_PLACEHOLDER}}" in tpl
+
+
+if __name__ == "__main__":
+    fns = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
+    for fn in fns:
+        fn()
+        print("ok -", fn.__name__)
+    print(f"\n{len(fns)}개 통과")
