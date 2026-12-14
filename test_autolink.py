@@ -47,3 +47,11 @@ assert al.to_int("15900") == 15900
 assert al.to_int(None) == 0
 
 print("autolink 테스트 OK (7개 통과)")
+
+# 8. 링크프라이스 site 필드가 전체 URL이어도 호스트 매칭 (G마켓·교보·롯데온 등)
+plat, mall, mid, _ = al.detect("https://www.gmarket.co.kr/Item/1234567")
+assert mid == "gmarket", mid
+u8, _ = al.wrap("https://www.gmarket.co.kr/Item/1234567", mid)
+assert u8.startswith("https://linkmoa.kr/click.php?m=gmarket&a=A100711437"), u8
+print("autolink 테스트 OK (8개 통과)")
+

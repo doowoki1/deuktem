@@ -341,7 +341,8 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     pricing, rate = price_panel(item)
     price = to_int(item.get("price"))
     mall = plat_label(item)
-    seen = (item.get("last_seen") or "")[11:16] or at.strftime("%H:%M")
+    _ls = str(item.get("last_seen") or "")
+    seen = ((_ls[5:10].replace("-", ".") + " ") if len(_ls) >= 16 else "") + (_ls[11:16] or at.strftime("%H:%M"))
     short = name if len(name) <= 38 else name[:37] + "…"
     title = f"{short} 최저가 특가 — {site_name}"
     desc = (f"{short} {won(price)}원" + (f"({rate:g}% 할인)" if rate else "")
@@ -563,6 +564,44 @@ def partners_section() -> str:
             + '<button class="lpmore" id="lpMore" type="button">전체 제휴몰 펼치기 ▼</button></section>')
 
 
+# ------------------------------------------------------- 데이터 품질 (가격 격리·중복 제거)
+UNIT_PAT = re.compile(r"개당|입당|포당|kg당|g당|ml당|L당|골라\s*담기|리필|교체용|구성품|세트구성")
+
+def price_ok(item: dict) -> tuple[bool, str]:
+    """비현실적 가격·단위가격 상품 격리. (통과여부, 사유) 반환."""
+    price = to_int(item.get("price"))
+    name = str(item.get("name") or "")
+    if item.get("manual") and not price:
+        return True, ""  # 가격미확인 수동등록은 통과
+    if 0 < price < 1000:
+        return False, f"하한미달({price}원<1000원)"
+    if UNIT_PAT.search(name):
+        return False, "단위가격/골라담기 패턴"
+    orig = to_int(item.get("original_price")) or to_int(item.get("base_price"))
+    if price > 0 and orig > price * 20:
+        return False, f"비정상할인율(정가{orig} vs {price})"
+    return True, ""
+
+def norm_key(name: str) -> str:
+    s2 = re.sub(r"\([^)]*\)|\[[^\]]*\]|【[^】]*】", " ", str(name or ""))
+    s2 = re.sub(r"[^\w가-힣]+", "", s2).lower()
+    return s2[:40]
+
+def dedup(items: list[dict]) -> tuple[list[dict], list[dict]]:
+    """같은 상품(정규명 기준) 1건만 생존. 우선: 고정 > 낮은가격 > 이력 많음."""
+    groups: dict[str, list[dict]] = {}
+    for it in items:
+        groups.setdefault(norm_key(it.get("name")), []).append(it)
+    kept, removed = [], []
+    for rows in groups.values():
+        if len(rows) == 1:
+            kept.append(rows[0])
+            continue
+        best = max(rows, key=lambda r: (bool(r.get("pinned")), -to_int(r.get("price")), len(r.get("history") or [])))
+        kept.append(best)
+        removed.extend(r for r in rows if r is not best)
+    return kept, removed
+
 def card(item: dict, eager: bool = False, hot: bool = False) -> str:
     badge, sub = label_for(item)
     plat = item.get("platform") or "coupang"
@@ -571,7 +610,8 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
     pkey = plat_key(item)
     drop = item.get("drop_pct", 0) or 0
     high = item.get("high") or item.get("base_price") or item.get("price")
-    seen = (item.get("last_seen") or "")[11:16]
+    ls = str(item.get("last_seen") or "")
+    seen = (ls[5:10].replace("-", ".") + " " + ls[11:16]) if len(ls) >= 16 else ls[11:16]
     flags = []
     today_str = datetime.now(KST).strftime("%Y-%m-%d")
     if (item.get("last_seen") or "")[:10] == today_str:
@@ -589,6 +629,9 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
     pricing, drop = price_panel(item)
     sale_badge = f'<span class="reference-badge num">{drop:g}% 특가</span>' if drop else ""
     hot_badge = '<span class="hotbadge num">HOT</span>' if hot else ""
+    hist48 = [p for d, p in (item.get("history") or [])[-20:]
+              if (lambda dd: dd and dd >= datetime.now(KST) - timedelta(hours=48))(_parse_dt(d))]
+    hist48_ok = bool(item.get("price")) and len(hist48) >= 2 and item["price"] <= min(hist48)
     if item.get("manual"):
         tail = item.get("ends_label") or "직접 확인"
         sparkrow = (
@@ -601,7 +644,7 @@ def card(item: dict, eager: bool = False, hot: bool = False) -> str:
             '<div class="sparkrow">'
             f'{spark(item.get("history"))}'
             f'{change_badge(item)}'
-            f'<span class="sparklab{"" if not (item.get("history") or []) or not item.get("price") or item["price"] > min(p for _, p in item["history"][-20:]) else " lowlab"}">{won(item.get("low") or item["price"])}원 {"역대 최저" if (item.get("history") or []) and item.get("price") and item["price"] <= min(p for _, p in item["history"][-20:]) else "최저"}</span>'
+            f'<span class="sparklab{"" if not hist48_ok else " lowlab"}">{won(item.get("low") or item["price"])}원 {"최근 48시간 최저" if hist48_ok else "최저"}</span>'
             '</div>'
         )
     image_url = img_src(item.get('image'))
@@ -831,7 +874,7 @@ def notfound_page(base: str, css: str, at: datetime, site_name: str, cat_href_ma
 <div class="nf">
   <div class="big">404</div>
   <h1>페이지를 찾을 수 없습니다</h1>
-  <p>핫딜은 시간이 지나면 사라지는 특성이 있습니다. 방문하신 상품이 종료되었거나 주소가 바뀌었을 수 있어요.<br>지금 떠 있는 새 特가를 대신 확인해 보세요.</p>
+  <p>핫딜은 시간이 지나면 사라지는 특성이 있습니다. 방문하신 상품이 종료되었거나 주소가 바뀌었을 수 있어요.<br>지금 떠 있는 새 특가를 대신 확인해 보세요.</p>
   <a class="cta" href="/">오늘의 핫딜 보러가기 →</a>
   <p style="margin-top:14px">""" + cat_links + """</p>
 </div>
@@ -863,6 +906,23 @@ def main() -> int:
     except Exception:
         feed_items = []
     items = [i for i in manual_items if i["pinned"]] + [i for i in manual_items if not i["pinned"]] + api_items + feed_items
+    # 데이터 품질 1단계: 비현실적 가격·단위가격 격리 (JSON-LD·sitemap 오염 원천 차단)
+    ok_items, dq = [], []
+    for it in items:
+        good, why = price_ok(it)
+        (ok_items if good else dq).append(it)
+    if dq:
+        print("[quality] 가격 격리 " + str(len(dq)) + "건 제외: "
+              + "; ".join(str(i.get("name"))[:14] + "(" + price_ok(i)[1] + ")" for i in dq)[:200])
+    # 데이터 품질 2단계: 중복 제거
+    items, dups = dedup(ok_items)
+    if dups:
+        (ROOT / "data" / "duplicates.json").write_text(
+            json.dumps([{"name": str(i.get("name")), "price": to_int(i.get("price")), "url": str(i.get("url"))} for i in dups], ensure_ascii=False, indent=1),
+            encoding="utf-8")
+        print("[quality] 중복 제거 " + str(len(dups)) + "건 → data/duplicates.json")
+    elif (ROOT / "data" / "duplicates.json").exists():
+        (ROOT / "data" / "duplicates.json").unlink()
 
     # 카드 렌더 전에 딜 페이지 주소를 확정 (빌드마다 id 기반 해시로 안정적)
     DEAL_MAP.clear()
@@ -1086,6 +1146,17 @@ def main() -> int:
             shutil.copy2(src, out / "assets" / asset)
     if (ROOT / "admin.html").is_file():
         shutil.copy2(ROOT / "admin.html", out / "admin.html")
+    # 오래된 딜 페이지 정리 — 현재 아이템에 없는 deal 페이지 삭제
+    # (가격 격리·중복 제거로 빠진 상품의 옛 페이지가 남아 JSON-LD 오염·404 혼란을 일으키는 걸 방지)
+    expected_deals = {deal_slug(i) for i in items}
+    stale_n = 0
+    for old_pg in sorted(out.glob("deal-*.html")):
+        if old_pg.name not in expected_deals:
+            old_pg.unlink()
+            stale_n += 1
+    if stale_n:
+        print(f"[cleanup] 오래된 딜 페이지 {stale_n}건 삭제")
+
     if Path(args.manual).is_file():
         shutil.copy2(Path(args.manual), out / "manual_items.json")
     # IndexNow 키 파일 (Bing·Yandex 즉시 색인용) — 매 빌드마다 docs에 유지
