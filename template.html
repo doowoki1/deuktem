@@ -242,12 +242,12 @@ nav.cats .catlinks a:first-child::after{content:none}
 {{CAT_INTRO}}
   <section class="block" id="deals">
     <div class="sec-head">
-      <h2>실시간 특가 <span class="cnt" id="dealCount">{{CARD_COUNT}}</span></h2>
+      <h2>실시간 특가 <span class="cnt" id="dealCount">{{CARD_COUNT}}</span><span class="cnt total" id="dealTotal"> · 전체 {{CARD_TOTAL}}</span></h2>
       <div class="desc">가장 최근에 수집한 특가부터 보여줍니다.</div>
       <div class="spacer"></div>
       <div class="sortbox" role="group" aria-label="정렬">
         <button data-sort="ts" aria-pressed="true">최근 수집</button>
-        <button data-sort="drop" aria-pressed="false">하락 폭</button>
+        <button data-sort="drop" aria-pressed="false" title="우리가 직접 관측한 최고가 대비 실제로 내려간 폭 — 가격이 오른 상품은 0">하락 폭</button>
         <button data-sort="price" aria-pressed="false">낮은 가격</button>
       </div>
     </div>
@@ -284,7 +284,7 @@ nav.cats .catlinks a:first-child::after{content:none}
   <section class="block" id="ranks">
     <div class="sec-head">
       <h2>카테고리별 많이 내려간 특가</h2>
-      <div class="desc">수집 물량이 많은 카테고리 3곳 · 본 목록에서는 중복 제외</div>
+      <div class="desc">관측 가격이 실제로 내려간 특가만 · 본 목록에서는 중복 제외</div>
     </div>
     <div class="ranks">{{RANKS}}</div>
   </section>
@@ -298,16 +298,16 @@ nav.cats .catlinks a:first-child::after{content:none}
     <div class="steps">
       <div class="step"><div class="n">STEP 01</div><h4>제휴 API 수집</h4><p>골드박스 1콜 + 키워드 검색 N콜. HMAC 서명으로 인증하고, 실행마다 예산을 기록해 한도를 넘지 않습니다.</p><div class="src">GET /products/goldbox</div></div>
       <div class="step"><div class="n">STEP 02</div><h4>정규화 · 중복 제거</h4><p>상품ID 기준으로 합치고, 48시간 동안 다시 보이지 않은 상품은 자동으로 내립니다.</p><div class="src">dedupe by productId</div></div>
-      <div class="step"><div class="n">STEP 03</div><h4>가격 이력 계산</h4><p>매 수집의 가격을 쌓아 최저·최고를 뽑고, 그 차이를 할인율로 표시합니다. 정가를 주지 않는 API의 빈칸을 이력으로 메웁니다.</p><div class="src">history → drop%</div></div>
+      <div class="step"><div class="n">STEP 03</div><h4>가격 이력 계산</h4><p>매 수집의 가격을 쌓아 관측 최저·최고를 뽑고, 그 차이를 관측 하락률로 표시합니다. 정가를 주지 않는 API의 빈칸을 이력으로 메웁니다.</p><div class="src">history → drop%</div></div>
       <div class="step"><div class="n">STEP 04</div><h4>정적 빌드 · 배포</h4><p>HTML을 미리 렌더링해 GitHub Pages로 배포. 서버·DB 없이 CDN만으로 돌아갑니다.</p><div class="src">python build.py → /docs</div></div>
     </div>
   </section>
 
   <section class="how" id="about">
     <div class="eyebrow"><span class="pip"></span>Why Deuktem</div>
-    <h2>오늘의 핫딜 · 최저가 특가를 매시간 자동 업데이트</h2>
-    <p class="lead">득템은 여러 쇼핑몰의 <b style="color:#fff">핫딜, 최저가, 특가 정보</b>를 매시간 자동으로 수집해, 방금 수집된 특가부터 보여줍니다. 가격이 크게 내려간 상품만 보고 싶으면 목록 위 정렬 버튼으로 하락 폭 순으로 바꿀 수 있습니다. 쿠팡 골드박스부터 11번가·이유몰·CJ ONSTYLE·SSG·보리보리, 알리익스프레스·KKday·크몽 같은 해외·국내 제휴몰까지 — "지금 사면 얼마나 싼지"를 한 페이지에서 비교하세요.</p>
-    <p class="lead" style="margin-top:10px">카테고리별로 보려면 <b style="color:#fff">{{CAT_NAV}}</b> 페이지를 이용하세요. 이렇게 검색해 들어오셨다면 딱 이 페이지입니다: <b style="color:#fff">오늘의 핫딜</b>, 최저가 특가, 쇼핑몰 할인 정보, 쿠팡 골드박스 오늘, 알리익스프레스 세일, 가격 하락 상품. 상품마다 가격 이력을 쌓아 두어 "진짜 내려간 가격"과 "원래 이 정도인 가격"을 구분해 보여드립니다. 목록은 매시간 새로고침되며, 실제 결제 가격과 재고는 각 판매처 상품 페이지에서 확인하세요.</p>
+    <h2>오늘의 핫딜 · 특가를 매시간 자동 업데이트</h2>
+    <p class="lead">득템은 여러 쇼핑몰의 <b style="color:#fff">핫딜, 특가 정보</b>를 매시간 자동으로 수집해, 방금 수집된 특가부터 보여줍니다. 가격이 크게 내려간 상품만 보고 싶으면 목록 위 정렬 버튼으로 하락 폭 순으로 바꿀 수 있습니다. 쿠팡 골드박스부터 11번가·이유몰·CJ ONSTYLE·SSG·보리보리, 알리익스프레스·KKday·크몽 같은 해외·국내 제휴몰까지 — "지금 사면 얼마나 싼지"를 한 페이지에서 비교하세요.</p>
+    <p class="lead" style="margin-top:10px">카테고리별로 보려면 <b style="color:#fff">{{CAT_NAV}}</b> 페이지를 이용하세요. 이렇게 검색해 들어오셨다면 딱 이 페이지입니다: <b style="color:#fff">오늘의 핫딜</b>, 특가, 쇼핑몰 할인 정보, 쿠팡 골드박스 오늘, 알리익스프레스 세일, 가격 하락 상품. 상품마다 가격 이력을 쌓아 두어 "진짜 내려간 가격"과 "원래 이 정도인 가격"을 구분해 보여드립니다. 목록은 매시간 새로고침되며, 실제 결제 가격과 재고는 각 판매처 상품 페이지에서 확인하세요.</p>
   </section>
   <section class="how" id="faq">
     <div class="eyebrow"><span class="pip"></span>FAQ</div>
@@ -361,6 +361,7 @@ nav.cats .catlinks a:first-child::after{content:none}
   var grid = document.getElementById("grid");
   var cards = [].slice.call(grid.querySelectorAll(".card"));
   var countEl = document.getElementById("dealCount");
+  var totalEl = document.getElementById("dealTotal");
   var state = {filter:"all", plat:"all", sort:"ts", q:"", prange:"all"};
 
   // 화면 약 900px 전부터 미리 불러오기
@@ -416,7 +417,7 @@ nav.cats .catlinks a:first-child::after{content:none}
 
   var noResult = document.getElementById("noResult");
   var ranksSec = document.getElementById("ranks");
-  var top3Cards = cards.filter(function(c){ return c.dataset.top3 === "1"; });
+  // TOP 3 섹션에 오른 상품은 data-top3="1" 로 표시되어 기본 목록에서 빠진다.
   // 기본 화면(검색·필터 없음)에서는 TOP 3 섹션에 오른 상품을 본 목록에서 빼서
   // 같은 상품이 두 번 보이지 않게 한다. 검색·필터를 걸면 TOP 3 섹션을 숨기고
   // 해당 상품도 조건에 맞으면 목록에 다시 보여준다.
@@ -442,13 +443,21 @@ nav.cats .catlinks a:first-child::after{content:none}
     });
     var key = state.sort;
     var sorted = cards.slice().sort(function(a,b){
-      if(key === "price") return (+a.dataset.price || Infinity) - (+b.dataset.price || Infinity);
+      if(key === "price") return ((+a.dataset.price) || Infinity) - ((+b.dataset.price) || Infinity);
       if(key === "ts") return (b.dataset.ts||"").localeCompare(a.dataset.ts||"");
-      return (+b.dataset.drop) - (+a.dataset.drop) || (+a.dataset.price) - (+b.dataset.price);
+      // data-drop 은 우리가 관측한 최고가 대비 실제 하락률이다(정가 대비 할인율과 별개, 가격이 오른 상품은 0).
+      var dd = (parseFloat(b.dataset.drop)||0) - (parseFloat(a.dataset.drop)||0);
+      if(dd) return dd;
+      return (parseFloat(b.dataset.dropamt)||0) - (parseFloat(a.dataset.dropamt)||0) || ((+a.dataset.price) || Infinity) - ((+b.dataset.price) || Infinity);
     });
     sorted.forEach(function(c){ grid.appendChild(c); });
-    // 기본 화면에서는 위 TOP 3 섹션에 보이는 상품까지 합쳐서 센다(페이지 전체 건수와 맞춤).
-    countEl.textContent = (shown + (plain ? top3Cards.length : 0)) + "건";
+    // 건수는 '아래 목록에 실제로 보이는 카드 수'와 맞춘다. TOP 3 섹션까지 합친 전체 수는
+    // 따로 보여준다(기본 화면에서만) — 예전에는 합계를 목록 건수 자리에 넣어 숫자가 어긋났다.
+    countEl.textContent = shown + "건";
+    if(totalEl){
+      totalEl.hidden = !plain || cards.length === shown;
+      totalEl.textContent = " · 전체 " + cards.length + "건";
+    }
     if(ranksSec) ranksSec.style.display = plain ? "" : "none";
     if(noResult){ noResult.hidden = shown !== 0; grid.style.display = shown === 0 ? "none" : ""; }
     prioritizeVisible();

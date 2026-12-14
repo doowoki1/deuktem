@@ -209,36 +209,137 @@ def test_search_suggestions_render_for_empty_result():
     assert "{{SEARCH_PLACEHOLDER}}" in tpl
 
 
-def test_card_label_shows_48h_period():
-    """카드에 기간 없는 '최저'만 붙던 표기 — '48시간 최저'로 기간을 밝힌다."""
+def test_card_low_label_names_its_basis():
+    """카드의 최저 표기는 근거를 밝힌다 — 기간·근거 없는 '최저'나 타 판매처 비교 '최저가'를 쓰지 않는다."""
     _setup()
     html = build.card(_fruit())
-    assert "48시간 최저" in html
-    assert "원 최저</span>" not in html, "기간 표시가 없는 '최저' 표기가 남아 있음"
+    assert "관측 최저" in html
+    assert "원 최저</span>" not in html, "근거가 없는 '최저' 표기가 남아 있음"
+    assert "최저가" not in html and "48시간 최저" not in html
 
 
-def test_card_48h_low_uses_values_from_the_48h_window():
-    """48시간 밖에서 본 더 낮은 값을 '48시간 최저'로 보여주면 안 된다."""
+def test_risen_price_card_shows_observed_low_not_current_price():
+    """4,999원 → 7,999원으로 오른 상품에 '7,999원 최저'가 뜨던 문제 (비타민D 구미 사례)."""
     _setup()
     it = dict(
-        _fruit(),
-        price=5000, low=3000, high=5000,
+        _fruit(), price=7999, low=4999, high=7999,
         history=[
-            [(NOW - timedelta(hours=70)).isoformat(timespec="seconds"), 3000],
-            [(NOW - timedelta(hours=10)).isoformat(timespec="seconds"), 4500],
-            [NOW.isoformat(timespec="seconds"), 5000],
+            [(NOW - timedelta(days=3)).isoformat(timespec="seconds"), 7999],
+            [(NOW - timedelta(days=2)).isoformat(timespec="seconds"), 4999],
+            [(NOW - timedelta(hours=5)).isoformat(timespec="seconds"), 7999],
         ],
     )
     html = build.card(it)
-    assert "4,500원 48시간 최저" in html, html
-    assert "3,000원 48시간 최저" not in html
+    assert "관측 최저 4,999원" in html, html
+    assert "7,999원 관측 최저" not in html, "현재가를 최저로 보여줌"
+    assert "48시간 최저" not in html
+    assert "lowlab" not in html, "최저가 아닌데 최저로 강조됨"
+    assert "▲ 3,000원" in html, "가격이 올랐다는 사실이 같이 보이지 않음"
+
+
+def test_card_low_is_highlighted_only_when_current_is_lowest():
+    _setup()
+    it = dict(
+        _fruit(), price=1999, low=1999, high=2999,
+        history=[
+            [(NOW - timedelta(hours=6)).isoformat(timespec="seconds"), 2999],
+            [NOW.isoformat(timespec="seconds"), 1999],
+        ],
+    )
+    html = build.card(it)
+    assert "1,999원 관측 최저" in html
+    assert "lowlab" in html, "지금이 관측 최저인데 강조되지 않음"
+
+
+def test_observed_drop_ignores_sale_rate_and_risen_price():
+    """'하락 폭'은 정가 대비 할인율이 아니라 관측 가격이 실제로 내려간 폭이다."""
+    _setup()
+    risen = dict(_fruit(), price=7999, original_price=56000, base_price=56000, high=7999, low=4999,
+                 history=[[(NOW - timedelta(days=2)).isoformat(timespec="seconds"), 4999],
+                          [(NOW - timedelta(hours=5)).isoformat(timespec="seconds"), 7999]])
+    dropped = dict(_fruit(), price=5999, high=7999, low=5999,
+                   history=[[(NOW - timedelta(hours=8)).isoformat(timespec="seconds"), 7999],
+                            [(NOW - timedelta(hours=4)).isoformat(timespec="seconds"), 6999],
+                            [NOW.isoformat(timespec="seconds"), 5999]])
+    assert build.observed_drop(risen) == (0, 0.0), "가격이 오른 상품에 하락 폭이 잡힘"
+    assert build.observed_drop(dropped)[0] == 2000
+    # 카드의 정렬 키(data-drop)는 관측 하락률, 정가 대비 할인율은 data-sale 로 따로 나간다
+    risen_html, dropped_html = build.card(risen), build.card(dropped)
+    assert 'data-drop="0"' in risen_html and 'data-sale="85.7"' in risen_html, risen_html[:400]
+    drop_risen = float(re.search(r'data-drop="([0-9.]+)"', risen_html).group(1))
+    drop_dropped = float(re.search(r'data-drop="([0-9.]+)"', dropped_html).group(1))
+    assert drop_risen < drop_dropped, "가격이 오른 상품이 하락 폭 정렬에서 위로 올라감"
+
+
+def test_top3_rank_lists_only_real_price_drops():
+    """'많이 내려간' 섹션에 안 내려간 상품(정가 할인만 큰 상품)을 올리지 않는다."""
+    _setup()
+    risen = dict(_fruit(), id="risen", name="오른 상품", category="식품", price=7999,
+                 original_price=56000, base_price=56000, drop_pct=90,
+                 history=[[(NOW - timedelta(days=2)).isoformat(timespec="seconds"), 4999],
+                          [NOW.isoformat(timespec="seconds"), 7999]])
+    flat = dict(_fruit(), id="flat", name="그대로 상품", category="식품", drop_pct=80)
+    dropped = dict(_fruit(), id="dropped", name="내린 상품", category="식품", price=5999, high=7999,
+                   history=[[(NOW - timedelta(hours=3)).isoformat(timespec="seconds"), 7999],
+                            [NOW.isoformat(timespec="seconds"), 5999]])
+    groups = build.rank_groups([risen, flat, dropped])
+    names = [r["name"] for _c, rows in groups for r in rows]
+    assert names == ["내린 상품"], names
+    assert build.top_rank_ids([risen, flat]) == set(), "안 내려간 상품이 TOP 3 에 올라감"
+
+
+def test_list_count_matches_cards_shown_after_top3_removal():
+    """섹션 제목 '실시간 특가 67건'과 본 목록 카드 58장이 어긋나던 문제."""
+    _setup()
+    items = []
+    for n in range(6):
+        plant = n < 4  # 식품 4건은 실제로 내린 가격, 생활 2건은 그대로
+        items.append(dict(_fruit(), id=f"id{n}", name=f"상품{n}", category="식품" if plant else "생활",
+                          price=5999 if plant else 10000, high=7999 if plant else 10000,
+                          history=[[(NOW - timedelta(hours=3)).isoformat(timespec="seconds"), 7999 if plant else 10000],
+                                   [NOW.isoformat(timespec="seconds"), 5999 if plant else 10000]]))
+    ids = build.top_rank_ids(items)
+    assert len(ids) == 3, ids
+    assert build.list_card_count(items, ids) == len(items) - len(ids) == 3
+    # TOP 3 가 비어 있으면(내려간 상품 없음) 목록 전체가 그대로 보인다
+    assert build.list_card_count(items, set()) == len(items)
+    # 템플릿 JS 도 같은 규칙으로 센다: 전체 합계를 목록 건수 자리에 넣지 않는다
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert 'id="dealTotal"' in tpl and "{{CARD_TOTAL}}" in tpl, "전체 건수 표기가 따로 없음"
+    assert 'countEl.textContent = shown + "건"' in tpl
+    assert "plain ? top3Cards.length : 0" not in tpl, "목록 건수에 TOP 3 건수를 더하고 있음"
+
+
+def test_pages_do_not_claim_cross_seller_lowest_price():
+    """다른 판매처와 비교하지 않으면서 '최저가'를 쓰지 않는다 — '특가' 중심 표기."""
+    _setup()
+    base = "https://deuk-tem.co.kr/"
+    cats = {"식품": "cat-식품.html"}
+    pages = {
+        "상세": build.deal_page(_fruit(), base, "", NOW, "득템", "식품", "cat-식품.html"),
+        "가이드": build.guide_page(base, "", NOW, "득템", cats),
+        "개인정보": build.privacy_page(base, "", NOW, "득템", cats),
+        "이용약관": build.terms_page(base, "", NOW, "득템", cats),
+        "카드": build.card(_fruit()),
+    }
+    for name, html in pages.items():
+        assert "최저가" not in html, f"{name}에 '최저가' 표기가 남음"
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert "최저가" not in tpl, "템플릿에 '최저가' 표기가 남음"
+    # 정가 대비 할인 배지는 근거를 title 로 밝힌다
+    priced = build.card(dict(_fruit(), price=5999, original_price=12000))
+    assert "% 특가" in priced and "판매처가 제공한 정가 대비" in priced
 
 
 def test_top3_items_are_the_ones_ranked_and_marked():
     """TOP 3 섹션에 오른 상품은 카드에 data-top3 로 표시되어 기본 목록에서 빠진다."""
     items = []
-    for n, (cat, drop) in enumerate([("식품", 90), ("식품", 20), ("식품", 10), ("생활", 80), ("생활", 70), ("뷰티", 60)]):
-        items.append(dict(_fruit(), id=f"id{n}", name=f"상품{n}", category=cat, drop_pct=drop))
+    for n, (cat, high, price) in enumerate([("식품", 10000, 1000), ("식품", 10000, 8000),
+                                            ("식품", 10000, 9000), ("생활", 10000, 2000),
+                                            ("생활", 10000, 3000), ("뷰티", 10000, 4000)]):
+        items.append(dict(_fruit(), id=f"id{n}", name=f"상품{n}", category=cat, price=price, high=high,
+                          history=[[(NOW - timedelta(hours=2)).isoformat(timespec="seconds"), high],
+                                   [NOW.isoformat(timespec="seconds"), price]]))
     ids = build.top_rank_ids(items)
     assert ids == {"id0", "id1", "id2", "id3", "id4", "id5"}
     html = build.ranks(items)

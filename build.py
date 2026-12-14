@@ -361,31 +361,59 @@ def ends_soon(item: dict, at: datetime | None = None, hours: int = 24) -> bool:
     return timedelta(0) <= (dt - at) <= timedelta(hours=hours)
 
 
-def window_low_high(item: dict, hours: int = 48, at: datetime | None = None) -> tuple[int, int]:
-    """최근 hours 시간 동안 관측된 가격의 최저·최고 (현재가 포함).
-
-    카드·상세의 '48시간 최저/최고' 표기는 기간을 명시하므로, 값도 같은 기간에서
-    계산한다. 이력이 더 오래된 값(item['low'])을 그대로 쓰면 48시간 값처럼
-    보여 사실과 어긋난다.
-    """
-    at = at or BUILD_AT
-    floor = at - timedelta(hours=hours)
-    prices: list[int] = []
-    for d, p in (item.get("history") or [])[-40:]:
-        dd = _parse_dt(d)
-        if not dd or dd < floor:
-            continue
+def observed_prices(item: dict) -> list[int]:
+    """지금까지 관측한 가격의 흐름 (오래된 것 → 현재). 0원·미상은 뺀다."""
+    out: list[int] = []
+    for _d, p in (item.get("history") or []):
         v = to_int(p)
         if v > 0:
-            prices.append(v)
+            out.append(v)
     price = to_int(item.get("price"))
-    if price > 0:
-        prices.append(price)
-    if not prices:
-        low = to_int(item.get("low")) or price
-        high = to_int(item.get("high")) or to_int(item.get("base_price")) or price
-        return low, high
-    return min(prices), max(prices)
+    if price > 0 and (not out or out[-1] != price):
+        out.append(price)
+    return out
+
+
+def observed_low(item: dict) -> int:
+    """지금까지 관측한 최저가 (현재가 포함).
+
+    카드의 '관측 최저' 표기가 쓰는 값이다. 기간을 48시간으로 자른 값이 아니라
+    이 상품을 지켜보는 동안 실제로 본 가장 낮은 가격이므로, 가격이 올랐을 때도
+    '지금이 최저'라는 오해를 만들지 않는다. 상세 페이지의 '관측 최저'와 같은 기준.
+    """
+    price = to_int(item.get("price"))
+    vals = observed_prices(item)
+    low_field = to_int(item.get("low"))
+    if low_field > 0:
+        vals.append(low_field)
+    return min(vals) if vals else price
+
+
+def observed_drop(item: dict) -> tuple[int, float]:
+    """관측한 가격 흐름만으로 계산한 실제 하락분·하락률 (정가 대비 할인율과 별개).
+
+    기준은 '우리가 직접 관측한 최고가'이며 판매처가 준 정가가 아니다. 직전 관측가
+    보다 올랐거나(가격이 오른 상품) 관측이 한 점뿐이면 하락이 아니므로 (0, 0.0).
+    '하락 폭' 정렬·TOP 3·평균 하락은 모두 이 값을 쓴다.
+    """
+    price = to_int(item.get("price"))
+    if price <= 0:
+        return 0, 0.0
+    seq = observed_prices(item)
+    uniq: list[int] = []
+    for p in seq:
+        if not uniq or uniq[-1] != p:
+            uniq.append(p)
+    if len(uniq) < 2:
+        return 0, 0.0
+    prev, cur = uniq[-2], uniq[-1]
+    if cur > prev:  # 직전 관측가보다 올랐다 → 하락 폭 0
+        return 0, 0.0
+    high = max([to_int(item.get("high")) or 0] + seq)
+    drop = high - cur
+    if drop <= 0:
+        return 0, 0.0
+    return drop, round(drop / high * 100, 1)
 
 
 # ------------------------------------------------------- 카테고리 페이지 문구
@@ -401,7 +429,7 @@ CAT_SEO: dict[str, dict] = {
     "뷰티": {
         "lead": "스킨케어·메이크업·헤어·바디 제품을 할인 폭이 큰 순서로 모았습니다. 같은 제품이라도 용량·구성에 따라 단위 가격이 달라지니 함께 비교해 보세요.",
         "faq": (
-            ("화장품 정가 할인율을 그대로 믿어도 되나요?", "브랜드 정가는 행사 때 올려 표시되는 경우가 있습니다. 득템은 정가 대신 48시간 동안 직접 관측한 최고가와 비교한 하락 폭을 함께 보여줍니다."),
+            ("화장품 정가 할인율을 그대로 믿어도 되나요?", "브랜드 정가는 행사 때 올려 표시되는 경우가 있습니다. 득템은 정가 대신 지금까지 직접 관측한 최고가와 비교한 하락 폭을 함께 보여줍니다."),
             ("뷰티 제품의 유통기한은 어디서 확인하나요?", "표시 가격·재고는 판매처 기준입니다. 제조일·유통기한·사용기한은 판매처 상품 페이지의 상세 정보에서 확인하세요."),
         ),
     },
@@ -579,10 +607,11 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     seen = ((ls[5:10].replace("-", ".") + " ") if len(ls) >= 16 else "") + (ls[11:16] or at.strftime("%H:%M"))
     rel = rel_time(ls, at)
     short = name if len(name) <= 38 else name[:37] + "…"
-    title = f"{short} 최저가 특가 — {site_name}"
+    title = f"{short} 특가 — {site_name}"
     if price > 0:
-        desc = (f"{short} {won(price)}원" + (f"({rate:g}% 할인)" if rate else "")
-                + f" · {mall} 핫딜 — 가격 이력·최저가는 {site_name}")
+        # '85.7% 할인'만 쓰면 무엇 대비인지 모호하다 — 판매처 정가 대비임을 밝힌다(타 판매처 비교 아님).
+        desc = (f"{short} {won(price)}원" + (f"(정가 대비 {rate:g}% 할인)" if rate else "")
+                + f" · {mall} — 가격 이력은 {site_name}")
     else:
         # 가격 미상 상품의 메타 설명에 '0원'이 나가지 않게 한다
         desc = f"{short} 특가 · {mall} — 판매처에서 가격 확인, 가격 이력은 {site_name}"
@@ -613,7 +642,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     elif orig > price:
         why = f"이 상품의 현재가는 <b>{won(price)}원</b>이며 정가 {won(orig)}원 대비 {rate:g}% 내려간 시점입니다."
     else:
-        why = f"이 상품의 현재가는 <b>{won(price)}원</b>이며, 지금까지 관측한 최저가는 {won(low)}원입니다."
+        why = f"이 상품의 현재가는 <b>{won(price)}원</b>이며, 지금까지 관측한 가장 낮은 가격은 {won(low)}원입니다."
     # 가격 이력이 없는(0원) 상품은 '관측 최저 0원 · 최고 0원'을 쓰지 않는다
     price_note = (f"관측 최저 {won(low)}원 · 최고 {won(high)}원" if low > 0 and high > 0
                   else "가격 이력은 판매처에서 확인")
@@ -669,14 +698,14 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
       <h1 class="dh1">{ESC(name)}</h1>
       {pricing}
       <div class="dspark">{spark(item.get("history"))} {chg} <span>{price_note}</span></div>
-      <a class="dcta" href="{ESC(url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 최저가 확인하기 →</a>
+      <a class="dcta" href="{ESC(url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 가격 확인하기 →</a>
       {end_html}
       <div class="dmeta">{ESC(mall)} · {rel + ' · ' if rel else ''}{seen} KST 확인 · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
     </div>
   </div>
   <section class="dsec">
     <h2>{ESC(short)} — 지금 얼마까지 내려왔나?</h2>
-    <p>{ESC(site_name)}은 쿠팡 골드박스와 11번가·SSG·CJ ONSTYLE·알리익스프레스 등 제휴몰의 <b>핫딜·최저가 특가</b>를 매시간 자동 수집합니다. {why}</p>
+    <p>{ESC(site_name)}은 쿠팡 골드박스와 11번가·SSG·CJ ONSTYLE·알리익스프레스 등 제휴몰의 <b>핫딜·특가</b>를 매시간 자동 수집합니다. {why}</p>
     <p>가격은 수집 시점 기준이며 이후 변동될 수 있습니다. <a href="/">오늘의 핫딜 전체 보기</a> · <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a></p>
   </section>
 {rel_html}  <div class="dfoot">상품 링크는 제휴 링크이며 구매 시 운영자가 수수료를 받습니다(판매처 부담 — 방문자 결제가는 동일).<br>
@@ -771,8 +800,8 @@ def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
 
 def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
     """정적 콘텐츠 페이지: 정보성 롱테일 검색(핫딜 잘 사는 법 등) 유입용."""
-    title = "핫딜·최저가 쇼핑 가이드 — 잘 사는 법"
-    desc = "핫딜·최저가 특가 놓치지 않는 법 — 골드박스 활용, 할인율 구별법, 결제 전 체크리스트 정리."
+    title = "핫딜·특가 쇼핑 가이드 — 잘 사는 법"
+    desc = "핫딜·특가 놓치지 않는 법 — 골드박스 활용, 할인율 구별법, 결제 전 체크리스트 정리."
     cat_links = " · ".join(
         f'<a href="{ESC(u)}">{ESC(c)} 핫딜</a>' for c, u in sorted(cat_href_map.items())
     )
@@ -819,14 +848,14 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 <div class="topbar"><div class="wrap"><p><span>이 페이지의 판매처 링크 중 일부는 <b>제휴 링크</b>이며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</span></p></div></div>
 <main class="gd">
   <nav class="dcrumb"><a href="/">득템 홈</a> › 쇼핑 가이드</nav>
-  <h1>핫딜·최저가 쇼핑 가이드 — 잘 사는 법</h1>
+  <h1>핫딜·특가 쇼핑 가이드 — 잘 사는 법</h1>
   <div class="up">{at.strftime('%Y.%m.%d')} 기준 · {ESC(site_name)} 정리</div>
 
   <h2>핫딜은 어디서 터지나?</h2>
   <p>국내에서 규모가 큰 핫딜은 크게 세 곳에서 나옵니다. 첫째, <b>쿠팡 골드박스</b> — 매일 자정에 오늘의 특가로 갈아끼워지고 인기 품목은 오전~낮 사이에 소진되는 경우가 많습니다. 둘째, <b>11번가·SSG·CJ ONSTYLE 같은 제휴몰의 기획전</b> — 시즌 전환(환절기·명절·블랙프라이데이) 직전에 폭이 큰 딜이 몰립니다. 셋째, <b>브랜드 공식몰의 시즌아웃·리퍼 세일</b> — 수량이 적지만 정가 대비 하락폭이 가장 큽니다. 득템은 이 중 제휴 API로 연결된 곳을 매시간 자동 수집해, 가격이 크게 내려간 순서로 정리해 드립니다.</p>
 
   <h2>할인율, 왜 조심해야 하나</h2>
-  <p>판매자가 표시하는 "정가"는 행사 기간에 맞춰 올려진 경우가 있습니다. 그래서 <b>같은 30% 할인이라도 실제 폭은 다를 수 있습니다</b>. 득템은 판매처가 준 정가 대신 <b>우리가 직접 관측한 최고가(48시간 이력)</b>를 기준으로 하락폭을 계산해, 마케팅용 할인율과 실제 하락을 구분해 보여줍니다. 상품마다 붙어 있는 스파크라인과 최저·최고가가 그 근거입니다.</p>
+  <p>판매자가 표시하는 "정가"는 행사 기간에 맞춰 올려진 경우가 있습니다. 그래서 <b>같은 30% 할인이라도 실제 폭은 다를 수 있습니다</b>. 득템은 판매처가 준 정가 대신 <b>우리가 직접 관측한 최고가</b>를 기준으로 하락폭을 계산해, 마케팅용 할인율과 실제 하락을 구분해 보여줍니다. 상품마다 붙어 있는 스파크라인과 관측 최저·최고가가 그 근거입니다.</p>
 
   <h2>결제 전 체크리스트</h2>
   <ul>
@@ -943,7 +972,6 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
     pcls = plat if plat in PLAT_CLASS else "other"
     pname = plat_label(item)
     pkey = plat_key(item)
-    drop = item.get("drop_pct", 0) or 0
     ls = str(item.get("last_seen") or "")
     seen = (ls[5:10].replace("-", ".") + " " + ls[11:16]) if len(ls) >= 16 else ""
     rel = rel_time(item.get("last_seen"))
@@ -967,14 +995,25 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
     dh = DEAL_MAP.get(str(item.get("id") or ""))
     foot = f'<div class="cardfoot"><a class="deallink" href="{ESC(dh)}">상세·가격이력</a></div>' if dh else ""
 
-    pricing, drop = price_panel(item)
-    sale_badge = f'<span class="reference-badge num">{drop:g}% 특가</span>' if drop else ""
+    pricing, sale_rate = price_panel(item)
+    # 정가 대비 할인율(sale_rate)과 관측 하락률(drop_pct)은 다른 값이다.
+    # 배지에는 '정가 대비'임을 밝힌 할인율만, data-drop 정렬 키에는 관측 하락률만 넣는다.
+    drop_amt, drop_pct = observed_drop(item)
+    sale_badge = (f'<span class="reference-badge num" title="판매처가 제공한 정가 대비">{sale_rate:g}% 특가</span>'
+                  if sale_rate else "")
     hot_badge = '<span class="hotbadge num">HOT</span>' if hot else ""
-    hist48 = [p for d, p in (item.get("history") or [])[-20:]
-              if (lambda dd: dd and dd >= BUILD_AT - timedelta(hours=48))(_parse_dt(d))]
-    low48, _high48 = window_low_high(item)
-    # 현재가가 이 48시간 안에서 가장 낮을 때만 강조 표시한다(관측이 하나뿐이면 강조하지 않음).
-    hist48_ok = bool(item.get("price")) and len(hist48) >= 2 and item["price"] <= low48
+    low_obs = observed_low(item)
+    obs_n = len(observed_prices(item))
+    # 현재가가 지금까지 관측한 최저가일 때만 강조한다(관측이 하나뿐이면 강조하지 않음).
+    at_low = to_int(item.get("price")) > 0 and to_int(item.get("price")) <= low_obs
+    low_ok = at_low and obs_n >= 2
+    if at_low:
+        low_text = f'{won(low_obs)}원 관측 최저'
+        low_title = "지금까지 우리가 관측한 가장 낮은 가격입니다."
+    else:
+        # 가격이 올랐을 때 현재가를 '최저'로 보여주지 않는다 — 관측된 더 낮은 가격을 밝힌다.
+        low_text = f'관측 최저 {won(low_obs)}원'
+        low_title = "지금까지 우리가 관측한 가장 낮은 가격 — 현재가는 이보다 높습니다."
     if item.get("manual"):
         tail = item.get("ends_label") or "직접 확인"
         notes = public_memo(item.get("memo")) or "직접 등록한 특가"
@@ -988,7 +1027,7 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
             '<div class="sparkrow">'
             f'{spark(item.get("history"))}'
             f'{change_badge(item)}'
-            f'<span class="sparklab{"" if not hist48_ok else " lowlab"}">{won(low48)}원 48시간 최저</span>'
+            f'<span class="sparklab{"" if not low_ok else " lowlab"}" title="{ESC(low_title)}">{low_text}</span>'
             '</div>'
         )
     else:
@@ -1005,7 +1044,7 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
         # 이미지 주소가 아예 없으면 빈 <img> 를 만들지 않고 대체 표시를 바로 보여준다
         img_html, fallback = "", ""
         thumb_class = ("thumb banner-thumb" if item.get("image_kind") == "affiliate_banner" else "thumb") + " img-broken"
-    return f"""      <article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-drop="{drop}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1"' if top3 else ''}>
+    return f"""      <article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-drop="{drop_pct:g}" data-dropamt="{drop_amt}" data-sale="{sale_rate:g}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1" style="display:none"' if top3 else ''}>
         <a class="card-link" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener" aria-label="{ESC(item['name'])}">
           <div class="{thumb_class}">
             <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
@@ -1031,7 +1070,8 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
 
 def hero(item: dict) -> str:
     pricing, rate = price_panel(item)
-    sale_badge = f'<span class="reference-badge num">{rate:g}% 특가</span>' if rate else ""
+    sale_badge = (f'<span class="reference-badge num" title="판매처가 제공한 정가 대비">{rate:g}% 특가</span>'
+                  if rate else "")
     platform = item.get("platform_label") or PLAT_NAMES.get(item.get("platform"), "특가")
     return f"""<a class="feature" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener">
       <div class="ftop"><span class="feature-kicker">오늘 눈여겨볼 특가</span><span class="feature-platform">{ESC(platform)}</span></div>
@@ -1043,12 +1083,20 @@ def hero(item: dict) -> str:
 
 
 def rank_groups(items: list[dict]) -> list[tuple[str, list[dict]]]:
-    """TOP 3 섹션의 대상: 수집 물량이 많은 카테고리 3곳에서 하락폭 큰 3건씩."""
+    """TOP 3 섹션의 대상: 실제로 우리가 본 가격이 내려간 상품만, 카테고리별 최대 3건.
+
+    정가 대비 할인율이 큰 상품이라도 그 가격이 오른 상품이면 여기에 올리지 않는다
+    ('많이 내려간'이라 적어 놓고 안 내려간 상품을 보여주면 안 된다). 내려간 상품이
+    있는 카테고리 중 수집량이 많은 순으로 3곳까지만.
+    """
     groups: dict[str, list[dict]] = {}
     for it in items:
+        if observed_drop(it)[0] <= 0:
+            continue
         groups.setdefault(it.get("category") or "기타", []).append(it)
-    top = sorted(groups.items(), key=lambda kv: -len(kv[1]))[:3]
-    return [(cat, sorted(rows, key=lambda x: (-(x.get("drop_pct") or 0), (x.get("price") or float("inf"))))[:3])
+    top = sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:3]
+    return [(cat, sorted(rows, key=lambda x: (-observed_drop(x)[1], -observed_drop(x)[0],
+                                             (x.get("price") or float("inf"))))[:3])
             for cat, rows in top]
 
 
@@ -1057,17 +1105,30 @@ def top_rank_ids(items: list[dict]) -> set[str]:
     return {str(r.get("id")) for _cat, rows in rank_groups(items) for r in rows if r.get("id")}
 
 
+def list_card_count(items: list[dict], rank_ids: set[str]) -> int:
+    """기본 화면의 본 목록에 실제로 보이는 카드 수.
+
+    TOP 3 섹션에 오른 상품은 기본 화면 목록에서 빠지므로, 섹션 제목에 전체 건수를
+    그대로 쓰면 '67건' 아래에 카드가 58장만 보이는 것처럼 어긋난다. 서버 렌더 값도
+    화면과 같은 규칙으로 센다. (전체 건수는 따로 표기한다)
+    """
+    return sum(1 for i in items if str(i.get("id")) not in rank_ids)
+
+
 def ranks(items: list[dict]) -> str:
     cols = []
-    def rank_discount(r):
-        rate = price_panel(r)[1]
-        return f"{rate:g}% 할인" if rate else ""
+    def rank_drop(r):
+        amt, pct = observed_drop(r)
+        if amt <= 0:
+            return ""
+        title = f"관측 최고가 {won(to_int(r.get('high')))}원 → 현재 {won(to_int(r.get('price')))}원"
+        return f'<span class="rp-drop" title="{ESC(title)}">▼{pct:g}%</span>'
     for cat, rows in rank_groups(items):
         body = "".join(
             f"""<a class="rrow" href="{ESC(r.get('url'))}" target="_blank" rel="nofollow sponsored noopener">
             <span class="rk">{n+1}</span><img src="{img_src(r.get('image'))}" alt="" loading="lazy" decoding="async">
             <div><div class="rt">{ESC(r['name'])}</div>
-            <div class="rp num">{display_price(r)} <span class="rp-drop">{rank_discount(r)}</span></div></div></a>"""
+            <div class="rp num">{display_price(r)} {rank_drop(r)}</div></div></a>"""
             for n, r in enumerate(rows)
         )
         cols.append(f'<div class="rankcol"><h3>{ESC(cat)} <span>TOP 3</span></h3>{body}</div>')
@@ -1076,7 +1137,7 @@ def ranks(items: list[dict]) -> str:
 
 
 FAQS: list[tuple[str, str]] = [
-    ("득템은 핫딜·최저가 특가를 어떻게 모으나요?",
+    ("득템은 핫딜·특가를 어떻게 모으나요?",
      "쿠팡 골드박스와 애드픽 제휴몰(11번가·이유몰·CJ ONSTYLE·SSG·보리보리·알리익스프레스 등)의 공식 제휴 API를 통해 매시간 자동으로 수집합니다. 기본은 최근 수집순으로 보여주고, 하락 폭·낮은 가격으로 다시 정렬해 볼 수 있습니다."),
     ("표시된 가격이 실제 결제 금액과 다를 수 있나요?",
      "가능합니다. 표시 가격은 수집 시점 기준이며 이후 변동될 수 있으므로, 결제 전에 각 판매처 상품 페이지에서 최종 가격을 확인하세요."),
@@ -1395,7 +1456,7 @@ def privacy_page(base: str, css: str, at: datetime, site_name: str, cat_href_map
 
 def terms_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
     body = f"""
-  <div class="box">{ESC(site_name)}(이하 "사이트")는 여러 쇼핑몰의 핫딜·최저가 정보를 모아 보여주는 <b>정보 제공 서비스</b>입니다. 사이트는 판매자가 아니며, 실제 거래는 이용자와 판매처 사이에서 이루어집니다.</div>
+  <div class="box">{ESC(site_name)}(이하 "사이트")는 여러 쇼핑몰의 핫딜·특가 정보를 모아 보여주는 <b>정보 제공 서비스</b>입니다. 사이트는 판매자가 아니며, 실제 거래는 이용자와 판매처 사이에서 이루어집니다.</div>
 
   <h2>1. 서비스 내용</h2>
   <ul>
@@ -1540,7 +1601,8 @@ def main() -> int:
     cats = sorted(cat_counts, key=lambda c: (c == "기타", -cat_counts[c], c))
 
     # 첫 화면 통계는 실제로 화면에 뜬 목록을 기준으로 계산한다(수집 전 원본 건수 아님).
-    drops = [(i.get("drop_pct") or 0) for i in items if (i.get("drop_pct") or 0) > 0]
+    # '평균 가격 하락'은 정가 대비 할인율이 아니라 우리가 관측한 가격이 실제로 내려간 폭만 센다.
+    drops = [observed_drop(i)[1] for i in items if observed_drop(i)[1] > 0]
     avg_drop = round(sum(drops) / len(drops)) if drops else 0
     rocket_n = sum(1 for i in items if i.get("rocket"))
 
@@ -1550,7 +1612,8 @@ def main() -> int:
         f'{display_price(i)}</span>'
         for i in items[:9]
     )
-    hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: -(x.get("drop_pct") or 0))[:8]}
+    hot_ids = {str(i.get("id")) for i in sorted(items, key=lambda x: (-observed_drop(x)[1], -observed_drop(x)[0]))[:8]
+               if observed_drop(i)[0] > 0}
     # TOP 3 섹션에 오르는 상품 — 기본 화면의 본 목록에서는 빼고, 검색·필터를 걸면 다시 보여준다(JS).
     rank_ids = top_rank_ids(items)
     lp_partners = partners_section()
@@ -1563,8 +1626,8 @@ def main() -> int:
                       "gtag('js',new Date());gtag('config','" + ga_id + "');</script>")
     base = _site_base(site)
     schedule_label = str(cfg.get("schedule_label", "매시간"))
-    page_title = f"{site_name} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
-    og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 {schedule_label} 자동 수집해 최근 수집순으로 보여줍니다. "
+    page_title = f"{site_name} — 오늘의 핫딜 · 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
+    og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·특가를 {schedule_label} 자동 수집해 최근 수집순으로 보여줍니다. "
                f"{len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
     upd = at.strftime("%m.%d %H:%M")
 
@@ -1620,7 +1683,8 @@ def main() -> int:
         "{{YEAR}}": str(at.year),
         "{{COUNT}}": str(len(items)),
         "{{NOTE}}": ESC(data.get("note") or ""),
-        "{{CARD_COUNT}}": f"{len(items)}건",
+        "{{CARD_COUNT}}": f"{list_card_count(items, rank_ids)}건",  # 기본 화면 목록에 실제로 보이는 건수(TOP 3 중복 제외)
+        "{{CARD_TOTAL}}": f"{len(items)}건",  # TOP 3 까지 합친 전체 수집 건수
         "{{HERO}}": hero(top) if top else "",
         "{{CARDS}}": "\n".join(card(i, eager=n < 8, hot=str(i.get("id")) in hot_ids, top3=str(i.get("id")) in rank_ids) for n, i in enumerate(items)) if items else '<p class="empty">표시할 특가가 없습니다. 다음 수집을 기다려 주세요.</p>',
         "{{RANKS}}": ranks(items) if items else "",
@@ -1693,7 +1757,7 @@ def main() -> int:
         sub_known = [p for p in PLAT_ORDER if p in sub_counts]
         sub_malls = sorted((k for k in sub_counts if k not in sub_known), key=lambda k: -sub_counts[k])
         sub_plats = sub_known + sub_malls
-        cat_title = f"{cname} 핫딜 · 최저가 특가 — {site_name}"
+        cat_title = f"{cname} 핫딜 · 특가 — {site_name}"
         lead = seo["lead"]
         cat_desc = (f"{cname} 핫딜 {len(subset)}건을 최근 수집순으로 정리했습니다. {upd} 갱신. {lead}")[:155]
         cat_intro = (
@@ -1704,7 +1768,7 @@ def main() -> int:
             + " · ".join(f'<a href="{ESC(cat_href_map[c])}">{ESC(c)}</a>' for c in cat_href_map if c != cname)
             + '</p></section>'
         )
-        sub_drops = [(i.get("drop_pct") or 0) for i in subset if (i.get("drop_pct") or 0) > 0]
+        sub_drops = [observed_drop(i)[1] for i in subset if observed_drop(i)[1] > 0]
         sub_avg = round(sum(sub_drops) / len(sub_drops)) if sub_drops else 0
         sub_rocket = sum(1 for i in subset if i.get("rocket"))
         sub_manual = [i for i in subset if i.get("manual")]
@@ -1728,6 +1792,7 @@ def main() -> int:
             "{{JSONLD}}": jsonld(subset, cbase, cat_title, faq=list(seo["faq"]),
                                   breadcrumbs=[(f"{site_name} 홈", base), (f"{cname} 핫딜", cbase)]),
             "{{CARD_COUNT}}": f"{len(subset)}건",
+            "{{CARD_TOTAL}}": f"{len(subset)}건",
             "{{COUNT}}": str(len(subset)),
             "{{HERO}}": hero(h_sub) if h_sub else "",
             "{{CARDS}}": "\n".join(card(i, eager=n < 8, hot=str(i.get("id")) in hot_ids) for n, i in enumerate(subset)) if subset else '<p class="empty">표시할 특가가 없습니다.</p>',
@@ -1749,7 +1814,7 @@ def main() -> int:
         (out / f"cat-{slug}.html").write_text(render(cat_repl), encoding="utf-8")
 
     # ---- 개별 상품 페이지 + 종료 상품 아카이브
-    pool = sorted(items, key=lambda x: (-(x.get("drop_pct") or 0), (x.get("price") or 10**12)))
+    pool = sorted(items, key=lambda x: (-observed_drop(x)[1], (x.get("price") or 10**12)))
 
     def related_for(item: dict, limit: int = 6) -> list[tuple[str, str]]:
         out_rel: list[tuple[str, str]] = []
