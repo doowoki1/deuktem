@@ -15,6 +15,9 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent
 KST = timezone(__import__("datetime").timedelta(hours=9))
 AFF = "A100711437"
+# 링크프라이스 딥링크 형식 — l=0000&u=는 목적지가 무시되어 몰 홈으로 떨어진다(2026-12-14 점검).
+# l=9999&l_cd1=3&l_cd2=0&tu=<목적지 URL 1회 인코딩>만 상품 상세로 전달된다.
+DEEP_QUERY = "l=9999&l_cd1=3&l_cd2=0&tu="
 
 
 def to_int(v, d=0):
@@ -30,7 +33,7 @@ def wrap(url: str, merchant: str) -> str:
         return ""
     if f"a={AFF}" in u:
         return u
-    return f"https://linkmoa.kr/click.php?m={merchant}&a={AFF}&l=0000&u={quote(u, safe='')}"
+    return f"https://linkmoa.kr/click.php?m={merchant}&a={AFF}&{DEEP_QUERY}{quote(u, safe='')}"
 
 
 def pick(row: dict, keys: list[str]) -> str:

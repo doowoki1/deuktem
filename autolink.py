@@ -9,6 +9,7 @@
 동작:
   1. 도메인을 보고 몰·플랫폼 자동 판별 (쿠팡/토스쇼핑/아고다/클룩/NOL/호텔스컴바인/마이리얼트립/도시락이심 …)
   2. 링크프라이스 승인 머천트면 linkmoa.kr 추적 링크로 자동 감싸기
+     — 딥링크는 l=9999&l_cd1=3&l_cd2=0&tu= 형식(목적지 URL 1회 인코딩)
      — 이미 제휴 링크(링크모아·쿠팡파트너스·tag 파라미터 등)면 그대로 사용(이중 감싸기 없음)
   3. 페이지에서 상품명·가격·대표이미지 자동 추출 (차단되면 --name/--price로 보완)
   4. data/manual_items.json 에 중복 검사 후 추가 — 같은 페이지(쿼리만 다른 링크)는 건너뜀
@@ -28,6 +29,9 @@ MANUAL = ROOT / "data" / "manual_items.json"
 LPFILE = ROOT / "data" / "linkprice.json"
 SITE_ID = "A100711437"
 KST = dt.timezone(dt.timedelta(hours=9))
+# 링크프라이스 딥링크 형식 — l=9999(딥링크 코드) + l_cd1=3/l_cd2=0 + tu=<목적지 URL, 1회 인코딩>
+# l=0000&u= 는 링크프라이스가 u를 무시해 몰 홈으로 떨어지므로 쓰지 않는다(2026-12-14 전수 점검).
+LP_DEEP_QUERY = "l=9999&l_cd1=3&l_cd2=0&tu="
 
 try:
     import requests
@@ -97,15 +101,15 @@ def wrap(url: str, mid: str | None) -> tuple[str, str]:
     low = url.lower()
     if any(k in low for k in AFF_MARKERS):
         return url, "이미 제휴 링크 — 그대로 사용"
-    out = f"https://linkmoa.kr/click.php?m={mid}&a={SITE_ID}&l=0000&u=" + urllib.parse.quote(url, safe="")
-    return out, f"링크프라이스 추적 링크로 감쌈 (m={mid}, 사이트 {SITE_ID})"
+    out = f"https://linkmoa.kr/click.php?m={mid}&a={SITE_ID}&{LP_DEEP_QUERY}" + urllib.parse.quote(url, safe="")
+    return out, f"링크프라이스 딥링크로 감쌈 (m={mid}, 사이트 {SITE_ID})"
 
 
 def destination(url: str) -> tuple[str, str]:
-    """중복 비교용 최종 목적지 (링크모아면 u= 풀어서, 쿼리 제외)."""
+    """중복 비교용 최종 목적지 (링크모아면 tu=/u= 풀어서, 쿼리 제외)."""
     if "linkmoa.kr" in url.lower():
         q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
-        u = (q.get("u") or [None])[0]
+        u = (q.get("tu") or q.get("u") or [None])[0]
         if u:
             url = u
     p = urllib.parse.urlparse(url)

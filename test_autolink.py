@@ -6,7 +6,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import autolink as al  # noqa: E402
 
 AGODA = "https://www.agoda.com/ko-kr/candeo-hotels-osaka-the-tower/hotel/osaka-jp.html?adults=2&checkIn=2026-12-23"
-WRAPPED = "https://linkmoa.kr/click.php?m=agoda&a=A100711437&l=0000&u=" + AGODA.replace(":", "%3A").replace("/", "%2F").replace("?", "%3F").replace("&", "%26").replace("=", "%3D")
+WRAPPED = ("https://linkmoa.kr/click.php?m=agoda&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu="
+           + AGODA.replace(":", "%3A").replace("/", "%2F").replace("?", "%3F").replace("&", "%26").replace("=", "%3D"))
 
 # 1. 쿠팡 판별 — 머천트 없음 → 링크 그대로 (파트너스 승인 후 수동 제휴 링크 사용)
 plat, mall, mid, _ = al.detect("https://www.coupang.com/vp/products/8231771?itemId=99&childItemId=1")
@@ -18,7 +19,7 @@ assert u == "https://www.coupang.com/vp/products/8231771"
 plat, mall, mid, _ = al.detect(AGODA)
 assert mid == "agoda" and mall == "아고다"
 u2, note = al.wrap(AGODA, mid)
-assert u2.startswith("https://linkmoa.kr/click.php?m=agoda&a=A100711437&l=0000&u=https%3A%2F%2Fwww.agoda.com"), u2
+assert u2.startswith("https://linkmoa.kr/click.php?m=agoda&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.agoda.com"), u2
 
 # 3. 이미 제휴 링크(링크모아) → 이중 감싸기 없음
 u3, _ = al.wrap(WRAPPED, "agoda")

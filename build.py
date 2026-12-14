@@ -15,7 +15,7 @@ import json
 import os
 import shutil
 import re
-from urllib.parse import quote, urljoin
+from urllib.parse import parse_qs, quote, urljoin, urlsplit
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -27,6 +27,30 @@ ROOT = Path(__file__).resolve().parent
 KST = timezone(timedelta(hours=9))
 ESC = lambda s: html.escape(str(s or ""), quote=True)  # noqa: E731
 BUILD_AT: datetime = datetime.now(KST)   # 이번 빌드 시각 (상대시간 표기의 기준)
+
+
+def deep_aff(url: str) -> str:
+    """링크모아 딥링크를 링크프라이스 정식 형식으로 정규화한다.
+
+    예전 코드가 만들던 `l=0000&u=<목적지>` 는 링크프라이스가 u 를 무시해 몰 홈으로 떨어진다.
+    상세 페이지가 살아남는 형식은 `l=9999&l_cd1=3&l_cd2=0&tu=<목적지>` 이므로,
+    데이터에 남아 있는 구형 링크도 렌더 단계에서 한 번만 인코딩해 바꿔 준다.
+    (머천트 칩의 홈 링크 l=0000 처럼 u/tu 가 없는 링크는 그대로 둔다)
+    """
+    u = str(url or "").strip()
+    if "linkmoa.kr/click.php" not in u.lower():
+        return u
+    parts = urlsplit(u)
+    q = parse_qs(parts.query)
+    if (q.get("l") or [""])[0] == "9999" and (q.get("tu") or [""])[0]:
+        return u                      # 이미 정식 딥링크
+    dest = (q.get("tu") or q.get("u") or [""])[0]
+    mid = (q.get("m") or [""])[0]
+    if not mid or not dest.startswith(("http://", "https://")):
+        return u
+    aff = (q.get("a") or [SITE_AFF])[0]
+    return (f"https://linkmoa.kr/click.php?m={mid}&a={aff}"
+            f"&l=9999&l_cd1=3&l_cd2=0&tu=" + quote(dest, safe=""))
 
 _IMG_CACHE: dict[str, str] = {}
 
@@ -1199,7 +1223,13 @@ def load_archive() -> dict[str, dict]:
         d = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8"))
     except Exception:
         return {}
-    return {k: v for k, v in d.items() if isinstance(v, dict)} if isinstance(d, dict) else {}
+    if not isinstance(d, dict):
+        return {}
+    out = {k: v for k, v in d.items() if isinstance(v, dict)}
+    for v in out.values():           # 보관된 구형 딥링크도 같이 정규화
+        if v.get("url"):
+            v["url"] = deep_aff(v["url"])
+    return out
 
 
 def save_archive(arch: dict[str, dict]) -> None:
@@ -1387,6 +1417,13 @@ def main() -> int:
     except Exception:
         feed_items = []
     items = [i for i in manual_items if i["pinned"]] + [i for i in manual_items if not i["pinned"]] + api_items + feed_items
+
+    # 저장된 구형 링크모아 딥링크(l=0000&u=)를 l=9999&...&tu= 형식으로 정규화한다
+    for it in items:
+        before = str(it.get("url") or "")
+        after = deep_aff(before)
+        if after != before:
+            it["url"] = after
 
     # 카테고리 이름 통일 — '가전'을 '디지털'로 합치고, '기타'는 상품명 키워드로 다시 분류.
     # (같은 카테고리가 두 이름으로 갈려 빈 페이지가 생기고 JSON-LD 명칭이 어긋나던 문제)
