@@ -270,6 +270,83 @@ def test_template_hides_top3_only_in_default_view():
     assert "ranksSec.style.display" in tpl
 
 
+def test_default_sort_is_recent_collection():
+    """기본 정렬은 '최근 수집' — 버튼도 맨 왼쪽, JS·주소 동기화 기본값도 ts."""
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    box = tpl.split('class="sortbox"', 1)[1].split("</div>", 1)[0]
+    first = box.index('data-sort="ts"')
+    assert first < box.index('data-sort="drop"') < box.index('data-sort="price"'), "정렬 버튼 순서"
+    assert 'data-sort="ts" aria-pressed="true"' in box, "기본 버튼이 눌린 상태가 아님"
+    assert 'sort:"ts"' in tpl, "JS 기본 정렬이 ts 가 아님"
+    assert 'state.sort !== "ts"' in tpl, "주소 기본값이 ts 가 아님(?sort=ts 가 붙거나 빠짐)"
+    assert 'state.sort !== "drop"' not in tpl
+
+
+def test_server_rendered_list_is_recent_first():
+    """스크립트 없이도 목록이 최근 수집순으로 보이게 — HTML 카드 순서도 같은 기준."""
+    old = (NOW - timedelta(hours=5)).isoformat(timespec="seconds")
+    new = NOW.isoformat(timespec="seconds")
+    a = dict(_fruit(), id="old", name="오래된 상품", last_seen=old)
+    b = dict(_fruit(), id="new", name="방금 상품", last_seen=new)
+    ordered = build.recent_first([a, b])
+    assert [i["name"] for i in ordered] == ["방금 상품", "오래된 상품"]
+    # 같은 시각이면 원래 순서(고정 수동 항목 우선)를 지킨다
+    pinned = dict(_fruit(), id="pin", name="고정 상품", last_seen=new)
+    same = build.recent_first([pinned, b])
+    assert [i["name"] for i in same] == ["고정 상품", "방금 상품"]
+
+
+def test_card_has_no_nested_anchor():
+    """'상세·가격이력'을 카드 링크(<a>) 안에 넣으면 파서가 링크를 끊어
+    카드 DOM 이 뒤집히고 모바일에서 배지와 '48시간 최저'가 겹쳤다."""
+    _setup()
+    html = build.card(_fruit())
+    start = html.index('<a class="card-link"')
+    end = html.index("</a>", start)
+    assert "deallink" not in html[start:end], "카드 링크 안에 또 다른 링크가 들어감"
+    assert html.count("<a ") == 2, html.count("<a ")
+    assert 'class="cardfoot"' in html and html.index("cardfoot") > end
+
+
+def test_price_unknown_card_shows_no_zero_won():
+    """가격 미상 상품 카드에 '0원'·'0원 48시간 최저'가 뜨지 않는다."""
+    _setup()
+    it = dict(_fruit(), price=0, low=0, high=0, base_price=0, source="adpick_sdk", manual=False)
+    html = build.card(it)
+    assert not re.search(r"(?<![\d,])0원", html), html
+    assert "48시간 최저" not in html
+    assert "가격은 판매처에서 확인" in html
+
+
+def test_deal_page_hides_zero_won_everywhere():
+    """상세 페이지 본문·가격 패널·메타(OG/트위터)에 '0원'이 남지 않는다."""
+    _setup()
+    it = dict(_fruit(), price=0, low=0, high=0, base_price=0, name="칸데오 호텔 오사카 더 타워")
+    html = build.deal_page(it, "https://deuk-tem.co.kr/", "", NOW, "득템", "여행", "cat-여행.html")
+    assert not re.search(r"(?<![\d,])0원", html), re.findall(r".{0,20}(?<![\d,])0원.{0,10}", html)[:3]
+    assert "관측 최저 0원" not in html
+    desc = re.search(r'<meta name="description" content="([^"]*)"', html).group(1)
+    assert "판매처에서 가격 확인" in desc
+    assert 'name="twitter:description" content="' in html
+
+
+def test_hero_skips_price_unknown_items():
+    """히어로는 0원 상품 대신 가격이 있고 할인 폭이 큰 상품을 고른다."""
+    zero = dict(_fruit(), id="zero", name="가격 미상 호텔", price=0, low=0, high=0,
+                drop_pct=99, base_price=0)
+    cheap = dict(_fruit(), id="cheap", name="할인 상품", price=6999, base_price=60000,
+                 original_price=60000, drop_pct=10)
+    weak = dict(_fruit(), id="weak", name="작은 할인", price=9500, base_price=10000,
+                original_price=10000, drop_pct=5)
+    pick = build.hero_pick([zero, weak, cheap])
+    assert pick is cheap, pick and pick.get("name")
+    # 가격이 하나도 없으면 히어로를 만들지 않는다
+    assert build.hero_pick([zero]) is None
+    assert build.hero_pick([]) is None
+    html = build.hero(cheap)
+    assert "가격은 판매처에서 확인" not in html and "6,999원" in html
+
+
 if __name__ == "__main__":
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for fn in fns:

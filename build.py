@@ -190,6 +190,16 @@ def display_price(item: dict) -> str:
     return won(item.get("price")) + "원" if item.get("price") else "가격은 판매처에서 확인"
 
 
+def recent_first(items: list[dict]) -> list[dict]:
+    """최근 수집(등록)순 — 기본 화면 목록의 순서.
+
+    `last_seen` 이 늦은 것부터. 시각이 같으면 원래 순서를 그대로 둔다(안정 정렬).
+    수동 등록 상품은 빌드 시각을 last_seen 으로 받으므로 '방금 등록한 특가'로
+    맨 앞에 오고, 그 안에서는 고정(pinned) 항목이 먼저 온다.
+    """
+    return sorted(items, key=lambda i: str(i.get("last_seen") or ""), reverse=True)
+
+
 def label_for(item: dict) -> tuple[str, str]:
     """(상단 배지, 하단 표기)"""
     src = item.get("source", "")
@@ -220,6 +230,27 @@ def spark(history: list, w: int = 96, h: int = 18) -> str:
         f'<polyline points="{xy}" fill="none" stroke="currentColor" stroke-width="1.5" '
         f'vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>'
     )
+
+
+def hero_pick(items: list[dict]) -> dict | None:
+    """히어로('오늘 눈여겨볼 특가')에 올릴 상품 1건.
+
+    가격 미상(0원) 상품은 히어로에서 뺀다 — 카드에 '가격은 판매처에서 확인'만
+    뜨는 상품을 대표 얼굴로 세우면 첫 화면이 비어 보인다. 가격이 확인된 상품 중
+    카드·히어로에 실제로 표시되는 할인율(정가 대비, 없으면 관측 하락폭)이 가장 큰
+    것을 고르고, 같으면 최근 수집분을 고른다.
+    """
+    cands = [i for i in items if to_int(i.get("price")) > 0]
+    if not cands:
+        return None
+
+    def score(i: dict) -> tuple[float, str]:
+        rate = price_panel(i)[1]
+        if rate <= 0:
+            rate = to_int(i.get("drop_pct"))
+        return (round(rate, 1), str(i.get("last_seen") or ""))
+
+    return max(cands, key=score)
 
 
 def price_panel(item: dict) -> tuple[str, float]:
@@ -549,8 +580,12 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     rel = rel_time(ls, at)
     short = name if len(name) <= 38 else name[:37] + "…"
     title = f"{short} 최저가 특가 — {site_name}"
-    desc = (f"{short} {won(price)}원" + (f"({rate:g}% 할인)" if rate else "")
-            + f" · {mall} 핫딜 — 가격 이력·최저가는 {site_name}")
+    if price > 0:
+        desc = (f"{short} {won(price)}원" + (f"({rate:g}% 할인)" if rate else "")
+                + f" · {mall} 핫딜 — 가격 이력·최저가는 {site_name}")
+    else:
+        # 가격 미상 상품의 메타 설명에 '0원'이 나가지 않게 한다
+        desc = f"{short} 특가 · {mall} — 판매처에서 가격 확인, 가격 이력은 {site_name}"
     if len(desc) > 80:
         desc = desc[:79] + "…"
     img = str(item.get("image") or "")
@@ -573,9 +608,15 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
                                                        (short, canon)])]}
     ld_s = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     orig = to_int(item.get("original_price")) or (to_int(item.get("base_price")) if item.get("source") == "adpick_sdk" else 0)
-    why = (f"이 상품의 현재가는 <b>{won(price)}원</b>이며 정가 {won(orig)}원 대비 {rate:g}% 내려간 시점입니다."
-           if orig > price else
-           f"이 상품의 현재가는 <b>{won(price)}원</b>이며, 지금까지 관측한 최저가는 {won(low)}원입니다.")
+    if price <= 0:
+        why = "이 상품은 수집 시점에 판매처 가격이 확인되지 않았습니다. 판매처 상품 페이지에서 현재 가격을 확인해 주세요."
+    elif orig > price:
+        why = f"이 상품의 현재가는 <b>{won(price)}원</b>이며 정가 {won(orig)}원 대비 {rate:g}% 내려간 시점입니다."
+    else:
+        why = f"이 상품의 현재가는 <b>{won(price)}원</b>이며, 지금까지 관측한 최저가는 {won(low)}원입니다."
+    # 가격 이력이 없는(0원) 상품은 '관측 최저 0원 · 최고 0원'을 쓰지 않는다
+    price_note = (f"관측 최저 {won(low)}원 · 최고 {won(high)}원" if low > 0 and high > 0
+                  else "가격 이력은 판매처에서 확인")
     rel_html = ""
     if related:
         rows = "".join(f'<li><a href="{ESC(u)}">{ESC(n)}</a></li>' for n, u in related)
@@ -627,7 +668,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     <div>
       <h1 class="dh1">{ESC(name)}</h1>
       {pricing}
-      <div class="dspark">{spark(item.get("history"))} {chg} <span>관측 최저 {won(low)}원 · 최고 {won(high)}원</span></div>
+      <div class="dspark">{spark(item.get("history"))} {chg} <span>{price_note}</span></div>
       <a class="dcta" href="{ESC(url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 최저가 확인하기 →</a>
       {end_html}
       <div class="dmeta">{ESC(mall)} · {rel + ' · ' if rel else ''}{seen} KST 확인 · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
@@ -920,9 +961,11 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
     when = f"{rel} 확인" if rel else f"{seen} 확인"
     flags.append(f'<span class="mono" title="{ESC(seen)} KST 확인">{ESC(when)}</span>')
     meta = '<span class="sepdot"></span>'.join(flags)
+    # 상세 링크는 카드 본문(<a class="card-link">) 밖, 카드 하단 줄에 둔다.
+    # <a> 안에 <a> 를 넣으면 HTML 파서가 바깥 링크를 먼저 닫아 버려(중첩 앵커 금지)
+    # 카드 DOM 이 뒤집히고, 모바일에서 '48시간 최저'와 배지가 겹쳐 보였다.
     dh = DEAL_MAP.get(str(item.get("id") or ""))
-    if dh:
-        meta += f'<span class="sepdot"></span><a class="deallink" href="{ESC(dh)}">상세·가격이력</a>'
+    foot = f'<div class="cardfoot"><a class="deallink" href="{ESC(dh)}">상세·가격이력</a></div>' if dh else ""
 
     pricing, drop = price_panel(item)
     sale_badge = f'<span class="reference-badge num">{drop:g}% 특가</span>' if drop else ""
@@ -940,7 +983,7 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
             f'{ESC(notes)}</span>'
             f'<span class="sparklab">{ESC(tail)}</span></div>'
         )
-    else:
+    elif to_int(item.get("price")) > 0:
         sparkrow = (
             '<div class="sparkrow">'
             f'{spark(item.get("history"))}'
@@ -948,6 +991,9 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
             f'<span class="sparklab{"" if not hist48_ok else " lowlab"}">{won(low48)}원 48시간 최저</span>'
             '</div>'
         )
+    else:
+        # 가격 미상 상품에 '0원 48시간 최저'가 뜨지 않게 한다
+        sparkrow = '<div class="sparkrow"><span class="manualnote">가격은 판매처에서 확인</span></div>'
     image_url = img_src(item.get("image")).strip()
     has_image = bool(image_url) and image_url.startswith(("http://", "https://", "data:image/"))
     if has_image:
@@ -974,6 +1020,7 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
             {sparkrow}
           </div>
         </a>
+        {foot}
         <button class="sharebtn" type="button" aria-label="이 상품 공유"
           data-share-name="{ESC(item['name'])}" data-share-url="{ESC(item.get('url'))}"
           data-share-price="{display_price(item)}">
@@ -1030,7 +1077,7 @@ def ranks(items: list[dict]) -> str:
 
 FAQS: list[tuple[str, str]] = [
     ("득템은 핫딜·최저가 특가를 어떻게 모으나요?",
-     "쿠팡 골드박스와 애드픽 제휴몰(11번가·이유몰·CJ ONSTYLE·SSG·보리보리·알리익스프레스 등)의 공식 제휴 API를 통해 매시간 자동으로 수집합니다. 가격 하락 폭이 큰 상품부터 보여줍니다."),
+     "쿠팡 골드박스와 애드픽 제휴몰(11번가·이유몰·CJ ONSTYLE·SSG·보리보리·알리익스프레스 등)의 공식 제휴 API를 통해 매시간 자동으로 수집합니다. 기본은 최근 수집순으로 보여주고, 하락 폭·낮은 가격으로 다시 정렬해 볼 수 있습니다."),
     ("표시된 가격이 실제 결제 금액과 다를 수 있나요?",
      "가능합니다. 표시 가격은 수집 시점 기준이며 이후 변동될 수 있으므로, 결제 전에 각 판매처 상품 페이지에서 최종 가격을 확인하세요."),
     ("회원가입이나 개인정보 입력이 필요한가요?",
@@ -1455,6 +1502,10 @@ def main() -> int:
     elif (ROOT / "data" / "duplicates.json").exists():
         (ROOT / "data" / "duplicates.json").unlink()
 
+    # 기본 정렬은 '최근 수집순' — 서버가 그린 카드 순서도 수집 시각 내림차순으로 맞춘다.
+    # (JS 기본 정렬과 HTML 순서가 다르면, 스크립트를 못 읽는 크롤러에게는 다른 순서가 보인다)
+    items = recent_first(items)
+
     # 카드 렌더 전에 딜 페이지 주소를 확정 (빌드마다 id 기반 해시로 안정적)
     DEAL_MAP.clear()
     for _i in items:
@@ -1493,7 +1544,7 @@ def main() -> int:
     avg_drop = round(sum(drops) / len(drops)) if drops else 0
     rocket_n = sum(1 for i in items if i.get("rocket"))
 
-    top = next((i for i in items if i.get("source") == "goldbox"), items[0] if items else None)
+    top = hero_pick(items)
     tick = "".join(
         f'<span><b>{ESC((i.get("last_seen") or "")[11:16])}</b>{ESC(label_for(i)[0])} · {ESC(i["name"][:26])} '
         f'{display_price(i)}</span>'
@@ -1513,7 +1564,7 @@ def main() -> int:
     base = _site_base(site)
     schedule_label = str(cfg.get("schedule_label", "매시간"))
     page_title = f"{site_name} — 오늘의 핫딜 · 최저가 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
-    og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 {schedule_label} 자동 수집해 하락폭 큰 순으로 보여줍니다. "
+    og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·최저가 특가를 {schedule_label} 자동 수집해 최근 수집순으로 보여줍니다. "
                f"{len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
     upd = at.strftime("%m.%d %H:%M")
 
@@ -1536,7 +1587,7 @@ def main() -> int:
             if cname in cfg_cats:
                 print(f"[category] {cname} 0건 — 빈 페이지를 만들지 않습니다")
             continue
-        cat_sets.append((cname, cat_slug(cname), subset))
+        cat_sets.append((cname, cat_slug(cname), recent_first(subset)))
 
     cat_href_map = {cname: f"cat-{slug}.html" for cname, slug, _ in cat_sets}
     cat_urls = [u for u in cat_href_map.values()]
@@ -1644,7 +1695,7 @@ def main() -> int:
         sub_plats = sub_known + sub_malls
         cat_title = f"{cname} 핫딜 · 최저가 특가 — {site_name}"
         lead = seo["lead"]
-        cat_desc = (f"{cname} 핫딜 {len(subset)}건을 하락폭 큰 순으로 정리했습니다. {upd} 갱신. {lead}")[:155]
+        cat_desc = (f"{cname} 핫딜 {len(subset)}건을 최근 수집순으로 정리했습니다. {upd} 갱신. {lead}")[:155]
         cat_intro = (
             f'  <section class="catintro"><h2>{ESC(cname)} 특가 안내</h2>'
             f'<p>{ESC(lead)}</p>'
@@ -1657,6 +1708,7 @@ def main() -> int:
         sub_avg = round(sum(sub_drops) / len(sub_drops)) if sub_drops else 0
         sub_rocket = sum(1 for i in subset if i.get("rocket"))
         sub_manual = [i for i in subset if i.get("manual")]
+        h_sub = hero_pick(subset)
         cat_repl = dict(repl)
         cat_repl.update({
             # 홈의 전체 통계를 그대로 쓰면 카테고리 페이지에서 숫자가 어긋난다 → 이 페이지 기준으로 다시 계산
@@ -1677,7 +1729,7 @@ def main() -> int:
                                   breadcrumbs=[(f"{site_name} 홈", base), (f"{cname} 핫딜", cbase)]),
             "{{CARD_COUNT}}": f"{len(subset)}건",
             "{{COUNT}}": str(len(subset)),
-            "{{HERO}}": hero(subset[0]) if subset else "",
+            "{{HERO}}": hero(h_sub) if h_sub else "",
             "{{CARDS}}": "\n".join(card(i, eager=n < 8, hot=str(i.get("id")) in hot_ids) for n, i in enumerate(subset)) if subset else '<p class="empty">표시할 특가가 없습니다.</p>',
             "{{RANKS}}": "",
             "{{TICKER}}": tick,
