@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T13:14:05+09:00",
- "generated_at_label": "12.14 13:14",
+ "generated_at": "2026-12-14T13:27:21+09:00",
+ "generated_at_label": "12.14 13:27",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-14T07:13:16+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -281,7 +281,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T13:14:05+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -447,7 +447,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-14T12:43:08+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -657,7 +657,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-14T13:14:05+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -717,7 +717,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T06:02:10+09:00",
-   "last_seen": "2026-12-14T09:04:28+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -747,7 +747,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-14T07:13:16+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -897,7 +897,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-14T13:14:05+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1017,7 +1017,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-14T11:23:59+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1271,6 +1271,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-608cb69e0f6e",
+   "name": "[월튼키즈][15%+20%+3장이상4%]겨울신상 따뜻 기모 티셔츠/팬츠/상하복외 전품목 겨울등원룩 추천",
+   "price": 5870,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/2/2/3/8/3/xQpKK/292822383_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F292822383",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T13:27:21+09:00",
+   "history": [
+    [
+     "2026-12-14T13:27:21+09:00",
+     5870
+    ]
+   ],
+   "low": 5870,
+   "high": 5870,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-415946920d73",
    "name": "덴티스테 신제품 5종 체험팩 20g 5개 (화이트프로 3개 + 시트러스 후레쉬 20g 2개)",
    "price": 5900,
@@ -1377,7 +1407,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-14T04:46:56+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -1501,6 +1531,36 @@
    "history": [
     [
      "2026-12-14T13:14:05+09:00",
+     7310
+    ]
+   ],
+   "low": 7310,
+   "high": 7310,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-39ff159e7dab",
+   "name": "[카밀] 핸드크림 미니 30ml 3개입 기프트 세트(클래식,인텐시브,스위티)",
+   "price": 7310,
+   "base_price": 8300,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/8/8/2/2/1/pyrVP/9195288221_243138657_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9195288221%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T13:27:21+09:00",
+   "history": [
+    [
+     "2026-12-14T13:27:21+09:00",
      7310
     ]
    ],
@@ -1835,7 +1895,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T13:14:05+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1895,7 +1955,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T13:14:05+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2463,7 +2523,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T04:46:56+09:00",
-   "last_seen": "2026-12-14T09:28:10+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -2583,7 +2643,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T06:33:48+09:00",
-   "last_seen": "2026-12-14T11:23:59+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-14T06:02:10+09:00",
@@ -2622,6 +2682,36 @@
    ],
    "low": 9980,
    "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "가전",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T13:27:21+09:00",
+   "history": [
+    [
+     "2026-12-14T13:27:21+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2702,8 +2792,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T13:14:05+09:00",
+   "first_seen": "2026-12-14T13:27:21+09:00",
+   "last_seen": "2026-12-14T13:27:21+09:00",
    "history": [
     [
      "2026-12-14T13:14:05+09:00",
@@ -2742,96 +2832,6 @@
    ],
    "low": 12540,
    "high": 12540,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12812,
-   "base_price": 12812,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T11:23:59+09:00",
-   "last_seen": "2026-12-14T13:14:05+09:00",
-   "history": [
-    [
-     "2026-12-14T10:46:30+09:00",
-     12812
-    ]
-   ],
-   "low": 12812,
-   "high": 12812,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-15beccadb8bd",
-   "name": "[예스24 단독 최대 50%+10%] 어스본코리아 베스트 사운드북 특가! 우리 아기 오감발달 흰눈이 펑펑 겨울 사운드북/크리스마스 캐럴 영어 동요 사운드북/신간 백조의 호수 사운드북/동물 오케스트라 헨델 사운드북 외",
-   "price": 13300,
-   "base_price": 13300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/8/2/6/2/1/PmOwv/1876282621_244789930_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1876282621",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T11:23:59+09:00",
-   "history": [
-    [
-     "2026-12-14T11:23:59+09:00",
-     13300
-    ]
-   ],
-   "low": 13300,
-   "high": 13300,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b523d13a50f1",
-   "name": "청정원 로제파스타소스 600g, 3개 + 스파게티면 500g, 1개",
-   "price": 13900,
-   "base_price": 19900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6049134025/B.jpg?273196850",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6049134025%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T13:14:05+09:00",
-   "history": [
-    [
-     "2026-12-14T13:14:05+09:00",
-     13900
-    ]
-   ],
-   "low": 13900,
-   "high": 13900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
