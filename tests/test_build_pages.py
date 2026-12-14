@@ -362,13 +362,16 @@ def test_template_restores_url_state_before_first_apply():
 
 
 def test_template_hides_top3_only_in_default_view():
-    """기본 화면에서 TOP 3 중복을 빼고, 검색·필터를 걸면 다시 보여준다."""
+    """기본 화면에서 TOP 3 중복을 빼고, 검색·필터·'하락 폭' 정렬에서는 다시 보여준다."""
     tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
     assert 'id="ranks"' in tpl
     assert 'c.dataset.top3 === "1"' in tpl
     assert "plain && c.dataset.top3" in tpl, "검색·필터 시 TOP 3 상품이 목록에서 계속 빠짐"
     assert "isDefaultView()" in tpl
     assert "ranksSec.style.display" in tpl
+    # '하락 폭' 정렬에서는 내려간 상품을 보여줘야 한다(전부 TOP 3 에 가리면 목록이 0건 하락만 남음)
+    default = tpl.split("function isDefaultView(){", 1)[1].split("}", 1)[0]
+    assert 'state.sort !== "drop"' in default, "하락 폭 정렬에서도 TOP 3 상품이 빠짐"
 
 
 def test_default_sort_is_recent_collection():
@@ -380,7 +383,8 @@ def test_default_sort_is_recent_collection():
     assert 'data-sort="ts" aria-pressed="true"' in box, "기본 버튼이 눌린 상태가 아님"
     assert 'sort:"ts"' in tpl, "JS 기본 정렬이 ts 가 아님"
     assert 'state.sort !== "ts"' in tpl, "주소 기본값이 ts 가 아님(?sort=ts 가 붙거나 빠짐)"
-    assert 'state.sort !== "drop"' not in tpl
+    sync = tpl.split("function syncUrl(){", 1)[1].split("function readUrl", 1)[0]
+    assert 'state.sort !== "drop"' not in sync, "주소에 ?sort=drop 이 빠짐"
 
 
 def test_server_rendered_list_is_recent_first():

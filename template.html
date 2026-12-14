@@ -422,7 +422,11 @@ nav.cats .catlinks a:first-child::after{content:none}
   // 같은 상품이 두 번 보이지 않게 한다. 검색·필터를 걸면 TOP 3 섹션을 숨기고
   // 해당 상품도 조건에 맞으면 목록에 다시 보여준다.
   function isDefaultView(){
-    return state.filter === "all" && state.plat === "all" && state.prange === "all" && !state.q;
+    // '하락 폭' 정렬은 실제로 내려간 상품을 보려고 누르는 것이다. 이때 TOP 3 섹션에
+    // 오른 상품까지 목록에서 빼면 정작 내려간 상품이 전부 가려지고 하락 0원인
+    // 상품만 남는다 → '하락 폭' 정렬에서는 TOP 3 중복 제거를 하지 않는다(섹션은 숨김).
+    return state.filter === "all" && state.plat === "all" && state.prange === "all" && !state.q
+      && state.sort !== "drop";
   }
   function apply(){
     var shown = 0;
