@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T07:05:35+09:00",
- "generated_at_label": "12.15 07:05",
+ "generated_at": "2026-12-15T07:11:42+09:00",
+ "generated_at_label": "12.15 07:11",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 4,
-  "avg_drop": 49,
+  "drops": 3,
+  "avg_drop": 57,
   "min_price": 118,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-14T21:48:19+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -157,40 +157,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-b854ebe6a96b",
-   "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
-   "price": 5999,
-   "base_price": 32000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/19.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662426",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-14T22:14:42+09:00",
-   "history": [
-    [
-     "2026-12-11T06:22:24+09:00",
-     7999
-    ],
-    [
-     "2026-12-14T16:59:56+09:00",
-     5999
-    ]
-   ],
-   "low": 5999,
-   "high": 7999,
-   "drop": 2000,
-   "drop_pct": 25,
-   "best_price": true
-  },
-  {
    "id": "sdk-41e5ec4d3d0f",
    "name": "오리온 종합간식 (포장가방 색상 랜덤)",
    "price": 5999,
@@ -207,7 +173,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-14T18:49:09+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -301,7 +267,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-15T07:05:35+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -361,7 +327,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T07:05:35+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -539,7 +505,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T14:56:58+09:00",
-   "last_seen": "2026-12-15T03:57:01+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-14T14:55:11+09:00",
@@ -599,7 +565,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-14T21:48:19+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -967,7 +933,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T06:02:10+09:00",
-   "last_seen": "2026-12-15T07:02:34+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1001,7 +967,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-15T03:57:01+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1481,7 +1447,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-15T07:05:35+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2245,6 +2211,44 @@
    "best_price": true
   },
   {
+   "id": "sdk-b854ebe6a96b",
+   "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
+   "price": 7999,
+   "base_price": 32000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/19.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662426",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-12T04:27:26+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
+   "history": [
+    [
+     "2026-12-11T06:22:24+09:00",
+     7999
+    ],
+    [
+     "2026-12-14T16:59:56+09:00",
+     5999
+    ],
+    [
+     "2026-12-15T07:11:42+09:00",
+     7999
+    ]
+   ],
+   "low": 5999,
+   "high": 7999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
+  },
+  {
    "id": "sdk-77d2cf992034",
    "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
    "price": 7999,
@@ -2299,7 +2303,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T07:05:35+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2329,7 +2333,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T07:05:35+09:00",
+   "last_seen": "2026-12-15T07:11:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2821,6 +2825,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-450c53e6dae5",
+   "name": "(SIZE~6Y) 플레인 겨울 양말 3색세트",
+   "price": 9730,
+   "base_price": 12800,
+   "image": "https://cdn2.halfclub.com/cdn/product/A7364/P087937015/2_P087937015_basic_1791332790378.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F287730559",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T07:11:42+09:00",
+   "history": [
+    [
+     "2026-12-15T07:11:42+09:00",
+     9730
+    ]
+   ],
+   "low": 9730,
+   "high": 9730,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-66f637f354c4",
    "name": "[내일도착] 노티드 스마일 이뮨 멀티비타민 2박스+핫팩+쇼핑백",
    "price": 9900,
@@ -2838,36 +2872,6 @@
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
    "last_seen": "2026-12-13T18:19:08+09:00",
-   "history": [
-    [
-     "2026-12-13T02:33:02+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-34b07479097a",
-   "name": "켈로그 현미후레이크, 550g, 2개",
-   "price": 9900,
-   "base_price": 19960,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4299080127/B.webp?823026288",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4299080127%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-13T04:15:40+09:00",
-   "last_seen": "2026-12-13T19:55:30+09:00",
    "history": [
     [
      "2026-12-13T02:33:02+09:00",
