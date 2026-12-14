@@ -39,8 +39,23 @@
    "pinned": false,
    "memo": "제주 타이백 감귤 — 토스쇼핑 공유 특가",
    "ends_at": ""
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "일양약품 우리가족 멀티비타민 츄어블, 60정, 2개",
+   "url": "https://toss.shopping/_m/d475Yfp",
+   "price": 6500,
+   "base_price": 30000,
+   "original_price": null,
+   "image": "https://shopping.toss.im/live/temp/2026-09-23/710346bd-e4bc-4303-86ad-bc00c2e54660.png",
+   "category": "식품",
+   "pinned": false,
+   "memo": "일양약품 공식 · 내일 도착 · 무료배송 · 멀티비타민 1위 · 리뷰 4.7",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-12T11:57:07+09:00"
+ "updated_at": "2026-12-14T14:40:00+09:00"
 }
