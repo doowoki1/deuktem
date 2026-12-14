@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T18:03:23+09:00",
- "generated_at_label": "12.14 18:03",
+ "generated_at": "2026-12-14T18:09:02+09:00",
+ "generated_at_label": "12.14 18:09",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -87,7 +87,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-14T16:59:56+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -387,7 +387,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -643,7 +643,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -943,7 +943,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-14T16:58:10+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1003,7 +1003,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-14T13:14:05+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1153,7 +1153,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1332,8 +1332,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T15:34:34+09:00",
+   "first_seen": "2026-12-14T18:09:02+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -1453,7 +1453,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T14:55:11+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-14T13:27:21+09:00",
@@ -1573,7 +1573,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-10T12:45:45+09:00",
@@ -2031,7 +2031,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2091,7 +2091,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2179,7 +2179,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T16:58:10+09:00",
-   "last_seen": "2026-12-14T16:58:10+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2779,7 +2779,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T10:46:30+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
      "2026-12-14T07:13:16+09:00",
@@ -2823,31 +2823,31 @@
    "best_price": true
   },
   {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12812,
-   "base_price": 12812,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
+   "id": "sdk-6d16024f3110",
+   "name": "치킨 골라담기",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511",
+   "category": "식품",
    "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
+   "first_seen": "",
+   "last_seen": "2026-12-14T18:09:02+09:00",
    "history": [
     [
-     "2026-12-14T17:23:49+09:00",
-     12812
+     "2026-12-14T18:09:02+09:00",
+     10980
     ]
    ],
-   "low": 12812,
-   "high": 12812,
+   "low": 10980,
+   "high": 10980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
