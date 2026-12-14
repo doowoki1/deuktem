@@ -660,7 +660,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><p>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스 제휴 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준입니다.</p></div></div>
+<div class="topbar"><div class="wrap"><p><span>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스 제휴 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준입니다.</span></p></div></div>
 <main class="dwrap">
   <nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a></nav>
   <div class="dgrid">
@@ -746,7 +746,7 @@ def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><p>이 페이지는 종료된 특가를 보관한 페이지입니다. 표시 가격은 마지막으로 확인한 시점 기준입니다.</p></div></div>
+<div class="topbar"><div class="wrap"><p><span>이 페이지는 종료된 특가를 보관한 페이지입니다. 표시 가격은 마지막으로 확인한 시점 기준입니다.</span></p></div></div>
 <main class="dwrap">
   <nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a></nav>
   <div class="dgrid">
@@ -816,7 +816,7 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><p>이 페이지의 판매처 링크 중 일부는 <b>제휴 링크</b>이며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</p></div></div>
+<div class="topbar"><div class="wrap"><p><span>이 페이지의 판매처 링크 중 일부는 <b>제휴 링크</b>이며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</span></p></div></div>
 <main class="gd">
   <nav class="dcrumb"><a href="/">득템 홈</a> › 쇼핑 가이드</nav>
   <h1>핫딜·최저가 쇼핑 가이드 — 잘 사는 법</h1>
@@ -1330,7 +1330,7 @@ def _legal_page(title: str, desc: str, path: str, body: str, base: str, css: str
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><p>이 페이지는 <b>쿠팡파트너스 및 애드픽 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</p></div></div>
+<div class="topbar"><div class="wrap"><p><span>이 페이지는 <b>쿠팡파트너스 및 애드픽 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</span></p></div></div>
 <main class="lp">
   <nav class="dcrumbs"><a href="/">{ESC(site_name)} 홈</a> › {ESC(title)}</nav>
   <h1>{ESC(title)}</h1>
