@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-14T16:58:10+09:00",
- "generated_at_label": "12.14 16:58",
+ "generated_at": "2026-12-14T16:59:56+09:00",
+ "generated_at_label": "12.14 16:59",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 3,
-  "avg_drop": 63,
-  "min_price": 111,
+  "drops": 4,
+  "avg_drop": 54,
+  "min_price": 112,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
  "items": [
   {
    "id": "sdk-b2c735e56c8a",
    "name": "팔도 아리 모던 누들 트러플불고기 130g",
-   "price": 111,
-   "base_price": 111,
+   "price": 112,
+   "base_price": 112,
    "image": "https://eyoumall.godohosting.com/pages/asu/261130/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662017",
    "category": "식품",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-14T13:27:21+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -58,11 +58,15 @@
     [
      "2026-12-14T02:34:03+09:00",
      111
+    ],
+    [
+     "2026-12-14T16:59:56+09:00",
+     112
     ]
    ],
    "low": 100,
    "high": 699,
-   "drop": 588,
+   "drop": 587,
    "drop_pct": 84,
    "best_price": false
   },
@@ -83,7 +87,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-14T14:47:52+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -176,6 +180,40 @@
    "high": 2999,
    "drop": 1000,
    "drop_pct": 33,
+   "best_price": true
+  },
+  {
+   "id": "sdk-b854ebe6a96b",
+   "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
+   "price": 5999,
+   "base_price": 32000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/19.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662426",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-12T04:27:26+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
+   "history": [
+    [
+     "2026-12-11T06:22:24+09:00",
+     7999
+    ],
+    [
+     "2026-12-14T16:59:56+09:00",
+     5999
+    ]
+   ],
+   "low": 5999,
+   "high": 7999,
+   "drop": 2000,
+   "drop_pct": 25,
    "best_price": true
   },
   {
@@ -315,7 +353,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T16:58:10+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -451,7 +489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T14:56:58+09:00",
-   "last_seen": "2026-12-14T16:58:10+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
    "history": [
     [
      "2026-12-14T14:55:11+09:00",
@@ -555,6 +593,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-2dcbaaa8754b",
+   "name": "다담 양념 골라담기",
+   "price": 2550,
+   "base_price": 2550,
+   "image": "https://img.cjthemarket.com/images/file/product/336/20260318112213539.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002552",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T16:59:56+09:00",
+   "history": [
+    [
+     "2026-12-14T16:59:56+09:00",
+     2550
+    ]
+   ],
+   "low": 2550,
+   "high": 2550,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-d2b56e681974",
    "name": "냉장 한우 국거리 100g (12개이상구매시 한우사골/반골/잡뼈 2kg 랜덤증정)",
    "price": 2599,
@@ -635,6 +703,36 @@
    "history": [
     [
      "2026-12-09T08:05:03+09:00",
+     2810
+    ]
+   ],
+   "low": 2810,
+   "high": 2810,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-5f0a92a3d29f",
+   "name": "요리재료 골라담기",
+   "price": 2810,
+   "base_price": 2810,
+   "image": "https://img.cjthemarket.com/images/file/product/139/20260708181533369.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005639",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T16:59:56+09:00",
+   "history": [
+    [
+     "2026-12-14T16:59:56+09:00",
      2810
     ]
    ],
@@ -751,7 +849,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T06:02:10+09:00",
-   "last_seen": "2026-12-14T14:47:52+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1321,7 +1419,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-14T15:34:34+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1425,6 +1523,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-d27a5f3b8718",
+   "name": "인디고 2027년 탁상 벽걸이 달력 데스크캘린더 음력 절기 대형 스케줄러 모음전",
+   "price": 6160,
+   "base_price": 8800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/7/4/5/9/1/PqHDp/9521674591_243104207_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9521674591%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-14T16:59:56+09:00",
+   "history": [
+    [
+     "2026-12-14T16:59:56+09:00",
+     6160
+    ]
+   ],
+   "low": 6160,
+   "high": 6160,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-fe891331fd30",
    "name": "[다향] 훈제슬라이스오리 (200gX3개)",
    "price": 6999,
@@ -1501,7 +1629,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T08:15:18+09:00",
-   "last_seen": "2026-12-14T16:58:10+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
    "history": [
     [
      "2026-12-12T05:47:38+09:00",
@@ -1913,36 +2041,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-b854ebe6a96b",
-   "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
-   "price": 7999,
-   "base_price": 32000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/19.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662426",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-14T09:28:10+09:00",
-   "history": [
-    [
-     "2026-12-11T06:22:24+09:00",
-     7999
-    ]
-   ],
-   "low": 7999,
-   "high": 7999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "reco-2f7bb6fb05d8",
    "name": "해운대 블루라인파크 스카이캡슐 / 해변열차 탑승권",
    "price": 8000,
@@ -1959,7 +2057,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T16:58:10+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2019,7 +2117,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-14T16:58:10+09:00",
+   "last_seen": "2026-12-14T16:59:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2746,96 +2844,6 @@
    ],
    "low": 9999,
    "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1d63e67d05b7",
-   "name": "불스원 레인OK 빗물 발수 와이퍼 (운전석*조수석)",
-   "price": 10600,
-   "base_price": 15140,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/3/9/7/2/5/prefv/2570739725_245046992.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2570739725%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T10:46:30+09:00",
-   "last_seen": "2026-12-14T10:46:30+09:00",
-   "history": [
-    [
-     "2026-12-14T09:04:28+09:00",
-     10600
-    ]
-   ],
-   "low": 10600,
-   "high": 10600,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-7a803333e877",
-   "name": "켈로그 아몬드 푸레이크 컵시리얼 40g, 12개",
-   "price": 10900,
-   "base_price": 25200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4922649534/B.webp?638868714",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4922649534%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T15:34:34+09:00",
-   "history": [
-    [
-     "2026-12-14T15:34:34+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b9aee498e16a",
-   "name": "이지와이드팬츠",
-   "price": 11700,
-   "base_price": 46900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A6029/P436849147/2_P436849147_basic_1788412418983.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F436849147",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T16:58:10+09:00",
-   "history": [
-    [
-     "2026-12-14T16:58:10+09:00",
-     11700
-    ]
-   ],
-   "low": 11700,
-   "high": 11700,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
