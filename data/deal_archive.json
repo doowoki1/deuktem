@@ -334,7 +334,7 @@
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8680476175"
  },
  "deal-488804e9f895.html": {
-  "category": "패션",
+  "category": "식품",
   "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/22.jpg",
   "last_seen": "2026-12-15T12:13:36+09:00",
   "name": "오리온 종합간식 (포장가방 색상 랜덤)",
@@ -588,6 +588,7 @@
  },
  "deal-8236e540fe3a.html": {
   "category": "식품",
+  "ended_at": "2026-12-15T14:14:20+09:00",
   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/24/11/3/b8488f0d-9ea2-4b22-a430-7cccd5da01e3.png",
   "last_seen": "2026-12-15T14:14:20+09:00",
   "name": "이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개",
@@ -606,6 +607,7 @@
  },
  "deal-847623088f3f.html": {
   "category": "생활",
+  "ended_at": "2026-12-15T14:14:20+09:00",
   "image": "https://shopping.toss.im/live/temp/2026-09-29/9b5e3e9b-dc3e-46f1-a42d-ca427024dae7.jpeg",
   "last_seen": "2026-12-15T14:14:20+09:00",
   "name": "로로보아 내열 유리용기 6종, 정사각, 320ml, 3개 + 직사각, 400ml, 3개, 1세트",

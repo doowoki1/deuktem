@@ -10,6 +10,8 @@ API 가 카테고리를 주지 않는 곳도 있다. 화면·카테고리 페이
 """
 from __future__ import annotations
 
+import re
+
 CANON: tuple[str, ...] = ("식품", "뷰티", "패션", "디지털", "생활", "여행", "기타")
 
 # 다른 표기 → 정식 이름. '가전'은 2026-12 부터 '디지털' 하나로 통일했다.
@@ -141,12 +143,24 @@ _MAP: dict[str, str] = {k: v for k, v in KEYWORDS}
 _KEYS: tuple[str, ...] = tuple(sorted(_MAP, key=len, reverse=True))
 
 
+# 괄호 안은 대개 포장·옵션·증정 설명이라 카테고리를 정할 때 쓰지 않는다.
+# (예: '오리온 종합간식 (포장가방 색상 랜덤)' 이 '가방' 때문에 패션으로 잡혔다)
+_BRACKETED = re.compile(r"[\(\[\{（【][^\)\]\}）】]*[\)\]\}）】]")
+
+
+def _outside_brackets(text: str) -> str:
+    return _BRACKETED.sub(" ", text)
+
+
 def category_of(name: str, mall_name: str = "") -> str:
     """상품명(과 몰 이름)으로 카테고리 추정. 못 찾으면 '기타'."""
     low = str(name or "").lower()
-    for k in _KEYS:
-        if k in low:
-            return _MAP[k]
+    # 괄호 밖 상품명을 먼저 보고, 거기서 못 찾을 때만 괄호 안까지 본다.
+    # 포장·증정 문구('(포장가방 랜덤)')가 상품 종류를 가로채지 않게 한다.
+    for text in (_outside_brackets(low), low):
+        for k in _KEYS:
+            if k in text:
+                return _MAP[k]
     mall = str(mall_name or "").lower()
     for k in _KEYS:
         if k in mall:

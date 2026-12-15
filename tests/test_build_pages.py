@@ -544,6 +544,23 @@ def test_hero_skips_price_unknown_items():
     assert "가격은 판매처에서 확인" not in html and "6,999원" in html
 
 
+def test_mobile_category_nav_wraps_instead_of_clipping():
+    """384~390px 폰에서 상단 카테고리(디지털·기타)가 화면 밖으로 밀리던 문제.
+
+    좁은 화면에서는 두 줄로 접어 모든 카테고리가 보이게 하고,
+    카테고리 알약 높이(30px)와 좌우 여백으로 sticky 헤더가 지나치게 높아지지 않게 한다.
+    """
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    m = re.search(r"@media\(max-width:720px\)\{(.*?)\n\}", tpl, re.S)
+    assert m, "모바일 카테고리 내비 규칙이 없음"
+    block = m.group(1)
+    assert "nav.cats .wrap" in block and "flex-wrap:wrap" in block, block
+    assert "height:auto" in block and "overflow:visible" in block, "49px 고정 높이·가로 스크롤이 남음"
+    assert "nav.cats a" in block and "height:30px" in block, "카테고리 알약 높이 규칙이 없음"
+    # 가로 스크롤로 숨기던 방식을 쓰지 않는다
+    assert "nav.cats .wrap::-webkit-scrollbar" not in block
+
+
 if __name__ == "__main__":
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for fn in fns:
