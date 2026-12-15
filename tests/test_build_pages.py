@@ -4,6 +4,7 @@
 
 2026-12 감사(review.md)에서 나온 버그가 다시 생기지 않게 고정하는 테스트.
 """
+import json
 import re
 import sys
 from datetime import datetime, timedelta, timezone
@@ -141,6 +142,93 @@ def test_category_pages_have_unique_h1_and_faq():
     assert len(set(leads.values())) == len(leads), "카테고리 소개 문구가 중복됨"
     faqs = {c: tuple(build.cat_seo(c)["faq"]) for c in categories.CANON}
     assert len(set(faqs.values())) == len(faqs), "카테고리 FAQ 가 중복됨"
+
+
+def _zero() -> dict:
+    """수집 시점에 판매처 가격이 확인되지 않은(0원) 상품."""
+    it = _fruit()
+    it.update({"id": "sdk-zero", "name": "블루나 본 퓨어 저자극 물티슈 캡형",
+               "price": 0, "base_price": 0, "low": 0, "high": 0, "history": [],
+               "url": "https://link.coupang.com/a/zero"})
+    return it
+
+
+def _ld_nodes(text: str) -> list[dict]:
+    """HTML 또는 JSON-LD 문자열 안의 모든 객체 노드를 평탄하게 모은다."""
+    blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)
+    if not blocks and text.lstrip().startswith("{"):
+        blocks = [text]      # JSON-LD 문자열을 그대로 넘긴 경우
+    out: list[dict] = []
+
+    def walk(n):
+        if isinstance(n, dict):
+            out.append(n)
+            for v in n.values():
+                walk(v)
+        elif isinstance(n, list):
+            for v in n:
+                walk(v)
+
+    for b in blocks:
+        walk(json.loads(b))
+    return out
+
+
+def _product_nodes(text: str) -> list[dict]:
+    return [n for n in _ld_nodes(text) if n.get("@type") == "Product"]
+
+
+def test_jsonld_list_skips_price_unknown_items_and_positions_stay_continuous():
+    """Search Console: offers·review·aggregateRating 이 없는 Product 는 오류.
+
+    0원 상품이 ItemList 에 offers 없이 들어가 오류가 나던 문제를 고정한다.
+    """
+    _setup()
+    build.DEAL_MAP[str(_zero()["id"])] = build.deal_slug(_zero())
+    base = "https://deuk-tem.co.kr/"
+    for items in ([_zero()], [_fruit(), _zero()], [_zero(), _fruit()]):
+        ld = build.jsonld(items, base + "cat-식품.html", "식품 핫딜", faq=[("q", "a")],
+                          breadcrumbs=[("득템 홈", base), ("식품 핫딜", base + "cat-식품.html")])
+        for node in _product_nodes(ld):
+            assert "offers" in node or "review" in node or "aggregateRating" in node, node
+            assert str(node.get("name")) != _zero()["name"], "0원 상품이 Product 로 남음"
+        lists = [n for n in _ld_nodes(ld) if n.get("@type") == "ItemList"]
+        # 0원뿐인 목록은 빈 ItemList 를 만들지 않는다
+        if all(build.to_int(i.get("price")) <= 0 for i in items):
+            assert not lists, lists
+            continue
+        assert lists, "가격이 있는 상품이 있는데 ItemList 가 없음"
+        rows = lists[0]["itemListElement"]
+        assert [r["position"] for r in rows] == list(range(1, len(rows) + 1)), rows
+        assert lists[0]["numberOfItems"] == len(rows)
+        for r in rows:
+            assert "offers" in r["item"], r
+            assert str(r["item"].get("url") or "").startswith(("http://", "https://"))
+
+
+def test_deal_page_price_unknown_has_no_product_schema():
+    """0원 상세 페이지에는 Product 를 빼고 BreadcrumbList 만 남긴다."""
+    _setup()
+    build.DEAL_MAP[str(_zero()["id"])] = build.deal_slug(_zero())
+    base = "https://deuk-tem.co.kr/"
+    html = build.deal_page(_zero(), base, "", NOW, "득템", "식품", "cat-식품.html")
+    assert not _product_nodes(html), "0원 상세 페이지에 Product 스키마가 남음"
+    assert any(n.get("@type") == "BreadcrumbList" for n in _ld_nodes(html))
+    # 가격이 있는 상품은 그대로 Product + offers
+    priced = build.deal_page(_fruit(), base, "", NOW, "득템", "식품", "cat-식품.html")
+    nodes = _product_nodes(priced)
+    assert len(nodes) == 1 and "offers" in nodes[0]
+
+
+def test_built_pages_have_no_product_without_offers():
+    """빌드된 docs/*.html 전체에서 offers 없는 Product 가 0건인지 확인."""
+    docs = Path(__file__).resolve().parents[1] / "docs"
+    bad = []
+    for p in sorted(docs.glob("*.html")):
+        for node in _product_nodes(p.read_text(encoding="utf-8")):
+            if not ({"offers", "review", "aggregateRating"} & set(node)):
+                bad.append((p.name, str(node.get("name"))[:40]))
+    assert not bad, bad[:10]
 
 
 def test_deal_page_has_breadcrumb_and_no_commission():

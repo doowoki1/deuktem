@@ -723,16 +723,20 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     low = to_int(item.get("low")) or price
     high = to_int(item.get("high")) or to_int(item.get("base_price")) or price
     chg = change_badge(item)
-    product_ld: dict = {"@type": "Product", "name": name, "url": canon}
-    if og_img.startswith("https://"):
-        product_ld["image"] = [og_img]
+    # Search Console: offers/review/aggregateRating 이 없는 Product 는 오류다.
+    # 가격 미상(0원) 상품은 Product 스키마를 넣지 않고 BreadcrumbList 만 내보낸다.
+    ld_nodes: list[dict] = []
     if price > 0:
+        product_ld: dict = {"@type": "Product", "name": name, "url": canon}
+        if og_img.startswith("https://"):
+            product_ld["image"] = [og_img]
         product_ld["offers"] = {"@type": "Offer", "price": str(price), "priceCurrency": "KRW",
                                 "availability": "https://schema.org/InStock", "url": url}
-    ld = {"@context": "https://schema.org",
-          "@graph": [product_ld, _breadcrumb_ld(base, [(site_name + " 홈", base),
-                                                       (f"{cat_name} 핫딜", base + cat_href if cat_href else ""),
-                                                       (short, canon)])]}
+        ld_nodes.append(product_ld)
+    ld_nodes.append(_breadcrumb_ld(base, [(site_name + " 홈", base),
+                                          (f"{cat_name} 핫딜", base + cat_href if cat_href else ""),
+                                          (short, canon)]))
+    ld = {"@context": "https://schema.org", "@graph": ld_nodes}
     ld_s = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     orig = to_int(item.get("original_price")) or (to_int(item.get("base_price")) if item.get("source") == "adpick_sdk" else 0)
     if price <= 0:
@@ -1339,9 +1343,14 @@ def jsonld(items: list[dict], base: str, title: str, faq: list | None = None,
            breadcrumbs: list[tuple[str, str]] | None = None) -> str:
     """검색엔진용 구조화 데이터(WebSite + ItemList). 상위 30건만 넣어 페이지 크기를 줄인다."""
     rows = []
-    for n, it in enumerate(items[:30], 1):
+    # Search Console 은 offers/review/aggregateRating 이 없는 Product 를 오류로 본다.
+    # 가격 미상(0원) 상품이나 판매처 URL 이 없는 상품은 목록에서 빼고,
+    # 남은 상품의 position 을 1부터 연속으로 다시 매긴다.
+    for it in items[:30]:
         price = to_int(it.get("price"))
         url = str(it.get("url") or "")
+        if price <= 0 or not url.startswith(("http://", "https://")):
+            continue
         dslug = DEAL_MAP.get(str(it.get("id") or ""))
         # 카테고리 페이지에서는 base 가 '…/cat-식품.html' 이므로 그대로 이어 붙이면
         # 'cat-식품.htmldeal-…' 처럼 깨진다 → 사이트 루트 기준으로 합친다.
@@ -1350,18 +1359,20 @@ def jsonld(items: list[dict], base: str, title: str, faq: list | None = None,
         image = str(it.get("image") or "")
         if image.startswith("https://"):
             node["image"] = image
-        if price > 0 and url.startswith(("http://", "https://")):
-            node["offers"] = {
-                "@type": "Offer", "price": str(price), "priceCurrency": "KRW",
-                "availability": "https://schema.org/InStock", "url": url,
-            }
-        rows.append({"@type": "ListItem", "position": n, "item": node})
+        node["offers"] = {
+            "@type": "Offer", "price": str(price), "priceCurrency": "KRW",
+            "availability": "https://schema.org/InStock", "url": url,
+        }
+        rows.append({"@type": "ListItem", "position": len(rows) + 1, "item": node})
+    ld_nodes: list[dict] = [
+        {"@type": "WebSite", "name": title.split(" — ")[0], "url": base, "inLanguage": "ko-KR"},
+    ]
+    if rows:
+        ld_nodes.append({"@type": "ItemList", "name": title, "numberOfItems": len(rows),
+                         "itemListElement": rows})
     ld = {
         "@context": "https://schema.org",
-        "@graph": [
-            {"@type": "WebSite", "name": title.split(" — ")[0], "url": base, "inLanguage": "ko-KR"},
-            {"@type": "ItemList", "name": title, "numberOfItems": len(items), "itemListElement": rows},
-        ] + ([{"@type": "FAQPage", "mainEntity": [
+        "@graph": ld_nodes + ([{"@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                 for q, a in faq
             ]}] if faq else [])
