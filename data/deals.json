@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T23:56:00+09:00",
- "generated_at_label": "12.15 23:56",
+ "generated_at": "2026-12-16T00:13:06+09:00",
+ "generated_at_label": "12.16 00:13",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -177,7 +177,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T11:53:02+09:00",
-   "last_seen": "2026-12-15T20:11:43+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-13T09:13:06+09:00",
@@ -245,7 +245,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T23:56:00+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -427,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T23:56:00+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -609,7 +609,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T14:56:58+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-14T14:55:11+09:00",
@@ -669,7 +669,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T19:52:36+09:00",
-   "last_seen": "2026-12-15T19:52:36+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-15T18:36:54+09:00",
@@ -879,7 +879,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-15T23:56:00+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1007,7 +1007,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-15T22:00:20+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1311,7 +1311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-15T22:00:20+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1581,7 +1581,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-15T23:56:00+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -1671,7 +1671,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-05T12:03:42+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-05T08:58:27+09:00",
@@ -1800,36 +1800,6 @@
    ],
    "low": 5870,
    "high": 5870,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8c5fdff58607",
-   "name": "덴티스테 신제품 5종 체험팩 20g 5개 (화이트프로 3개 + 시트러스 후레쉬 20g 2개)",
-   "price": 5900,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/0/4/9/8/4/CeIkP/9149504984_244955246_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9149504984",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T00:12:17+09:00",
-   "last_seen": "2026-12-14T00:12:17+09:00",
-   "history": [
-    [
-     "2026-12-13T22:26:45+09:00",
-     5900
-    ]
-   ],
-   "low": 5900,
-   "high": 5900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2557,7 +2527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T23:56:00+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2617,7 +2587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T23:56:00+09:00",
-   "last_seen": "2026-12-15T23:56:00+09:00",
+   "last_seen": "2026-12-16T00:13:06+09:00",
    "history": [
     [
      "2026-12-15T16:14:27+09:00",
@@ -2686,36 +2656,6 @@
    ],
    "low": 8780,
    "high": 8780,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4789d07c8291",
-   "name": "켈로그 콘푸레이크, 530g, 2개",
-   "price": 8900,
-   "base_price": 13360,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5853714495/B.jpg?743788904",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2Fpa%2F5853714495%3Fpmode%3Dmango%26smode%3Ddetail%26tmg_tp%3D1736550935347316%26tmg_sruid%3D",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T00:12:17+09:00",
-   "history": [
-    [
-     "2026-12-14T00:12:17+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2866,6 +2806,66 @@
    ],
    "low": 9290,
    "high": 9290,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2e322f536e6c",
+   "name": "[품질보장] 100% 국내산 깻잎 사용! 전라도 손맛 깻잎김치 500g",
+   "price": 9500,
+   "base_price": 10320,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7969686471/B.webp?877328346",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7969686471",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T00:13:06+09:00",
+   "history": [
+    [
+     "2026-12-16T00:13:06+09:00",
+     9500
+    ]
+   ],
+   "low": 9500,
+   "high": 9500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1fb8590c84b1",
+   "name": "(30%sale) BYC 외 내복/내의/세트/타이즈/여성/여자/팬티/남성/남자/속바지/아동/파자마/런닝/잠옷/속옷",
+   "price": 9730,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/5/0/9/3/5/zJqyC/13150935_244233218_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F13150935",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T00:13:06+09:00",
+   "history": [
+    [
+     "2026-12-16T00:13:06+09:00",
+     9730
+    ]
+   ],
+   "low": 9730,
+   "high": 9730,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
