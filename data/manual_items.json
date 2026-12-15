@@ -228,8 +228,23 @@
    "memo": "냉동 밀떡+분말소스 1인분 7팩 · 정가 12,970원(15%) · 팩당 1,557원 · 떡볶이/떡국 베스트 1위·평점 4.7(리뷰 27,821) · 11번가 타임딜(잔여 932개) · 11톡친구 500원 쿠폰 시 10,400원 · 무료배송 롯데택배·내일(12/17) 도착 · 뽐뿌 조회 7,046",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "노랑 곱빼기 왕 떡갈비, 160g, 5봉",
+   "url": "https://toss.shopping/_m/9rkmeCja",
+   "price": 9900,
+   "base_price": 19900,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "냉동 떡갈비 160g×5봉, 총 800g · 정가 19,900원(50% 할인) · 12/16 토스쇼핑 특가 · 판매자 사이다마트(베스트판매자) · 무료배송·내일 도착 · 평점 4.6(리뷰 10,594) · 떡갈비 2위 · 100g당 1,238원",
+   "image": "https://shopping.toss.im/955d5c28-ce13-4baa-9f0a-f06de476fcc0.jpg",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-16T07:03:25+09:00"
+ "updated_at": "2026-12-16T07:50:00+09:00"
 }
