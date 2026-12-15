@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T09:16:27+09:00",
- "generated_at_label": "12.15 09:16",
+ "generated_at": "2026-12-15T09:44:23+09:00",
+ "generated_at_label": "12.15 09:44",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 3,
-  "avg_drop": 57,
+  "drops": 4,
+  "avg_drop": 43,
   "min_price": 118,
   "cheapest": "팔도 아리 모던 누들 트러플불고기 130g"
  },
@@ -91,7 +91,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-15T03:24:52+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -191,6 +191,68 @@
    "best_price": true
   },
   {
+   "id": "reco-186b6055a2e6",
+   "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
+   "price": 8190,
+   "base_price": 8190,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
+   "history": [
+    [
+     "2026-12-09T12:33:32+09:00",
+     8206
+    ],
+    [
+     "2026-12-10T11:33:31+09:00",
+     8184
+    ],
+    [
+     "2026-12-11T12:43:52+09:00",
+     8242
+    ],
+    [
+     "2026-12-12T09:27:21+09:00",
+     8215
+    ],
+    [
+     "2026-12-12T10:24:06+09:00",
+     8242
+    ],
+    [
+     "2026-12-12T12:32:10+09:00",
+     8215
+    ],
+    [
+     "2026-12-13T11:19:48+09:00",
+     8212
+    ],
+    [
+     "2026-12-14T11:23:59+09:00",
+     8213
+    ],
+    [
+     "2026-12-15T09:44:23+09:00",
+     8190
+    ]
+   ],
+   "low": 8184,
+   "high": 8242,
+   "drop": 52,
+   "drop_pct": 1,
+   "best_price": false
+  },
+  {
    "id": "sdk-a9c2b991b0db",
    "name": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)",
    "price": 134,
@@ -267,7 +329,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-15T07:11:42+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -327,7 +389,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T09:16:27+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -539,7 +601,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-15T00:30:14+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -629,7 +691,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-15T03:24:52+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -847,7 +909,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-15T03:24:52+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1091,10 +1153,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T05:52:03+09:00",
-   "last_seen": "2026-12-15T09:16:27+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-15T03:24:52+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-edd786fb0352",
+   "name": "락토리움 프로바이오틱스 생유산균 2g X 50포",
+   "price": 3999,
+   "base_price": 59600,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/23.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663434",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T09:44:23+09:00",
+   "history": [
+    [
+     "2026-12-15T09:44:23+09:00",
      3999
     ]
    ],
@@ -1180,8 +1272,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T14:09:09+09:00",
+   "first_seen": "2026-12-15T09:44:23+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-14T14:09:09+09:00",
@@ -1391,7 +1483,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-15T07:11:42+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -1511,7 +1603,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-15T09:16:27+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2051,7 +2143,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-15T03:57:01+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2277,7 +2369,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T09:16:27+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2289,64 +2381,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
-  },
-  {
-   "id": "reco-186b6055a2e6",
-   "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8213,
-   "base_price": 8213,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T09:16:27+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     8206
-    ],
-    [
-     "2026-12-10T11:33:31+09:00",
-     8184
-    ],
-    [
-     "2026-12-11T12:43:52+09:00",
-     8242
-    ],
-    [
-     "2026-12-12T09:27:21+09:00",
-     8215
-    ],
-    [
-     "2026-12-12T10:24:06+09:00",
-     8242
-    ],
-    [
-     "2026-12-12T12:32:10+09:00",
-     8215
-    ],
-    [
-     "2026-12-13T11:19:48+09:00",
-     8212
-    ],
-    [
-     "2026-12-14T11:23:59+09:00",
-     8213
-    ]
-   ],
-   "low": 8184,
-   "high": 8242,
-   "drop": 29,
-   "drop_pct": 0,
-   "best_price": false
   },
   {
    "id": "sdk-ccbd609ef9b6",
@@ -2425,7 +2459,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T16:58:10+09:00",
-   "last_seen": "2026-12-15T05:27:43+09:00",
+   "last_seen": "2026-12-15T09:44:23+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2854,36 +2888,6 @@
    ],
    "low": 9999,
    "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-fab7a1e39624",
-   "name": "도브 뷰티너리싱 바디워시 1L 2개+샤워볼",
-   "price": 11900,
-   "base_price": 14000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/6/6/9/7/0/fkADo/9000566970_244893446_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9000566970",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-15T09:16:27+09:00",
-   "history": [
-    [
-     "2026-12-15T09:16:27+09:00",
-     11900
-    ]
-   ],
-   "low": 11900,
-   "high": 11900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
