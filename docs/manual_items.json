@@ -172,8 +172,36 @@
    "memo": "사리곰탕면 5입×2 + 멸치칼국수 5입×2(총 20봉) · G마켓 쿠폰가(기존가 23,900원) · 봉당 825원 · 평점 4.7 상품평 2,368 · 무료배송(1.5만원 이상)·내일(12/16) 도착보장 · 뽐뿌 조회 564",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "스케쳐스 남녀 아치핏 스케치 에어 슬립인스 워킹화 4종",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4908813406",
+   "price": 79470,
+   "base_price": 109000,
+   "image": "https://gdimg.gmarket.co.kr/4908813406/still/600",
+   "category": "패션",
+   "pinned": false,
+   "memo": "아치핏 스케치 에어 슬립인스 4가지 색상 · 기존가 109,000원 · 신세계백화점(센텀점) 판매 · 어제보다 5,490원 인하 · 평점 5.0(상품평 4) · 무료배송(CJ택배)·내일(12/16) 출발·12/17 도착 · 30일 내 가장 낮은 가격 · 뽐뿌 조회 2,007",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "옥션",
+   "name": "임성근 조리기능장 특 도가니탕 800g, 9팩",
+   "url": "https://linkmoa.kr/click.php?m=auction&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DF716305918",
+   "price": 23910,
+   "base_price": 29900,
+   "image": "https://image.auction.co.kr/itemimage/5a/f6/5e/5af65ed876.jpg",
+   "category": "식품",
+   "pinned": false,
+   "memo": "800g×9팩(총 7.2kg) · 쿠폰 적용가(원가 29,900원) · 팩당 2,657원 · 실온보관 레토르트 · 롯데TV홈쇼핑 판매 · 평점 4.6(구매후기 61)·누적 333개 판매 · 무료배송(롯데국제특송)·내일(12/16) 출발·12/17 도착 · 뽐뿌 조회 1,170",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-15T11:58:12+09:00"
+ "updated_at": "2026-12-15T16:59:45+09:00"
 }

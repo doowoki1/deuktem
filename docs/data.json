@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T16:14:27+09:00",
- "generated_at_label": "12.15 16:14",
+ "generated_at": "2026-12-15T17:00:33+09:00",
+ "generated_at_label": "12.15 17:00",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -245,7 +245,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-15T17:00:33+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -367,7 +367,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-15T13:42:29+09:00",
+   "last_seen": "2026-12-15T17:00:33+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -427,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-15T17:00:33+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -669,7 +669,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-15T17:00:33+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1161,7 +1161,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-15T12:13:36+09:00",
+   "last_seen": "2026-12-15T17:00:33+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1461,7 +1461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-15T09:16:27+09:00",
+   "last_seen": "2026-12-15T17:00:33+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1701,7 +1701,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T11:58:38+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-15T17:00:33+09:00",
    "history": [
     [
      "2026-12-15T05:27:43+09:00",
@@ -1740,36 +1740,6 @@
    ],
    "low": 5870,
    "high": 5870,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-415946920d73",
-   "name": "덴티스테 신제품 5종 체험팩 20g 5개 (화이트프로 3개 + 시트러스 후레쉬 20g 2개)",
-   "price": 5900,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/0/4/9/8/4/CeIkP/9149504984_244955246_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9149504984%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-13T16:31:40+09:00",
-   "history": [
-    [
-     "2026-12-13T16:31:40+09:00",
-     5900
-    ]
-   ],
-   "low": 5900,
-   "high": 5900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1920,6 +1890,36 @@
    ],
    "low": 6900,
    "high": 6900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-22dc8f29da96",
+   "name": "[~35%][맨시티/토트넘/아스널 외]FW 단독 최대혜택전 긴팔티셔츠/맨투맨/후드/팬츠/가방/모자/ACC 외",
+   "price": 6930,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/2/9/9/2/7/3/UoQRA/9546299273_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9546299273%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T17:00:33+09:00",
+   "history": [
+    [
+     "2026-12-15T17:00:33+09:00",
+     6930
+    ]
+   ],
+   "low": 6930,
+   "high": 6930,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2285,36 +2285,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-59d7dee5cf5e",
-   "name": "신지모루 갤럭시s26 보호필름 강화유리 액정 사생활보호 필름 s25/s24/s23/s22 울트라 플러스 아이폰 17/16/15/14 프로 맥스 미니",
-   "price": 7900,
-   "base_price": 9000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/4/2/9/7/9/iooVL/2818542979_245067582_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2818542979",
-   "category": "디지털",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-13T11:53:02+09:00",
-   "last_seen": "2026-12-13T16:46:28+09:00",
-   "history": [
-    [
-     "2026-12-13T09:34:40+09:00",
-     7900
-    ]
-   ],
-   "low": 7900,
-   "high": 7900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-60db4f2f350b",
    "name": "[체험딜] 덴트릭스 잇몸플러스치약 (휴대용) 60g 3개",
    "price": 7900,
@@ -2467,7 +2437,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-15T17:00:33+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2596,36 +2566,6 @@
    ],
    "low": 8780,
    "high": 8780,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-85136b515183",
-   "name": "호올스 스틱 27.9g 20개(스트로베리)",
-   "price": 8880,
-   "base_price": 11100,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/0/3/3/5/4/ZnlAp/9006203354_245064818_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9006203354%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-13T11:19:48+09:00",
-   "last_seen": "2026-12-13T16:46:28+09:00",
-   "history": [
-    [
-     "2026-12-13T08:28:55+09:00",
-     8880
-    ]
-   ],
-   "low": 8880,
-   "high": 8880,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2896,6 +2836,66 @@
    ],
    "low": 9500,
    "high": 9500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-03a9f0d93a73",
+   "name": "고메 크리스피 너겟 450g  SSG.COM",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://sitem.ssgcdn.com/48/11/88/item/1000017881148_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000017881148%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T17:00:33+09:00",
+   "history": [
+    [
+     "2026-12-15T17:00:33+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-9533b92a4405",
+   "name": "인디고 2027 다이어리 먼슬리 위클리 데일리 만년 스케줄러 모음전",
+   "price": 11550,
+   "base_price": 16500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/0/6/0/9/9/6/SOiro/9662060996_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9662060996",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T17:00:33+09:00",
+   "history": [
+    [
+     "2026-12-15T17:00:33+09:00",
+     11550
+    ]
+   ],
+   "low": 11550,
+   "high": 11550,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
