@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T18:05:02+09:00",
- "generated_at_label": "12.15 18:05",
+ "generated_at": "2026-12-15T18:36:54+09:00",
+ "generated_at_label": "12.15 18:36",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -91,7 +91,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -245,7 +245,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -307,7 +307,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-15T05:27:43+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -427,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -618,6 +618,36 @@
    ],
    "low": 1999,
    "high": 1999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-736ac42d30af",
+   "name": "신나는 크리스마스 선물 대전 겨울방학 집콕놀이용품",
+   "price": 2000,
+   "base_price": 4200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/6/9/4/2/1/felly/3042569421_245133652.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3042569421",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T18:36:54+09:00",
+   "history": [
+    [
+     "2026-12-15T18:36:54+09:00",
+     2000
+    ]
+   ],
+   "low": 2000,
+   "high": 2000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -947,7 +977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-15T11:58:38+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1191,7 +1221,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T05:52:03+09:00",
-   "last_seen": "2026-12-15T15:43:03+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-15T03:24:52+09:00",
@@ -1221,7 +1251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T13:42:29+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-15T09:44:23+09:00",
@@ -1281,7 +1311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T03:24:52+09:00",
-   "last_seen": "2026-12-15T14:14:20+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-15T01:44:03+09:00",
@@ -2135,6 +2165,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-aea02db3076d",
+   "name": "유니프랜드 베스트 아동내의 9부/긴팔실내복/상하복/등원룩/외출복/상하세트/티셔츠/팬츠/잠옷/파자마/키즈/초등/주니어/상의/하의",
+   "price": 7380,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/7/8/2/0/0/wRQoE/2295478200_244155530_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2295478200%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T18:36:54+09:00",
+   "history": [
+    [
+     "2026-12-15T18:36:54+09:00",
+     7380
+    ]
+   ],
+   "low": 7380,
+   "high": 7380,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-29c45b7d6d74",
    "name": "순수데이 순면 생리대 5팩",
    "price": 7490,
@@ -2391,7 +2451,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -2467,7 +2527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
+   "last_seen": "2026-12-15T18:36:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2836,66 +2896,6 @@
    ],
    "low": 9290,
    "high": 9290,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2e322f536e6c",
-   "name": "[품질보장] 100% 국내산 깻잎 사용! 전라도 손맛 깻잎김치 500g",
-   "price": 9500,
-   "base_price": 10320,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7969686471/B.webp?877328346",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7969686471",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-15T03:24:52+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
-   "history": [
-    [
-     "2026-12-15T01:44:03+09:00",
-     9500
-    ]
-   ],
-   "low": 9500,
-   "high": 9500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5d781711d8b7",
-   "name": "고메 통등심 돈카츠 450g",
-   "price": 9991,
-   "base_price": 10980,
-   "image": "https://img.cjthemarket.com/images/file/product/920/20260402084521335.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40165021%26spclCtgrId%3D%26ctgrId%3D%26plnId%3D400132%26giftSetEvntId%3D%26areaNum%3D5%26code%3DLP1",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-15T18:05:02+09:00",
-   "history": [
-    [
-     "2026-12-15T18:05:02+09:00",
-     9991
-    ]
-   ],
-   "low": 9991,
-   "high": 9991,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
