@@ -200,8 +200,36 @@
    "memo": "800g×9팩(총 7.2kg) · 쿠폰 적용가(원가 29,900원) · 팩당 2,657원 · 실온보관 레토르트 · 롯데TV홈쇼핑 판매 · 평점 4.6(구매후기 61)·누적 333개 판매 · 무료배송(롯데국제특송)·내일(12/16) 출발·12/17 도착 · 뽐뿌 조회 1,170",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "해남 고당도 흙호풍미 로얄사이즈 고구마 10kg, 1박스",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4872628418",
+   "price": 19250,
+   "base_price": 27500,
+   "image": "https://gdimg.gmarket.co.kr/4872628418/still/600",
+   "category": "식품",
+   "pinned": false,
+   "memo": "전남 해남산 국내산 흙호풍미(호박고구마) 10kg, 알 크기 100~300g · 기존가 27,500원 · 30일 내 최저가·오늘 5,970원 인하 · kg당 1,925원 · 평점 4.3(상품평 24) · 무료배송 CJ택배·12/18 출발 예정·12/19 도착 97% · 현대카드 결제할인 시 17,320원 · 뽐뿌 조회 11,736",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "3초떡볶이 보통맛 7팩",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5969929279",
+   "price": 10900,
+   "base_price": 12970,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/9/2/9/2/7/9/kJBuw/5969929279_244982842.webp",
+   "category": "식품",
+   "pinned": false,
+   "memo": "냉동 밀떡+분말소스 1인분 7팩 · 정가 12,970원(15%) · 팩당 1,557원 · 떡볶이/떡국 베스트 1위·평점 4.7(리뷰 27,821) · 11번가 타임딜(잔여 932개) · 11톡친구 500원 쿠폰 시 10,400원 · 무료배송 롯데택배·내일(12/17) 도착 · 뽐뿌 조회 7,046",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-15T16:59:45+09:00"
+ "updated_at": "2026-12-16T07:03:25+09:00"
 }
