@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T11:49:51+09:00",
- "generated_at_label": "12.15 11:49",
+ "generated_at": "2026-12-15T11:58:38+09:00",
+ "generated_at_label": "12.15 11:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-15T07:11:42+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -207,7 +207,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T11:49:51+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -389,7 +389,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T11:49:51+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -481,7 +481,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-15T11:49:51+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -811,7 +811,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-15T07:02:34+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -879,7 +879,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T21:11:15+09:00",
-   "last_seen": "2026-12-15T07:48:02+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-04T11:20:57+09:00",
@@ -909,7 +909,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-15T09:44:23+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -968,8 +968,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-15T02:09:05+09:00",
+   "first_seen": "2026-12-15T11:58:38+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-15T02:09:05+09:00",
@@ -1063,7 +1063,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-15T07:05:35+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1333,7 +1333,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-14T18:53:09+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1483,7 +1483,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-15T11:49:51+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -1512,8 +1512,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-15T11:49:51+09:00",
+   "first_seen": "2026-12-15T11:58:38+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-15T11:49:51+09:00",
@@ -1662,8 +1662,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-15T05:27:43+09:00",
+   "first_seen": "2026-12-15T11:58:38+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-15T05:27:43+09:00",
@@ -2399,7 +2399,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T11:49:51+09:00",
+   "last_seen": "2026-12-15T11:58:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
