@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T19:52:36+09:00",
- "generated_at_label": "12.15 19:52",
+ "generated_at": "2026-12-15T20:11:43+09:00",
+ "generated_at_label": "12.15 20:11",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -177,7 +177,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T11:53:02+09:00",
-   "last_seen": "2026-12-15T15:05:50+09:00",
+   "last_seen": "2026-12-15T20:11:43+09:00",
    "history": [
     [
      "2026-12-13T09:13:06+09:00",
@@ -245,7 +245,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T19:52:36+09:00",
+   "last_seen": "2026-12-15T20:11:43+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -307,7 +307,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-15T18:36:54+09:00",
+   "last_seen": "2026-12-15T20:11:43+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -427,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T19:52:36+09:00",
+   "last_seen": "2026-12-15T20:11:43+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -613,6 +613,36 @@
    "history": [
     [
      "2026-12-14T14:55:11+09:00",
+     1999
+    ]
+   ],
+   "low": 1999,
+   "high": 1999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d907fd133e85",
+   "name": "알로에 마사지젤 60g",
+   "price": 1999,
+   "base_price": 9900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/4.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663025",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T20:11:43+09:00",
+   "history": [
+    [
+     "2026-12-15T20:11:43+09:00",
      1999
     ]
    ],
@@ -909,7 +939,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-15T19:52:36+09:00",
+   "last_seen": "2026-12-15T20:11:43+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1341,7 +1371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
+   "last_seen": "2026-12-15T20:11:43+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -2489,7 +2519,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-15T19:18:20+09:00",
+   "last_seen": "2026-12-15T20:11:43+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -2527,7 +2557,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T19:52:36+09:00",
+   "last_seen": "2026-12-15T20:11:43+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2866,36 +2896,6 @@
    ],
    "low": 9290,
    "high": 9290,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-51fcb60df9e6",
-   "name": "[행텐] 겨울 BEST ITEM 최대 85%할인_패딩점퍼/맨투맨/데님팬츠/셔츠 외 100종 택1",
-   "price": 9800,
-   "base_price": 14000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/2/2/7/4/0/0/fSrre/7707227400_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7707227400%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-15T19:52:36+09:00",
-   "history": [
-    [
-     "2026-12-15T19:52:36+09:00",
-     9800
-    ]
-   ],
-   "low": 9800,
-   "high": 9800,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
