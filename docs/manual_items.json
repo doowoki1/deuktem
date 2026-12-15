@@ -243,8 +243,23 @@
    "image": "https://shopping.toss.im/955d5c28-ce13-4baa-9f0a-f06de476fcc0.jpg",
    "ends_at": "2026-12-16T23:59:59+09:00",
    "free_shipping": true
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "맛꾼 구운란, 대란, 30구, 1개",
+   "url": "https://toss.shopping/_m/tBFaSv3",
+   "price": 8900,
+   "base_price": 19900,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "구운란 대란 30구 1판 · 정가 19,900원(55% 할인) · 12/16 토스쇼핑 하루특가 · 판매자 맛꾼(공식·베스트판매자) · 무료배송·내일 도착 · 평점 4.7(리뷰 22,195) · 구운계란·훈제란 1위·토스 베스트 1위 · 1구당 297원 · 토스 추적 최저 7,400원(9/13)",
+   "image": "https://shopping.toss.im/live/temp/2026-01-27/1bf55bed-c772-4d55-9035-2a657f24e3b3.jpeg",
+   "ends_at": "2026-12-16T23:59:59+09:00",
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-16T07:52:00+09:00"
+ "updated_at": "2026-12-16T07:49:45+09:00"
 }
