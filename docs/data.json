@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T05:45:11+09:00",
- "generated_at_label": "12.16 05:45",
+ "generated_at": "2026-12-16T07:03:56+09:00",
+ "generated_at_label": "12.16 07:03",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -249,7 +249,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T05:45:11+09:00",
+   "last_seen": "2026-12-16T07:03:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -320,6 +320,36 @@
    ],
    "low": 134,
    "high": 134,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f423e2d3fa4c",
+   "name": "[홈쇼핑판매상품] 더블모 어성초 샴푸 모음전",
+   "price": 162,
+   "base_price": 162,
+   "image": "https://eyoumall.godohosting.com/pages/asu/210205/b/71.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D347902",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T07:03:56+09:00",
+   "history": [
+    [
+     "2026-12-16T07:03:56+09:00",
+     162
+    ]
+   ],
+   "low": 162,
+   "high": 162,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -431,7 +461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T05:45:11+09:00",
+   "last_seen": "2026-12-16T07:03:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -523,7 +553,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-16T03:44:52+09:00",
+   "last_seen": "2026-12-16T07:03:56+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -1495,7 +1525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-16T03:23:59+09:00",
+   "last_seen": "2026-12-16T07:03:56+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1674,8 +1704,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T05:24:10+09:00",
+   "first_seen": "2026-12-16T07:03:56+09:00",
+   "last_seen": "2026-12-16T07:03:56+09:00",
    "history": [
     [
      "2026-12-16T05:24:10+09:00",
@@ -2065,7 +2095,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T04:15:40+09:00",
-   "last_seen": "2026-12-14T20:30:45+09:00",
+   "last_seen": "2026-12-16T07:03:56+09:00",
    "history": [
     [
      "2026-12-13T00:10:05+09:00",
@@ -2214,8 +2244,8 @@
    "commission": "최대 1.4%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T01:43:03+09:00",
+   "first_seen": "2026-12-16T07:03:56+09:00",
+   "last_seen": "2026-12-16T07:03:56+09:00",
    "history": [
     [
      "2026-12-16T01:43:03+09:00",
@@ -2224,36 +2254,6 @@
    ],
    "low": 7500,
    "high": 7500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-18c013be213e",
-   "name": "샐리의법칙 시그니처 슈퍼 롱라이너 20p x 5팩",
-   "price": 7590,
-   "base_price": 10840,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/7/6/1/7/5/bVdpf/8680476175_245038854_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8680476175",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T02:14:38+09:00",
-   "last_seen": "2026-12-14T06:33:48+09:00",
-   "history": [
-    [
-     "2026-12-14T00:41:47+09:00",
-     7590
-    ]
-   ],
-   "low": 7590,
-   "high": 7590,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2591,7 +2591,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T05:45:11+09:00",
+   "last_seen": "2026-12-16T07:03:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2600,6 +2600,36 @@
    ],
    "low": 8000,
    "high": 8000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-0b02a717d6c4",
+   "name": "햇반 김치치즈 주먹밥 500g",
+   "price": 8002,
+   "base_price": 9880,
+   "image": "https://img.cjthemarket.com/images/file/product/20260227/828_206828_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40164878",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T07:03:56+09:00",
+   "history": [
+    [
+     "2026-12-16T07:03:56+09:00",
+     8002
+    ]
+   ],
+   "low": 8002,
+   "high": 8002,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2870,36 +2900,6 @@
    ],
    "low": 9010,
    "high": 9010,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-9ba5716146e7",
-   "name": "샐리의법칙 입는오버나이트/입오버 5팩",
-   "price": 9290,
-   "base_price": 13260,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/8/2/9/0/4/qUoWi/8691282904_245038859_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8691282904%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T22:14:42+09:00",
-   "last_seen": "2026-12-14T22:14:42+09:00",
-   "history": [
-    [
-     "2026-12-14T00:41:47+09:00",
-     9290
-    ]
-   ],
-   "low": 9290,
-   "high": 9290,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
