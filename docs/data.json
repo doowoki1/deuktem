@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T05:24:10+09:00",
- "generated_at_label": "12.16 05:24",
+ "generated_at": "2026-12-16T05:45:11+09:00",
+ "generated_at_label": "12.16 05:45",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -181,7 +181,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T11:53:02+09:00",
-   "last_seen": "2026-12-16T01:43:03+09:00",
+   "last_seen": "2026-12-16T05:45:11+09:00",
    "history": [
     [
      "2026-12-13T09:13:06+09:00",
@@ -249,7 +249,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T05:24:10+09:00",
+   "last_seen": "2026-12-16T05:45:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -311,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-16T01:43:03+09:00",
+   "last_seen": "2026-12-16T05:45:11+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -431,7 +431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T05:24:10+09:00",
+   "last_seen": "2026-12-16T05:45:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1375,7 +1375,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-16T05:24:10+09:00",
+   "last_seen": "2026-12-16T05:45:11+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -2591,7 +2591,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T05:24:10+09:00",
+   "last_seen": "2026-12-16T05:45:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2720,6 +2720,36 @@
    ],
    "low": 8780,
    "high": 8780,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-38e2451047fb",
+   "name": "수뜰리에 독일더마 고보습 버블 핸드워시 510ml 일랑일랑  SSG.COM",
+   "price": 8890,
+   "base_price": 12700,
+   "image": "https://sitem.ssgcdn.com/53/27/12/item/2097002122753_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D2097002122753%26siteNo%3D7009%26salestrNo%3D2551",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T05:45:11+09:00",
+   "history": [
+    [
+     "2026-12-16T05:45:11+09:00",
+     8890
+    ]
+   ],
+   "low": 8890,
+   "high": 8890,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2870,36 +2900,6 @@
    ],
    "low": 9290,
    "high": 9290,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2e322f536e6c",
-   "name": "[품질보장] 100% 국내산 깻잎 사용! 전라도 손맛 깻잎김치 500g",
-   "price": 9500,
-   "base_price": 10320,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7969686471/B.webp?877328346",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7969686471",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T00:13:06+09:00",
-   "history": [
-    [
-     "2026-12-16T00:13:06+09:00",
-     9500
-    ]
-   ],
-   "low": 9500,
-   "high": 9500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
