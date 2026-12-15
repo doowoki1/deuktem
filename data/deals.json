@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T18:36:54+09:00",
- "generated_at_label": "12.15 18:36",
+ "generated_at": "2026-12-15T19:18:20+09:00",
+ "generated_at_label": "12.15 19:18",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -245,7 +245,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T18:36:54+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -427,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T18:36:54+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -699,7 +699,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -879,7 +879,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-15T11:58:38+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1101,7 +1101,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1431,7 +1431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2331,7 +2331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T08:15:18+09:00",
-   "last_seen": "2026-12-15T18:05:02+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-12-10T20:09:51+09:00",
@@ -2489,7 +2489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-15T16:14:27+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -2527,7 +2527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-15T18:36:54+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2557,7 +2557,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T12:13:36+09:00",
-   "last_seen": "2026-12-15T12:13:36+09:00",
+   "last_seen": "2026-12-15T19:18:20+09:00",
    "history": [
     [
      "2026-12-15T01:44:03+09:00",
@@ -2841,36 +2841,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-e97bd0435701",
-   "name": "완도 냉동 세척 찰매생이100g x 6팩",
-   "price": 9210,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/1/8/0/2/2/lCqzK/8911718022_244939028_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8911718022%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-13T18:50:44+09:00",
-   "last_seen": "2026-12-13T18:50:44+09:00",
-   "history": [
-    [
-     "2026-12-13T15:41:18+09:00",
-     9210
-    ]
-   ],
-   "low": 9210,
-   "high": 9210,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-9ba5716146e7",
    "name": "샐리의법칙 입는오버나이트/입오버 5팩",
    "price": 9290,
@@ -2896,6 +2866,36 @@
    ],
    "low": 9290,
    "high": 9290,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-a3cdde0b5df3",
+   "name": "도브 젠틀스크럽바디워시 1L 2개+샤워볼",
+   "price": 11900,
+   "base_price": 14000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/0/9/0/4/3/cJQEo/9509409043_244893442_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9509409043%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-15T19:18:20+09:00",
+   "history": [
+    [
+     "2026-12-15T19:18:20+09:00",
+     11900
+    ]
+   ],
+   "low": 11900,
+   "high": 11900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
