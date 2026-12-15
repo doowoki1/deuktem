@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T01:43:03+09:00",
- "generated_at_label": "12.16 01:43",
+ "generated_at": "2026-12-16T02:00:52+09:00",
+ "generated_at_label": "12.16 02:00",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -245,7 +245,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T01:43:03+09:00",
+   "last_seen": "2026-12-16T02:00:52+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -427,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T01:43:03+09:00",
+   "last_seen": "2026-12-16T02:00:52+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -819,7 +819,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-15T21:36:52+09:00",
+   "last_seen": "2026-12-16T02:00:52+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -1251,7 +1251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T05:52:03+09:00",
-   "last_seen": "2026-12-15T22:00:20+09:00",
+   "last_seen": "2026-12-16T02:00:52+09:00",
    "history": [
     [
      "2026-12-15T03:24:52+09:00",
@@ -1581,7 +1581,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-16T01:43:03+09:00",
+   "last_seen": "2026-12-16T02:00:52+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -1790,8 +1790,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T01:43:03+09:00",
+   "first_seen": "2026-12-16T02:00:52+09:00",
+   "last_seen": "2026-12-16T02:00:52+09:00",
    "history": [
     [
      "2026-12-16T01:43:03+09:00",
@@ -2435,6 +2435,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-c3f0a98a29fc",
+   "name": "[2EA] 버터밤 립크레용 기획 [본품+샤프너 구성]",
+   "price": 7920,
+   "base_price": 36000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/1/0/7/0/8/zTITY/8288810708_244219149_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8288810708%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T02:00:52+09:00",
+   "history": [
+    [
+     "2026-12-16T02:00:52+09:00",
+     7920
+    ]
+   ],
+   "low": 7920,
+   "high": 7920,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-263438508f68",
    "name": "CJ 진한고기만두 327G  SSG.COM",
    "price": 7980,
@@ -2557,7 +2587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T01:43:03+09:00",
+   "last_seen": "2026-12-16T02:00:52+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2866,36 +2896,6 @@
    ],
    "low": 9500,
    "high": 9500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1fb8590c84b1",
-   "name": "(30%sale) BYC 외 내복/내의/세트/타이즈/여성/여자/팬티/남성/남자/속바지/아동/파자마/런닝/잠옷/속옷",
-   "price": 9730,
-   "base_price": 13900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/5/0/9/3/5/zJqyC/13150935_244233218_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F13150935",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T00:13:06+09:00",
-   "history": [
-    [
-     "2026-12-16T00:13:06+09:00",
-     9730
-    ]
-   ],
-   "low": 9730,
-   "high": 9730,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
