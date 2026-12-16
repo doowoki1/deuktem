@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T08:38:19+09:00",
- "generated_at_label": "12.17 08:38",
+ "generated_at": "2026-12-17T08:59:48+09:00",
+ "generated_at_label": "12.17 08:59",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-17T08:38:19+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -397,7 +397,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-17T05:46:29+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -427,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T08:38:19+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -611,7 +611,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-17T06:43:29+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -971,7 +971,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-17T08:38:19+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1433,7 +1433,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-17T07:39:39+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1673,7 +1673,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T03:48:58+09:00",
-   "last_seen": "2026-12-17T07:39:39+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-17T01:09:27+09:00",
@@ -2107,6 +2107,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-8fce84c061e0",
+   "name": "CJ제일제당 햇반 만능계란볶음밥 400g",
+   "price": 6580,
+   "base_price": 6580,
+   "image": "https://sitem.ssgcdn.com/23/21/49/item/1000562492123_i1_290.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000562492123%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T08:59:48+09:00",
+   "history": [
+    [
+     "2026-12-17T08:59:48+09:00",
+     6580
+    ]
+   ],
+   "low": 6580,
+   "high": 6580,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-af28a69981a3",
    "name": "밴스 겨울 아기 양말 3색세트",
    "price": 6730,
@@ -2333,7 +2363,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-17T08:01:31+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2573,7 +2603,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:00:54+09:00",
-   "last_seen": "2026-12-16T17:00:54+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-16T14:12:20+09:00",
@@ -2709,7 +2739,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T08:38:19+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2859,7 +2889,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T08:38:19+09:00",
+   "last_seen": "2026-12-17T08:59:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2938,36 +2968,6 @@
    ],
    "low": 8400,
    "high": 8400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-bfae17ea34e4",
-   "name": "[품질보장] 호정가 찹쌀약과세트 1KG / 달콤한 전통과자세트",
-   "price": 8900,
-   "base_price": 11860,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/3152710531/B.webp?353692005",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3152710531",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T08:01:31+09:00",
-   "history": [
-    [
-     "2026-12-17T08:01:31+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
