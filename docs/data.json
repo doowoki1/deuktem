@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T21:56:28+09:00",
- "generated_at_label": "12.16 21:56",
+ "generated_at": "2026-12-16T22:30:44+09:00",
+ "generated_at_label": "12.16 22:30",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -349,7 +349,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T21:56:28+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -651,7 +651,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T09:18:56+09:00",
-   "last_seen": "2026-12-16T09:18:56+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-12-15T20:11:43+09:00",
@@ -741,7 +741,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-16T19:54:40+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -951,7 +951,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-16T21:56:28+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1233,7 +1233,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-16T20:50:17+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1413,7 +1413,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-16T21:56:28+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1473,7 +1473,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T21:14:50+09:00",
-   "last_seen": "2026-12-16T21:56:28+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-12-16T20:50:17+09:00",
@@ -2659,7 +2659,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T21:56:28+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2749,7 +2749,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T21:56:28+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2833,7 +2833,7 @@
    "name": "부산 깡통시장 물떡꼬치 10개입(소스포함)",
    "price": 8420,
    "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/0/6/4/3/5/vvJrr/7828106435_241380129_05.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/0/6/4/3/5/meAtI/7828106435_245134222_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7828106435%3FtrTypeCd%3D42",
    "category": "식품",
    "keyword": "",
@@ -2844,8 +2844,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T20:50:17+09:00",
+   "first_seen": "2026-12-16T22:30:44+09:00",
+   "last_seen": "2026-12-16T22:30:44+09:00",
    "history": [
     [
      "2026-12-16T20:50:17+09:00",
