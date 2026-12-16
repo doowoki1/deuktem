@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T18:25:44+09:00",
- "generated_at_label": "12.16 18:25",
+ "generated_at": "2026-12-16T18:55:57+09:00",
+ "generated_at_label": "12.16 18:55",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 3,
-  "avg_drop": 35,
+  "drops": 4,
+  "avg_drop": 34,
   "min_price": 134,
   "cheapest": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)"
  },
@@ -105,6 +105,40 @@
    "drop": 1223,
    "drop_pct": 72,
    "best_price": false
+  },
+  {
+   "id": "sdk-66867ec60207",
+   "name": "진주햄 천하장사 더건강하닭 할리피뇨& 치즈 28g x 26개",
+   "price": 4999,
+   "base_price": 26000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/12.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662412",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-13T04:15:40+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
+   "history": [
+    [
+     "2026-12-13T00:10:05+09:00",
+     6999
+    ],
+    [
+     "2026-12-16T18:55:57+09:00",
+     4999
+    ]
+   ],
+   "low": 4999,
+   "high": 6999,
+   "drop": 2000,
+   "drop_pct": 29,
+   "best_price": true
   },
   {
    "id": "sdk-53a0a5e0de08",
@@ -281,7 +315,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-16T17:00:54+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -311,7 +345,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T18:25:44+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -563,36 +597,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-a953b3cd6132",
-   "name": "곡물마켓 현미, 귀리, 혼합곡, 콩류 외 500g 10종 골라담기",
-   "price": 1890,
-   "base_price": 1980,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/6/9/5/9/5/REkUp/8465969595_242123270.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8465969595",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T06:02:10+09:00",
-   "last_seen": "2026-12-14T18:47:36+09:00",
-   "history": [
-    [
-     "2026-12-14T00:41:47+09:00",
-     1890
-    ]
-   ],
-   "low": 1890,
-   "high": 1890,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-ef79ebe0983e",
    "name": "알프레도 오리지널 러플 감자칩 130g",
    "price": 1999,
@@ -819,7 +823,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-16T15:10:57+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -1311,7 +1315,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-16T15:57:50+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1341,7 +1345,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-16T18:25:44+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1521,7 +1525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-16T18:25:44+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1745,36 +1749,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-de3b504050d7",
-   "name": "델몬트 오렌지주스 1.5L  SSG.COM",
-   "price": 5380,
-   "base_price": 5380,
-   "image": "https://sitem.ssgcdn.com/75/38/61/item/0000006613875_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000006613875%26amp%253BsiteNo%3D6001%26amp%253BsalestrNo%3D2037",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T18:45:59+09:00",
-   "last_seen": "2026-12-14T18:47:36+09:00",
-   "history": [
-    [
-     "2026-12-14T18:43:45+09:00",
-     5380
-    ]
-   ],
-   "low": 5380,
-   "high": 5380,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-038952e6b5c4",
    "name": "1분링 골라담기",
    "price": 5480,
@@ -1860,36 +1834,6 @@
    ],
    "low": 5850,
    "high": 5850,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-608cb69e0f6e",
-   "name": "[월튼키즈][15%+20%+3장이상4%]겨울신상 따뜻 기모 티셔츠/팬츠/상하복외 전품목 겨울등원룩 추천",
-   "price": 5870,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/2/2/3/8/3/xQpKK/292822383_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F292822383",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T14:55:11+09:00",
-   "last_seen": "2026-12-14T18:47:36+09:00",
-   "history": [
-    [
-     "2026-12-14T13:27:21+09:00",
-     5870
-    ]
-   ],
-   "low": 5870,
-   "high": 5870,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2095,36 +2039,6 @@
    "history": [
     [
      "2026-12-12T05:47:38+09:00",
-     6999
-    ]
-   ],
-   "low": 6999,
-   "high": 6999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-66867ec60207",
-   "name": "진주햄 천하장사 더건강하닭 할리피뇨& 치즈 28g x 26개",
-   "price": 6999,
-   "base_price": 26000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/12.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662412",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-13T04:15:40+09:00",
-   "last_seen": "2026-12-16T07:03:56+09:00",
-   "history": [
-    [
-     "2026-12-13T00:10:05+09:00",
      6999
     ]
    ],
@@ -2677,7 +2591,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T18:25:44+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2707,7 +2621,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:10:57+09:00",
-   "last_seen": "2026-12-16T15:10:57+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
    "history": [
     [
      "2026-12-16T07:03:56+09:00",
@@ -2767,7 +2681,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T18:25:44+09:00",
+   "last_seen": "2026-12-16T18:55:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2932,6 +2846,96 @@
    ],
    "low": 9000,
    "high": 9000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12928,
+   "base_price": 12928,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T18:55:57+09:00",
+   "history": [
+    [
+     "2026-12-16T18:55:57+09:00",
+     12928
+    ]
+   ],
+   "low": 12928,
+   "high": 12928,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d5edf8899c7a",
+   "name": "기린빵 16종 (4+4+4) 12개 골라담기 단팥빵 모카 치즈 스위티딸기 소보로 땅콩샌드 케익",
+   "price": 13430,
+   "base_price": 17900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/5/5/3/8/9/gxcZD/8858955389_244942476_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8858955389",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T18:55:57+09:00",
+   "history": [
+    [
+     "2026-12-16T18:55:57+09:00",
+     13430
+    ]
+   ],
+   "low": 13430,
+   "high": 13430,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-5e0a4b5430be",
+   "name": "[TV홈쇼핑]순간건조기 고블린 스타일러",
+   "price": 17599,
+   "base_price": 49800,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240708/b/128.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D529888",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T18:55:57+09:00",
+   "history": [
+    [
+     "2026-12-16T18:55:57+09:00",
+     17599
+    ]
+   ],
+   "low": 17599,
+   "high": 17599,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
