@@ -288,8 +288,38 @@
    "memo": "로즈골드·화이트·실버 3색 · 정가 39,000원(69%) · 하이마트 원데이 핫딜(오늘 24시 마감) · 별점 4.6(상품평 3) · 3단계 밝기·3색온도·메모리 기능·충전식 무선(최대 72시간) · 배송비 3,000원(40,000원 이상 무료) · 19시까지 결제 시 12/17 도착 · 삼성카드 결제 시 10,070원 · 뽐뿌 조회 1,205",
    "ends_at": "2026-12-16T23:59:59+09:00",
    "free_shipping": false
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "송월타올 뱀부얀P 호텔수건 180g, 10장 (색상 5종 택1)",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921753600",
+   "price": 32680,
+   "base_price": 46670,
+   "original_price": null,
+   "image": "https://gdimg.gmarket.co.kr/4921753600/still/600",
+   "category": "생활",
+   "pinned": false,
+   "memo": "뱀부얀 100% 180g 호텔수건 10장(옵션 06, 파랑·회색·아이보리·갈색·진밤색 5색) · 기존가 46,670원(30% 할인) · 쿠폰 적용가 32,680원 · 평점 4.6(상품평 19) · 송월갤러리 판매 · 무료배송 롯데택배 · 오늘출발(오후 4시 전 주문 시)·12/19 도착 94% · 원산지 경남 양산 · 뽐뿌 조회 3,309",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "옥션",
+   "name": "두부 어묵바 밀가루NO 두부30% 150g x 5팩, 총 25개",
+   "url": "https://linkmoa.kr/click.php?m=auction&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DF647691269",
+   "price": 8800,
+   "base_price": 10740,
+   "original_price": null,
+   "image": "https://image.auction.co.kr/itemimage/5b/ad/2f/5bad2f9a66.jpg",
+   "category": "식품",
+   "pinned": false,
+   "memo": "밀가루 없이 두부 30% 넣은 두부 어묵바 150g×5팩(총 25개) · 원가 10,740원(18% 할인) · 할인가 9,340원, 쿠폰 적용가 8,800원 · 17일 단하루 특가(오늘 24시 마감) · 별점 4.4(구매후기 267)·구매 734 · 반장마켓 판매 · 무료배송 로젠택배·내일 12/18 출발·12/19 도착 99% · 뽐뿌 조회 1,476",
+   "ends_at": "2026-12-17T23:59:59+09:00",
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-16T17:00:20+09:00"
+ "updated_at": "2026-12-17T07:03:19+09:00"
 }
