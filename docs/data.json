@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T23:54:28+09:00",
- "generated_at_label": "12.16 23:54",
+ "generated_at": "2026-12-17T00:16:17+09:00",
+ "generated_at_label": "12.17 00:16",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -349,7 +349,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T23:54:28+09:00",
+   "last_seen": "2026-12-17T00:16:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -565,7 +565,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-16T17:59:13+09:00",
+   "last_seen": "2026-12-17T00:16:17+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -655,7 +655,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T09:18:56+09:00",
-   "last_seen": "2026-12-16T22:30:44+09:00",
+   "last_seen": "2026-12-17T00:16:17+09:00",
    "history": [
     [
      "2026-12-15T20:11:43+09:00",
@@ -955,7 +955,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-16T22:30:44+09:00",
+   "last_seen": "2026-12-17T00:16:17+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1387,7 +1387,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-16T21:56:28+09:00",
+   "last_seen": "2026-12-17T00:16:17+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1867,7 +1867,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-16T18:25:44+09:00",
+   "last_seen": "2026-12-17T00:16:17+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2091,36 +2091,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-fe891331fd30",
-   "name": "[다향] 훈제슬라이스오리 (200gX3개)",
-   "price": 6999,
-   "base_price": 18900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/221207/b/25-1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D452127%26mode%3Devent",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-10T22:07:26+09:00",
-   "last_seen": "2026-12-14T23:59:28+09:00",
-   "history": [
-    [
-     "2026-12-10T12:45:45+09:00",
-     6999
-    ]
-   ],
-   "low": 6999,
-   "high": 6999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-7ee9f1e0efc6",
    "name": "그레이트헤어 스팀클리닉 헤어에센스 트리트먼트 100ml",
    "price": 6999,
@@ -2236,36 +2206,6 @@
    ],
    "low": 7500,
    "high": 7500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-7db11b85f386",
-   "name": "샐리의법칙 순면이좋은날 생리대 5팩",
-   "price": 7590,
-   "base_price": 10840,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/5/5/2/8/9/haVRB/8701455289_245038855_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8701455289%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T23:59:28+09:00",
-   "last_seen": "2026-12-14T23:59:28+09:00",
-   "history": [
-    [
-     "2026-12-14T07:13:16+09:00",
-     7590
-    ]
-   ],
-   "low": 7590,
-   "high": 7590,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2663,7 +2603,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T23:54:28+09:00",
+   "last_seen": "2026-12-17T00:16:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2753,7 +2693,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T23:54:28+09:00",
+   "last_seen": "2026-12-17T00:16:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2923,6 +2863,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-bfae17ea34e4",
+   "name": "[품질보장] 호정가 찹쌀약과세트 1KG / 달콤한 전통과자세트",
+   "price": 8900,
+   "base_price": 11860,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/3152710531/B.webp?353692005",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3152710531",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T00:16:17+09:00",
+   "history": [
+    [
+     "2026-12-17T00:16:17+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-b267dcf6a543",
    "name": "[에스쁘아] 26년 연말 결산 마지막 혜택전+본품용량 사은행사(선크림/비비크림/쿠션/프라이머/아이브로우/립스틱/립틴트/픽서/파우더 외)",
    "price": 9000,
@@ -2948,6 +2918,36 @@
    ],
    "low": 9000,
    "high": 9000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-db15c83c7efc",
+   "name": "[품질보장] 호정가 하루단백질바 (20개입) / 맛있는 에너지 견과가득 프로틴바",
+   "price": 12900,
+   "base_price": 17200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/7/0/6/0/7/5/wBLxx/9384706075_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9384706075",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T00:16:17+09:00",
+   "history": [
+    [
+     "2026-12-17T00:16:17+09:00",
+     12900
+    ]
+   ],
+   "low": 12900,
+   "high": 12900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
