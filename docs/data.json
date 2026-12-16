@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T00:45:07+09:00",
- "generated_at_label": "12.17 00:45",
+ "generated_at": "2026-12-17T01:09:27+09:00",
+ "generated_at_label": "12.17 01:09",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -349,7 +349,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T00:45:07+09:00",
+   "last_seen": "2026-12-17T01:09:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1331,7 +1331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-16T22:59:08+09:00",
+   "last_seen": "2026-12-17T01:09:27+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1541,7 +1541,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-16T20:20:45+09:00",
+   "last_seen": "2026-12-17T01:09:27+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1580,6 +1580,36 @@
    ],
    "low": 4480,
    "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-14c2cd12e1c0",
+   "name": "행복한콩 국산콩 100% 부침찌개 두부 300g, 2개",
+   "price": 4963,
+   "base_price": 5280,
+   "image": "https://img.cjthemarket.com/images/file/product/20260227/407_214407_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40213278",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T01:09:27+09:00",
+   "history": [
+    [
+     "2026-12-17T01:09:27+09:00",
+     4963
+    ]
+   ],
+   "low": 4963,
+   "high": 4963,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1631,7 +1661,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-16T19:22:46+09:00",
+   "last_seen": "2026-12-17T01:09:27+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -2607,7 +2637,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T00:45:07+09:00",
+   "last_seen": "2026-12-17T01:09:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2697,7 +2727,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T00:45:07+09:00",
+   "last_seen": "2026-12-17T01:09:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2922,36 +2952,6 @@
    ],
    "low": 9000,
    "high": 9000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d1e8083ef993",
-   "name": "[1+1]고메 크리스피 너겟 450g",
-   "price": 10980,
-   "base_price": 21960,
-   "image": "https://img.cjthemarket.com/images/file/product/799/20260511105740646.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40214659%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D5%26code%3DLP1",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T00:45:07+09:00",
-   "history": [
-    [
-     "2026-12-17T00:45:07+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
