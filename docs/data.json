@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T07:50:41+09:00",
- "generated_at_label": "12.16 07:50",
+ "generated_at": "2026-12-16T09:18:56+09:00",
+ "generated_at_label": "12.16 09:18",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-16T07:47:26+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -249,7 +249,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T07:50:41+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -415,36 +415,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-7471b5a1c415",
-   "name": "키키쿼카 하삐 코코넛치즈빵 40g",
-   "price": 591,
-   "base_price": 591,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435%26amp%253Bmode%3Devent",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-14T14:09:09+09:00",
-   "history": [
-    [
-     "2026-12-14T14:09:09+09:00",
-     591
-    ]
-   ],
-   "low": 591,
-   "high": 591,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "reco-1cfd8902a445",
    "name": "[50% 할인] 일본 eSIM 무제한 데이터｜Softbank / KDDI",
    "price": 636,
@@ -461,7 +431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T07:50:41+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -537,6 +507,40 @@
    "best_price": false
   },
   {
+   "id": "sdk-7471b5a1c415",
+   "name": "키키쿼카 하삐 코코넛치즈빵 40g",
+   "price": 801,
+   "base_price": 801,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435%26amp%253Bmode%3Devent",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-16T09:18:56+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
+   "history": [
+    [
+     "2026-12-14T14:09:09+09:00",
+     591
+    ],
+    [
+     "2026-12-16T09:18:56+09:00",
+     801
+    ]
+   ],
+   "low": 591,
+   "high": 801,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
+  },
+  {
    "id": "sdk-5c7464614087",
    "name": "맛간식/나쵸/팝콘 스낵 골라담기",
    "price": 1700,
@@ -553,7 +557,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-16T07:03:56+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -672,8 +676,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-15T20:11:43+09:00",
+   "first_seen": "2026-12-16T09:18:56+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-12-15T20:11:43+09:00",
@@ -943,7 +947,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-16T07:47:26+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -1239,36 +1243,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-99bbd7e597f4",
-   "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
-   "price": 3999,
-   "base_price": 40000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/8.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662402",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-12T06:14:58+09:00",
-   "last_seen": "2026-12-14T09:04:28+09:00",
-   "history": [
-    [
-     "2026-12-11T20:40:04+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-5190026b8130",
    "name": "남녀공용 롱 와이드 소프트 프린지 목도리 아이보리",
    "price": 3999,
@@ -1315,7 +1289,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T05:52:03+09:00",
-   "last_seen": "2026-12-16T07:44:19+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-12-15T03:24:52+09:00",
@@ -1435,7 +1409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-16T05:45:11+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1474,36 +1448,6 @@
    ],
    "low": 4480,
    "high": 4480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-801a0fdbc4bc",
-   "name": "전기종 갤럭시 아이폰 케이스 S26/S25/S24 플러스 울트라 18/17/16/15/14/13 프로 맥스 미니 Z플립 폴드 8/7/6/5 투명 젤리 에어범퍼 하드 카드수납 링스탠드 맥세이프 강화유리 충전기 케이블",
-   "price": 4500,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/2/9/0/8/9/Amdxn/5873729089_245075275_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5873729089",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T04:15:16+09:00",
-   "last_seen": "2026-12-14T09:04:28+09:00",
-   "history": [
-    [
-     "2026-12-14T03:25:42+09:00",
-     4500
-    ]
-   ],
-   "low": 4500,
-   "high": 4500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2545,7 +2489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-15T18:36:54+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -2583,7 +2527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-16T03:23:59+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -2621,7 +2565,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T07:50:41+09:00",
+   "last_seen": "2026-12-16T09:18:56+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2900,6 +2844,66 @@
    ],
    "low": 8930,
    "high": 8930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-06b7f78bbb49",
+   "name": "내셔널지오그래픽 갤럭시 S26 S25 S24 S23 S22 S21 노트20 플러스 울트라 케이스 모음전",
+   "price": 9900,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/4/7/6/8/mbpiu/6713134768_234041280_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6713134768%3FtrTypeCd%3D42",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T09:18:56+09:00",
+   "history": [
+    [
+     "2026-12-16T09:18:56+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12928,
+   "base_price": 12928,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T09:18:56+09:00",
+   "history": [
+    [
+     "2026-12-16T09:18:56+09:00",
+     12928
+    ]
+   ],
+   "low": 12928,
+   "high": 12928,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
