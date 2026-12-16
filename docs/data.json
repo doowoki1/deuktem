@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T19:22:46+09:00",
- "generated_at_label": "12.16 19:22",
+ "generated_at": "2026-12-16T19:54:40+09:00",
+ "generated_at_label": "12.16 19:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -349,7 +349,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T19:22:46+09:00",
+   "last_seen": "2026-12-16T19:54:40+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -711,7 +711,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-16T14:46:10+09:00",
+   "last_seen": "2026-12-16T19:54:40+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -1018,8 +1018,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T19:22:46+09:00",
+   "first_seen": "2026-12-16T19:54:40+09:00",
+   "last_seen": "2026-12-16T19:54:40+09:00",
    "history": [
     [
      "2026-12-16T19:22:46+09:00",
@@ -1203,7 +1203,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-16T15:57:50+09:00",
+   "last_seen": "2026-12-16T19:54:40+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1383,7 +1383,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-16T19:22:46+09:00",
+   "last_seen": "2026-12-16T19:54:40+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1683,7 +1683,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:59:55+09:00",
-   "last_seen": "2026-12-16T18:25:44+09:00",
+   "last_seen": "2026-12-16T19:54:40+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -2629,7 +2629,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T19:22:46+09:00",
+   "last_seen": "2026-12-16T19:54:40+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2719,7 +2719,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T19:22:46+09:00",
+   "last_seen": "2026-12-16T19:54:40+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2773,7 +2773,7 @@
    "name": "김규흔 한과 옛날과자 센베이 꼬마전병 3종 세트 (땅콩, 생강, 파래)",
    "price": 8400,
    "base_price": 11500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/4/0/4/3/1/RJnFd/5042740431_238309731.jpg",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/4/0/4/3/1/TOYMH/5042740431_245187091_05.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5042740431",
    "category": "식품",
    "keyword": "",
@@ -2785,7 +2785,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-16T17:59:13+09:00",
+   "last_seen": "2026-12-16T19:54:40+09:00",
    "history": [
     [
      "2026-12-16T17:28:46+09:00",
@@ -2889,6 +2889,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-feac2adfa00f",
+   "name": "[26년 첫 출하] [정품] 제주 극조생 노지 감귤 4.5kg 로얄과 (S) 실중량",
+   "price": 9920,
+   "base_price": 10900,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/7/1/0/8/8/2/sGdoq/9602710882_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9602710882",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T19:54:40+09:00",
+   "history": [
+    [
+     "2026-12-16T19:54:40+09:00",
+     9920
+    ]
+   ],
+   "low": 9920,
+   "high": 9920,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6c0060b00f39",
    "name": "고메 모짜렐라 돈카츠 450g",
    "price": 9991,
@@ -2914,36 +2944,6 @@
    ],
    "low": 9991,
    "high": 9991,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1f84fc1be4c5",
-   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
-   "price": 9999,
-   "base_price": 33000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T19:22:46+09:00",
-   "history": [
-    [
-     "2026-12-16T19:22:46+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
