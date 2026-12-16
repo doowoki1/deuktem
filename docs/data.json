@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T15:57:50+09:00",
- "generated_at_label": "12.16 15:57",
+ "generated_at": "2026-12-16T16:36:29+09:00",
+ "generated_at_label": "12.16 16:36",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -311,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T15:57:50+09:00",
+   "last_seen": "2026-12-16T16:36:29+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -725,7 +725,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-16T14:46:10+09:00",
+   "last_seen": "2026-12-16T16:36:29+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -1097,7 +1097,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-16T15:10:57+09:00",
+   "last_seen": "2026-12-16T16:36:29+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1311,6 +1311,36 @@
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-fda3877590e3",
+   "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
+   "price": 3999,
+   "base_price": 40000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/8.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662402%26category%3D035",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-16T16:36:29+09:00",
+   "last_seen": "2026-12-16T16:36:29+09:00",
+   "history": [
+    [
+     "2026-12-16T16:36:29+09:00",
      3999
     ]
    ],
@@ -1551,6 +1581,36 @@
    "history": [
     [
      "2026-12-15T11:49:51+09:00",
+     4999
+    ]
+   ],
+   "low": 4999,
+   "high": 4999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f91d712504c8",
+   "name": "어헤즈 리페어 두피 샴푸 1000ml",
+   "price": 4999,
+   "base_price": 23000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/21.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663156%26category%3D035",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T16:36:29+09:00",
+   "history": [
+    [
+     "2026-12-16T16:36:29+09:00",
      4999
     ]
    ],
@@ -2177,7 +2237,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-16T12:45:49+09:00",
+   "last_seen": "2026-12-16T16:36:29+09:00",
    "history": [
     [
      "2026-12-16T01:43:03+09:00",
@@ -2237,7 +2297,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-16T07:50:41+09:00",
+   "last_seen": "2026-12-16T16:36:29+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2553,7 +2613,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T15:57:50+09:00",
+   "last_seen": "2026-12-16T16:36:29+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2643,7 +2703,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T15:57:50+09:00",
+   "last_seen": "2026-12-16T16:36:29+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2868,66 +2928,6 @@
    ],
    "low": 8930,
    "high": 8930,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1f84fc1be4c5",
-   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
-   "price": 9999,
-   "base_price": 33000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T15:57:50+09:00",
-   "history": [
-    [
-     "2026-12-16T15:57:50+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6d16024f3110",
-   "name": "치킨 골라담기",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T15:10:57+09:00",
-   "history": [
-    [
-     "2026-12-16T15:10:57+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
