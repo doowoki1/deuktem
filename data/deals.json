@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T04:14:57+09:00",
- "generated_at_label": "12.17 04:14",
+ "generated_at": "2026-12-17T04:43:11+09:00",
+ "generated_at_label": "12.17 04:43",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -113,8 +113,8 @@
   {
    "id": "sdk-b2c735e56c8a",
    "name": "팔도 아리 모던 누들 트러플불고기 130g",
-   "price": 344,
-   "base_price": 344,
+   "price": 346,
+   "base_price": 346,
    "image": "https://eyoumall.godohosting.com/pages/asu/261130/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662017",
    "category": "식품",
@@ -127,7 +127,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-17T02:39:39+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -176,11 +176,15 @@
     [
      "2026-12-17T02:39:39+09:00",
      344
+    ],
+    [
+     "2026-12-17T04:43:11+09:00",
+     346
     ]
    ],
    "low": 100,
    "high": 699,
-   "drop": 355,
+   "drop": 353,
    "drop_pct": 51,
    "best_price": false
   },
@@ -423,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T04:14:57+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -573,7 +577,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-17T03:48:58+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -753,7 +757,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-17T04:14:57+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -963,7 +967,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-17T00:16:17+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1425,7 +1429,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-17T04:14:57+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1665,7 +1669,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T03:48:58+09:00",
-   "last_seen": "2026-12-17T03:48:58+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-17T01:09:27+09:00",
@@ -1725,7 +1729,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-17T03:48:58+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1755,7 +1759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-17T04:14:57+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1845,7 +1849,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:59:55+09:00",
-   "last_seen": "2026-12-17T02:13:16+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -2731,7 +2735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T04:14:57+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2821,7 +2825,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T04:14:57+09:00",
+   "last_seen": "2026-12-17T04:43:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
