@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T07:39:39+09:00",
- "generated_at_label": "12.17 07:39",
+ "generated_at": "2026-12-17T08:01:31+09:00",
+ "generated_at_label": "12.17 08:01",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -307,7 +307,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-17T07:11:08+09:00",
+   "last_seen": "2026-12-17T08:01:31+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -427,7 +427,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T07:39:39+09:00",
+   "last_seen": "2026-12-17T08:01:31+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1039,7 +1039,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-17T01:45:19+09:00",
+   "last_seen": "2026-12-17T08:01:31+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1853,7 +1853,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:59:55+09:00",
-   "last_seen": "2026-12-17T07:04:03+09:00",
+   "last_seen": "2026-12-17T08:01:31+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -2257,36 +2257,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-4b95e502b59d",
-   "name": "부포조 도톰한 엠보싱 물걸레청소포 대용량 7팩 175매 청소포 막대걸레 호환",
-   "price": 7050,
-   "base_price": 7900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/567697298/B.webp?284678417",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F567697298",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-15T07:48:02+09:00",
-   "history": [
-    [
-     "2026-12-15T07:48:02+09:00",
-     7050
-    ]
-   ],
-   "low": 7050,
-   "high": 7050,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-aea02db3076d",
    "name": "유니프랜드 베스트 아동내의 9부/긴팔실내복/상하복/등원룩/외출복/상하세트/티셔츠/팬츠/잠옷/파자마/키즈/초등/주니어/상의/하의",
    "price": 7380,
@@ -2363,7 +2333,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-17T06:43:29+09:00",
+   "last_seen": "2026-12-17T08:01:31+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2709,7 +2679,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-17T07:04:03+09:00",
+   "last_seen": "2026-12-17T08:01:31+09:00",
    "history": [
     [
      "2026-12-16T17:28:46+09:00",
@@ -2739,7 +2709,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T07:39:39+09:00",
+   "last_seen": "2026-12-17T08:01:31+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2799,7 +2769,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T07:39:39+09:00",
-   "last_seen": "2026-12-17T07:39:39+09:00",
+   "last_seen": "2026-12-17T08:01:31+09:00",
    "history": [
     [
      "2026-12-17T07:11:08+09:00",
@@ -2889,7 +2859,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T07:39:39+09:00",
+   "last_seen": "2026-12-17T08:01:31+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2968,6 +2938,36 @@
    ],
    "low": 8400,
    "high": 8400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-bfae17ea34e4",
+   "name": "[품질보장] 호정가 찹쌀약과세트 1KG / 달콤한 전통과자세트",
+   "price": 8900,
+   "base_price": 11860,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/3152710531/B.webp?353692005",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3152710531",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T08:01:31+09:00",
+   "history": [
+    [
+     "2026-12-17T08:01:31+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
