@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T14:46:10+09:00",
- "generated_at_label": "12.16 14:46",
+ "generated_at": "2026-12-16T15:10:57+09:00",
+ "generated_at_label": "12.16 15:10",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -15,8 +15,8 @@
   {
    "id": "sdk-01fb1c953aa7",
    "name": "오브맘 피부건강 면역톡톡 장건강 면역력증진 2g x 30포",
-   "price": 471,
-   "base_price": 471,
+   "price": 476,
+   "base_price": 476,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662127",
    "category": "식품",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-16T11:47:56+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -94,11 +94,15 @@
     [
      "2026-12-16T11:47:56+09:00",
      471
+    ],
+    [
+     "2026-12-16T15:10:57+09:00",
+     476
     ]
    ],
    "low": 400,
    "high": 1699,
-   "drop": 1228,
+   "drop": 1223,
    "drop_pct": 72,
    "best_price": false
   },
@@ -153,7 +157,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-16T01:43:03+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -187,7 +191,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T14:46:10+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -369,7 +373,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T14:46:10+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -843,7 +847,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-16T14:46:10+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -852,36 +856,6 @@
    ],
    "low": 2599,
    "high": 2599,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-7dcfe44d3f6b",
-   "name": "요리재료 골라담기",
-   "price": 2810,
-   "base_price": 2810,
-   "image": "https://img.cjthemarket.com/images/file/product/139/20260708181533369.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005639%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D32",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:55:46+09:00",
-   "last_seen": "2026-12-14T14:47:52+09:00",
-   "history": [
-    [
-     "2026-12-09T08:05:03+09:00",
-     2810
-    ]
-   ],
-   "low": 2810,
-   "high": 2810,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1185,7 +1159,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-16T11:47:56+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1785,7 +1759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-16T09:35:37+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2565,7 +2539,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T04:27:26+09:00",
-   "last_seen": "2026-12-16T12:12:03+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-11T06:22:24+09:00",
@@ -2641,7 +2615,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T14:46:10+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2670,8 +2644,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T07:03:56+09:00",
+   "first_seen": "2026-12-16T15:10:57+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-16T07:03:56+09:00",
@@ -2740,36 +2714,6 @@
    ],
    "low": 8500,
    "high": 8500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-756abd585223",
-   "name": "만두 골라담기",
-   "price": 8780,
-   "base_price": 8780,
-   "image": "https://img.cjthemarket.com/images/file/product/481/20260318111350106.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002735%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D35",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-03T11:24:47+09:00",
-   "last_seen": "2026-12-14T15:09:47+09:00",
-   "history": [
-    [
-     "2026-12-02T11:08:46+09:00",
-     8780
-    ]
-   ],
-   "low": 8780,
-   "high": 8780,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2880,8 +2824,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T13:48:12+09:00",
+   "first_seen": "2026-12-16T15:10:57+09:00",
+   "last_seen": "2026-12-16T15:10:57+09:00",
    "history": [
     [
      "2026-12-16T13:48:12+09:00",
@@ -2920,6 +2864,66 @@
    ],
    "low": 8930,
    "high": 8930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6d16024f3110",
+   "name": "치킨 골라담기",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T15:10:57+09:00",
+   "history": [
+    [
+     "2026-12-16T15:10:57+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12928,
+   "base_price": 12928,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T15:10:57+09:00",
+   "history": [
+    [
+     "2026-12-16T15:10:57+09:00",
+     12928
+    ]
+   ],
+   "low": 12928,
+   "high": 12928,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
