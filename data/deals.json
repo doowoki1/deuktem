@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T19:54:40+09:00",
- "generated_at_label": "12.16 19:54",
+ "generated_at": "2026-12-16T20:20:45+09:00",
+ "generated_at_label": "12.16 20:20",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -229,7 +229,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-16T17:28:46+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -349,7 +349,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T19:54:40+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -921,7 +921,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-16T19:22:46+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1353,7 +1353,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-16T19:22:46+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1383,7 +1383,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-16T19:54:40+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1473,7 +1473,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-16T16:59:55+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1683,7 +1683,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:59:55+09:00",
-   "last_seen": "2026-12-16T19:54:40+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -2193,7 +2193,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-16T17:28:46+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-16T01:43:03+09:00",
@@ -2629,7 +2629,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T19:54:40+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2659,7 +2659,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:10:57+09:00",
-   "last_seen": "2026-12-16T18:55:57+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-16T07:03:56+09:00",
@@ -2719,7 +2719,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T19:54:40+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2845,7 +2845,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T16:58:10+09:00",
-   "last_seen": "2026-12-16T15:57:50+09:00",
+   "last_seen": "2026-12-16T20:20:45+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2889,6 +2889,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-d554117ecaca",
+   "name": "좋은느낌 입는 데이팬티 대형, 8매, 1개 + 오버나이트 대형, 8매, 1개",
+   "price": 9900,
+   "base_price": 25800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7014693429/B.webp?188367947",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7014693429%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T20:20:45+09:00",
+   "history": [
+    [
+     "2026-12-16T20:20:45+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-feac2adfa00f",
    "name": "[26년 첫 출하] [정품] 제주 극조생 노지 감귤 4.5kg 로얄과 (S) 실중량",
    "price": 9920,
@@ -2914,36 +2944,6 @@
    ],
    "low": 9920,
    "high": 9920,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6c0060b00f39",
-   "name": "고메 모짜렐라 돈카츠 450g",
-   "price": 9991,
-   "base_price": 10980,
-   "image": "https://img.cjthemarket.com/images/file/product/375/20260107142149447.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40165020%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D19",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T19:22:46+09:00",
-   "history": [
-    [
-     "2026-12-16T19:22:46+09:00",
-     9991
-    ]
-   ],
-   "low": 9991,
-   "high": 9991,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
