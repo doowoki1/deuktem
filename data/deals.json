@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T13:48:12+09:00",
- "generated_at_label": "12.16 13:48",
+ "generated_at": "2026-12-16T14:12:20+09:00",
+ "generated_at_label": "12.16 14:12",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -187,7 +187,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T13:48:12+09:00",
+   "last_seen": "2026-12-16T14:12:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -369,7 +369,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T13:48:12+09:00",
+   "last_seen": "2026-12-16T14:12:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1271,7 +1271,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T05:52:03+09:00",
-   "last_seen": "2026-12-16T13:15:21+09:00",
+   "last_seen": "2026-12-16T14:12:20+09:00",
    "history": [
     [
      "2026-12-15T03:24:52+09:00",
@@ -1361,7 +1361,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T11:01:47+09:00",
-   "last_seen": "2026-12-16T13:48:12+09:00",
+   "last_seen": "2026-12-16T14:12:20+09:00",
    "history": [
     [
      "2026-12-16T10:42:48+09:00",
@@ -1451,7 +1451,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T09:44:23+09:00",
-   "last_seen": "2026-12-15T15:43:03+09:00",
+   "last_seen": "2026-12-16T14:12:20+09:00",
    "history": [
     [
      "2026-12-14T14:09:09+09:00",
@@ -1541,7 +1541,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-16T07:50:41+09:00",
+   "last_seen": "2026-12-16T14:12:20+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1571,7 +1571,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-16T11:47:56+09:00",
+   "last_seen": "2026-12-16T14:12:20+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2155,36 +2155,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-f1826db3a53e",
-   "name": "[카밀] 핸드크림 미니 30ml 3개입 기프트 세트(클래식X2, 인텐시브1)",
-   "price": 7310,
-   "base_price": 8300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/8/7/8/0/1/zxoCw/9195287801_239805755.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9195287801%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T14:09:09+09:00",
-   "last_seen": "2026-12-14T14:09:09+09:00",
-   "history": [
-    [
-     "2026-12-14T13:14:05+09:00",
-     7310
-    ]
-   ],
-   "low": 7310,
-   "high": 7310,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-39ff159e7dab",
    "name": "[카밀] 핸드크림 미니 30ml 3개입 기프트 세트(클래식,인텐시브,스위티)",
    "price": 7310,
@@ -2515,6 +2485,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-2bb38d87d511",
+   "name": "CJ 김치왕교자 315g  SSG.COM",
+   "price": 7980,
+   "base_price": 7980,
+   "image": "https://sitem.ssgcdn.com/33/75/41/item/1000544417533_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000544417533%26siteNo%3D7009%26salestrNo%3D2551",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T14:12:20+09:00",
+   "history": [
+    [
+     "2026-12-16T14:12:20+09:00",
+     7980
+    ]
+   ],
+   "low": 7980,
+   "high": 7980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-b854ebe6a96b",
    "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
    "price": 7999,
@@ -2607,7 +2607,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T13:48:12+09:00",
+   "last_seen": "2026-12-16T14:12:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
