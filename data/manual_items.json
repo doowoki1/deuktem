@@ -211,7 +211,7 @@
    "image": "https://gdimg.gmarket.co.kr/4872628418/still/600",
    "category": "식품",
    "pinned": false,
-   "memo": "전남 해남산 국내산 흙호풍미(호박고구마) 10kg, 알 크기 100~300g · 기존가 27,500원 · 30일 내 최저가·오늘 5,970원 인하 · kg당 1,925원 · 평점 4.3(상품평 24) · 무료배송 CJ택배·12/18 출발 예정·12/19 도착 97% · 현대카드 결제할인 시 17,320원 · 뽐뿌 조회 11,736",
+   "memo": "전남 해남산 국내산 흙호풍미(호박고구마) 10kg, 알 크기 100~300g · 기존가 27,500원 · 30일 내 가장 낮은 가격·오늘 5,970원 인하 · kg당 1,925원 · 평점 4.3(상품평 24) · 무료배송 CJ택배·12/18 출발 예정·12/19 도착 97% · 현대카드 결제할인 시 17,320원 · 뽐뿌 조회 11,736",
    "ends_at": null,
    "free_shipping": true
   },
@@ -225,8 +225,8 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/9/2/9/2/7/9/kJBuw/5969929279_244982842.webp",
    "category": "식품",
    "pinned": false,
-   "memo": "냉동 밀떡+분말소스 1인분 7팩 · 정가 12,970원(15%) · 팩당 1,557원 · 떡볶이/떡국 베스트 1위·평점 4.7(리뷰 27,821) · 11번가 타임딜(잔여 932개) · 11톡친구 500원 쿠폰 시 10,400원 · 무료배송 롯데택배·내일(12/17) 도착 · 뽐뿌 조회 7,046",
-   "ends_at": null,
+   "memo": "냉동 밀떡+분말소스 1인분 7팩 · 정가 12,970원(15%) · 팩당 1,557원 · 떡볶이/떡국 베스트 1위·평점 4.7(리뷰 27,821) · 11번가 쇼킹딜(12/18 00시 마감 예정) · 11톡친구 500원 쿠폰 시 10,400원 · 무료배송 롯데택배·12/18 도착 예정 · 뽐뿌 조회 7,046",
+   "ends_at": "2026-12-18T00:00:00+09:00",
    "free_shipping": true
   },
   {
@@ -258,8 +258,38 @@
    "image": "https://shopping.toss.im/live/temp/2026-01-27/1bf55bed-c772-4d55-9035-2a657f24e3b3.jpeg",
    "ends_at": "2026-12-16T23:59:59+09:00",
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "푸마 남성/여성 엠보기모 이너웨어 2종 택일",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4644914616",
+   "price": 13880,
+   "base_price": 68000,
+   "original_price": null,
+   "image": "https://gdimg.gmarket.co.kr/4644914616/still/600",
+   "category": "패션",
+   "pinned": false,
+   "memo": "발열 기모 상하의 1세트(상의+하의) · 기존가 68,000원(79%) · 쿠폰 3종(누구나) 적용가, 쿠폰 미적용 시 20,410원 · G마켓 언더웨어 베스트·평점 4.6(상품평 409) · 색상 3종, 사이즈 S~XL(여 90~105·남 95~115) · 무료배송 CJ택배·12/17 출발·12/18 도착 96% · 원산지 인도네시아 · 뽐뿌 조회 1,578",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "하이마트쇼핑몰",
+   "name": "스피아노 모노 머쉬룸 터치 LED 충전식 무드등",
+   "url": "https://linkmoa.kr/click.php?m=himart&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0072952853",
+   "price": 11900,
+   "base_price": 39000,
+   "original_price": null,
+   "image": "https://static2.e-himart.co.kr/contents/goods/00/72/54/42/68/0072544268__SLMR01_ROSEGOLD__M_640_640.jpg",
+   "category": "생활",
+   "pinned": false,
+   "memo": "로즈골드·화이트·실버 3색 · 정가 39,000원(69%) · 하이마트 원데이 핫딜(오늘 24시 마감) · 별점 4.6(상품평 3) · 3단계 밝기·3색온도·메모리 기능·충전식 무선(최대 72시간) · 배송비 3,000원(40,000원 이상 무료) · 19시까지 결제 시 12/17 도착 · 삼성카드 결제 시 10,070원 · 뽐뿌 조회 1,205",
+   "ends_at": "2026-12-16T23:59:59+09:00",
+   "free_shipping": false
   }
  ],
  "version": 1,
- "updated_at": "2026-12-16T07:49:45+09:00"
+ "updated_at": "2026-12-16T17:00:20+09:00"
 }
