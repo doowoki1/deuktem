@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T17:00:54+09:00",
- "generated_at_label": "12.16 17:00",
+ "generated_at": "2026-12-16T17:28:46+09:00",
+ "generated_at_label": "12.16 17:28",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -191,7 +191,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-16T13:48:12+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -311,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T17:00:54+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -759,7 +759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-02T20:18:47+09:00",
-   "last_seen": "2026-12-16T17:00:54+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-02T08:48:54+09:00",
@@ -1131,7 +1131,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-16T16:36:29+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1371,10 +1371,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-16T16:36:29+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e664ad23170c",
+   "name": "어헤즈 폴리니크 프리미엄 스칼프 샴푸 500ml",
+   "price": 3999,
+   "base_price": 38000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/20-1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663155%26category%3D035",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T17:28:46+09:00",
+   "history": [
+    [
+     "2026-12-16T17:28:46+09:00",
      3999
     ]
    ],
@@ -1551,7 +1581,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-16T14:12:20+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -2241,7 +2271,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-16T16:36:29+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-16T01:43:03+09:00",
@@ -2301,7 +2331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-16T17:00:54+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2631,6 +2661,36 @@
    "best_price": false
   },
   {
+   "id": "sdk-e966d903bef2",
+   "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
+   "price": 7999,
+   "base_price": 32000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/19.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662426%26category%3D035",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T17:28:46+09:00",
+   "history": [
+    [
+     "2026-12-16T17:28:46+09:00",
+     7999
+    ]
+   ],
+   "low": 7999,
+   "high": 7999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "reco-2f7bb6fb05d8",
    "name": "해운대 블루라인파크 스카이캡슐 / 해변열차 탑승권",
    "price": 8000,
@@ -2647,7 +2707,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T17:00:54+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2737,7 +2797,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T17:00:54+09:00",
+   "last_seen": "2026-12-16T17:28:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2785,6 +2845,36 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
+  },
+  {
+   "id": "sdk-b5646f4f8c35",
+   "name": "김규흔 한과 옛날과자 센베이 꼬마전병 3종 세트 (땅콩, 생강, 파래)",
+   "price": 8400,
+   "base_price": 11500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/4/0/4/3/1/RJnFd/5042740431_238309731.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5042740431",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T17:28:46+09:00",
+   "history": [
+    [
+     "2026-12-16T17:28:46+09:00",
+     8400
+    ]
+   ],
+   "low": 8400,
+   "high": 8400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
   },
   {
    "id": "sdk-f8124b6eb28a",
@@ -2842,96 +2932,6 @@
    ],
    "low": 8780,
    "high": 8780,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-38e2451047fb",
-   "name": "수뜰리에 독일더마 고보습 버블 핸드워시 510ml 일랑일랑  SSG.COM",
-   "price": 8890,
-   "base_price": 12700,
-   "image": "https://sitem.ssgcdn.com/53/27/12/item/2097002122753_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D2097002122753%26siteNo%3D7009%26salestrNo%3D2551",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T05:45:11+09:00",
-   "history": [
-    [
-     "2026-12-16T05:45:11+09:00",
-     8890
-    ]
-   ],
-   "low": 8890,
-   "high": 8890,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d73f9e973e38",
-   "name": "2080 블루 치약 140g*3입  SSG.COM",
-   "price": 8900,
-   "base_price": 8900,
-   "image": "https://sitem.ssgcdn.com/18/34/21/item/0000008213418_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008213418%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T06:02:10+09:00",
-   "last_seen": "2026-12-14T19:12:48+09:00",
-   "history": [
-    [
-     "2026-12-14T02:14:38+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-76c86aabfb02",
-   "name": "제주 구좌 당근 햇 흙당근 5kg(왕)",
-   "price": 8910,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/3/4/5/9/4/7/nFVDs/8129345947_226803184_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8129345947%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T15:10:57+09:00",
-   "last_seen": "2026-12-16T15:10:57+09:00",
-   "history": [
-    [
-     "2026-12-16T13:48:12+09:00",
-     8910
-    ]
-   ],
-   "low": 8910,
-   "high": 8910,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
