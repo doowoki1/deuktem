@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T03:02:54+09:00",
- "generated_at_label": "12.17 03:02",
+ "generated_at": "2026-12-17T03:48:58+09:00",
+ "generated_at_label": "12.17 03:48",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -303,7 +303,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-17T02:39:39+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -423,7 +423,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T03:02:54+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -573,7 +573,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-17T03:02:54+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -1185,7 +1185,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-16T23:21:36+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1425,7 +1425,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-17T03:02:54+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1515,7 +1515,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-17T03:02:54+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1634,8 +1634,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T01:09:27+09:00",
+   "first_seen": "2026-12-17T03:48:58+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-17T01:09:27+09:00",
@@ -1695,7 +1695,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-17T02:39:39+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -2149,6 +2149,36 @@
    "history": [
     [
      "2026-12-17T02:39:39+09:00",
+     6900
+    ]
+   ],
+   "low": 6900,
+   "high": 6900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1c334e8be5b4",
+   "name": "[소비기한 27.10.07][질경이] 여성청결제 데일리 에코아워시 퓨어폼 150g 4개+생리대 팬티라이너(20개입)",
+   "price": 6900,
+   "base_price": 6900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7614392828/B.webp?954633808",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7614392828",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T03:48:58+09:00",
+   "history": [
+    [
+     "2026-12-17T03:48:58+09:00",
      6900
     ]
    ],
@@ -2701,7 +2731,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T03:02:54+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2791,7 +2821,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T03:02:54+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2857,7 +2887,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T03:02:54+09:00",
-   "last_seen": "2026-12-17T03:02:54+09:00",
+   "last_seen": "2026-12-17T03:48:58+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -2926,36 +2956,6 @@
    ],
    "low": 8420,
    "high": 8420,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f8124b6eb28a",
-   "name": "[더미누][겨울파격가]기모/파자마/잠옷/아동내의/유아실내복/주니어잠옷/수면조끼/상하복/등원룩/발열/누빔",
-   "price": 8500,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/0/2/8/2/4/mSwbe/1594102824_245147739_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fm.11st.co.kr%2Fproducts%2Fma%2F1594102824%3FpdpFrom%3Dhome",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-15T23:56:00+09:00",
-   "last_seen": "2026-12-16T00:13:06+09:00",
-   "history": [
-    [
-     "2026-12-15T16:14:27+09:00",
-     8500
-    ]
-   ],
-   "low": 8500,
-   "high": 8500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
