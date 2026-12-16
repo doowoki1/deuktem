@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T20:20:45+09:00",
- "generated_at_label": "12.16 20:20",
+ "generated_at": "2026-12-16T20:50:17+09:00",
+ "generated_at_label": "12.16 20:50",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -349,7 +349,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T20:20:45+09:00",
+   "last_seen": "2026-12-16T20:50:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1203,7 +1203,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-16T19:54:40+09:00",
+   "last_seen": "2026-12-16T20:50:17+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1427,6 +1427,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-2016aedc509f",
+   "name": "어헤즈 폴리니크 프리미엄 스칼프 샴푸 500ml",
+   "price": 3999,
+   "base_price": 38000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/20-1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663155%26amp%253Bcategory%3D035",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T20:50:17+09:00",
+   "history": [
+    [
+     "2026-12-16T20:50:17+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-49bbb009cf23",
    "name": "유리나 아기 니삭스",
    "price": 4040,
@@ -1533,7 +1563,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-16T07:50:41+09:00",
+   "last_seen": "2026-12-16T20:50:17+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2629,7 +2659,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T20:20:45+09:00",
+   "last_seen": "2026-12-16T20:50:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2719,7 +2749,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T20:20:45+09:00",
+   "last_seen": "2026-12-16T20:50:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2794,6 +2824,36 @@
    ],
    "low": 8400,
    "high": 8400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-da09c42ac5c6",
+   "name": "부산 깡통시장 물떡꼬치 10개입(소스포함)",
+   "price": 8420,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/0/6/4/3/5/vvJrr/7828106435_241380129_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7828106435%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T20:50:17+09:00",
+   "history": [
+    [
+     "2026-12-16T20:50:17+09:00",
+     8420
+    ]
+   ],
+   "low": 8420,
+   "high": 8420,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2884,66 +2944,6 @@
    ],
    "low": 9000,
    "high": 9000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d554117ecaca",
-   "name": "좋은느낌 입는 데이팬티 대형, 8매, 1개 + 오버나이트 대형, 8매, 1개",
-   "price": 9900,
-   "base_price": 25800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7014693429/B.webp?188367947",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7014693429%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T20:20:45+09:00",
-   "history": [
-    [
-     "2026-12-16T20:20:45+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-feac2adfa00f",
-   "name": "[26년 첫 출하] [정품] 제주 극조생 노지 감귤 4.5kg 로얄과 (S) 실중량",
-   "price": 9920,
-   "base_price": 10900,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/7/1/0/8/8/2/sGdoq/9602710882_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9602710882",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-16T19:54:40+09:00",
-   "history": [
-    [
-     "2026-12-16T19:54:40+09:00",
-     9920
-    ]
-   ],
-   "low": 9920,
-   "high": 9920,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
