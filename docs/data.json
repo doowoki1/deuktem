@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T17:59:13+09:00",
- "generated_at_label": "12.16 17:59",
+ "generated_at": "2026-12-16T18:25:44+09:00",
+ "generated_at_label": "12.16 18:25",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -311,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T17:59:13+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -977,7 +977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-16T13:15:21+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1016,36 +1016,6 @@
    ],
    "low": 3510,
    "high": 3510,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a346d8080ef8",
-   "name": "행복한콩 단단한 큰두부 520g, 2개",
-   "price": 3650,
-   "base_price": 5000,
-   "image": "https://img.cjthemarket.com/images/file/product/834/20260819113153416.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40167573",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T14:09:09+09:00",
-   "last_seen": "2026-12-14T18:03:23+09:00",
-   "history": [
-    [
-     "2026-12-14T04:15:16+09:00",
-     3650
-    ]
-   ],
-   "low": 3650,
-   "high": 3650,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1281,7 +1251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-16T17:59:13+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1371,7 +1341,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-16T17:28:46+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1551,7 +1521,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-16T16:59:55+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1581,7 +1551,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-16T17:28:46+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1671,7 +1641,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:59:55+09:00",
-   "last_seen": "2026-12-16T17:00:54+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1821,7 +1791,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-16T15:10:57+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2707,7 +2677,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T17:59:13+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2797,7 +2767,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-16T17:59:13+09:00",
+   "last_seen": "2026-12-16T18:25:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2932,6 +2902,36 @@
    ],
    "low": 8780,
    "high": 8780,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-b267dcf6a543",
+   "name": "[에스쁘아] 26년 연말 결산 마지막 혜택전+본품용량 사은행사(선크림/비비크림/쿠션/프라이머/아이브로우/립스틱/립틴트/픽서/파우더 외)",
+   "price": 9000,
+   "base_price": 20000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/1/5/2/4/6/NIuEi/2628715246_244893533.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2628715246",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-16T18:25:44+09:00",
+   "history": [
+    [
+     "2026-12-16T18:25:44+09:00",
+     9000
+    ]
+   ],
+   "low": 9000,
+   "high": 9000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
