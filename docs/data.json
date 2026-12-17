@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T23:52:54+09:00",
- "generated_at_label": "12.17 23:52",
+ "generated_at": "2026-12-18T00:15:55+09:00",
+ "generated_at_label": "12.18 00:15",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-17T22:34:46+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -439,7 +439,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T23:52:54+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -743,36 +743,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-736ac42d30af",
-   "name": "신나는 크리스마스 선물 대전 겨울방학 집콕놀이용품",
-   "price": 2000,
-   "base_price": 4200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/6/9/4/2/1/felly/3042569421_245133652.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3042569421",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-15T19:52:36+09:00",
-   "last_seen": "2026-12-16T00:13:06+09:00",
-   "history": [
-    [
-     "2026-12-15T18:36:54+09:00",
-     2000
-    ]
-   ],
-   "low": 2000,
-   "high": 2000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-1f732d82989d",
    "name": "인기 후랑크/비엔나 골라담기",
    "price": 2080,
@@ -789,7 +759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-17T21:07:15+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -879,7 +849,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-17T21:55:13+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -969,7 +939,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-17T23:22:42+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -1109,40 +1079,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
-  },
-  {
-   "id": "sdk-446235338dde",
-   "name": "[4+1/6+2] 고순대 찰순대 400g 외 10종 간 허파 염통 오소리감투 돼지내장",
-   "price": 3980,
-   "base_price": 4970,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/6/2/7/3/4/Qkjmk/2592862734_245070225.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2592862734%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T06:02:10+09:00",
-   "last_seen": "2026-12-15T23:56:00+09:00",
-   "history": [
-    [
-     "2026-12-14T00:41:47+09:00",
-     3680
-    ],
-    [
-     "2026-12-15T03:57:01+09:00",
-     3980
-    ]
-   ],
-   "low": 3680,
-   "high": 3980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": false
   },
   {
    "id": "sdk-c312abdba29c",
@@ -1311,7 +1247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-17T23:52:54+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1371,7 +1307,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-17T20:43:17+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1701,7 +1637,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-17T23:52:54+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1761,7 +1697,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-17T23:22:42+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1830,36 +1766,6 @@
    ],
    "low": 4999,
    "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5c6fefe3523a",
-   "name": "유수프 겨울 아기 니삭스 2종세트",
-   "price": 5020,
-   "base_price": 8800,
-   "image": "https://cdn2.halfclub.com/cdn/product/A7364/P375071733/2_P375071733_basic_1728633792942.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F375071733",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-15T03:57:01+09:00",
-   "last_seen": "2026-12-15T23:56:00+09:00",
-   "history": [
-    [
-     "2026-12-15T02:09:05+09:00",
-     5020
-    ]
-   ],
-   "low": 5020,
-   "high": 5020,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2070,36 +1976,6 @@
    ],
    "low": 6580,
    "high": 6580,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-af28a69981a3",
-   "name": "밴스 겨울 아기 양말 3색세트",
-   "price": 6730,
-   "base_price": 11800,
-   "image": "https://cdn2.halfclub.com/cdn/product/A7364/P375071469/2_P375071469_basic_1728633724874.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F375071469",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-15T23:56:00+09:00",
-   "last_seen": "2026-12-15T23:56:00+09:00",
-   "history": [
-    [
-     "2026-12-15T14:14:20+09:00",
-     6730
-    ]
-   ],
-   "low": 6730,
-   "high": 6730,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2331,7 +2207,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T22:59:55+09:00",
-   "last_seen": "2026-12-17T22:59:55+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-17T17:55:14+09:00",
@@ -2745,7 +2621,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T23:52:54+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2895,7 +2771,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T23:52:54+09:00",
+   "last_seen": "2026-12-18T00:15:55+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3004,6 +2880,126 @@
    ],
    "low": 9500,
    "high": 9500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-41f584492e2a",
+   "name": "파스타소스 골라담기",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D26",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T00:15:55+09:00",
+   "history": [
+    [
+     "2026-12-18T00:15:55+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 13036,
+   "base_price": 13036,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T00:15:55+09:00",
+   "history": [
+    [
+     "2026-12-18T00:15:55+09:00",
+     13036
+    ]
+   ],
+   "low": 13036,
+   "high": 13036,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-734a5a974c9b",
+   "name": "메디큐브 제로 모공 원데이 세럼 30ml 2개",
+   "price": 16500,
+   "base_price": 41900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/6/8/0/9/4/UQVEF/9629768094_244113289_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9629768094%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T00:15:55+09:00",
+   "history": [
+    [
+     "2026-12-18T00:15:55+09:00",
+     16500
+    ]
+   ],
+   "low": 16500,
+   "high": 16500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-66f4c013e45b",
+   "name": "청정원 순살바삭자메이카스타일치킨 300g, 2개 + 허니간장치킨 300g, 2개",
+   "price": 18900,
+   "base_price": 31900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8481211873/B.webp?58163243",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8481211873%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T00:15:55+09:00",
+   "history": [
+    [
+     "2026-12-18T00:15:55+09:00",
+     18900
+    ]
+   ],
+   "low": 18900,
+   "high": 18900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
