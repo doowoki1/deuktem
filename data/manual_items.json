@@ -318,8 +318,38 @@
    "memo": "밀가루 없이 두부 30% 넣은 두부 어묵바 150g×5팩(총 25개) · 원가 10,740원(18% 할인) · 할인가 9,340원, 쿠폰 적용가 8,800원 · 17일 단하루 특가(오늘 24시 마감) · 별점 4.4(구매후기 267)·구매 734 · 반장마켓 판매 · 무료배송 로젠택배·내일 12/18 출발·12/19 도착 99% · 뽐뿌 조회 1,476",
    "ends_at": "2026-12-17T23:59:59+09:00",
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "옥션",
+   "name": "BHC 뿌링팝콘 60g, 12봉",
+   "url": "https://linkmoa.kr/click.php?m=auction&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF617219251",
+   "price": 10700,
+   "base_price": 12900,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "bhc 공식(다이닝브랜즈그룹) 뿌링 시즈닝 팝콘 60g×12봉(총 720g) · 원가 12,900원(17% 할인) · 할인가 11,610원, 쿠폰 적용가 10,700원 · 별점 4.7(구매후기 936)·구매 5,444 · 무료배송 롯데택배·내일 출발·12/21 도착 99% · 뽐뿌 조회 4,589",
+   "image": "https://image.auction.co.kr/itemimage/5b/a5/9f/5ba59f0746.jpg",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "활 숫꽃게 1kg, 2개 (총 2kg)",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4835518539",
+   "price": 26900,
+   "base_price": 30910,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "활 숫꽃게 1kg+1kg 총 2kg · 기존가 30,910원(12% 할인) · 쿠폰 적용가 26,900원 · 평점 4.3(상품평 1,398)·상품문의 260 · 평생단골마켓 판매 · 무료배송 우체국택배·수령일 선택 · 단하루 특가 행사(12/17 마감) · 뽐뿌 조회 1,468",
+   "image": "https://gdimg.gmarket.co.kr/4835518539/still/600",
+   "ends_at": "2026-12-17T23:59:59+09:00",
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-17T07:03:19+09:00"
+ "updated_at": "2026-12-17T17:00:50+09:00"
 }
