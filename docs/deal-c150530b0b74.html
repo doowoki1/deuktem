@@ -264,6 +264,47 @@
   .step p{margin:0;font-size:11.5px;line-height:1.6;color:rgba(255,255,255,.6)}
   .step .src{margin-top:11px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--lime);opacity:.75;letter-spacing:.04em}
 
+  /* ---------- 광고·제휴 문의 슬롯 (본문 끝 · 푸터 바로 위) ---------- */
+  .adslot{margin-top:44px}
+  .adslot-card{
+    position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;
+    padding:20px 24px;border:1.5px dashed #C9D8CE;border-radius:var(--radius);
+    background:
+      radial-gradient(120% 160% at 0% 0%, rgba(11,74,59,.06), rgba(11,74,59,0) 62%),
+      linear-gradient(180deg,#fff 0%,#F7FAF7 100%);
+  }
+  .adslot-copy{flex:1 1 300px;min-width:0}
+  .adslot-badge{
+    display:inline-block;margin-bottom:8px;padding:3px 8px;border-radius:6px;
+    background:var(--lime-soft);color:var(--green);
+    font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:700;letter-spacing:.12em;
+  }
+  .adslot-copy h2{margin:0 0 5px;font-size:17px;font-weight:900;letter-spacing:-0.03em;color:var(--ink)}
+  .adslot-copy p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.6;word-break:keep-all}
+  .adslot-act{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
+  .adslot-cta{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:44px;padding:11px 20px;border-radius:11px;
+    background:var(--green);color:#fff;font-size:14px;font-weight:800;letter-spacing:-0.02em;
+    white-space:nowrap;box-shadow:0 12px 20px -16px rgba(11,74,59,.95);
+    transition:background .15s ease, transform .1s ease;
+  }
+  .adslot-cta::after{content:"\2192";font-size:13px;opacity:.85}
+  .adslot-cta:hover,.adslot-cta:focus-visible{background:var(--green-deep);color:#fff}
+  .adslot-cta:active{transform:translateY(1px)}
+  .adslot-mail{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);max-width:100%;overflow-wrap:anywhere}
+  .adslot-mail a{border-bottom:1px solid var(--line);padding-bottom:1px}
+  .adslot-mail a:hover{color:var(--green);border-color:var(--green)}
+  @media (max-width:640px){
+    .adslot{margin-top:32px}
+    .adslot-card{padding:16px 16px 18px;gap:14px}
+    .adslot-copy{flex-basis:100%}
+    .adslot-copy h2{font-size:16px}
+    .adslot-act{flex-basis:100%;width:100%;align-items:stretch}
+    .adslot-cta{width:100%}
+    .adslot-mail{text-align:center}
+  }
+
   /* ---------- footer ---------- */
   footer{margin-top:52px;background:#fff;border-top:1px solid var(--line);padding:38px 0 46px}
   .fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
@@ -349,7 +390,7 @@
       <div class="dspark"><svg class="sp" viewBox="0 0 96 18" aria-hidden="true"></svg>  <span>관측 최저 10,890원 · 최고 19,900원</span></div>
       <a class="dcta" href="https://link.coupang.com/a/js7v51wuke" target="_blank" rel="nofollow sponsored noopener">판매처에서 가격 확인하기 →</a>
       
-      <div class="dmeta">쿠팡 · 방금 · 12.17 15:59 KST 확인 · 카테고리 생활 · 가격·재고는 판매처에서 확인하세요</div>
+      <div class="dmeta">쿠팡 · 방금 · 12.17 16:25 KST 확인 · 카테고리 생활 · 가격·재고는 판매처에서 확인하세요</div>
     </div>
   </div>
   <section class="dsec">
