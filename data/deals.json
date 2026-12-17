@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T23:22:42+09:00",
- "generated_at_label": "12.17 23:22",
+ "generated_at": "2026-12-17T23:52:54+09:00",
+ "generated_at_label": "12.17 23:52",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -439,7 +439,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T23:22:42+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -609,7 +609,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-17T20:12:42+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -1037,7 +1037,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-17T22:34:46+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1191,7 +1191,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-17T21:55:13+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1311,7 +1311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-17T22:34:46+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1701,7 +1701,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-17T21:55:13+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1941,7 +1941,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-17T20:43:17+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-16T05:24:10+09:00",
@@ -2241,7 +2241,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T20:12:42+09:00",
-   "last_seen": "2026-12-17T23:22:42+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-17T18:20:09+09:00",
@@ -2270,8 +2270,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T21:07:15+09:00",
+   "first_seen": "2026-12-17T23:52:54+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-17T21:07:15+09:00",
@@ -2280,6 +2280,36 @@
    ],
    "low": 6930,
    "high": 6930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-8df2249e0037",
+   "name": "[무배+브랜드데이] 스타벅스 프리미엄 커피 모음전 네스프레소/돌체구스토/드립백/라테",
+   "price": 6950,
+   "base_price": 7760,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/3/0/9/2/0/Zqdzp/2473230920_242658414.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2473230920%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T23:52:54+09:00",
+   "history": [
+    [
+     "2026-12-17T23:52:54+09:00",
+     6950
+    ]
+   ],
+   "low": 6950,
+   "high": 6950,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2685,7 +2715,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-17T17:01:41+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-16T17:28:46+09:00",
@@ -2715,7 +2745,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T23:22:42+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2865,7 +2895,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T23:22:42+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2964,8 +2994,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T21:55:13+09:00",
+   "first_seen": "2026-12-17T23:52:54+09:00",
+   "last_seen": "2026-12-17T23:52:54+09:00",
    "history": [
     [
      "2026-12-17T21:55:13+09:00",
@@ -2974,36 +3004,6 @@
    ],
    "low": 9500,
    "high": 9500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-32b7b7efc49b",
-   "name": "[더사랑이] 겨울 시즌오프  가격다운 아동복 한방에 잇템!!",
-   "price": 9720,
-   "base_price": 10900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/7/1/7/8/8/VALtR/2219671788_245207041_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2219671788",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T22:34:46+09:00",
-   "history": [
-    [
-     "2026-12-17T22:34:46+09:00",
-     9720
-    ]
-   ],
-   "low": 9720,
-   "high": 9720,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
