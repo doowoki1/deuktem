@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T17:01:41+09:00",
- "generated_at_label": "12.17 17:01",
+ "generated_at": "2026-12-17T17:55:14+09:00",
+ "generated_at_label": "12.17 17:55",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -447,7 +447,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-17T17:01:15+09:00",
+   "last_seen": "2026-12-17T17:55:14+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -477,7 +477,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T17:01:41+09:00",
+   "last_seen": "2026-12-17T17:55:14+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -639,7 +639,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-17T16:37:42+09:00",
+   "last_seen": "2026-12-17T17:55:14+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -1311,7 +1311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T05:52:03+09:00",
-   "last_seen": "2026-12-17T16:37:42+09:00",
+   "last_seen": "2026-12-17T17:55:14+09:00",
    "history": [
     [
      "2026-12-15T03:24:52+09:00",
@@ -1731,7 +1731,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T03:48:58+09:00",
-   "last_seen": "2026-12-17T08:59:48+09:00",
+   "last_seen": "2026-12-17T17:55:14+09:00",
    "history": [
     [
      "2026-12-17T01:09:27+09:00",
@@ -1761,7 +1761,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-17T15:59:12+09:00",
+   "last_seen": "2026-12-17T17:55:14+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2031,7 +2031,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-17T16:25:22+09:00",
+   "last_seen": "2026-12-17T17:55:14+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2310,6 +2310,36 @@
    ],
    "low": 6930,
    "high": 6930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-493dad64e04e",
+   "name": "CJ 한섬만두320g  SSG.COM",
+   "price": 6980,
+   "base_price": 6980,
+   "image": "https://sitem.ssgcdn.com/25/76/65/item/1000524657625_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000524657625",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T17:55:14+09:00",
+   "history": [
+    [
+     "2026-12-17T17:55:14+09:00",
+     6980
+    ]
+   ],
+   "low": 6980,
+   "high": 6980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2729,7 +2759,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T17:01:41+09:00",
+   "last_seen": "2026-12-17T17:55:14+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2909,7 +2939,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T17:01:41+09:00",
+   "last_seen": "2026-12-17T17:55:14+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2961,36 +2991,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
-  },
-  {
-   "id": "sdk-32b7b7efc49b",
-   "name": "[더사랑이] 겨울 시즌오프  가격다운 아동복 한방에 잇템!!",
-   "price": 9720,
-   "base_price": 10900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/7/1/7/8/8/VALtR/2219671788_245207041_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2219671788",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-17T17:01:41+09:00",
-   "last_seen": "2026-12-17T17:01:41+09:00",
-   "history": [
-    [
-     "2026-12-17T17:01:15+09:00",
-     9720
-    ]
-   ],
-   "low": 9720,
-   "high": 9720,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
   }
  ]
 }
