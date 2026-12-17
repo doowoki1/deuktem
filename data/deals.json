@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T07:05:07+09:00",
- "generated_at_label": "12.18 07:05",
+ "generated_at": "2026-12-18T07:39:54+09:00",
+ "generated_at_label": "12.18 07:39",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -409,7 +409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T07:05:07+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -656,36 +656,6 @@
    ],
    "low": 1700,
    "high": 1700,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ef79ebe0983e",
-   "name": "알프레도 오리지널 러플 감자칩 130g",
-   "price": 1999,
-   "base_price": 6900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/22.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663157%26amp%253Bmode%3Devent",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T14:56:58+09:00",
-   "last_seen": "2026-12-16T07:20:46+09:00",
-   "history": [
-    [
-     "2026-12-14T14:55:11+09:00",
-     1999
-    ]
-   ],
-   "low": 1999,
-   "high": 1999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -947,7 +917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-18T04:44:28+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -976,8 +946,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T03:48:11+09:00",
+   "first_seen": "2026-12-18T07:39:54+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-12-18T03:48:11+09:00",
@@ -1045,7 +1015,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-18T04:44:28+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1195,7 +1165,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-18T05:01:55+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1345,7 +1315,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-18T04:19:03+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1645,7 +1615,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-18T04:44:28+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1765,7 +1735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-18T06:43:26+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2629,7 +2599,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T07:05:07+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2779,7 +2749,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T07:05:07+09:00",
+   "last_seen": "2026-12-18T07:39:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3008,6 +2978,36 @@
    ],
    "low": 9999,
    "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 13036,
+   "base_price": 13036,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T07:39:54+09:00",
+   "history": [
+    [
+     "2026-12-18T07:39:54+09:00",
+     13036
+    ]
+   ],
+   "low": 13036,
+   "high": 13036,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
