@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T03:02:25+09:00",
- "generated_at_label": "12.18 03:02",
+ "generated_at": "2026-12-18T03:48:11+09:00",
+ "generated_at_label": "12.18 03:48",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -323,7 +323,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T15:57:09+09:00",
-   "last_seen": "2026-12-18T02:40:29+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-11T15:08:57+09:00",
@@ -413,7 +413,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T03:02:25+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -487,8 +487,8 @@
   {
    "id": "sdk-cfab838eda70",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
-   "price": 1142,
-   "base_price": 1142,
+   "price": 1140,
+   "base_price": 1140,
    "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435",
    "category": "식품",
@@ -501,7 +501,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-17T22:34:46+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-14T18:47:36+09:00",
@@ -558,11 +558,15 @@
     [
      "2026-12-17T22:34:46+09:00",
      1142
+    ],
+    [
+     "2026-12-18T03:48:11+09:00",
+     1140
     ]
    ],
    "low": 632,
    "high": 1142,
-   "drop": 0,
+   "drop": 2,
    "drop_pct": 0,
    "best_price": false
   },
@@ -883,7 +887,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-18T03:02:25+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -952,6 +956,36 @@
    ],
    "low": 2899,
    "high": 2899,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d25cecf07a72",
+   "name": "백설 찹쌀 호떡믹스 400g",
+   "price": 2945,
+   "base_price": 3980,
+   "image": "https://img.cjthemarket.com/images/file/product/20260128/597_208597_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40125301",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T03:48:11+09:00",
+   "history": [
+    [
+     "2026-12-18T03:48:11+09:00",
+     2945
+    ]
+   ],
+   "low": 2945,
+   "high": 2945,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1161,7 +1195,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-18T03:02:25+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1611,7 +1645,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-18T02:13:15+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1641,7 +1675,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-18T03:02:25+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1670,8 +1704,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T23:22:42+09:00",
+   "first_seen": "2026-12-18T03:48:11+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-17T23:22:42+09:00",
@@ -1701,7 +1735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-18T01:47:31+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -2535,7 +2569,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T03:02:25+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2685,7 +2719,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T03:02:25+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2875,7 +2909,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-18T03:02:25+09:00",
+   "last_seen": "2026-12-18T03:48:11+09:00",
    "history": [
     [
      "2026-12-18T00:15:55+09:00",
@@ -2974,36 +3008,6 @@
    ],
    "low": 10980,
    "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 13036,
-   "base_price": 13036,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T02:13:15+09:00",
-   "last_seen": "2026-12-18T03:02:25+09:00",
-   "history": [
-    [
-     "2026-12-18T01:47:31+09:00",
-     13036
-    ]
-   ],
-   "low": 13036,
-   "high": 13036,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
