@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T14:16:33+09:00",
- "generated_at_label": "12.17 14:16",
+ "generated_at": "2026-12-17T14:47:37+09:00",
+ "generated_at_label": "12.17 14:47",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -15,8 +15,8 @@
   {
    "id": "sdk-01fb1c953aa7",
    "name": "오브맘 피부건강 면역톡톡 장건강 면역력증진 2g x 30포",
-   "price": 480,
-   "base_price": 480,
+   "price": 492,
+   "base_price": 492,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662127",
    "category": "식품",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-17T08:59:48+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -102,12 +102,16 @@
     [
      "2026-12-16T19:22:46+09:00",
      480
+    ],
+    [
+     "2026-12-17T14:47:37+09:00",
+     492
     ]
    ],
    "low": 400,
    "high": 1699,
-   "drop": 1219,
-   "drop_pct": 72,
+   "drop": 1207,
+   "drop_pct": 71,
    "best_price": false
   },
   {
@@ -473,7 +477,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T14:16:33+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -547,8 +551,8 @@
   {
    "id": "sdk-cfab838eda70",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
-   "price": 1000,
-   "base_price": 1000,
+   "price": 1098,
+   "base_price": 1098,
    "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435",
    "category": "식품",
@@ -561,7 +565,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-16T23:54:28+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-14T18:47:36+09:00",
@@ -602,10 +606,14 @@
     [
      "2026-12-16T23:54:28+09:00",
      1000
+    ],
+    [
+     "2026-12-17T14:47:37+09:00",
+     1098
     ]
    ],
    "low": 632,
-   "high": 1000,
+   "high": 1098,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -897,7 +905,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-17T12:14:15+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1055,7 +1063,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-17T14:16:33+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1269,7 +1277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-17T09:59:28+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1869,7 +1877,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:59:55+09:00",
-   "last_seen": "2026-12-17T11:14:46+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -2019,7 +2027,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-17T14:16:33+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2229,7 +2237,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T07:11:08+09:00",
-   "last_seen": "2026-12-17T10:32:08+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-17T03:48:58+09:00",
@@ -2258,8 +2266,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T13:50:22+09:00",
+   "first_seen": "2026-12-17T14:47:37+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-17T13:50:22+09:00",
@@ -2747,7 +2755,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T14:16:33+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2897,7 +2905,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T14:16:33+09:00",
+   "last_seen": "2026-12-17T14:47:37+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
