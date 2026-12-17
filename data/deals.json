@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T10:55:40+09:00",
- "generated_at_label": "12.17 10:55",
+ "generated_at": "2026-12-17T11:14:46+09:00",
+ "generated_at_label": "12.17 11:14",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 5,
-  "avg_drop": 37,
+  "drops": 6,
+  "avg_drop": 39,
   "min_price": 134,
   "cheapest": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)"
  },
@@ -187,6 +187,48 @@
    "drop": 353,
    "drop_pct": 51,
    "best_price": false
+  },
+  {
+   "id": "sdk-77d2cf992034",
+   "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
+   "price": 3999,
+   "base_price": 56000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/9.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662403",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-08T07:05:42+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
+   "history": [
+    [
+     "2026-12-07T17:50:24+09:00",
+     7999
+    ],
+    [
+     "2026-12-11T02:40:51+09:00",
+     4999
+    ],
+    [
+     "2026-12-11T06:22:24+09:00",
+     7999
+    ],
+    [
+     "2026-12-17T11:14:46+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 7999,
+   "drop": 4000,
+   "drop_pct": 50,
+   "best_price": true
   },
   {
    "id": "sdk-66867ec60207",
@@ -427,7 +469,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T10:55:40+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -581,7 +623,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-17T04:43:11+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -611,7 +653,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-17T08:59:48+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -791,7 +833,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-17T07:04:03+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1039,7 +1081,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-17T10:55:40+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1283,7 +1325,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T05:52:03+09:00",
-   "last_seen": "2026-12-17T10:55:40+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-12-15T03:24:52+09:00",
@@ -1553,10 +1595,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T06:13:10+09:00",
-   "last_seen": "2026-12-17T09:59:28+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-12-17T04:14:57+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d3ca670e9414",
+   "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
+   "price": 3999,
+   "base_price": 40000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/8.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662402%26amp%253Bmode%3Devent",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T11:14:46+09:00",
+   "history": [
+    [
+     "2026-12-17T11:14:46+09:00",
      3999
     ]
    ],
@@ -1853,7 +1925,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:59:55+09:00",
-   "last_seen": "2026-12-17T08:01:31+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -2363,7 +2435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-17T08:59:48+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2655,44 +2727,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-77d2cf992034",
-   "name": "비비슨 미니언즈 써니 비타민D3 2000 IU 구미 젤리 3000mg x 60구미",
-   "price": 7999,
-   "base_price": 56000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/9.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662403",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-16T09:18:56+09:00",
-   "history": [
-    [
-     "2026-12-07T17:50:24+09:00",
-     7999
-    ],
-    [
-     "2026-12-11T02:40:51+09:00",
-     4999
-    ],
-    [
-     "2026-12-11T06:22:24+09:00",
-     7999
-    ]
-   ],
-   "low": 4999,
-   "high": 7999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": false
-  },
-  {
    "id": "sdk-e966d903bef2",
    "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
    "price": 7999,
@@ -2739,7 +2773,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T10:55:40+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2889,7 +2923,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T10:55:40+09:00",
+   "last_seen": "2026-12-17T11:14:46+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2941,36 +2975,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
-  },
-  {
-   "id": "sdk-b5646f4f8c35",
-   "name": "김규흔 한과 옛날과자 센베이 꼬마전병 3종 세트 (땅콩, 생강, 파래)",
-   "price": 8400,
-   "base_price": 11500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/4/0/4/3/1/TOYMH/5042740431_245187091_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5042740431",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-16T19:54:40+09:00",
-   "history": [
-    [
-     "2026-12-16T17:28:46+09:00",
-     8400
-    ]
-   ],
-   "low": 8400,
-   "high": 8400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
   }
  ]
 }
