@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T15:12:37+09:00",
- "generated_at_label": "12.17 15:12",
+ "generated_at": "2026-12-17T15:59:12+09:00",
+ "generated_at_label": "12.17 15:59",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -323,7 +323,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-17T13:50:22+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -477,7 +477,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T15:12:37+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -725,7 +725,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T09:18:56+09:00",
-   "last_seen": "2026-12-17T11:50:06+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-15T20:11:43+09:00",
@@ -815,7 +815,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-17T12:44:27+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -995,7 +995,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-17T14:16:33+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -1063,7 +1063,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-17T14:47:37+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1217,7 +1217,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-17T15:12:37+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1397,7 +1397,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T11:01:47+09:00",
-   "last_seen": "2026-12-16T14:12:20+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-16T10:42:48+09:00",
@@ -1667,7 +1667,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-17T13:50:22+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1757,7 +1757,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-17T06:43:29+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1817,7 +1817,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-17T15:12:37+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -2267,7 +2267,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T14:47:37+09:00",
-   "last_seen": "2026-12-17T15:12:37+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-17T13:50:22+09:00",
@@ -2755,10 +2755,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T15:12:37+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
+     8000
+    ]
+   ],
+   "low": 8000,
+   "high": 8000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-b9990e9a4730",
+   "name": "[스킨푸드][1+1/교차] 연어 다크서클 컨실러 크림 (0호~3호)",
+   "price": 8000,
+   "base_price": 8000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/6/8/6/3/3/Lusdl/18968633_237416604.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F18968633",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T15:59:12+09:00",
+   "history": [
+    [
+     "2026-12-17T15:59:12+09:00",
      8000
     ]
    ],
@@ -2905,7 +2935,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T15:12:37+09:00",
+   "last_seen": "2026-12-17T15:59:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2957,36 +2987,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
-  },
-  {
-   "id": "sdk-d9adedbe1763",
-   "name": "만두 골라담기",
-   "price": 8780,
-   "base_price": 8780,
-   "image": "https://img.cjthemarket.com/images/file/product/481/20260318111350106.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002735",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T12:14:15+09:00",
-   "history": [
-    [
-     "2026-12-17T12:14:15+09:00",
-     8780
-    ]
-   ],
-   "low": 8780,
-   "high": 8780,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
   }
  ]
 }
