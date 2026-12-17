@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T07:39:54+09:00",
- "generated_at_label": "12.18 07:39",
+ "generated_at": "2026-12-18T08:00:14+09:00",
+ "generated_at_label": "12.18 08:00",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -379,7 +379,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-18T07:05:07+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -409,7 +409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T07:39:54+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -707,7 +707,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-18T06:43:26+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-16T21:56:28+09:00",
@@ -857,7 +857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-18T06:43:26+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -1315,7 +1315,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-18T07:39:54+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1735,7 +1735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-18T07:39:54+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -1855,7 +1855,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-18T04:19:03+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2379,36 +2379,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-263438508f68",
-   "name": "CJ 진한고기만두 327G  SSG.COM",
-   "price": 7980,
-   "base_price": 7980,
-   "image": "https://sitem.ssgcdn.com/01/46/05/item/1000551054601_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000551054601%26siteNo%3D7009%26sale%3D",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-14T14:47:52+09:00",
-   "last_seen": "2026-12-16T07:44:19+09:00",
-   "history": [
-    [
-     "2026-12-14T09:04:28+09:00",
-     7980
-    ]
-   ],
-   "low": 7980,
-   "high": 7980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-2bb38d87d511",
    "name": "CJ 김치왕교자 315g  SSG.COM",
    "price": 7980,
@@ -2485,7 +2455,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-18T05:43:36+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -2569,7 +2539,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-18T02:13:15+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-16T17:28:46+09:00",
@@ -2599,7 +2569,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T07:39:54+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2749,7 +2719,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T07:39:54+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2819,7 +2789,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-18T02:40:29+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-17T22:59:55+09:00",
@@ -2893,6 +2863,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-62975886175e",
+   "name": "팬틴 극손상케어 트리트먼트 220ml  SSG.COM",
+   "price": 9400,
+   "base_price": 9400,
+   "image": "https://sitem.ssgcdn.com/61/39/00/item/1000591003961_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000591003961%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T08:00:14+09:00",
+   "history": [
+    [
+     "2026-12-18T08:00:14+09:00",
+     9400
+    ]
+   ],
+   "low": 9400,
+   "high": 9400,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-08dc11173efd",
    "name": "[뷰플10%+금액별추가쿠폰+T11%] 홀리카홀리카X11번가 2026 연말결산 빅세일 (NEW신상,FW메이크업,보습케어)",
    "price": 9500,
@@ -2939,7 +2939,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-18T03:48:11+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
      "2026-12-18T00:15:55+09:00",
@@ -2983,31 +2983,31 @@
    "best_price": true
   },
   {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 13036,
-   "base_price": 13036,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
+   "id": "sdk-6f246fefc2a5",
+   "name": "이동식 트롤리 틈새 선반 수납장 3단",
+   "price": 10320,
+   "base_price": 12900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/3/0/7/3/0/idWEe/4827030730_244381786_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4827030730%3FtrTypeCd%3D48",
+   "category": "생활",
    "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-18T07:39:54+09:00",
+   "last_seen": "2026-12-18T08:00:14+09:00",
    "history": [
     [
-     "2026-12-18T07:39:54+09:00",
-     13036
+     "2026-12-18T08:00:14+09:00",
+     10320
     ]
    ],
-   "low": 13036,
-   "high": 13036,
+   "low": 10320,
+   "high": 10320,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
