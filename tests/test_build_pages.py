@@ -649,6 +649,27 @@ def test_mobile_category_nav_wraps_instead_of_clipping():
     assert "nav.cats .wrap::-webkit-scrollbar" not in block
 
 
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def test_sponsor_ad_slot_sits_above_footer_with_mailto():
+    """광고·제휴 문의 카드는 본문 끝(푸터 바로 위)에 있어야 한다.
+
+    build.py 는 template.html 과 assets/base.css 를 그대로 읽어 자동 갱신 빌드를 돌리므로,
+    둘 중 하나에서 빠지면 매시간 배포되는 사이트에서 조용히 사라진다.
+    """
+    tpl = (ROOT / "template.html").read_text(encoding="utf-8")
+    assert 'class="adslot"' in tpl, "광고·제휴 문의 카드가 템플릿에서 빠짐"
+    assert tpl.index('class="adslot"') < tpl.index("<footer>"), "카드가 푸터 아래에 있음"
+    assert 'href="mailto:k.doowon@gmail.com' in tpl, "메일 문의 링크가 없음"
+    assert "AD · SPONSOR" in tpl and "광고 · 제휴 문의" in tpl
+    assert "최저가" not in tpl, "금지 문구('최저가')가 템플릿에 들어감"
+    css = (ROOT / "assets" / "base.css").read_text(encoding="utf-8")
+    for sel in (".adslot-card", ".adslot-cta", ".adslot-mail"):
+        assert sel in css, f"{sel} 스타일이 없음"
+    assert "@media (max-width:640px)" in css, "모바일(390px) 대응 규칙이 없음"
+
+
 if __name__ == "__main__":
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for fn in fns:
