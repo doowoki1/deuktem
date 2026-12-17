@@ -348,6 +348,36 @@
    "image": "https://gdimg.gmarket.co.kr/4835518539/still/600",
    "ends_at": "2026-12-17T23:59:59+09:00",
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "국내산 경북 제철 빨간 부사사과 4kg (30과내외)",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3697569010",
+   "price": 9950,
+   "base_price": 11700,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "경북 청도 부사사과 4kg(30과내외) 실속형 · 판매가 11,700원(14% 할인) · 11번가 '30일 내 가장 낮은 가격' 표시 · 평점 4.2(리뷰 249)·Q&A 60 · 정다운영농조합법인 판매 · 무료배송 CJ대한통운·09시 전 주문 시 내일 12/19 도착(제주 4,000원·도서산간 7,000원) · 뽐뿌 조회 1,590 · 실속형이라 크기·상태 편차 있고 리뷰에 쭈글·흠과 언급 있음",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/3697569010/B.webp",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "온가족 밍크털 수면잠옷 상하세트 or 바지 1+1",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3352517849",
+   "price": 7970,
+   "base_price": 39660,
+   "original_price": null,
+   "category": "패션",
+   "pinned": false,
+   "memo": "다피네샵 판매 · 기존가 39,660원(79% 할인) · 7,970원은 쿠폰 적용가(쿠폰 받기 필요, 미적용 판매가는 바지 1+1 10,900원~·상하세트 11,900원~, 큰 사이즈 500원 추가) · 평점 4.3(상품평 6,481)·상품문의 576 · G마켓 언더웨어 베스트 · 무료배송 롯데택배·오늘 출발·12/19 도착 90% · 원산지 중국 · 뽐뿌 조회 2,013",
+   "image": "https://gdimg.gmarket.co.kr/3352517849/still/600",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
