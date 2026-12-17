@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T20:43:17+09:00",
- "generated_at_label": "12.17 20:43",
+ "generated_at": "2026-12-17T21:07:15+09:00",
+ "generated_at_label": "12.17 21:07",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -327,7 +327,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-17T19:15:50+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -481,7 +481,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T20:43:17+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -827,7 +827,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-17T15:59:12+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -857,7 +857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-17T17:01:15+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1007,7 +1007,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-17T20:12:42+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -1075,7 +1075,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-17T20:12:42+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1319,7 +1319,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T05:52:03+09:00",
-   "last_seen": "2026-12-17T20:43:17+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-15T03:24:52+09:00",
@@ -1379,7 +1379,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-17T13:14:29+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1739,7 +1739,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-17T20:12:42+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2009,7 +2009,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-17T17:55:14+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2189,7 +2189,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T13:14:29+09:00",
-   "last_seen": "2026-12-17T20:43:17+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-17T02:39:39+09:00",
@@ -2309,10 +2309,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T20:12:42+09:00",
-   "last_seen": "2026-12-17T20:12:42+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-17T18:20:09+09:00",
+     6930
+    ]
+   ],
+   "low": 6930,
+   "high": 6930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-5f20aed43418",
+   "name": "[30+10%]폴햄 패딩/경량/니트/맨투맨/기모/바지 100종 겨울템",
+   "price": 6930,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/1/7/2/4/7/7/fCpNo/2571172477_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2571172477",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-17T21:07:15+09:00",
+   "history": [
+    [
+     "2026-12-17T21:07:15+09:00",
      6930
     ]
    ],
@@ -2737,7 +2767,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T20:43:17+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2917,7 +2947,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T20:43:17+09:00",
+   "last_seen": "2026-12-17T21:07:15+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2969,36 +2999,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
-  },
-  {
-   "id": "sdk-d9adedbe1763",
-   "name": "만두 골라담기",
-   "price": 8780,
-   "base_price": 8780,
-   "image": "https://img.cjthemarket.com/images/file/product/481/20260318111350106.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002735",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T20:12:42+09:00",
-   "history": [
-    [
-     "2026-12-17T20:12:42+09:00",
-     8780
-    ]
-   ],
-   "low": 8780,
-   "high": 8780,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
   }
  ]
 }
