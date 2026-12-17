@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T12:44:27+09:00",
- "generated_at_label": "12.17 12:44",
+ "generated_at": "2026-12-17T13:14:29+09:00",
+ "generated_at_label": "12.17 13:14",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -113,8 +113,8 @@
   {
    "id": "sdk-b2c735e56c8a",
    "name": "팔도 아리 모던 누들 트러플불고기 130g",
-   "price": 346,
-   "base_price": 346,
+   "price": 351,
+   "base_price": 351,
    "image": "https://eyoumall.godohosting.com/pages/asu/261130/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662017",
    "category": "식품",
@@ -127,7 +127,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T00:50:56+09:00",
-   "last_seen": "2026-12-17T07:39:39+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-10T11:58:53+09:00",
@@ -180,12 +180,16 @@
     [
      "2026-12-17T04:43:11+09:00",
      346
+    ],
+    [
+     "2026-12-17T13:14:29+09:00",
+     351
     ]
    ],
    "low": 100,
    "high": 699,
-   "drop": 353,
-   "drop_pct": 51,
+   "drop": 348,
+   "drop_pct": 50,
    "best_price": false
   },
   {
@@ -469,7 +473,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T12:44:27+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -623,7 +627,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-17T11:14:46+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -1355,7 +1359,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-17T12:44:27+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1595,7 +1599,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T11:50:06+09:00",
-   "last_seen": "2026-12-17T11:50:06+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-17T11:14:46+09:00",
@@ -1655,7 +1659,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-17T06:13:10+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1985,7 +1989,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-17T12:14:15+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-16T05:24:10+09:00",
@@ -2015,7 +2019,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-17T00:16:17+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2180,10 +2184,10 @@
   },
   {
    "id": "sdk-a918d0420765",
-   "name": "[60분러시][리뷰필수]질경이 청결제 퓨어젤 200ml",
+   "name": "[체험특가][질경이][리뷰필수] 여성청결제 데일리 에코아워시 퓨어젤 200ml(사용기한 27.11)",
    "price": 6900,
    "base_price": 6900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7614407472/B.webp?167159361",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/0/7/4/7/2/npRVD/7614407472_245158585_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7614407472",
    "category": "기타",
    "keyword": "",
@@ -2194,8 +2198,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T02:39:39+09:00",
+   "first_seen": "2026-12-17T13:14:29+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-17T02:39:39+09:00",
@@ -2713,7 +2717,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T12:44:27+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2863,7 +2867,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-17T12:44:27+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2947,31 +2951,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-fe23ca969b30",
-   "name": "비비고 슈크림 붕어빵 300g, 2개",
-   "price": 9980,
-   "base_price": 19960,
-   "image": "https://img.cjthemarket.com/images/file/product/422/20260311141022765.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40210045",
-   "category": "뷰티",
+   "id": "sdk-42fa1ea7ee97",
+   "name": "[품질보장] 호정가 옛날도나스 (16개입) / 달콤하고 부드러운 추억의 전통과자",
+   "price": 8900,
+   "base_price": 11860,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/3/4/0/5/2/EwVkB/6704334052_244884080.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6704334052%3FtrTypeCd%3D42",
+   "category": "식품",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-17T11:50:06+09:00",
+   "last_seen": "2026-12-17T13:14:29+09:00",
    "history": [
     [
-     "2026-12-17T11:50:06+09:00",
-     9980
+     "2026-12-17T13:14:29+09:00",
+     8900
     ]
    ],
-   "low": 9980,
-   "high": 9980,
+   "low": 8900,
+   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
