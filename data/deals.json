@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T16:41:48+09:00",
- "generated_at_label": "12.18 16:41",
+ "generated_at": "2026-12-18T17:02:32+09:00",
+ "generated_at_label": "12.18 17:02",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-18T15:11:09+09:00",
+   "last_seen": "2026-12-18T17:02:32+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -293,7 +293,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T16:41:48+09:00",
+   "last_seen": "2026-12-18T17:02:32+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -351,7 +351,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T16:41:48+09:00",
+   "last_seen": "2026-12-18T17:02:32+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1037,7 +1037,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T07:39:54+09:00",
-   "last_seen": "2026-12-18T13:18:39+09:00",
+   "last_seen": "2026-12-18T17:02:32+09:00",
    "history": [
     [
      "2026-12-18T03:48:11+09:00",
@@ -1435,7 +1435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-18T16:41:48+09:00",
+   "last_seen": "2026-12-18T17:02:32+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1525,7 +1525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-18T16:41:48+09:00",
+   "last_seen": "2026-12-18T17:02:32+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1624,6 +1624,36 @@
    ],
    "low": 4480,
    "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-89e4054d5aea",
+   "name": "[그림아이] 가을신상 얼리버드 특 가! /파자마/유아실내복/아동내의/상하복/치즈실내복/등원룩",
+   "price": 4720,
+   "base_price": 5900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/6/9/5/9/1/RkGlJ/7419069591_239134530_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7419069591",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T17:02:32+09:00",
+   "history": [
+    [
+     "2026-12-18T17:02:32+09:00",
+     4720
+    ]
+   ],
+   "low": 4720,
+   "high": 4720,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1855,7 +1885,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T14:15:22+09:00",
-   "last_seen": "2026-12-18T14:15:22+09:00",
+   "last_seen": "2026-12-18T17:02:32+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -2681,7 +2711,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T16:41:48+09:00",
+   "last_seen": "2026-12-18T17:02:32+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2990,36 +3020,6 @@
    ],
    "low": 9500,
    "high": 9500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-41f584492e2a",
-   "name": "파스타소스 골라담기",
-   "price": 9980,
-   "base_price": 9980,
-   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D26",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-18T16:00:00+09:00",
-   "history": [
-    [
-     "2026-12-18T00:15:55+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
