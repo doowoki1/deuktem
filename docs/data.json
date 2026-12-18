@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T14:15:22+09:00",
- "generated_at_label": "12.18 14:15",
+ "generated_at": "2026-12-18T14:46:14+09:00",
+ "generated_at_label": "12.18 14:46",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -293,7 +293,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T14:15:22+09:00",
+   "last_seen": "2026-12-18T14:46:14+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -351,7 +351,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T14:15:22+09:00",
+   "last_seen": "2026-12-18T14:46:14+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -493,7 +493,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T11:50:32+09:00",
-   "last_seen": "2026-12-18T13:18:39+09:00",
+   "last_seen": "2026-12-18T14:46:14+09:00",
    "history": [
     [
      "2026-12-18T04:19:03+09:00",
@@ -857,7 +857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-18T11:50:32+09:00",
+   "last_seen": "2026-12-18T14:46:14+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1435,7 +1435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-18T14:15:22+09:00",
+   "last_seen": "2026-12-18T14:46:14+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -2259,6 +2259,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-4adbd574ea55",
+   "name": "[30%행사]BYC여성팬티/5+5 여성팬티 2박스/최다종류/무형광/똥배커버/위생/노라인/보정/W민망방지/엉뽕/나시속바지/(사)(은)(품)",
+   "price": 7000,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/1/0/1/2/5/yWqiQ/1923410125_244848024_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1923410125%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T14:46:14+09:00",
+   "history": [
+    [
+     "2026-12-18T14:46:14+09:00",
+     7000
+    ]
+   ],
+   "low": 7000,
+   "high": 7000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-4be189516f13",
    "name": "1+1 인블룸 휴대용 프레쉬 후르츠팟 4color",
    "price": 7040,
@@ -2629,7 +2659,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-18T08:57:14+09:00",
+   "last_seen": "2026-12-18T14:46:14+09:00",
    "history": [
     [
      "2026-12-16T17:28:46+09:00",
@@ -2659,7 +2689,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T14:15:22+09:00",
+   "last_seen": "2026-12-18T14:46:14+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2788,6 +2818,36 @@
    ],
    "low": 8310,
    "high": 8310,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-bcec61fa9bad",
+   "name": "[초코몽]가을신상 OPEN 최대혜택/국내생산/여름 시즌오프/아동복/주니어",
+   "price": 8500,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/7/6/6/6/6/ClazA/2224376666_241516590_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2224376666%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T14:46:14+09:00",
+   "history": [
+    [
+     "2026-12-18T14:46:14+09:00",
+     8500
+    ]
+   ],
+   "low": 8500,
+   "high": 8500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2968,66 +3028,6 @@
    ],
    "low": 9980,
    "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1f84fc1be4c5",
-   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
-   "price": 9999,
-   "base_price": 33000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T03:02:25+09:00",
-   "last_seen": "2026-12-18T09:58:50+09:00",
-   "history": [
-    [
-     "2026-12-18T00:43:54+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-9fba18bf0230",
-   "name": "백설 된장찌개 1분링 64g+순두부찌개 1분링 64g+부대찌개 1분링 64g (총3개)",
-   "price": 10773,
-   "base_price": 23940,
-   "image": "https://img.cjthemarket.com/images/file/product/104/20261106220549285.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40237631",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T14:15:22+09:00",
-   "history": [
-    [
-     "2026-12-18T14:15:22+09:00",
-     10773
-    ]
-   ],
-   "low": 10773,
-   "high": 10773,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
