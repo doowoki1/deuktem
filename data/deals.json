@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T22:29:24+09:00",
- "generated_at_label": "12.18 22:29",
+ "generated_at": "2026-12-18T22:56:27+09:00",
+ "generated_at_label": "12.18 22:56",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-18T20:44:05+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -259,7 +259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T22:29:24+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -317,7 +317,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T22:29:24+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -489,7 +489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-18T22:29:24+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -950,8 +950,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T22:29:24+09:00",
+   "first_seen": "2026-12-18T22:56:27+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-18T22:29:24+09:00",
@@ -1011,7 +1011,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T07:39:54+09:00",
-   "last_seen": "2026-12-18T19:47:42+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-18T03:48:11+09:00",
@@ -1259,7 +1259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-18T19:15:45+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1319,7 +1319,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-18T19:15:45+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1349,40 +1349,10 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-18T22:29:24+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2016aedc509f",
-   "name": "어헤즈 폴리니크 프리미엄 스칼프 샴푸 500ml",
-   "price": 3999,
-   "base_price": 38000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/20-1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663155%26amp%253Bcategory%3D035",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T21:14:50+09:00",
-   "last_seen": "2026-12-16T22:30:44+09:00",
-   "history": [
-    [
-     "2026-12-16T20:50:17+09:00",
      3999
     ]
    ],
@@ -1829,7 +1799,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-18T21:08:37+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-16T05:24:10+09:00",
@@ -2535,7 +2505,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T22:29:24+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2954,8 +2924,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T19:15:45+09:00",
+   "first_seen": "2026-12-18T22:56:27+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-18T19:15:45+09:00",
@@ -3015,7 +2985,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T20:44:05+09:00",
-   "last_seen": "2026-12-18T22:29:24+09:00",
+   "last_seen": "2026-12-18T22:56:27+09:00",
    "history": [
     [
      "2026-12-18T20:12:49+09:00",
@@ -3024,6 +2994,36 @@
    ],
    "low": 12951,
    "high": 12951,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-3f7a4a412452",
+   "name": "[품질보장] 이순신수산 국내산 산지 통영 최상급 깐 생굴 1kg [중소]",
+   "price": 13490,
+   "base_price": 14500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/5/3/2/2/5/6/XjpNH/7617532256_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7617532256",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T22:56:27+09:00",
+   "history": [
+    [
+     "2026-12-18T22:56:27+09:00",
+     13490
+    ]
+   ],
+   "low": 13490,
+   "high": 13490,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
