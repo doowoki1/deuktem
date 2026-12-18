@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T10:56:02+09:00",
- "generated_at_label": "12.18 10:56",
+ "generated_at": "2026-12-18T11:15:49+09:00",
+ "generated_at_label": "12.18 11:15",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-18T08:37:14+09:00",
+   "last_seen": "2026-12-18T11:15:49+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -409,7 +409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T10:56:02+09:00",
+   "last_seen": "2026-12-18T11:15:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1161,7 +1161,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-18T07:39:54+09:00",
+   "last_seen": "2026-12-18T11:15:49+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1221,7 +1221,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-18T08:37:14+09:00",
+   "last_seen": "2026-12-18T11:15:49+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1401,7 +1401,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-18T08:57:14+09:00",
+   "last_seen": "2026-12-18T11:15:49+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1641,7 +1641,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T03:48:11+09:00",
-   "last_seen": "2026-12-18T06:43:26+09:00",
+   "last_seen": "2026-12-18T11:15:49+09:00",
    "history": [
     [
      "2026-12-17T23:22:42+09:00",
@@ -1830,36 +1830,6 @@
    ],
    "low": 5480,
    "high": 5480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-18b3d4a2b2f8",
-   "name": "클리오 크리스탈 글램밤 3.2g 1개 [4,6호]",
-   "price": 5850,
-   "base_price": 18000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/5/5/3/7/7/Mxnya/6612755377_245147648_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6612755377%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T02:00:52+09:00",
-   "last_seen": "2026-12-16T11:01:47+09:00",
-   "history": [
-    [
-     "2026-12-16T01:43:03+09:00",
-     5850
-    ]
-   ],
-   "low": 5850,
-   "high": 5850,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2241,7 +2211,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-18T09:58:50+09:00",
+   "last_seen": "2026-12-18T11:15:49+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2565,7 +2535,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T10:56:02+09:00",
+   "last_seen": "2026-12-18T11:15:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2715,7 +2685,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T10:56:02+09:00",
+   "last_seen": "2026-12-18T11:15:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3012,6 +2982,36 @@
    ],
    "low": 10660,
    "high": 10660,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12951,
+   "base_price": 12951,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T11:15:49+09:00",
+   "history": [
+    [
+     "2026-12-18T11:15:49+09:00",
+     12951
+    ]
+   ],
+   "low": 12951,
+   "high": 12951,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
