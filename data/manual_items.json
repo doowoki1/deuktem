@@ -378,8 +378,38 @@
    "image": "https://gdimg.gmarket.co.kr/3352517849/still/600",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "롯데온",
+   "name": "풀문 스마일패치 겨울 기모양말 10+10켤레 세트",
+   "url": "https://linkmoa.kr/click.php?m=lotteon&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2839386304",
+   "price": 9920,
+   "base_price": 12400,
+   "original_price": null,
+   "category": "패션",
+   "pinned": false,
+   "memo": "풀문(더문) 판매 · 할인전 12,400원(20% 할인) · 켤레당 496원 · 평점 4.4(리뷰 48)·월간구매 33 · 무료배송 CJ대한통운·12/26(토) 이내 도착확률 82% · 옵션은 '기본' 하나로 색상 랜덤 발송 · 리뷰에 보풀·배송 지연 언급 있음 · 뽐뿌 조회 1,097",
+   "image": "https://contents.lotteon.com/itemimage/20261215164802/LO/28/39/38/63/04/_2/83/93/86/30/5/LO2839386304_2839386305_1.jpg",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "옥션",
+   "name": "부산 깡통시장 명물 꼬치어묵 30개입 (어묵 10개+장국 포함 3팩)",
+   "url": "https://linkmoa.kr/click.php?m=auction&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DC736434818",
+   "price": 9700,
+   "base_price": 11430,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "마녀바스켓 판매 · 원가 11,430원(15% 할인) · 할인가 10,280원, 쿠폰 적용가 9,700원 · 별점 4.6(구매후기 4,009)·상품문의 141·구매 10,393 · 무료배송 CJ택배·12/22(화) 출발·12/23(수) 도착 99% · 어묵 10개+장국 포함 3팩(총 30개입) · 2개 이상 구매 시 2,000원 추가 할인 · 펨코 추천 3·댓글 8",
+   "image": "https://image.auction.co.kr/itemimage/5b/ba/fe/5bbafe93e6.jpg",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-17T17:00:50+09:00"
+ "updated_at": "2026-12-18T17:02:01+09:00"
 }
