@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T00:14:55+09:00",
- "generated_at_label": "12.19 00:14",
+ "generated_at": "2026-12-19T00:41:47+09:00",
+ "generated_at_label": "12.19 00:41",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -225,7 +225,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-18T15:11:09+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -259,7 +259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T00:14:55+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -317,7 +317,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T00:14:55+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -459,7 +459,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T11:50:32+09:00",
-   "last_seen": "2026-12-19T00:14:55+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-18T04:19:03+09:00",
@@ -621,7 +621,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-18T21:55:41+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -1319,7 +1319,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-18T22:56:27+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1349,7 +1349,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-18T22:56:27+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1379,7 +1379,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-18T23:19:38+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1469,7 +1469,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-18T19:47:42+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1559,7 +1559,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-18T18:51:43+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2475,7 +2475,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-18T21:55:41+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-16T17:28:46+09:00",
@@ -2505,7 +2505,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T00:14:55+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2729,6 +2729,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-6e2b3aa192e3",
+   "name": "[택가 45,000원] 언리미트 CROWN TEE (U26BTTS606) 남녀공용",
+   "price": 8940,
+   "base_price": 14900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/7/5/6/1/1/YnEVE/9261375611_244279743_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9261375611%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T00:41:47+09:00",
+   "history": [
+    [
+     "2026-12-19T00:41:47+09:00",
+     8940
+    ]
+   ],
+   "low": 8940,
+   "high": 8940,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1aea6a5eba9b",
+   "name": "[택가 45,000원] 언리미트 SP LOGO TEE (U26BTTS608) 남녀공용",
+   "price": 8940,
+   "base_price": 14900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/7/5/4/8/5/qNyHf/9261375485_244279744_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9261375485%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T00:41:47+09:00",
+   "history": [
+    [
+     "2026-12-19T00:41:47+09:00",
+     8940
+    ]
+   ],
+   "low": 8940,
+   "high": 8940,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-ce1c50b1aecf",
    "name": "엑스플로라 키즈워치폰 XGO3 어린이 키즈폰 4G SIM",
    "price": 9400,
@@ -2834,8 +2894,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T20:44:05+09:00",
+   "first_seen": "2026-12-19T00:41:47+09:00",
+   "last_seen": "2026-12-19T00:41:47+09:00",
    "history": [
     [
      "2026-12-18T20:44:05+09:00",
@@ -2964,66 +3024,6 @@
    ],
    "low": 10500,
    "high": 10500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6d16024f3110",
-   "name": "치킨 골라담기",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-19T00:14:55+09:00",
-   "last_seen": "2026-12-19T00:14:55+09:00",
-   "history": [
-    [
-     "2026-12-18T23:51:13+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-44c1e4a33ab3",
-   "name": "밥도둑푸드 밥친구 명란젓 500g",
-   "price": 10990,
-   "base_price": 12920,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/5/5/0/3/6/nkkTJ/9406255036_239047486.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9406255036%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T19:47:42+09:00",
-   "history": [
-    [
-     "2026-12-18T19:47:42+09:00",
-     10990
-    ]
-   ],
-   "low": 10990,
-   "high": 10990,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
