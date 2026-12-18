@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T23:19:38+09:00",
- "generated_at_label": "12.18 23:19",
+ "generated_at": "2026-12-18T23:51:13+09:00",
+ "generated_at_label": "12.18 23:51",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -259,7 +259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T23:19:38+09:00",
+   "last_seen": "2026-12-18T23:51:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -317,7 +317,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T23:19:38+09:00",
+   "last_seen": "2026-12-18T23:51:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -459,7 +459,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T11:50:32+09:00",
-   "last_seen": "2026-12-18T17:57:32+09:00",
+   "last_seen": "2026-12-18T23:51:13+09:00",
    "history": [
     [
      "2026-12-18T04:19:03+09:00",
@@ -489,7 +489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-18T22:56:27+09:00",
+   "last_seen": "2026-12-18T23:51:13+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -801,7 +801,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-18T22:29:24+09:00",
+   "last_seen": "2026-12-18T23:51:13+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -1109,7 +1109,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-18T21:08:37+09:00",
+   "last_seen": "2026-12-18T23:51:13+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -2023,36 +2023,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-d202c73ba621",
-   "name": "[즉시30%] 탑텐 외 BEST 즉할30% 아우터/맨투맨/팬츠",
-   "price": 6930,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/3782430542/B.webp?11424698",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3782430542",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T23:21:36+09:00",
-   "last_seen": "2026-12-16T23:21:36+09:00",
-   "history": [
-    [
-     "2026-12-16T13:48:12+09:00",
-     6930
-    ]
-   ],
-   "low": 6930,
-   "high": 6930,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-93fb397e18ed",
    "name": "프로젝트엠 30+10% 패딩/코트/니트/맨투맨/기모/바지 겨울 100종",
    "price": 6930,
@@ -2293,6 +2263,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-b21346209070",
+   "name": "[11/9 발송]베베숲 휴대용 물티슈 랜덤박스(그린, 프리미어, 센시티브, 라이트, 제로)",
+   "price": 7900,
+   "base_price": 11280,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/1/1/1/6/PgaEx/9445131116_241947366.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9445131116%3FtrTypeCd%3DPW24%26trCtgrNo%3D585021%26priceCompare%3Dfalse",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T23:51:13+09:00",
+   "history": [
+    [
+     "2026-12-18T23:51:13+09:00",
+     7900
+    ]
+   ],
+   "low": 7900,
+   "high": 7900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6f01be826b45",
    "name": "인블룸 샐러드 후르츠팟 과일컵 밀프랩 도시락 2개 3color",
    "price": 7920,
@@ -2505,7 +2505,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T23:19:38+09:00",
+   "last_seen": "2026-12-18T23:51:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2925,7 +2925,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T22:56:27+09:00",
-   "last_seen": "2026-12-18T22:56:27+09:00",
+   "last_seen": "2026-12-18T23:51:13+09:00",
    "history": [
     [
      "2026-12-18T19:15:45+09:00",
@@ -2934,6 +2934,36 @@
    ],
    "low": 10500,
    "high": 10500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6d16024f3110",
+   "name": "치킨 골라담기",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T23:51:13+09:00",
+   "history": [
+    [
+     "2026-12-18T23:51:13+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2969,42 +2999,12 @@
    "best_price": true
   },
   {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12951,
-   "base_price": 12951,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T20:44:05+09:00",
-   "last_seen": "2026-12-18T23:19:38+09:00",
-   "history": [
-    [
-     "2026-12-18T20:12:49+09:00",
-     12951
-    ]
-   ],
-   "low": 12951,
-   "high": 12951,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3f7a4a412452",
-   "name": "[품질보장] 이순신수산 국내산 산지 통영 최상급 깐 생굴 1kg [중소]",
-   "price": 13490,
-   "base_price": 14500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/5/3/2/2/5/6/XjpNH/7617532256_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7617532256",
+   "id": "sdk-90f7413a561a",
+   "name": "30년 전통 속초시장 명물 대왕 옥수수술빵 350g x 4개",
+   "price": 12790,
+   "base_price": 16820,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9043815803/B.webp?472071744",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9043815803",
    "category": "식품",
    "keyword": "",
    "source": "adpick_sdk",
@@ -3014,16 +3014,16 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "2026-12-18T23:19:38+09:00",
-   "last_seen": "2026-12-18T23:19:38+09:00",
+   "first_seen": "",
+   "last_seen": "2026-12-18T23:51:13+09:00",
    "history": [
     [
-     "2026-12-18T22:56:27+09:00",
-     13490
+     "2026-12-18T23:51:13+09:00",
+     12790
     ]
    ],
-   "low": 13490,
-   "high": 13490,
+   "low": 12790,
+   "high": 12790,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
