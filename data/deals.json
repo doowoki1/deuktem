@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T13:51:20+09:00",
- "generated_at_label": "12.18 13:51",
+ "generated_at": "2026-12-18T14:15:22+09:00",
+ "generated_at_label": "12.18 14:15",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -293,7 +293,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T13:51:20+09:00",
+   "last_seen": "2026-12-18T14:15:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -351,7 +351,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T13:51:20+09:00",
+   "last_seen": "2026-12-18T14:15:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -796,8 +796,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T08:37:14+09:00",
+   "first_seen": "2026-12-18T14:15:22+09:00",
+   "last_seen": "2026-12-18T14:15:22+09:00",
    "history": [
     [
      "2026-12-18T08:37:14+09:00",
@@ -1225,7 +1225,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-18T13:18:39+09:00",
+   "last_seen": "2026-12-18T14:15:22+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1435,7 +1435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-18T13:18:39+09:00",
+   "last_seen": "2026-12-18T14:15:22+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1619,36 +1619,6 @@
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
-     4480
-    ]
-   ],
-   "low": 4480,
-   "high": 4480,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4218673d7acc",
-   "name": "삼립 미니 미니 꿀호떡 요요 192g  SSG.COM",
-   "price": 4480,
-   "base_price": 4480,
-   "image": "https://sitem.ssgcdn.com/33/61/30/item/0000008306133_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008306133",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-15T09:44:23+09:00",
-   "last_seen": "2026-12-16T14:12:20+09:00",
-   "history": [
-    [
-     "2026-12-14T14:09:09+09:00",
      4480
     ]
    ],
@@ -1884,8 +1854,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T13:51:20+09:00",
+   "first_seen": "2026-12-18T14:15:22+09:00",
+   "last_seen": "2026-12-18T14:15:22+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1975,7 +1945,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-18T11:50:32+09:00",
+   "last_seen": "2026-12-18T14:15:22+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2689,7 +2659,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T13:51:20+09:00",
+   "last_seen": "2026-12-18T14:15:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2989,7 +2959,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-18T08:00:14+09:00",
+   "last_seen": "2026-12-18T14:15:22+09:00",
    "history": [
     [
      "2026-12-18T00:15:55+09:00",
@@ -3028,6 +2998,36 @@
    ],
    "low": 9999,
    "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-9fba18bf0230",
+   "name": "백설 된장찌개 1분링 64g+순두부찌개 1분링 64g+부대찌개 1분링 64g (총3개)",
+   "price": 10773,
+   "base_price": 23940,
+   "image": "https://img.cjthemarket.com/images/file/product/104/20261106220549285.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40237631",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T14:15:22+09:00",
+   "history": [
+    [
+     "2026-12-18T14:15:22+09:00",
+     10773
+    ]
+   ],
+   "low": 10773,
+   "high": 10773,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
