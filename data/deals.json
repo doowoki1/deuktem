@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T13:18:39+09:00",
- "generated_at_label": "12.18 13:18",
+ "generated_at": "2026-12-18T13:51:20+09:00",
+ "generated_at_label": "12.18 13:51",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 5,
-  "avg_drop": 33,
+  "drops": 6,
+  "avg_drop": 28,
   "min_price": 134,
   "cheapest": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)"
  },
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-18T12:16:20+09:00",
+   "last_seen": "2026-12-18T13:51:20+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -293,7 +293,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T13:18:39+09:00",
+   "last_seen": "2026-12-18T13:51:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -331,6 +331,88 @@
    "low": 630,
    "high": 650,
    "drop": 5,
+   "drop_pct": 1,
+   "best_price": false
+  },
+  {
+   "id": "reco-186b6055a2e6",
+   "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
+   "price": 8301,
+   "base_price": 8301,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-18T13:51:20+09:00",
+   "history": [
+    [
+     "2026-12-09T12:33:32+09:00",
+     8206
+    ],
+    [
+     "2026-12-10T11:33:31+09:00",
+     8184
+    ],
+    [
+     "2026-12-11T12:43:52+09:00",
+     8242
+    ],
+    [
+     "2026-12-12T09:27:21+09:00",
+     8215
+    ],
+    [
+     "2026-12-12T10:24:06+09:00",
+     8242
+    ],
+    [
+     "2026-12-12T12:32:10+09:00",
+     8215
+    ],
+    [
+     "2026-12-13T11:19:48+09:00",
+     8212
+    ],
+    [
+     "2026-12-14T11:23:59+09:00",
+     8213
+    ],
+    [
+     "2026-12-15T09:44:23+09:00",
+     8190
+    ],
+    [
+     "2026-12-16T15:57:50+09:00",
+     8287
+    ],
+    [
+     "2026-12-17T06:43:29+09:00",
+     8356
+    ],
+    [
+     "2026-12-18T09:58:50+09:00",
+     8301
+    ],
+    [
+     "2026-12-18T10:33:22+09:00",
+     8356
+    ],
+    [
+     "2026-12-18T13:51:20+09:00",
+     8301
+    ]
+   ],
+   "low": 8184,
+   "high": 8356,
+   "drop": 55,
    "drop_pct": 1,
    "best_price": false
   },
@@ -655,7 +737,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T09:18:56+09:00",
-   "last_seen": "2026-12-18T02:40:29+09:00",
+   "last_seen": "2026-12-18T13:51:20+09:00",
    "history": [
     [
      "2026-12-15T20:11:43+09:00",
@@ -925,7 +1007,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-18T12:49:50+09:00",
+   "last_seen": "2026-12-18T13:51:20+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -985,7 +1067,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-18T08:37:14+09:00",
+   "last_seen": "2026-12-18T13:51:20+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1005,6 +1087,36 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
+  },
+  {
+   "id": "sdk-dc9559008cf8",
+   "name": "[메르헨트] 바디로션 바먼모겐향 300ml",
+   "price": 2999,
+   "base_price": 18900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261125/b/10-1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D659705",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T13:51:20+09:00",
+   "history": [
+    [
+     "2026-12-18T13:51:20+09:00",
+     2999
+    ]
+   ],
+   "low": 2999,
+   "high": 2999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
   },
   {
    "id": "sdk-1cabc097d2c4",
@@ -1143,7 +1255,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-18T06:43:26+09:00",
+   "last_seen": "2026-12-18T13:51:20+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1683,7 +1795,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-18T13:18:39+09:00",
+   "last_seen": "2026-12-18T13:51:20+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1747,6 +1859,36 @@
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
+     4999
+    ]
+   ],
+   "low": 4999,
+   "high": 4999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-58ad64762b95",
+   "name": "어헤즈 리페어 두피 샴푸 1000ml",
+   "price": 4999,
+   "base_price": 23000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/21.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663156",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T13:51:20+09:00",
+   "history": [
+    [
+     "2026-12-18T13:51:20+09:00",
      4999
     ]
    ],
@@ -2547,7 +2689,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T13:18:39+09:00",
+   "last_seen": "2026-12-18T13:51:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2679,84 +2821,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
-  },
-  {
-   "id": "reco-186b6055a2e6",
-   "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8356,
-   "base_price": 8356,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T13:18:39+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     8206
-    ],
-    [
-     "2026-12-10T11:33:31+09:00",
-     8184
-    ],
-    [
-     "2026-12-11T12:43:52+09:00",
-     8242
-    ],
-    [
-     "2026-12-12T09:27:21+09:00",
-     8215
-    ],
-    [
-     "2026-12-12T10:24:06+09:00",
-     8242
-    ],
-    [
-     "2026-12-12T12:32:10+09:00",
-     8215
-    ],
-    [
-     "2026-12-13T11:19:48+09:00",
-     8212
-    ],
-    [
-     "2026-12-14T11:23:59+09:00",
-     8213
-    ],
-    [
-     "2026-12-15T09:44:23+09:00",
-     8190
-    ],
-    [
-     "2026-12-16T15:57:50+09:00",
-     8287
-    ],
-    [
-     "2026-12-17T06:43:29+09:00",
-     8356
-    ],
-    [
-     "2026-12-18T09:58:50+09:00",
-     8301
-    ],
-    [
-     "2026-12-18T10:33:22+09:00",
-     8356
-    ]
-   ],
-   "low": 8184,
-   "high": 8356,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": false
   },
   {
    "id": "sdk-d9adedbe1763",
@@ -2964,66 +3028,6 @@
    ],
    "low": 9999,
    "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-89af5ed4f54b",
-   "name": "한닢쿡 동전육수 3봉 60알 240g 진한/홍게/시원 맛선택",
-   "price": 10660,
-   "base_price": 13000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/5/1/8/8/4/nNXWq/6141951884_244739292_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6141951884%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T10:56:02+09:00",
-   "history": [
-    [
-     "2026-12-18T10:56:02+09:00",
-     10660
-    ]
-   ],
-   "low": 10660,
-   "high": 10660,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-9fba18bf0230",
-   "name": "백설 된장찌개 1분링 64g+순두부찌개 1분링 64g+부대찌개 1분링 64g (총3개)",
-   "price": 10773,
-   "base_price": 23940,
-   "image": "https://img.cjthemarket.com/images/file/product/104/20261106220549285.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40237631",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T12:49:50+09:00",
-   "history": [
-    [
-     "2026-12-18T12:49:50+09:00",
-     10773
-    ]
-   ],
-   "low": 10773,
-   "high": 10773,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
