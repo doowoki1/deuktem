@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T10:33:22+09:00",
- "generated_at_label": "12.18 10:33",
+ "generated_at": "2026-12-18T10:56:02+09:00",
+ "generated_at_label": "12.18 10:56",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -379,7 +379,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-18T08:00:14+09:00",
+   "last_seen": "2026-12-18T10:56:02+09:00",
    "history": [
     [
      "2026-12-04T08:52:17+09:00",
@@ -409,7 +409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T10:33:22+09:00",
+   "last_seen": "2026-12-18T10:56:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -673,7 +673,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-18T08:00:14+09:00",
+   "last_seen": "2026-12-18T10:56:02+09:00",
    "history": [
     [
      "2026-12-16T21:56:28+09:00",
@@ -883,7 +883,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-18T07:05:07+09:00",
+   "last_seen": "2026-12-18T10:56:02+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1205,36 +1205,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-edd786fb0352",
-   "name": "락토리움 프로바이오틱스 생유산균 2g X 50포",
-   "price": 3999,
-   "base_price": 59600,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/23.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663434",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-15T13:42:29+09:00",
-   "last_seen": "2026-12-16T10:42:48+09:00",
-   "history": [
-    [
-     "2026-12-15T09:44:23+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-9204caeaa8aa",
    "name": "일동 저분자 피쉬콜라겐C 1.5g x 30포",
    "price": 3999,
@@ -1341,7 +1311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-18T09:58:50+09:00",
+   "last_seen": "2026-12-18T10:56:02+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1731,7 +1701,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-18T08:57:14+09:00",
+   "last_seen": "2026-12-18T10:56:02+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2595,7 +2565,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T10:33:22+09:00",
+   "last_seen": "2026-12-18T10:56:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2745,7 +2715,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T10:33:22+09:00",
+   "last_seen": "2026-12-18T10:56:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3012,6 +2982,36 @@
    ],
    "low": 9999,
    "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-89af5ed4f54b",
+   "name": "한닢쿡 동전육수 3봉 60알 240g 진한/홍게/시원 맛선택",
+   "price": 10660,
+   "base_price": 13000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/5/1/8/8/4/nNXWq/6141951884_244739292_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6141951884%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-18T10:56:02+09:00",
+   "history": [
+    [
+     "2026-12-18T10:56:02+09:00",
+     10660
+    ]
+   ],
+   "low": 10660,
+   "high": 10660,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
