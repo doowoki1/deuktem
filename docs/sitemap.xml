@@ -1,23 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://deuk-tem.co.kr/</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://deuk-tem.co.kr/cat-%EC%8B%9D%ED%92%88.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://deuk-tem.co.kr/cat-%ED%8C%A8%EC%85%98.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://deuk-tem.co.kr/cat-%EB%B7%B0%ED%8B%B0.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://deuk-tem.co.kr/cat-%EC%83%9D%ED%99%9C.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://deuk-tem.co.kr/cat-%EC%97%AC%ED%96%89.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://deuk-tem.co.kr/cat-%EA%B8%B0%ED%83%80.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-4f9a2bb49e07.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-5abcfb08a8ec.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-2a044edd9200.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-384ddf7f2d79.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-c54d4c3b8b85.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-0aa44e74b328.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-054a455d9266.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://deuk-tem.co.kr/cat-%EC%8B%9D%ED%92%88.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://deuk-tem.co.kr/cat-%ED%8C%A8%EC%85%98.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://deuk-tem.co.kr/cat-%EB%B7%B0%ED%8B%B0.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://deuk-tem.co.kr/cat-%EC%83%9D%ED%99%9C.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://deuk-tem.co.kr/cat-%EC%97%AC%ED%96%89.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://deuk-tem.co.kr/cat-%EA%B8%B0%ED%83%80.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-4f9a2bb49e07.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-e62ff07acc9a.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-2c7656fefdc0.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-2505df8314bb.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-5abcfb08a8ec.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-2a044edd9200.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-06ff779bdb72.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-384ddf7f2d79.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-c54d4c3b8b85.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-0aa44e74b328.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-054a455d9266.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-55bdd3c92e8a.html</loc><lastmod>2026-12-18T11:44:05+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-d0299b500982.html</loc><lastmod>2026-12-18T11:44:05+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-d3e4774db890.html</loc><lastmod>2026-12-18T11:12:49+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-e62ff07acc9a.html</loc><lastmod>2026-12-18T10:47:42+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-76b5a226a024.html</loc><lastmod>2026-12-18T10:47:42+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-5c6ec6a6c489.html</loc><lastmod>2026-12-18T10:47:42+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-3e27886b2d88.html</loc><lastmod>2026-12-18T10:47:42+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -33,32 +36,31 @@
   <url><loc>https://deuk-tem.co.kr/deal-65b247859dfd.html</loc><lastmod>2026-12-18T08:57:32+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-a4c42a3bc57f.html</loc><lastmod>2026-12-18T07:41:48+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-426acaa73f14.html</loc><lastmod>2026-12-18T07:00:00+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-2505df8314bb.html</loc><lastmod>2026-12-18T07:00:00+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-488804e9f895.html</loc><lastmod>2026-12-18T06:11:09+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-e79ae57dbdbc.html</loc><lastmod>2026-12-18T06:11:09+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-3597fb7441d6.html</loc><lastmod>2026-12-18T05:46:14+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-06ff779bdb72.html</loc><lastmod>2026-12-18T05:46:14+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-a7a70922e608.html</loc><lastmod>2026-12-18T03:49:50+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-69153baef2fc.html</loc><lastmod>2026-12-17T23:57:14+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-4a4c88f9062b.html</loc><lastmod>2026-12-17T23:37:14+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-2c7656fefdc0.html</loc><lastmod>2026-12-17T23:00:14+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-50348efc9b3d.html</loc><lastmod>2026-12-17T23:00:14+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-facc2143e8cf.html</loc><lastmod>2026-12-17T22:05:07+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-17e415b24779.html</loc><lastmod>2026-12-17T22:05:07+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-0abd9cc70bf3.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-19102fb8ef04.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-eeddb3126603.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-c150530b0b74.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-1cfb340a68ac.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-9a3df66ea034.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-6f85f3799d22.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-9aa1c86310fb.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-3e2e07088680.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-57087b116581.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-bf13a8089c13.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-094cf0c27c77.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-7da376a6d636.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-b51d3419cb89.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-552529b4c85d.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-06b0f9062e91.html</loc><lastmod>2026-12-17T20:43:36+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-0abd9cc70bf3.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-eeddb3126603.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-c150530b0b74.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-1cfb340a68ac.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-9a3df66ea034.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-9aa1c86310fb.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-3e2e07088680.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-57087b116581.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-bf13a8089c13.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-094cf0c27c77.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-7da376a6d636.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-b51d3419cb89.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-552529b4c85d.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-b147c4e0ee89.html</loc><lastmod>2026-12-18T10:47:42+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-0130b4845c72.html</loc><lastmod>2026-12-18T10:15:45+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-522c4b233ca6.html</loc><lastmod>2026-12-17T17:40:29+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -82,11 +84,9 @@
   <url><loc>https://deuk-tem.co.kr/deal-587a525e18f2.html</loc><lastmod>2026-12-16T22:11:08+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-315dcbd70c67.html</loc><lastmod>2026-12-16T14:54:28+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://deuk-tem.co.kr/deal-3582810124b8.html</loc><lastmod>2026-12-16T14:21:36+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-198d5183e716.html</loc><lastmod>2026-12-16T12:14:50+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-ba2435054add.html</loc><lastmod>2026-12-16T12:14:50+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-4b8f5228022a.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/deal-c867373696ea.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://deuk-tem.co.kr/guide.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://deuk-tem.co.kr/privacy.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://deuk-tem.co.kr/terms.html</loc><lastmod>2026-12-18T12:08:37+00:00</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-4b8f5228022a.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/deal-c867373696ea.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://deuk-tem.co.kr/guide.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://deuk-tem.co.kr/privacy.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://deuk-tem.co.kr/terms.html</loc><lastmod>2026-12-18T12:55:41+00:00</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
