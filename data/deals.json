@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T09:58:50+09:00",
- "generated_at_label": "12.18 09:58",
+ "generated_at": "2026-12-18T10:33:22+09:00",
+ "generated_at_label": "12.18 10:33",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 5,
-  "avg_drop": 33,
+  "drops": 4,
+  "avg_drop": 41,
   "min_price": 134,
   "cheapest": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)"
  },
@@ -273,80 +273,6 @@
    "best_price": true
   },
   {
-   "id": "reco-186b6055a2e6",
-   "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8301,
-   "base_price": 8301,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T09:58:50+09:00",
-   "history": [
-    [
-     "2026-12-09T12:33:32+09:00",
-     8206
-    ],
-    [
-     "2026-12-10T11:33:31+09:00",
-     8184
-    ],
-    [
-     "2026-12-11T12:43:52+09:00",
-     8242
-    ],
-    [
-     "2026-12-12T09:27:21+09:00",
-     8215
-    ],
-    [
-     "2026-12-12T10:24:06+09:00",
-     8242
-    ],
-    [
-     "2026-12-12T12:32:10+09:00",
-     8215
-    ],
-    [
-     "2026-12-13T11:19:48+09:00",
-     8212
-    ],
-    [
-     "2026-12-14T11:23:59+09:00",
-     8213
-    ],
-    [
-     "2026-12-15T09:44:23+09:00",
-     8190
-    ],
-    [
-     "2026-12-16T15:57:50+09:00",
-     8287
-    ],
-    [
-     "2026-12-17T06:43:29+09:00",
-     8356
-    ],
-    [
-     "2026-12-18T09:58:50+09:00",
-     8301
-    ]
-   ],
-   "low": 8184,
-   "high": 8356,
-   "drop": 55,
-   "drop_pct": 1,
-   "best_price": false
-  },
-  {
    "id": "sdk-a9c2b991b0db",
    "name": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)",
    "price": 134,
@@ -393,7 +319,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T10:42:48+09:00",
-   "last_seen": "2026-12-17T19:47:19+09:00",
+   "last_seen": "2026-12-18T10:33:22+09:00",
    "history": [
     [
      "2026-12-16T07:03:56+09:00",
@@ -483,7 +409,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T09:58:50+09:00",
+   "last_seen": "2026-12-18T10:33:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -807,7 +733,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-18T02:40:29+09:00",
+   "last_seen": "2026-12-18T10:33:22+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -1085,7 +1011,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-18T07:39:54+09:00",
+   "last_seen": "2026-12-18T10:33:22+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1175,7 +1101,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-18T02:13:15+09:00",
+   "last_seen": "2026-12-18T10:33:22+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -2669,7 +2595,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T09:58:50+09:00",
+   "last_seen": "2026-12-18T10:33:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2801,6 +2727,84 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
+  },
+  {
+   "id": "reco-186b6055a2e6",
+   "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
+   "price": 8356,
+   "base_price": 8356,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-09T12:46:59+09:00",
+   "last_seen": "2026-12-18T10:33:22+09:00",
+   "history": [
+    [
+     "2026-12-09T12:33:32+09:00",
+     8206
+    ],
+    [
+     "2026-12-10T11:33:31+09:00",
+     8184
+    ],
+    [
+     "2026-12-11T12:43:52+09:00",
+     8242
+    ],
+    [
+     "2026-12-12T09:27:21+09:00",
+     8215
+    ],
+    [
+     "2026-12-12T10:24:06+09:00",
+     8242
+    ],
+    [
+     "2026-12-12T12:32:10+09:00",
+     8215
+    ],
+    [
+     "2026-12-13T11:19:48+09:00",
+     8212
+    ],
+    [
+     "2026-12-14T11:23:59+09:00",
+     8213
+    ],
+    [
+     "2026-12-15T09:44:23+09:00",
+     8190
+    ],
+    [
+     "2026-12-16T15:57:50+09:00",
+     8287
+    ],
+    [
+     "2026-12-17T06:43:29+09:00",
+     8356
+    ],
+    [
+     "2026-12-18T09:58:50+09:00",
+     8301
+    ],
+    [
+     "2026-12-18T10:33:22+09:00",
+     8356
+    ]
+   ],
+   "low": 8184,
+   "high": 8356,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
   },
   {
    "id": "sdk-d9adedbe1763",
