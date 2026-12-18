@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T02:40:22+09:00",
- "generated_at_label": "12.19 02:40",
+ "generated_at": "2026-12-19T02:59:44+09:00",
+ "generated_at_label": "12.19 02:59",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -263,7 +263,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T02:40:22+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -321,7 +321,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T02:40:22+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -625,7 +625,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-19T02:40:22+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -685,7 +685,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-18T20:12:49+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -865,7 +865,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-19T02:40:22+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1113,7 +1113,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-19T02:40:22+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1152,6 +1152,36 @@
    ],
    "low": 3480,
    "high": 3480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f1ed6894dd07",
+   "name": "[10%+~10%+T11%]리르 시카 토너 진정패드  체험특가 외 베스트1+1&메이크업/스킨케어/헤어바디 득템찬스",
+   "price": 3510,
+   "base_price": 3900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/1/1/4/6/1/KgUIW/4017611461_245064674.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4017611461",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T02:59:44+09:00",
+   "history": [
+    [
+     "2026-12-19T02:59:44+09:00",
+     3510
+    ]
+   ],
+   "low": 3510,
+   "high": 3510,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1203,7 +1233,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-19T02:07:22+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1293,7 +1323,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-19T00:14:55+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1413,7 +1443,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-19T00:41:47+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1653,7 +1683,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T03:48:11+09:00",
-   "last_seen": "2026-12-18T21:55:41+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-17T23:22:42+09:00",
@@ -1743,7 +1773,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:59:55+09:00",
-   "last_seen": "2026-12-19T02:40:22+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -2253,7 +2283,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-18T21:55:41+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2539,7 +2569,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T02:40:22+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2598,8 +2628,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T01:41:45+09:00",
+   "first_seen": "2026-12-19T02:59:44+09:00",
+   "last_seen": "2026-12-19T02:59:44+09:00",
    "history": [
     [
      "2026-12-19T01:41:45+09:00",
@@ -2998,36 +3028,6 @@
    ],
    "low": 9500,
    "high": 9500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-507dac02866b",
-   "name": "오리온 고소미 70g, 5개 + 치즈크림 샌드 나 77g, 5개",
-   "price": 9900,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8614071818/B.webp?563344966",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8614071818%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T02:07:22+09:00",
-   "history": [
-    [
-     "2026-12-19T02:07:22+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
