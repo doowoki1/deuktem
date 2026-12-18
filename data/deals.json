@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T17:02:32+09:00",
- "generated_at_label": "12.18 17:02",
+ "generated_at": "2026-12-18T17:06:30+09:00",
+ "generated_at_label": "12.18 17:06",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-18T17:02:32+09:00",
+   "last_seen": "2026-12-18T17:06:30+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -293,7 +293,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T17:02:32+09:00",
+   "last_seen": "2026-12-18T17:06:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -351,7 +351,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T17:02:32+09:00",
+   "last_seen": "2026-12-18T17:06:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1037,7 +1037,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T07:39:54+09:00",
-   "last_seen": "2026-12-18T17:02:32+09:00",
+   "last_seen": "2026-12-18T17:06:30+09:00",
    "history": [
     [
      "2026-12-18T03:48:11+09:00",
@@ -1435,7 +1435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-18T17:02:32+09:00",
+   "last_seen": "2026-12-18T17:06:30+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1525,7 +1525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-18T17:02:32+09:00",
+   "last_seen": "2026-12-18T17:06:30+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1644,8 +1644,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T17:02:32+09:00",
+   "first_seen": "2026-12-18T17:06:30+09:00",
+   "last_seen": "2026-12-18T17:06:30+09:00",
    "history": [
     [
      "2026-12-18T17:02:32+09:00",
@@ -1885,7 +1885,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T14:15:22+09:00",
-   "last_seen": "2026-12-18T17:02:32+09:00",
+   "last_seen": "2026-12-18T17:06:30+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -2711,7 +2711,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-18T17:02:32+09:00",
+   "last_seen": "2026-12-18T17:06:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
