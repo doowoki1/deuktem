@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T22:43:28+09:00",
- "generated_at_label": "12.19 22:43",
+ "generated_at": "2026-12-19T23:02:12+09:00",
+ "generated_at_label": "12.19 23:02",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -185,7 +185,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T22:43:28+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -247,7 +247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T22:43:28+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -853,7 +853,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-19T19:04:24+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -913,7 +913,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-19T22:43:28+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -943,7 +943,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-19T22:17:18+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1311,7 +1311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-19T22:17:18+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1491,7 +1491,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-19T22:43:28+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1671,7 +1671,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-19T19:37:53+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1890,36 +1890,6 @@
    ],
    "low": 6580,
    "high": 6580,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1c334e8be5b4",
-   "name": "[체험특가][질경이][리뷰필수] 여성청결제 데일리 에코아워시 퓨어폼 150g(소비기한 27.11)",
-   "price": 6900,
-   "base_price": 6900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/9/2/8/2/8/rRuOq/7614392828_245158586_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7614392828",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-17T07:11:08+09:00",
-   "last_seen": "2026-12-17T22:59:55+09:00",
-   "history": [
-    [
-     "2026-12-17T03:48:58+09:00",
-     6900
-    ]
-   ],
-   "low": 6900,
-   "high": 6900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2151,7 +2121,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T08:15:18+09:00",
-   "last_seen": "2026-12-19T21:49:01+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-12-10T20:09:51+09:00",
@@ -2467,7 +2437,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T22:43:28+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3007,10 +2977,40 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T21:49:01+09:00",
-   "last_seen": "2026-12-19T22:17:18+09:00",
+   "last_seen": "2026-12-19T23:02:12+09:00",
    "history": [
     [
      "2026-12-19T19:37:53+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-3fac4477d924",
+   "name": "CJ 크리스피 치킨텐더 300g",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://sitem.ssgcdn.com/86/42/66/item/1000772664286_i1_290.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000772664286%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T23:02:12+09:00",
+   "history": [
+    [
+     "2026-12-19T23:02:12+09:00",
      9980
     ]
    ],
