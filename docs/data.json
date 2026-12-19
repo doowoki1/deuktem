@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T14:40:38+09:00",
- "generated_at_label": "12.19 14:40",
+ "generated_at": "2026-12-19T15:03:25+09:00",
+ "generated_at_label": "12.19 15:03",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -267,7 +267,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T14:40:38+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -325,7 +325,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T14:40:38+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -953,7 +953,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-19T11:13:48+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1231,7 +1231,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-19T13:52:06+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1411,7 +1411,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-19T14:07:31+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1591,7 +1591,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-19T11:13:48+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1771,7 +1771,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-19T08:33:59+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1861,7 +1861,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T14:15:22+09:00",
-   "last_seen": "2026-12-19T13:27:17+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1891,7 +1891,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-19T12:12:19+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-16T05:24:10+09:00",
@@ -1921,7 +1921,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-19T14:40:38+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2567,7 +2567,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T14:40:38+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3016,8 +3016,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T14:07:31+09:00",
+   "first_seen": "2026-12-19T15:03:25+09:00",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
      "2026-12-19T14:07:31+09:00",
@@ -3031,13 +3031,13 @@
    "best_price": true
   },
   {
-   "id": "sdk-a4b5d48d1f31",
-   "name": "김시월 유기농 우리아이 무가미 곱창김, 24봉",
-   "price": 9960,
-   "base_price": 16060,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9351086746/B.webp?948940772",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9351086746",
-   "category": "기타",
+   "id": "sdk-f3e0e1bcfa29",
+   "name": "vu.ca 고불소 구취케어 아쿠아민트향 112g 4개+치약 110g 1개 구강/치실 모음전",
+   "price": 9900,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/6/5/9/4/8/fiDnN/6657165948_245015508_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6657165948",
+   "category": "생활",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
@@ -3046,16 +3046,16 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "2026-12-19T13:52:06+09:00",
-   "last_seen": "2026-12-19T13:52:06+09:00",
+   "first_seen": "",
+   "last_seen": "2026-12-19T15:03:25+09:00",
    "history": [
     [
-     "2026-12-19T13:12:37+09:00",
-     9960
+     "2026-12-19T15:03:25+09:00",
+     9900
     ]
    ],
-   "low": 9960,
-   "high": 9960,
+   "low": 9900,
+   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
