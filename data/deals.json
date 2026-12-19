@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T17:43:15+09:00",
- "generated_at_label": "12.19 17:43",
+ "generated_at": "2026-12-19T18:07:13+09:00",
+ "generated_at_label": "12.19 18:07",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-19T17:11:36+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -185,7 +185,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T17:43:15+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -247,7 +247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T17:43:15+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -495,7 +495,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-19T17:43:15+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -511,8 +511,8 @@
   {
    "id": "sdk-cfab838eda70",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
-   "price": 1323,
-   "base_price": 1323,
+   "price": 1346,
+   "base_price": 1346,
    "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435",
    "category": "식품",
@@ -525,7 +525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-19T14:40:38+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-14T18:47:36+09:00",
@@ -614,10 +614,14 @@
     [
      "2026-12-19T14:40:38+09:00",
      1323
+    ],
+    [
+     "2026-12-19T18:07:13+09:00",
+     1346
     ]
    ],
    "low": 632,
-   "high": 1323,
+   "high": 1346,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -939,7 +943,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-19T17:43:15+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -999,7 +1003,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-19T17:43:15+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -1517,7 +1521,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-19T15:03:25+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1697,7 +1701,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-19T15:03:25+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1817,7 +1821,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-19T16:50:22+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-16T05:24:10+09:00",
@@ -2311,6 +2315,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-5342ddc1ce09",
+   "name": "[1+1] 살림시대 버블 톡 변기 클리너 - 변기청소 배관청소",
+   "price": 7920,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/0/7/5/8/9/FkIhG/6058007589_244882105_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6058007589%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T18:07:13+09:00",
+   "history": [
+    [
+     "2026-12-19T18:07:13+09:00",
+     7920
+    ]
+   ],
+   "low": 7920,
+   "high": 7920,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-2e450140abb4",
    "name": "CJ 비비고 한입교자 434g",
    "price": 7980,
@@ -2493,7 +2527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T17:43:15+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2613,7 +2647,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-19T13:44:06+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-17T22:59:55+09:00",
@@ -2883,7 +2917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T11:47:31+09:00",
-   "last_seen": "2026-12-19T12:44:20+09:00",
+   "last_seen": "2026-12-19T18:07:13+09:00",
    "history": [
     [
      "2026-12-19T11:13:48+09:00",
@@ -2982,36 +3016,6 @@
    ],
    "low": 9980,
    "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-19ee137fbca6",
-   "name": "[내일도착] 크리스탈 이지 클린 실내클리너 올인원 세정제 500ml 1개",
-   "price": 9990,
-   "base_price": 14900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9520051038/B.webp?989468855",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9520051038",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T17:43:15+09:00",
-   "history": [
-    [
-     "2026-12-19T17:43:15+09:00",
-     9990
-    ]
-   ],
-   "low": 9990,
-   "high": 9990,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
