@@ -142,6 +142,32 @@ def test_search_index_is_lightweight_and_has_no_affiliate_urls():
     assert row["s"].startswith("deal-") and "example.com" not in json.dumps(idx)
 
 
+def test_home_keyword_nav_has_six_item_chips_only():
+    nav = build.home_keyword_nav()
+    hrefs = re.findall(r'<a href="([^"]+)">([^<]+)</a>', nav)
+    assert hrefs == [
+        ("keyword-water.html", "생수 특가"),
+        ("keyword-tissue.html", "물티슈·화장지"),
+        ("keyword-egg.html", "계란·식품"),
+        ("keyword-ramen.html", "라면·간편식"),
+        ("keyword-coffee.html", "커피·음료"),
+        ("keyword-snack.html", "간식·과자"),
+    ], hrefs
+    # 사용자 요청: 품목별 특가만 — 다른 랜딩 링크는 상단 칩에 넣지 않는다
+    for other in ("today.html", "coupang-goldbox.html", "guides.html"):
+        assert other not in nav
+    assert "kwnav" in nav and "품목별 특가" in nav
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert "<!--KW_NAV-->" in tpl and "{{KEYWORD_NAV}}" in tpl
+    assert tpl.index("<!--KW_NAV-->") < tpl.index('class="hero"')
+    css = (Path(__file__).resolve().parents[1] / "assets" / "base.css").read_text(encoding="utf-8")
+    assert ".kwnav" in css and ".kwnav-label" in css
+    assert "@media (max-width:720px)" in css
+    # 모든 칩 링크는 실제 키워드 랜딩 페이지로 만들어진 항목이다
+    known = {t["slug"] for t in build.KEYWORD_TOPICS}
+    assert {h for h, _ in hrefs} <= known
+
+
 def test_template_links_rss_and_search_entry():
     tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
     assert '<link rel="alternate" type="application/rss+xml" title="득템 RSS" href="https://deuk-tem.co.kr/rss.xml">' in tpl

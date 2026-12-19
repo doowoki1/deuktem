@@ -2036,6 +2036,32 @@ KEYWORD_TOPICS: list[dict] = [
 ]
 
 
+# 홈 상단 '품목별 특가' 바로가기 칩 — 사용자 요청으로 품목별 특가 6종만 올린다
+# (today.html·coupang-goldbox.html·guides.html 같은 다른 랜딩 링크는 상단에 두지 않는다).
+HOME_KEYWORD_CHIPS: list[tuple[str, str]] = [
+    ("생수 특가", "keyword-water.html"),
+    ("물티슈·화장지", "keyword-tissue.html"),
+    ("계란·식품", "keyword-egg.html"),
+    ("라면·간편식", "keyword-ramen.html"),
+    ("커피·음료", "keyword-coffee.html"),
+    ("간식·과자", "keyword-snack.html"),
+]
+
+
+def home_keyword_nav() -> str:
+    """홈 상단 품목별 특가 칩 HTML. 키워드 랜딩 페이지가 실제로 만들어지는 항목만 링크한다."""
+    known = {t["slug"] for t in KEYWORD_TOPICS}
+    links = "".join(
+        f'<a href="{ESC(slug)}">{ESC(label)}</a>'
+        for label, slug in HOME_KEYWORD_CHIPS if slug in known
+    )
+    if not links:
+        return ""
+    return ('<nav class="kwnav" aria-label="품목별 특가 바로가기">'
+            '<span class="kwnav-label"><i></i>품목별 특가</span>'
+            f'<div class="kwnav-list">{links}</div></nav>')
+
+
 def match_keyword_items(topic: dict, items: list[dict]) -> list[dict]:
     pat = re.compile(topic["pattern"], re.I)
     return [i for i in rec_first(items) if pat.search(str(i.get("name") or ""))]
@@ -2593,6 +2619,7 @@ def main() -> int:
         "{{GA_SNIPPET}}": GA_SNIPPET,
         "{{CAT_NAV}}": cat_nav,
         "{{CAT_LINKS}}": cat_links,
+        "{{KEYWORD_NAV}}": home_keyword_nav(),
         "{{H1}}": home_h1,
         "{{HERO_SUB}}": home_sub,
         "{{HERO_EYEBROW}}": f"쿠팡 · 제휴몰 핫딜 · {upd} 수집",
@@ -2614,6 +2641,11 @@ def main() -> int:
             page_html = re.sub(r"<!--VISITOR_SECTION-->.*?<!--/VISITOR_SECTION-->", "", page_html, flags=re.S)
         else:
             page_html = page_html.replace("<!--VISITOR_SECTION-->", "").replace("<!--/VISITOR_SECTION-->", "")
+        # 품목별 특가 칩은 홈 전용 — 비어 있으면 블록째 뺀다
+        if not str(tokens.get("{{KEYWORD_NAV}}") or "").strip():
+            page_html = re.sub(r"<!--KW_NAV-->.*?<!--/KW_NAV-->", "", page_html, flags=re.S)
+        else:
+            page_html = page_html.replace("<!--KW_NAV-->", "").replace("<!--/KW_NAV-->", "")
         # 카테고리 페이지처럼 순위 섹션이 비어 있으면 빈 블록을 남기지 않는다
         if not str(tokens.get("{{RANKS}}") or "").strip():
             page_html = re.sub(r"<!--RANKS_SECTION-->.*?<!--/RANKS_SECTION-->", "", page_html, flags=re.S)
@@ -2726,6 +2758,7 @@ def main() -> int:
             "{{H1}}": f'{ESC(cname)} 핫딜 — <span class="hl">오늘 제일 싼 것</span>만.',
             "{{HERO_SUB}}": f'{ESC(cname)} 특가 <b style="color:#fff">{len(subset)}건</b>을 {ESC(schedule_label)} 다시 수집합니다. ' + ESC(lead),
             "{{HERO_EYEBROW}}": f"{ESC(cname)} · {len(subset)}건 · {upd} 수집",
+            "{{KEYWORD_NAV}}": "",  # 품목별 특가 칩은 홈 상단에만
             "{{CAT_INTRO}}": cat_intro,
             "{{FAQ_HTML}}": faq_html(seo["faq"]),
         })

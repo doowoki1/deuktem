@@ -73,6 +73,28 @@
   nav.cats .live{margin-left:auto;display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--green);flex:none}
   nav.cats .live i{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(11,74,59,.14)}
 
+  /* ---------- 홈 상단 품목별 특가 바로가기 칩 ---------- */
+  .kwnav{display:flex;align-items:center;gap:12px;margin-top:14px;padding:10px 12px 10px 16px;background:#fff;border:1px solid #CFE0D4;border-radius:16px;box-shadow:0 2px 10px -6px rgba(11,74,59,.25)}
+  .kwnav-label{flex:none;display:inline-flex;align-items:center;gap:7px;padding-right:12px;border-right:1px solid var(--line);font-size:12.5px;font-weight:800;color:var(--green);letter-spacing:-.02em;white-space:nowrap}
+  .kwnav-label i{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 2.5px var(--green)}
+  .kwnav-list{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+  .kwnav a{display:inline-flex;align-items:center;justify-content:center;gap:5px;height:36px;padding:0 15px;border-radius:99px;border:1px solid #D6E6C2;background:var(--lime-soft);color:var(--green-deep);font-size:13.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;transition:background .15s,color .15s,border-color .15s,transform .15s}
+  .kwnav a::after{content:"\2192";font-size:12px;font-weight:700;opacity:.6}
+  .kwnav a:hover,.kwnav a:focus-visible{background:var(--green);border-color:var(--green);color:#fff;transform:translateY(-1px)}
+  .kwnav a:hover::after,.kwnav a:focus-visible::after{opacity:.9}
+  .kwnav + .hero{padding-top:16px}
+  @media (max-width:720px){
+    .kwnav{flex-direction:column;align-items:stretch;gap:8px;margin-top:12px;padding:10px 12px 12px}
+    .kwnav-label{padding-right:0;border-right:0;font-size:12px}
+    .kwnav-list{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+    .kwnav a{height:36px;padding:0 4px;font-size:12.5px}
+    .kwnav a::after{display:none}
+    .kwnav + .hero{padding-top:12px}
+  }
+  @media (max-width:360px){
+    .kwnav-list{grid-template-columns:repeat(2,1fr)}
+  }
+
   /* ---------- hero ---------- */
   .hero{padding:30px 0 0}
   .hero-grid{display:grid;grid-template-columns:1.62fr 1fr;gap:18px}
