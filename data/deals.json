@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T15:52:41+09:00",
- "generated_at_label": "12.19 15:52",
+ "generated_at": "2026-12-19T16:25:27+09:00",
+ "generated_at_label": "12.19 16:25",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -171,8 +171,8 @@
   {
    "id": "reco-1cfd8902a445",
    "name": "[50% 할인] 일본 eSIM 무제한 데이터｜Softbank / KDDI",
-   "price": 645,
-   "base_price": 1291,
+   "price": 644,
+   "base_price": 1288,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_121004%2F20260821090357_tL8OO%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F121004-unlimited-data-esim-japan",
    "category": "여행",
@@ -185,7 +185,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T15:52:41+09:00",
+   "last_seen": "2026-12-19T16:25:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -218,11 +218,15 @@
     [
      "2026-12-18T11:50:32+09:00",
      645
+    ],
+    [
+     "2026-12-19T16:25:27+09:00",
+     644
     ]
    ],
    "low": 630,
    "high": 650,
-   "drop": 5,
+   "drop": 6,
    "drop_pct": 1,
    "best_price": false
   },
@@ -243,7 +247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T15:52:41+09:00",
+   "last_seen": "2026-12-19T16:25:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -811,7 +815,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-19T11:47:31+09:00",
+   "last_seen": "2026-12-19T16:25:27+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -1389,7 +1393,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-19T13:52:06+09:00",
+   "last_seen": "2026-12-19T16:25:27+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1449,7 +1453,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-19T13:27:17+09:00",
+   "last_seen": "2026-12-19T16:25:27+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1943,36 +1947,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-fd385b896696",
-   "name": "쿡솜씨 알고니탕 알탕 밀키트 2인분",
-   "price": 6900,
-   "base_price": 8620,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/0/3/9/2/5/2/NZSKp/4151039252_201249664_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4151039252",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-17T14:47:37+09:00",
-   "last_seen": "2026-12-17T15:59:12+09:00",
-   "history": [
-    [
-     "2026-12-17T13:50:22+09:00",
-     6900
-    ]
-   ],
-   "low": 6900,
-   "high": 6900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-93fb397e18ed",
    "name": "프로젝트엠 30+10% 패딩/코트/니트/맨투맨/기모/바지 겨울 100종",
    "price": 6930,
@@ -2455,40 +2429,10 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T15:52:41+09:00",
+   "last_seen": "2026-12-19T16:25:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
-     8000
-    ]
-   ],
-   "low": 8000,
-   "high": 8000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b9990e9a4730",
-   "name": "[스킨푸드][1+1/교차] 연어 다크서클 컨실러 크림 (0호~3호)",
-   "price": 8000,
-   "base_price": 8000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/6/8/6/3/3/Lusdl/18968633_237416604.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F18968633",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-17T15:59:12+09:00",
-   "history": [
-    [
-     "2026-12-17T15:59:12+09:00",
      8000
     ]
    ],
@@ -2545,7 +2489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T08:02:04+09:00",
-   "last_seen": "2026-12-19T15:52:41+09:00",
+   "last_seen": "2026-12-19T16:25:27+09:00",
    "history": [
     [
      "2026-12-19T01:09:09+09:00",
@@ -2949,6 +2893,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T16:25:27+09:00",
+   "history": [
+    [
+     "2026-12-19T16:25:27+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-e9e1c165cda7",
    "name": "오리온 예감 오리지널 64g, 5개 + 예감 치즈 64g, 5개",
    "price": 10100,
@@ -3004,6 +2978,36 @@
    ],
    "low": 10100,
    "high": 10100,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-fd2ec920a9d9",
+   "name": "오리온 썬 대파크림치즈 80g, 5개 + 썬 갈릭바게트 80g, 5개",
+   "price": 12900,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9495574879/B.webp?375509791",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2Fpa%2F9495574879%3Fn_match%3D3%26n_ad_group%3Dgrp-a001-02-000000048200942%26n_ad%3Dnad-a001-02-000000620802324%26n_media%3D11068%26n_ad_group_type%3D2%26n_mall_pid%3D9495574879%26n_query%3D%25EC%2598%25A4%25EB%25A6%25AC%25EC%2598%25A8%25EC%258D%25AC%25EB%258C%2580%25ED%258C%258C%25ED%2581%25AC%25EB%25A6%25BC%25EC%25B9%2598%25EC%25A6%2588%26n_rank%3D2%26n_campaign_type%3D2%26n_mall_id%3D11st",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T16:25:27+09:00",
+   "history": [
+    [
+     "2026-12-19T16:25:27+09:00",
+     12900
+    ]
+   ],
+   "low": 12900,
+   "high": 12900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
