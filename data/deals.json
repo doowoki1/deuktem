@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T12:12:19+09:00",
- "generated_at_label": "12.19 12:12",
+ "generated_at": "2026-12-19T12:44:20+09:00",
+ "generated_at_label": "12.19 12:44",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -229,7 +229,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-19T10:55:58+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -263,7 +263,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T12:12:19+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -321,7 +321,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T12:12:19+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -445,7 +445,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T10:42:48+09:00",
-   "last_seen": "2026-12-19T12:07:50+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-16T07:03:56+09:00",
@@ -765,7 +765,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-19T07:38:48+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-16T21:56:28+09:00",
@@ -945,7 +945,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-19T07:06:46+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -1163,7 +1163,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-19T12:12:19+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1373,7 +1373,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-19T10:32:08+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1493,7 +1493,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-19T12:07:50+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1673,7 +1673,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-19T10:55:58+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -2529,7 +2529,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T12:12:19+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2903,6 +2903,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-90ce8b8cdd00",
+   "name": "김시월 유기농 우리아이 김(유기농 오일소금), 24봉",
+   "price": 9450,
+   "base_price": 15240,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9351127544/B.webp?814936068",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9351127544%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T12:44:20+09:00",
+   "history": [
+    [
+     "2026-12-19T12:44:20+09:00",
+     9450
+    ]
+   ],
+   "low": 9450,
+   "high": 9450,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c302ad3e9637",
    "name": "오리온 고소미, 70g, 10개",
    "price": 9900,
@@ -2919,7 +2949,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T11:47:31+09:00",
-   "last_seen": "2026-12-19T11:47:31+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-19T11:13:48+09:00",
@@ -2949,7 +2979,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T10:32:08+09:00",
-   "last_seen": "2026-12-19T10:32:08+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-19T09:59:00+09:00",
@@ -2978,8 +3008,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T11:13:48+09:00",
+   "first_seen": "2026-12-19T12:44:20+09:00",
+   "last_seen": "2026-12-19T12:44:20+09:00",
    "history": [
     [
      "2026-12-19T11:13:48+09:00",
@@ -3018,36 +3048,6 @@
    ],
    "low": 9999,
    "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-0f279e476efa",
-   "name": "오리온 예감 오리지널 64g, 10개",
-   "price": 10100,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167337169/B.webp?714901762",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167337169",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T12:12:19+09:00",
-   "history": [
-    [
-     "2026-12-19T12:12:19+09:00",
-     10100
-    ]
-   ],
-   "low": 10100,
-   "high": 10100,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
