@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T02:34:30+09:00",
- "generated_at_label": "12.20 02:34",
+ "generated_at": "2026-12-20T02:56:17+09:00",
+ "generated_at_label": "12.20 02:56",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -189,7 +189,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T02:34:30+09:00",
+   "last_seen": "2026-12-20T02:56:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -251,7 +251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T02:34:30+09:00",
+   "last_seen": "2026-12-20T02:56:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -767,7 +767,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T06:40:30+09:00",
-   "last_seen": "2026-12-20T02:03:08+09:00",
+   "last_seen": "2026-12-20T02:56:17+09:00",
    "history": [
     [
      "2026-12-19T02:40:22+09:00",
@@ -797,7 +797,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-20T01:40:58+09:00",
+   "last_seen": "2026-12-20T02:56:17+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -827,7 +827,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-20T00:59:37+09:00",
+   "last_seen": "2026-12-20T02:56:17+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1345,7 +1345,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-20T00:37:32+09:00",
+   "last_seen": "2026-12-20T02:56:17+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1645,7 +1645,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-20T00:37:32+09:00",
+   "last_seen": "2026-12-20T02:56:17+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1735,7 +1735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T14:15:22+09:00",
-   "last_seen": "2026-12-20T02:03:08+09:00",
+   "last_seen": "2026-12-20T02:56:17+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -2411,7 +2411,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T02:34:30+09:00",
+   "last_seen": "2026-12-20T02:56:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2755,36 +2755,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-ce1c50b1aecf",
-   "name": "엑스플로라 키즈워치폰 XGO3 어린이 키즈폰 4G SIM",
-   "price": 9400,
-   "base_price": 19900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/9/3/6/3/9/YsWiN/4132193639_244111801_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4132193639%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T02:40:29+09:00",
-   "last_seen": "2026-12-18T02:40:29+09:00",
-   "history": [
-    [
-     "2026-12-18T01:47:31+09:00",
-     9400
-    ]
-   ],
-   "low": 9400,
-   "high": 9400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-62975886175e",
    "name": "팬틴 극손상케어 트리트먼트 220ml  SSG.COM",
    "price": 9400,
@@ -2955,6 +2925,36 @@
    "history": [
     [
      "2026-12-19T15:03:25+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e223fb6b9d8e",
+   "name": "켈로그 아몬드 푸레이크 600g, 2개",
+   "price": 9900,
+   "base_price": 14160,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4922384619/B.webp?374094437",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4922384619%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T02:56:17+09:00",
+   "history": [
+    [
+     "2026-12-20T02:56:17+09:00",
      9900
     ]
    ],
