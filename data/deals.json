@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T00:37:32+09:00",
- "generated_at_label": "12.20 00:37",
+ "generated_at": "2026-12-20T00:59:37+09:00",
+ "generated_at_label": "12.20 00:59",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -185,7 +185,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T00:37:32+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -247,7 +247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T00:37:32+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -435,7 +435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T11:50:32+09:00",
-   "last_seen": "2026-12-19T15:52:41+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-12-18T04:19:03+09:00",
@@ -673,7 +673,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-30T17:51:19+09:00",
-   "last_seen": "2026-12-20T00:37:32+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-11-30T04:58:42+09:00",
@@ -853,7 +853,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-19T23:02:12+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1093,7 +1093,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-19T22:43:28+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1491,7 +1491,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-19T23:59:21+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1835,6 +1835,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-7df845121d73",
+   "name": "소피스런던 퍼퓸드 바디워시 002 500ml",
+   "price": 5999,
+   "base_price": 38000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662311",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T00:59:37+09:00",
+   "history": [
+    [
+     "2026-12-20T00:59:37+09:00",
+     5999
+    ]
+   ],
+   "low": 5999,
+   "high": 5999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-81e785661432",
    "name": "햇반 만능김치볶음밥 400g - SSG.COM",
    "price": 6580,
@@ -1980,6 +2010,36 @@
    ],
    "low": 7040,
    "high": 7040,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-865d8ec8fcee",
+   "name": "26년수확 해남 꿀고구마 베니하루카 3kg 한입  중량/크기별",
+   "price": 7500,
+   "base_price": 7500,
+   "image": "//itemimage.cjonstyle.net/goods_images/41/807/41821807L.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f66b5&url=https%3A%2F%2Fdisplay.cjonstyle.com%2Fp%2Fitem%2F41821807%3FchannelCode%3D30002002",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ온스타일",
+   "mall_name": "CJ온스타일",
+   "commission": "최대 1.4%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T00:59:37+09:00",
+   "history": [
+    [
+     "2026-12-20T00:59:37+09:00",
+     7500
+    ]
+   ],
+   "low": 7500,
+   "high": 7500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2271,7 +2331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-19T23:59:21+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -2347,7 +2407,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T00:37:32+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2467,7 +2527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-19T22:43:28+09:00",
+   "last_seen": "2026-12-20T00:59:37+09:00",
    "history": [
     [
      "2026-12-17T22:59:55+09:00",
@@ -2956,66 +3016,6 @@
    ],
    "low": 9999,
    "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-68708106c302",
-   "name": "오리온 예감 치즈 64g, 10개",
-   "price": 10100,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167340841/B.webp?495650262",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167340841",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T23:59:21+09:00",
-   "history": [
-    [
-     "2026-12-19T23:59:21+09:00",
-     10100
-    ]
-   ],
-   "low": 10100,
-   "high": 10100,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a16fe8cdaafa",
-   "name": "켈로그 첵스초코 쿠키앤크림 420g, 2개",
-   "price": 10900,
-   "base_price": 17760,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9131797583/B.jpg?395662914",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9131797583%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-20T00:37:32+09:00",
-   "history": [
-    [
-     "2026-12-20T00:37:32+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
