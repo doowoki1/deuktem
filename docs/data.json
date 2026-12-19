@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T13:27:17+09:00",
- "generated_at_label": "12.19 13:27",
+ "generated_at": "2026-12-19T13:30:11+09:00",
+ "generated_at_label": "12.19 13:30",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,8 +8,8 @@
   "rocket": 0,
   "drops": 5,
   "avg_drop": 27,
-  "min_price": 134,
-  "cheapest": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)"
+  "min_price": 102,
+  "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
  "items": [
   {
@@ -267,7 +267,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T13:27:17+09:00",
+   "last_seen": "2026-12-19T13:30:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -325,7 +325,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T13:27:17+09:00",
+   "last_seen": "2026-12-19T13:30:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -403,6 +403,36 @@
    "best_price": false
   },
   {
+   "id": "sdk-6edb77df158d",
+   "name": "[정성담은] 뼈없는 칼집 돼지왕구이 600g",
+   "price": 102,
+   "base_price": 102,
+   "image": "http://www.eyoumall.co.kr/shop/img/goods663751.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663751",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T13:30:11+09:00",
+   "history": [
+    [
+     "2026-12-19T13:30:11+09:00",
+     102
+    ]
+   ],
+   "low": 102,
+   "high": 102,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-a9c2b991b0db",
    "name": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)",
    "price": 134,
@@ -449,7 +479,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T10:42:48+09:00",
-   "last_seen": "2026-12-19T12:44:20+09:00",
+   "last_seen": "2026-12-19T13:30:11+09:00",
    "history": [
     [
      "2026-12-16T07:03:56+09:00",
@@ -1129,7 +1159,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-19T12:12:19+09:00",
+   "last_seen": "2026-12-19T13:30:11+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1377,7 +1407,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-19T12:44:20+09:00",
+   "last_seen": "2026-12-19T13:30:11+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1467,7 +1497,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-19T13:27:17+09:00",
+   "last_seen": "2026-12-19T13:30:11+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1647,7 +1677,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-19T12:07:50+09:00",
+   "last_seen": "2026-12-19T13:30:11+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2247,7 +2277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-19T12:12:19+09:00",
+   "last_seen": "2026-12-19T13:30:11+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2533,7 +2563,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T13:27:17+09:00",
+   "last_seen": "2026-12-19T13:30:11+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3017,36 +3047,6 @@
    "history": [
     [
      "2026-12-19T09:59:00+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-27f6dca6c098",
-   "name": "[1+1]소바바 황금홀릭 순살 240g",
-   "price": 9980,
-   "base_price": 19960,
-   "image": "https://img.cjthemarket.com/images/file/product/174/20260331180533787.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40225459%26spclCtgrId%3D%26ctgrId%3D%26plnId%3D700004%26areaNum%3D1",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-19T12:44:20+09:00",
-   "last_seen": "2026-12-19T12:44:20+09:00",
-   "history": [
-    [
-     "2026-12-19T11:13:48+09:00",
      9980
     ]
    ],
