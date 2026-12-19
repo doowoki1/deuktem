@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T01:40:58+09:00",
- "generated_at_label": "12.20 01:40",
+ "generated_at": "2026-12-20T02:03:08+09:00",
+ "generated_at_label": "12.20 02:03",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -185,7 +185,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T01:40:58+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -247,7 +247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T01:40:58+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -435,7 +435,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T11:50:32+09:00",
-   "last_seen": "2026-12-20T00:59:37+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-18T04:19:03+09:00",
@@ -793,7 +793,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T06:40:30+09:00",
-   "last_seen": "2026-12-19T20:58:49+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-19T02:40:22+09:00",
@@ -1461,7 +1461,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-20T01:40:58+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1761,7 +1761,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T14:15:22+09:00",
-   "last_seen": "2026-12-19T21:49:01+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -2061,7 +2061,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-19T18:41:20+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2331,7 +2331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-20T00:59:37+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -2391,6 +2391,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-b854ebe6a96b",
+   "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
+   "price": 7999,
+   "base_price": 32000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/19.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662426",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T02:03:08+09:00",
+   "history": [
+    [
+     "2026-12-20T02:03:08+09:00",
+     7999
+    ]
+   ],
+   "low": 7999,
+   "high": 7999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "reco-2f7bb6fb05d8",
    "name": "해운대 블루라인파크 스카이캡슐 / 해변열차 탑승권",
    "price": 8000,
@@ -2407,7 +2437,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T01:40:58+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2527,7 +2557,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-20T00:59:37+09:00",
+   "last_seen": "2026-12-20T02:03:08+09:00",
    "history": [
     [
      "2026-12-17T22:59:55+09:00",
@@ -2716,6 +2746,36 @@
    ],
    "low": 8940,
    "high": 8940,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d7dd4a7e8cc5",
+   "name": "[3M]다용도 욕실청소 브러쉬 그레이",
+   "price": 9200,
+   "base_price": 11500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/5/9/2/4/8/zQCRe/8653159248_238385999_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8653159248%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T02:03:08+09:00",
+   "history": [
+    [
+     "2026-12-20T02:03:08+09:00",
+     9200
+    ]
+   ],
+   "low": 9200,
+   "high": 9200,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2956,66 +3016,6 @@
    ],
    "low": 9980,
    "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-41f584492e2a",
-   "name": "파스타소스 골라담기",
-   "price": 9980,
-   "base_price": 9980,
-   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D26",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-19T21:49:01+09:00",
-   "last_seen": "2026-12-19T23:59:21+09:00",
-   "history": [
-    [
-     "2026-12-19T19:37:53+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1f84fc1be4c5",
-   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
-   "price": 9999,
-   "base_price": 33000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-20T00:37:32+09:00",
-   "history": [
-    [
-     "2026-12-20T00:37:32+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
