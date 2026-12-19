@@ -438,8 +438,23 @@
    "image": "https://gdimg.gmarket.co.kr/4441849180/still/600",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "고기중독 통삼겹살, 2kg, 1개",
+   "url": "https://toss.shopping/_m/9fgDEz9t",
+   "price": 15300,
+   "base_price": 49900,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "정가 49,900원(69% 할인) · 무료배송 · 평점 4.4(리뷰 4,282) · 오늘의 특가 (~12.19 23:59)",
+   "image": "https://shopping.toss.im/live/taca/ai/ZTI0ZDUx/YWFWL0Z1YkRUVHpKSnNXVHVUeVRiTWVHZVR6Q2NRK0diUzJscnBhVTBsaz0.png",
+   "ends_at": "2026-12-20T00:00:00+09:00",
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-19T07:06:02+09:00"
+ "updated_at": "2026-12-19T12:06:58+09:00"
 }
