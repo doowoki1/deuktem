@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T14:07:31+09:00",
- "generated_at_label": "12.19 14:07",
+ "generated_at": "2026-12-19T14:40:38+09:00",
+ "generated_at_label": "12.19 14:40",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -267,7 +267,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T14:07:31+09:00",
+   "last_seen": "2026-12-19T14:40:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -325,7 +325,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T14:07:31+09:00",
+   "last_seen": "2026-12-19T14:40:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -585,8 +585,8 @@
   {
    "id": "sdk-cfab838eda70",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
-   "price": 1322,
-   "base_price": 1322,
+   "price": 1323,
+   "base_price": 1323,
    "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435",
    "category": "식품",
@@ -599,7 +599,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-19T13:44:06+09:00",
+   "last_seen": "2026-12-19T14:40:38+09:00",
    "history": [
     [
      "2026-12-14T18:47:36+09:00",
@@ -684,10 +684,14 @@
     [
      "2026-12-19T11:47:31+09:00",
      1322
+    ],
+    [
+     "2026-12-19T14:40:38+09:00",
+     1323
     ]
    ],
    "low": 632,
-   "high": 1322,
+   "high": 1323,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -1677,7 +1681,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-19T14:07:31+09:00",
+   "last_seen": "2026-12-19T14:40:38+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1707,7 +1711,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-19T12:44:20+09:00",
+   "last_seen": "2026-12-19T14:40:38+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1917,7 +1921,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-19T14:07:31+09:00",
+   "last_seen": "2026-12-19T14:40:38+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2563,7 +2567,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T14:07:31+09:00",
+   "last_seen": "2026-12-19T14:40:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
