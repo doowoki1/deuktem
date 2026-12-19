@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T10:55:58+09:00",
- "generated_at_label": "12.19 10:55",
+ "generated_at": "2026-12-19T11:13:48+09:00",
+ "generated_at_label": "12.19 11:13",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -263,7 +263,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T10:55:58+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -321,7 +321,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T10:55:58+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -907,7 +907,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-19T08:58:03+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1075,7 +1075,7 @@
    "name": "비비고 김밥김 22g",
    "price": 2985,
    "base_price": 3980,
-   "image": "https://img.cjthemarket.com/images/file/product/868/20260318224313839.jpg",
+   "image": "https://img.cjthemarket.com/images/file/product/645/20261127172736315.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40142555",
    "category": "기타",
    "keyword": "",
@@ -1087,7 +1087,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T07:38:48+09:00",
-   "last_seen": "2026-12-19T07:38:48+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-12-19T06:06:05+09:00",
@@ -1155,7 +1155,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-19T10:55:58+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1485,7 +1485,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-19T09:59:00+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1575,7 +1575,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-19T10:55:58+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -2445,7 +2445,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-19T10:55:58+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -2521,7 +2521,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T10:55:58+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2611,7 +2611,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T08:02:04+09:00",
-   "last_seen": "2026-12-19T10:32:08+09:00",
+   "last_seen": "2026-12-19T11:13:48+09:00",
    "history": [
     [
      "2026-12-19T01:09:09+09:00",
@@ -2925,6 +2925,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-c302ad3e9637",
+   "name": "오리온 고소미, 70g, 10개",
+   "price": 9900,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167511417/B.webp?437878526",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167511417",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T11:13:48+09:00",
+   "history": [
+    [
+     "2026-12-19T11:13:48+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-41f584492e2a",
    "name": "파스타소스 골라담기",
    "price": 9980,
@@ -2945,6 +2975,36 @@
    "history": [
     [
      "2026-12-19T09:59:00+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-27f6dca6c098",
+   "name": "[1+1]소바바 황금홀릭 순살 240g",
+   "price": 9980,
+   "base_price": 19960,
+   "image": "https://img.cjthemarket.com/images/file/product/174/20260331180533787.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40225459%26spclCtgrId%3D%26ctgrId%3D%26plnId%3D700004%26areaNum%3D1",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T11:13:48+09:00",
+   "history": [
+    [
+     "2026-12-19T11:13:48+09:00",
      9980
     ]
    ],
@@ -2980,66 +3040,6 @@
    ],
    "low": 9999,
    "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-68708106c302",
-   "name": "오리온 예감 치즈 64g, 10개",
-   "price": 10100,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167340841/B.webp?495650262",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167340841",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T09:59:00+09:00",
-   "history": [
-    [
-     "2026-12-19T09:59:00+09:00",
-     10100
-    ]
-   ],
-   "low": 10100,
-   "high": 10100,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d9313c8560c8",
-   "name": "오리온 더자일리톨 리필 122g, 4개",
-   "price": 11900,
-   "base_price": 19900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4181077549/B.webp?576276461",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4181077549",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T10:55:58+09:00",
-   "history": [
-    [
-     "2026-12-19T10:55:58+09:00",
-     11900
-    ]
-   ],
-   "low": 11900,
-   "high": 11900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
