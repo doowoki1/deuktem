@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T19:04:24+09:00",
- "generated_at_label": "12.19 19:04",
+ "generated_at": "2026-12-19T19:37:53+09:00",
+ "generated_at_label": "12.19 19:37",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-19T19:04:24+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -185,7 +185,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T19:04:24+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -247,7 +247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T19:04:24+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -913,7 +913,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-19T17:10:55+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -943,7 +943,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-19T18:07:13+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1003,7 +1003,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-19T18:07:13+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -1131,7 +1131,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-19T17:43:15+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1221,7 +1221,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T03:51:39+09:00",
-   "last_seen": "2026-12-19T19:04:24+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-19T02:59:44+09:00",
@@ -1251,7 +1251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-19T18:41:20+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1611,7 +1611,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-19T18:41:20+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1671,7 +1671,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-19T18:41:20+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -1791,7 +1791,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-19T19:04:24+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-16T05:24:10+09:00",
@@ -1821,7 +1821,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-19T17:43:15+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2315,36 +2315,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-2e450140abb4",
-   "name": "CJ 비비고 한입교자 434g",
-   "price": 7980,
-   "base_price": 7980,
-   "image": "https://sitem.ssgcdn.com/92/48/78/item/1000882784892_i1_290.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000882784892%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-17T13:50:22+09:00",
-   "last_seen": "2026-12-17T19:15:50+09:00",
-   "history": [
-    [
-     "2026-12-17T12:44:27+09:00",
-     7980
-    ]
-   ],
-   "low": 7980,
-   "high": 7980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-263438508f68",
    "name": "CJ 진한고기만두 327G  SSG.COM",
    "price": 7980,
@@ -2497,7 +2467,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T19:04:24+09:00",
+   "last_seen": "2026-12-19T19:37:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2981,6 +2951,36 @@
    "history": [
     [
      "2026-12-19T17:43:15+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-41f584492e2a",
+   "name": "파스타소스 골라담기",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D26",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T19:37:53+09:00",
+   "history": [
+    [
+     "2026-12-19T19:37:53+09:00",
      9980
     ]
    ],
