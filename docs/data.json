@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T02:56:17+09:00",
- "generated_at_label": "12.20 02:56",
+ "generated_at": "2026-12-20T03:42:49+09:00",
+ "generated_at_label": "12.20 03:42",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -189,7 +189,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T02:56:17+09:00",
+   "last_seen": "2026-12-20T03:42:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -251,7 +251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T02:56:17+09:00",
+   "last_seen": "2026-12-20T03:42:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -857,7 +857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-20T01:40:58+09:00",
+   "last_seen": "2026-12-20T03:42:49+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -977,7 +977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-19T19:37:53+09:00",
+   "last_seen": "2026-12-20T03:42:49+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -1105,7 +1105,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-19T19:37:53+09:00",
+   "last_seen": "2026-12-20T03:42:49+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1465,7 +1465,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-20T00:59:37+09:00",
+   "last_seen": "2026-12-20T03:42:49+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -2411,7 +2411,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T02:56:17+09:00",
+   "last_seen": "2026-12-20T03:42:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2741,7 +2741,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T02:34:30+09:00",
-   "last_seen": "2026-12-20T02:34:30+09:00",
+   "last_seen": "2026-12-20T03:42:49+09:00",
    "history": [
     [
      "2026-12-20T02:03:08+09:00",
@@ -2950,11 +2950,41 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-20T02:56:17+09:00",
+   "first_seen": "2026-12-20T03:42:49+09:00",
+   "last_seen": "2026-12-20T03:42:49+09:00",
    "history": [
     [
      "2026-12-20T02:56:17+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c066278d4fda",
+   "name": "켈로그 고소한큐브 현미 그래놀라 500g, 2개",
+   "price": 9900,
+   "base_price": 19960,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4299057579/B.jpg?180499844",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4299057579%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T03:42:49+09:00",
+   "history": [
+    [
+     "2026-12-20T03:42:49+09:00",
      9900
     ]
    ],
@@ -2990,36 +3020,6 @@
    ],
    "low": 9980,
    "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-591ce608e84a",
-   "name": "켈로그 콘푸로스트 다크초코 550g, 2개",
-   "price": 10900,
-   "base_price": 15760,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9131913657/B.jpg?858112789",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9131913657%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-20T02:34:30+09:00",
-   "history": [
-    [
-     "2026-12-20T02:34:30+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
