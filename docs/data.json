@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T19:59:27+09:00",
- "generated_at_label": "12.19 19:59",
+ "generated_at": "2026-12-19T20:37:18+09:00",
+ "generated_at_label": "12.19 20:37",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -185,7 +185,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T19:59:27+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -247,7 +247,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T19:59:27+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -913,7 +913,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-19T19:59:27+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -1063,7 +1063,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T07:38:48+09:00",
-   "last_seen": "2026-12-19T15:52:41+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-12-19T06:06:05+09:00",
@@ -1093,7 +1093,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-19T17:11:36+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1221,7 +1221,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T03:51:39+09:00",
-   "last_seen": "2026-12-19T19:37:53+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-12-19T02:59:44+09:00",
@@ -1431,7 +1431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-19T19:04:24+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -2285,6 +2285,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-17406aed8b85",
+   "name": "[2개] 리르 글레이즈 립 틴트 - 듀이 멜팅 시럽 틴트",
+   "price": 7920,
+   "base_price": 8800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/2/3/1/4/0/FLLbc/9387423140_245067983_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9387423140",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T20:37:18+09:00",
+   "history": [
+    [
+     "2026-12-19T20:37:18+09:00",
+     7920
+    ]
+   ],
+   "low": 7920,
+   "high": 7920,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-263438508f68",
    "name": "CJ 진한고기만두 327G  SSG.COM",
    "price": 7980,
@@ -2361,7 +2391,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-19T13:52:06+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -2437,7 +2467,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-19T19:59:27+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2557,7 +2587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-19T19:59:27+09:00",
+   "last_seen": "2026-12-19T20:37:18+09:00",
    "history": [
     [
      "2026-12-17T22:59:55+09:00",
@@ -2811,6 +2841,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-b69cffd584b4",
+   "name": "[3+가이드증정]리르 포크 아이브로우 눈썹 타투펜 3개+3종 눈썹 가이드",
+   "price": 9810,
+   "base_price": 10900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7881907923/B.webp?196811919",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7881907923",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-19T20:37:18+09:00",
+   "history": [
+    [
+     "2026-12-19T20:37:18+09:00",
+     9810
+    ]
+   ],
+   "low": 9810,
+   "high": 9810,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c302ad3e9637",
    "name": "오리온 고소미, 70g, 10개",
    "price": 9900,
@@ -2956,66 +3016,6 @@
    ],
    "low": 9980,
    "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-19ee137fbca6",
-   "name": "[내일도착] 크리스탈 이지 클린 실내클리너 올인원 세정제 500ml 1개",
-   "price": 9990,
-   "base_price": 14900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9520051038/B.webp?989468855",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9520051038",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T19:04:24+09:00",
-   "history": [
-    [
-     "2026-12-19T19:04:24+09:00",
-     9990
-    ]
-   ],
-   "low": 9990,
-   "high": 9990,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-0f279e476efa",
-   "name": "오리온 예감 오리지널 64g, 10개",
-   "price": 10100,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167337169/B.webp?714901762",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167337169",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T19:59:27+09:00",
-   "history": [
-    [
-     "2026-12-19T19:59:27+09:00",
-     10100
-    ]
-   ],
-   "low": 10100,
-   "high": 10100,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
