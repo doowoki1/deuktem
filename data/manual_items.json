@@ -453,8 +453,53 @@
    "image": "https://shopping.toss.im/live/taca/ai/ZTI0ZDUx/YWFWL0Z1YkRUVHpKSnNXVHVUeVRiTWVHZVR6Q2NRK0diUzJscnBhVTBsaz0.png",
    "ends_at": "2026-12-20T00:00:00+09:00",
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "제주 햇 콜라비 5kg 정품 프리미엄 로얄과",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7848249715",
+   "price": 8730,
+   "base_price": 9700,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "센트럴푸드마켓(제주 서귀포 산지직송) · 정상가 9,700원(10% 할인) · 옵션 5kg · 100g당 175원 · 평점 4.5(리뷰 186) · 무료배송 한진택배·12/23(수) 이내 도착 · 11번가 내 가격비교 묶음에서 가장 낮은 상품 표시 · 식비세이버 추적 20일 기록 중 가장 낮은 가격(12/19 13:12 확인) · G마켓 쿠폰가 9,720원보다 990원 낮은 2곳 중 최저",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/2/4/9/7/1/5/ZhMqi/7848249715_245190696.webp",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "호정가 오란다 20개입 명인오란다",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3275708961",
+   "price": 9900,
+   "base_price": 13200,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "호정가 제조사 직판매 · 정상가 13,200원(25% 할인) · 20개입 · 개당 495원 · 평점 4.7(리뷰 10,143) · 한과선물세트 베스트 1위 · 무료배송 CJ대한통운·12/22(화) 이내 도착 · 11번가 '30일 내 가장 낮은 가격' 표시 · 식비세이버 추적 37일 기록 중 가장 낮은 가격(12/19 13:12 확인)",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/3275708961/B.webp",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "현대Hmall",
+   "name": "더알찬곡물 국산 찰흑미 1kg 1봉",
+   "url": "https://linkmoa.kr/click.php?m=hmall&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.hmall.com%2Fmd%2Fpda%2FitemPtc%3FslitmCd%3D2227170382",
+   "price": 5500,
+   "base_price": null,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "대한농산 · 국산 찰흑미 1kg 1봉 · 100g당 550원 · 2026년산 · 구매고객 만족도 4.9점(리뷰 16) · 무료배송 CJ대한통운·2시 이전 주문 시 당일출고 · 식비세이버 추적 26일(가격 확인 3일) 기록 중 가장 낮은 가격(12/19 06:27 확인)",
+   "image": "https://image.hmall.com/static/3/0/17/27/2227170382_0.jpg?RS=600x600",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-19T12:06:58+09:00"
+ "updated_at": "2026-12-19T17:10:39+09:00"
 }
