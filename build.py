@@ -9,15 +9,18 @@
 from __future__ import annotations
 
 import argparse
+import base64
 import hashlib
 import html
 import json
 import os
 import shutil
 import re
+from email.utils import format_datetime as _fmt_rfc822
 from urllib.parse import parse_qs, quote, urljoin, urlsplit
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from xml.sax.saxutils import escape as _xml_esc
 
 import yaml
 
@@ -27,6 +30,55 @@ ROOT = Path(__file__).resolve().parent
 KST = timezone(timedelta(hours=9))
 ESC = lambda s: html.escape(str(s or ""), quote=True)  # noqa: E731
 BUILD_AT: datetime = datetime.now(KST)   # 이번 빌드 시각 (상대시간 표기의 기준)
+
+# ---- 정적 자산·공유·RSS (업그레이드 2026-12-19) ----
+ASSET_VER: str = ""                       # assets/*.css·js 캐시 버스팅용 콘텐츠 해시 (main 에서 채움)
+SHARE_BASE: str = "https://deuk-tem.co.kr/"
+RSS_URL: str = "https://deuk-tem.co.kr/rss.xml"
+RSS_LINK: str = '<link rel="alternate" type="application/rss+xml" title="득템 RSS" href="https://deuk-tem.co.kr/rss.xml">'
+SHARE_UTM: str = "utm_source=deuktem&utm_medium=share"
+
+
+def asset_href(name: str) -> str:
+    return f"assets/{name}?v={ASSET_VER}" if ASSET_VER else f"assets/{name}"
+
+
+def share_url(slug: str = "", base: str | None = None) -> str:
+    """공유용 주소 — 제휴 원링크 대신 사이트 안 상세 페이지 + UTM."""
+    b = base or SHARE_BASE or "https://deuk-tem.co.kr/"
+    if not b.endswith("/"):
+        b += "/"
+    return f"{b}{slug or ''}?{SHARE_UTM}"
+
+
+def externalize_images(items: list[dict], out: Path) -> int:
+    """수동 등록 상품의 base64(data URI) 이미지를 docs/assets/thumbs/*.jpg 파일로 분리.
+
+    홈 HTML 에 120KB 짜리 base64 이미지가 카드마다 두 번(img + noscript) 인라인되면서
+    페이지가 240KB 넘게 불어나던 문제를 고친다. 같은 해시의 파일은 한 번만 쓴다.
+    """
+    n = 0
+    for it in items:
+        img = str(it.get("image") or "")
+        if not img.startswith("data:image/"):
+            continue
+        m = re.match(r"data:image/(jpeg|jpg|png|webp|gif);base64,([A-Za-z0-9+/=]+)$", img)
+        if not m:
+            continue
+        ext = "jpg" if m.group(1) in ("jpeg", "jpg") else m.group(1)
+        try:
+            raw = base64.b64decode(m.group(2))
+        except Exception:
+            continue
+        h = hashlib.md5(raw).hexdigest()[:12]
+        rel = f"assets/thumbs/{h}.{ext}"
+        dest = out / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        if not dest.exists():
+            dest.write_bytes(raw)
+        it["image"] = rel
+        n += 1
+    return n
 
 
 def deep_aff(url: str) -> str:
@@ -56,9 +108,14 @@ _IMG_CACHE: dict[str, str] = {}
 
 
 def img_src(p) -> str:
-    """http(s) URL은 그대로, 로컬 파일은 data URI로 인라인 (데모 미리보기용)."""
+    """http(s) URL은 그대로, 로컬 파일은 data URI로 인라인 (데모 미리보기용).
+
+    docs/assets/thumbs/… 처럼 빌드가 밖으로 뺀 사이트 자산 경로는 상대 주소 그대로 쓴다.
+    """
     p = str(p or "")
     if p.startswith(("http://", "https://", "data:")):
+        return html.escape(p, quote=True)
+    if p.startswith("assets/") and not (ROOT / p).is_file():
         return html.escape(p, quote=True)
     fp = ROOT / p
     if fp.is_file():
@@ -417,6 +474,66 @@ def observed_drop(item: dict) -> tuple[int, float]:
     return drop, round(drop / high * 100, 1)
 
 
+def price_position_stats(item: dict) -> dict | None:
+    """관측 가격 위치 판정에 쓰는 수치. 가격 미상이면 None."""
+    price = to_int(item.get("price"))
+    if price <= 0:
+        return None
+    hist = [to_int(p) for _, p in (item.get("history") or []) if to_int(p) > 0]
+    low = observed_low(item)
+    high = max(hist + [to_int(item.get("high")) or 0, price])
+    pool = hist if hist else [price]
+    avg = round(sum(pool) / len(pool))
+    n = max(len(hist), len(observed_prices(item)))
+    span = high - low
+    pos = 0.0 if span <= 0 else max(0.0, min(100.0, (price - low) / span * 100))
+    avg_pos = 0.0 if span <= 0 else max(0.0, min(100.0, (avg - low) / span * 100))
+    if span <= 0 or n < 2:
+        level, verdict = "na", "관측 이력이 아직 1회뿐이라 위치 판정은 보류입니다. 지금 가격을 기준으로 이력을 쌓고 있습니다."
+    elif price <= low:
+        level, verdict = "low", "지금이 관측 최저 수준 — 우리가 직접 본 가장 낮은 가격과 같거나 가깝습니다."
+    elif price >= high:
+        level, verdict = "high", "관측 최고가 수준 — 지금은 지켜보고, 더 내려갈 때 비교해 보세요."
+    elif price <= avg:
+        level, verdict = "mid", f"관측 평균 {won(avg)}원보다 낮은 가격 — 관측 범위에서 하위 {round(pos)}% 수준입니다."
+    else:
+        level, verdict = "mid", f"관측 평균 {won(avg)}원보다 높은 가격 — 관측 최저보다 {won(price - low)}원 높습니다."
+    return {"price": price, "low": low, "high": high, "avg": avg, "n": n,
+            "pos": round(pos, 1), "avg_pos": round(avg_pos, 1), "level": level, "verdict": verdict}
+
+
+def price_position_box(item: dict) -> str:
+    """딜 상세 상단의 '관측 가격 위치 판정' 박스 (얇은 상세 페이지 보강).
+
+    우리가 쌓은 관측 이력만으로 현재가가 관측 범위(최저~최고) 안 어디인지,
+    평균보다 높은지 낮은지를 막대로 보여준다. 가격 미상 상품에서 '0원'은 쓰지 않는다.
+    """
+    st = price_position_stats(item)
+    if not st:
+        return ('<section class="posbox posbox-na" aria-label="관측 가격 위치 판정">'
+                '<div class="poshead"><span class="posk">관측 가격 위치</span><span class="posbadge pos-na">판정 보류</span></div>'
+                '<p class="posverdict">가격 정보가 없어 관측 가격 위치 판정을 표시할 수 없습니다. 판매처에서 현재 가격을 확인해 주세요.</p></section>')
+    fill = max(0.0, min(100.0, st["pos"]))
+    lbl = {"low": "관측 최저 수준", "mid": "관측 범위 중간", "high": "관측 최고 수준", "na": "판정 보류"}[st["level"]]
+    return (
+        '<section class="posbox" aria-label="관측 가격 위치 판정">'
+        f'<div class="poshead"><span class="posk">관측 가격 위치 판정</span><span class="posbadge pos-{st["level"]}">{lbl}</span></div>'
+        f'<p class="posverdict">{ESC(st["verdict"])}</p>'
+        '<div class="posbar" role="img" aria-label="관측 최저에서 관측 최고 사이 현재 가격 위치">'
+        f'<span class="posfill" style="width:{fill:g}%"></span>'
+        f'<span class="posavg" style="left:{st["avg_pos"]:g}%" title="관측 평균 {won(st["avg"])}원"></span>'
+        f'<span class="poscur" style="left:{fill:g}%"><b>현재 {won(st["price"])}원</b></span>'
+        '</div>'
+        '<div class="posscale">'
+        f'<span><b>관측 최저</b> {won(st["low"])}원</span>'
+        f'<span><b>관측 평균</b> {won(st["avg"])}원</span>'
+        f'<span><b>관측 최고</b> {won(st["high"])}원</span>'
+        '</div>'
+        f'<div class="posmeta">관측 {st["n"]}회 기록 기준 · 현재가 {won(st["price"])}원은 관측 범위의 {st["pos"]:g}% 지점</div>'
+        '</section>'
+    )
+
+
 # ------------------------------------------------------------------ 추천순
 # 기본 화면의 정렬은 '추천순'이다. 세 신호(최근 실제 하락·수집 신선도·가격대
 # 가점)를 점수 하나로 합쳐 내림차순으로 세우고, 그 점수를 카드의 data-rec 로
@@ -716,10 +833,17 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     if len(desc) > 80:
         desc = desc[:79] + "…"
     img = str(item.get("image") or "")
-    has_img = img.startswith(("http://", "https://", "data:image/"))
-    og_img = img if img.startswith("https://") else base + "assets/og-cover.png"
+    has_img = img.startswith(("http://", "https://", "data:image/", "assets/"))
+    if img.startswith("https://"):
+        og_img = img
+    elif img.startswith("assets/"):
+        og_img = base + img
+    else:
+        og_img = base + "assets/og-cover.png"
     url = str(item.get("url") or base)
     canon = base + deal_slug(item)
+    share_canon = canon + "?" + SHARE_UTM
+    pos_html = price_position_box(item)
     low = to_int(item.get("low")) or price
     high = to_int(item.get("high")) or to_int(item.get("base_price")) or price
     chg = change_badge(item)
@@ -757,6 +881,12 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     end_html = ""
     if ends_soon(item, at, hours=72) and item.get("ends_label"):
         end_html = f'<div class="dend">마감 {ESC(item.get("ends_label"))} — 지나면 판매처에서 내려갈 수 있습니다</div>'
+    share_html = (
+        '<button class="sharebtn2" type="button" aria-label="이 특가 공유하기" '
+        f'data-share-name="{ESC(name)}" data-share-url="{ESC(share_canon)}" data-share-price="{ESC(display_price(item))}">'
+        '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        '<path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg> 공유하기</button>'
+    )
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -765,6 +895,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
 <title>{ESC(title)}</title>
 <meta name="description" content="{ESC(desc)}">
 <link rel="canonical" href="{ESC(canon)}">
+{RSS_LINK}
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0B4A3B">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -784,8 +915,8 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
 <meta name="google-site-verification" content="zXdcn_uuIMezFVBJylEO6_gY6u99-Y6v-V8RSkiqMLI">
 <meta name="naver-site-verification" content="df82cb86277613c4417d81f0bc88b224831c542a">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link rel="stylesheet" href="{asset_href('base.css')}">
 <style>
-{css}
 {PRICE_CSS}
 {DEAL_CSS}
 </style>
@@ -794,38 +925,44 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
 <div class="topbar"><div class="wrap"><p><span>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스 제휴 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준입니다.</span></p></div></div>
 <main class="dwrap">
   <nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a></nav>
+  {pos_html}
   <div class="dgrid">
-    <div class="dimg{' img-broken' if not has_img else ''}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>{f'<img src="{ESC(img)}" alt="{ESC(name)}" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(&quot;img-broken&quot;)">' if has_img else ''}</div>
+    <div class="dimg{' img-broken' if not has_img else ''}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>{f'<img src="{ESC(img)}" alt="{ESC(name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="var b=this.closest(&quot;.dimg&quot;);if(b)b.classList.add(&quot;img-broken&quot;)">' if has_img else ''}</div>
     <div>
       <h1 class="dh1">{ESC(name)}</h1>
       {pricing}
       <div class="dspark">{spark(item.get("history"))} {chg} <span>{price_note}</span></div>
       <a class="dcta" href="{ESC(url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 가격 확인하기 →</a>
       {end_html}
+      <div class="dshare">{share_html} <a class="dshare-link" href="today.html">오늘의 핫딜 더 보기</a></div>
       <div class="dmeta">{ESC(mall)} · {rel + ' · ' if rel else ''}{seen} KST 확인 · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
     </div>
   </div>
   <section class="dsec">
     <h2>{ESC(short)} — 지금 얼마까지 내려왔나?</h2>
     <p>{ESC(site_name)}은 쿠팡 골드박스와 11번가·SSG·CJ ONSTYLE·알리익스프레스 등 제휴몰의 <b>핫딜·특가</b>를 매시간 자동 수집합니다. {why}</p>
-    <p>가격은 수집 시점 기준이며 이후 변동될 수 있습니다. <a href="/">오늘의 핫딜 전체 보기</a> · <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a></p>
+    <p>가격은 수집 시점 기준이며 이후 변동될 수 있습니다. <a href="/">오늘의 핫딜 전체 보기</a> · <a href="today.html">날짜별 핫딜</a> · <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a></p>
   </section>
 {rel_html}  <div class="dfoot">상품 링크는 제휴 링크이며 구매 시 운영자가 수수료를 받습니다(판매처 부담 — 방문자 결제가는 동일).<br>
   사업자등록번호 441-06-03229 · 통신판매업신고 제2026-경기시흥-2097호 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com<br>
-  <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></div>
+  <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · <a href="guides.html">쇼핑 가이드</a> · <a href="rss.xml">RSS</a></div>
 </main>
+<script src="{asset_href('site.js')}" defer></script>
 </body>
 </html>
 """
 
 
 def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
-               cat_href: str, related: list[tuple[str, str]] | None = None) -> str:
+               cat_href: str, related: list[tuple] | None = None,
+               related_title: str | None = None) -> str:
     """수집에서 빠진(=판매가 끝난) 상품 페이지.
 
     예전 빌드는 이런 페이지를 바로 지워 404가 됐다. 그러면 검색으로 들어온 방문자도
     잃고 색인도 끊긴다. 대신 '종료' 상태를 남기고 지금 뜬 특가로 안내한다.
     (noindex,follow — 내용이 더 이상 특가가 아니므로 색인은 하지 않고 링크만 따라가게)
+    2026-12-19: 상단 '종료된 특가' 배지 + JSON-LD availability=OutOfStock
+    + 같은 카테고리 진행 중인 대안 딜 추천 링크를 상단에 배치.
     """
     name = str(rec.get("name") or "")
     short = name if len(name) <= 38 else name[:37] + "…"
@@ -835,19 +972,38 @@ def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
     seen = (last[5:10].replace("-", ".") + " " + last[11:16]) if len(last) >= 16 else ""
     price = to_int(rec.get("price"))
     img = str(rec.get("image") or "")
-    has_img = img.startswith(("http://", "https://", "data:image/"))
+    has_img = img.startswith(("http://", "https://", "data:image/", "assets/"))
     title = f"판매 종료 — {short} — {site_name}"
     desc = f"{short} 특가가 종료되었습니다. 지금 뜬 비슷한 특가를 {site_name}에서 확인하세요."
-    ld = {"@context": "https://schema.org",
-          "@graph": [_breadcrumb_ld(base, [(site_name + " 홈", base),
-                                           (f"{cat_name} 핫딜", base + cat_href if cat_href else ""),
-                                           (short, canon)])]}
+    ld_nodes: list[dict] = []
+    rec_url = str(rec.get("url") or "")
+    if price > 0:
+        # 종료된 딜도 구조화 데이터상 '품절(OutOfStock)'로 명시한다.
+        offer = {"@type": "Offer", "price": str(price), "priceCurrency": "KRW",
+                 "availability": "https://schema.org/OutOfStock",
+                 "url": rec_url if rec_url.startswith(("http://", "https://")) else canon}
+        prod = {"@type": "Product", "name": name, "url": canon, "offers": offer}
+        if img.startswith("https://"):
+            prod["image"] = [img]
+        ld_nodes.append(prod)
+    ld_nodes.append(_breadcrumb_ld(base, [(site_name + " 홈", base),
+                                          (f"{cat_name} 핫딜", base + cat_href if cat_href else ""),
+                                          (short, canon)]))
+    ld = {"@context": "https://schema.org", "@graph": ld_nodes}
     ld_s = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     rel_html = ""
     if related:
-        rows = "".join(f'<li><a href="{ESC(u)}">{ESC(n)}</a></li>' for n, u in related)
-        rel_html = ('  <section class="dsec"><h2>지금 뜬 비슷한 특가</h2>'
-                    f'<ul class="drel">{rows}</ul></section>\n')
+        rows = ""
+        for row in related:
+            n_, u_ = row[0], row[1]
+            p_ = to_int(row[2]) if len(row) > 2 else 0
+            p_html = f' <span class="altprice num">{won(p_)}원</span>' if p_ > 0 else ""
+            rows += f'<li><a href="{ESC(u_)}">{ESC(n_)}</a>{p_html}</li>'
+        rtitle = related_title or f"같은 카테고리({cat_name}) 진행 중인 대안 특가"
+        rel_html = ('  <section class="dsec altdeals"><h2>' + ESC(rtitle) + '</h2>'
+                    f'<ul class="drel">{rows}</ul>'
+                    f'<p class="dnote">종료된 특가 대신 지금 진행 중인 특가입니다. <a href="today.html">오늘의 핫딜</a> · '
+                    f'<a href="{ESC(cat_href or "/")}">{ESC(cat_name)} 핫딜 모아보기</a></p></section>\n')
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -856,6 +1012,7 @@ def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
 <title>{ESC(title)}</title>
 <meta name="description" content="{ESC(desc)}">
 <link rel="canonical" href="{ESC(canon)}">
+{RSS_LINK}
 <meta name="robots" content="noindex,follow">
 <meta name="theme-color" content="#0B4A3B">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -868,32 +1025,35 @@ def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
 <meta property="og:image" content="{ESC(base)}assets/og-cover.png">
 {GA_SNIPPET}
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link rel="stylesheet" href="{asset_href('base.css')}">
 <script type="application/ld+json">{ld_s}</script>
 <style>
-{css}
 {PRICE_CSS}
 {DEAL_CSS}
-.dended{{display:inline-flex;align-items:center;gap:6px;background:#f2f4f3;color:#5c6b63;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:800;margin-top:10px}}
+.dended{{display:inline-flex;align-items:center;gap:6px;background:#fbeee9;color:#a8482f;border-radius:8px;padding:7px 11px;font-size:13px;font-weight:800;margin-top:10px;border:1px solid #f1d3c6}}
+.altdeals{{border-top:2px solid #0B4A3B;background:#f8fbf9;border-radius:12px;padding:14px 16px;margin-top:18px}}
+.altdeals h2{{margin-bottom:8px}}
+.altprice{{color:#0b4a3b;font-weight:800;font-size:12px;margin-left:4px}}
 </style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><p><span>이 페이지는 종료된 특가를 보관한 페이지입니다. 표시 가격은 마지막으로 확인한 시점 기준입니다.</span></p></div></div>
 <main class="dwrap">
-  <nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a></nav>
+  <nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a> › 종료된 특가</nav>
   <div class="dgrid">
-    <div class="dimg{' img-broken' if not has_img else ''}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 없음</span>{f'<img src="{ESC(img)}" alt="{ESC(name)}" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(&quot;img-broken&quot;)">' if has_img else ''}</div>
+    <div class="dimg{' img-broken' if not has_img else ''}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 없음</span>{f'<img src="{ESC(img)}" alt="{ESC(name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="var b=this.closest(&quot;.dimg&quot;);if(b)b.classList.add(&quot;img-broken&quot;)">' if has_img else ''}</div>
     <div>
-      <div class="dended">판매 종료</div>
+      <div class="dended">종료된 특가</div>
       <h1 class="dh1">{ESC(name)}</h1>
       <div class="reference-price"><div class="reference-line"><span class="reference-current num">{won(price)+'원' if price else '가격 미확인'}</span></div>
-      <div class="reference-note">마지막 확인 {ESC(seen or '기록 없음')} KST</div></div>
+      <div class="reference-note">마지막 확인 {ESC(seen or '기록 없음')} KST · 판매 종료</div></div>
       <p class="dmeta">이 특가는 수집 목록에서 내려갔습니다. 판매처에서 다시 판매되거나 가격이 바뀌었을 수 있으니 아래에서 현재 상태를 확인하세요.</p>
-      {f'<a class="dcta" href="{ESC(str(rec.get("url") or ""))}" target="_blank" rel="nofollow sponsored noopener">판매처에서 현재 가격 확인 →</a>' if str(rec.get('url') or '').startswith('http') else ''}
-      <div class="dmeta"><a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a> · <a href="/">오늘의 특가 전체 보기</a></div>
+      {f'<a class="dcta" href="{ESC(rec_url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 현재 상태 확인 →</a>' if rec_url.startswith('http') else ''}
+      <div class="dmeta"><a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a> · <a href="/">오늘의 특가 전체 보기</a> · <a href="today.html">오늘의 핫딜</a></div>
     </div>
   </div>
 {rel_html}  <div class="dfoot">이 페이지는 종료된 특가의 기록입니다. 사업자등록번호 441-06-03229 · 통신판매업신고 제2026-경기시흥-2097호 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com<br>
-  <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></div>
+  <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · <a href="guides.html">쇼핑 가이드</a></div>
 </main>
 </body>
 </html>
@@ -915,6 +1075,7 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 <title>{ESC(title)} — {ESC(site_name)}</title>
 <meta name="description" content="{ESC(desc)}">
 <link rel="canonical" href="{ESC(base)}guide.html">
+{RSS_LINK}
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0B4A3B">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -932,19 +1093,10 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 <meta name="google-site-verification" content="zXdcn_uuIMezFVBJylEO6_gY6u99-Y6v-V8RSkiqMLI">
 <meta name="naver-site-verification" content="df82cb86277613c4417d81f0bc88b224831c542a">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link rel="stylesheet" href="{asset_href('base.css')}">
 <style>
-{css}
 {DEAL_CSS}
-.gd{{max-width:760px;margin:0 auto;padding:26px 18px 44px;font-size:14px;line-height:1.85;color:#26332c}}
-.gd h1{{font-size:24px;letter-spacing:-.4px;margin:6px 0 4px}}
-.gd .up{{font-size:12px;color:#8a948e;margin-bottom:20px}}
-.gd h2{{font-size:17px;margin:26px 0 8px}}
-.gd ul{{padding-left:20px;margin:8px 0}}
-.gd li{{margin:5px 0}}
-.gd a{{color:#0b4a3b;font-weight:700}}
-.gd .cta{{display:inline-block;background:#0B4A3B;color:#fff;font-weight:800;padding:12px 18px;border-radius:10px;margin:10px 0;font-size:14px}}
-.gfoot{{margin-top:34px;border-top:1px solid #e1e8e3;padding-top:12px;font-size:11px;color:#8a948e;line-height:1.8}}
-</style>
+.gd{{max-width:760px;margin:0 auto;padding:26px 18px 44px;font-size:14px;line-height:1.85;color:#26332c}}</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><p><span>이 페이지의 판매처 링크 중 일부는 <b>제휴 링크</b>이며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</span></p></div></div>
@@ -966,6 +1118,9 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
     <li><b>가격·재고 변동</b> — 핫딜은 시간 단위로 사라집니다. 득템의 표시 가격은 수집 시점 기준이며, 최종가는 판매처 페이지가 기준입니다.</li>
     <li><b>반품·A/S 조건</b> — 특가 상품은 단순 변심 반품이 제한되는 경우가 있습니다.</li>
   </ul>
+
+  <h2>더 자세한 질문별 가이드</h2>
+  <p><a href="guides.html">쿠팡 골드박스 오픈 시간, 관측 가격으로 진짜 할인 구분하는 법, 쿠폰·카드 중복 할인, 만료된 딜 대안 찾기, 1만 원 이하 생필품 고르기</a>를 질문별로 정리했습니다. 품목별로는 <a href="keyword-water.html">생수</a> · <a href="keyword-tissue.html">물티슈·화장지</a> · <a href="keyword-egg.html">계란·식품</a> · <a href="keyword-ramen.html">라면·간편식</a> · <a href="keyword-coffee.html">커피·음료</a> 특가를 모아 보세요.</p>
 
   <h2>카테고리별 특가 보기</h2>
   <p>{cat_links}</p>
@@ -1138,38 +1293,27 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
         # 가격 미상 상품에 '0원 48시간 최저'가 뜨지 않게 한다
         sparkrow = '<div class="sparkrow"><span class="manualnote">가격은 판매처에서 확인</span></div>'
     image_url = img_src(item.get("image")).strip()
-    has_image = bool(image_url) and image_url.startswith(("http://", "https://", "data:image/"))
+    has_image = bool(image_url) and image_url.startswith(("http://", "https://", "data:image/", "assets/"))
+    onerr = "var b=this.closest('.thumb,.fimg,.rrow');if(b)b.classList.add('img-broken')"
     if has_image:
-        image_attrs = f'src="{image_url}" loading="eager"' if eager else f'data-src="{image_url}" class="preload-image"'
-        img_html = f'<img {image_attrs} alt="{ESC(item["name"])}" decoding="async" referrerpolicy="no-referrer">'
+        image_attrs = (f'src="{image_url}" loading="eager"' if eager else f'data-src="{image_url}" class="preload-image" loading="lazy"')
+        img_html = f'<img {image_attrs} alt="{ESC(item["name"])}" decoding="async" referrerpolicy="no-referrer" onerror="{onerr}">'
         fallback = '' if eager else f'<noscript><img src="{image_url}" alt="{ESC(item["name"])}" loading="lazy" decoding="async"></noscript>'
         thumb_class = "thumb banner-thumb" if item.get("image_kind") == "affiliate_banner" else "thumb"
     else:
         # 이미지 주소가 아예 없으면 빈 <img> 를 만들지 않고 대체 표시를 바로 보여준다
         img_html, fallback = "", ""
         thumb_class = ("thumb banner-thumb" if item.get("image_kind") == "affiliate_banner" else "thumb") + " img-broken"
-    return f"""      <article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-rec="{rec:g}" data-drop="{drop_pct:g}" data-dropamt="{drop_amt}" data-sale="{sale_rate:g}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1" style="display:none"' if top3 else ''}>
-        <a class="card-link" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener" aria-label="{ESC(item['name'])}">
-          <div class="{thumb_class}">
-            <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
-            {img_html}{fallback}
-            <span class="pbadge {pcls}"><i></i>{pname}</span>
-            {sale_badge}{hot_badge}
-          </div>
-          <div class="cbody">
-            <p class="ctitle">{ESC(item['name'])}</p>
-            {pricing}
-            <div class="meta">{meta}</div>
-            {sparkrow}
-          </div>
-        </a>
-        {foot}
-        <button class="sharebtn" type="button" aria-label="이 상품 공유"
-          data-share-name="{ESC(item['name'])}" data-share-url="{ESC(item.get('url'))}"
-          data-share-price="{display_price(item)}">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
-        </button>
-      </article>"""
+    # 공유는 제휴 원링크가 아니라 사이트 안 상세 페이지 + UTM 주소를 쓴다(원링크 중복 제거로 카드도 짧아짐)
+    s_url = share_url(dh or "")
+    return f'''<article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-rec="{rec:g}" data-drop="{drop_pct:g}" data-dropamt="{drop_amt}" data-sale="{sale_rate:g}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1" style="display:none"' if top3 else ''}>
+<a class="card-link" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener" aria-label="{ESC(item['name'])}">
+<div class="{thumb_class}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>{img_html}{fallback}<span class="pbadge {pcls}"><i></i>{pname}</span>{sale_badge}{hot_badge}</div>
+<div class="cbody"><p class="ctitle">{ESC(item['name'])}</p>{pricing}<div class="meta">{meta}</div>{sparkrow}</div>
+</a>
+{foot}
+<button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="{ESC(item['name'])}" data-share-url="{ESC(s_url)}" data-share-price="{display_price(item)}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
+</article>'''
 
 
 def hero(item: dict) -> str:
@@ -1405,11 +1549,12 @@ def notfound_page(base: str, css: str, at: datetime, site_name: str, cat_href_ma
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>""" + ESC(title) + """</title>
 <meta name="robots" content="noindex">
+""" + RSS_LINK + """
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 """ + GA_SNIPPET + """
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link rel="stylesheet" href=""" + asset_href("base.css") + """>
 <style>
-""" + css + """
 .nf{max-width:560px;margin:0 auto;padding:70px 20px;text-align:center;color:#26332c}
 .nf h1{font-size:26px;letter-spacing:-.4px;margin:10px 0}
 .nf p{font-size:14px;color:#5c6b63;line-height:1.7}
@@ -1424,6 +1569,7 @@ def notfound_page(base: str, css: str, at: datetime, site_name: str, cat_href_ma
   <h1>페이지를 찾을 수 없습니다</h1>
   <p>핫딜은 시간이 지나면 사라지는 특성이 있습니다. 방문하신 상품이 종료되었거나 주소가 바뀌었을 수 있어요.<br>지금 떠 있는 새 특가를 대신 확인해 보세요.</p>
   <a class="cta" href="/">오늘의 핫딜 보러가기 →</a>
+  <p style="margin-top:6px"><a href="search.html">통합 검색</a> · <a href="today.html">오늘의 핫딜</a> · <a href="guides.html">쇼핑 가이드</a></p>
   <p style="margin-top:14px">""" + cat_links + """</p>
 </div>
 </body>
@@ -1483,6 +1629,7 @@ def _legal_page(title: str, desc: str, path: str, body: str, base: str, css: str
 <title>{ESC(title)} — {ESC(site_name)}</title>
 <meta name="description" content="{ESC(desc)}">
 <link rel="canonical" href="{ESC(base + path)}">
+{RSS_LINK}
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0B4A3B">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -1495,8 +1642,8 @@ def _legal_page(title: str, desc: str, path: str, body: str, base: str, css: str
 <meta property="og:image" content="{ESC(base)}assets/og-cover.png">
 {GA_SNIPPET}
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link rel="stylesheet" href="{asset_href('base.css')}">
 <style>
-{css}
 {LEGAL_CSS}
 .dcrumbs{{font-size:12px;color:#64736b;margin-bottom:12px}}.dcrumbs a{{color:#0b4a3b;font-weight:700}}
 </style>
@@ -1609,9 +1756,616 @@ def terms_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
                        "terms.html", body, base, css, at, site_name, cat_href_map)
 
 
+# ============================================================ 업그레이드 2026-12-19
+# RSS 피드 · 질문형 가이드 · 품목별 랜딩 · 골드박스 랜딩 · 통합 검색
+# ============================================================ 
+
+def rss_xml(items: list[dict], base: str, site_name: str, at: datetime, limit: int = 60) -> str:
+    """RSS 2.0 (UTF-8) — 네이버 서치어드바이저·RSS 리더 호환. 최신 유효 딜만."""
+    def x(s) -> str:
+        return _xml_esc(str(s or ""))
+
+    rows: list[str] = []
+    for it in recent_first(items)[:limit]:
+        slug = DEAL_MAP.get(str(it.get("id") or "")) or deal_slug(it)
+        link = base + slug
+        name = str(it.get("name") or "")
+        price = to_int(it.get("price"))
+        mall = plat_label(it)
+        cat = str(it.get("category") or "기타")
+        low = observed_low(it) if price > 0 else 0
+        if price > 0:
+            desc = f"{name} — {won(price)}원 · {mall} · {cat}"
+            if low > 0 and low < price:
+                desc += f" · 관측 최저 {won(low)}원"
+            elif low > 0:
+                desc += f" · 관측 최저 수준"
+        else:
+            desc = f"{name} — {mall} · {cat} · 가격은 판매처에서 확인"
+        d = _parse_dt(it.get("last_seen")) or at
+        rows.append(
+            "    <item>\n"
+            f"      <title>{x(name)}</title>\n"
+            f"      <link>{x(link)}</link>\n"
+            f"      <guid isPermaLink=\"true\">{x(link)}</guid>\n"
+            f"      <description>{x(desc)}</description>\n"
+            f"      <category>{x(cat)}</category>\n"
+            f"      <pubDate>{_fmt_rfc822(d)}</pubDate>\n"
+            "    </item>"
+        )
+    return ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
+            "<rss version=\"2.0\">\n"
+            "  <channel>\n"
+            f"    <title>{x(site_name)} — 오늘의 핫딜 · 특가</title>\n"
+            f"    <link>{x(base)}</link>\n"
+            f"    <description>{x(site_name + '이 매시간 모으는 핫딜·특가 — 관측 가격 이력으로 실제로 내려간 가격을 정리합니다.')}</description>\n"
+            "    <language>ko</language>\n"
+            f"    <lastBuildDate>{_fmt_rfc822(at)}</lastBuildDate>\n"
+            "    <generator>deuktem-build</generator>\n"
+            "    <image>\n"
+            f"      <url>{x(base)}assets/og-cover.png</url>\n"
+            f"      <title>{x(site_name)}</title>\n"
+            f"      <link>{x(base)}</link>\n"
+            "    </image>\n"
+            + ("\n".join(rows) + "\n" if rows else "")
+            + "  </channel>\n</rss>\n")
+
+
+def _simple_shell(*, base: str, path: str, title: str, desc: str, body: str, site_name: str,
+                  at: datetime, cat_href_map: dict, ld_nodes: list[dict] | None = None,
+                  robots: str = "index,follow", og_type: str = "article") -> str:
+    """가이드·품목 랜딩·골드박스·검색 등 공통 레이아웃 (base.css·site.js 외부 캐시)."""
+    canon = base + path
+    nodes = list(ld_nodes or [])
+    nodes.append(_breadcrumb_ld(base, [(site_name + " 홈", base), (title.split(" — ")[0], canon)]))
+    ld_s = json.dumps({"@context": "https://schema.org", "@graph": nodes}, ensure_ascii=False).replace("</", "<\\/")
+    cat_links = " · ".join(f'<a href="{ESC(u)}">{ESC(c)} 핫딜</a>' for c, u in sorted(cat_href_map.items()))
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{ESC(title)}</title>
+<meta name="description" content="{ESC(desc)}">
+<link rel="canonical" href="{ESC(canon)}">
+{RSS_LINK}
+<meta name="robots" content="{ESC(robots)}">
+<meta name="theme-color" content="#0B4A3B">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="{ESC(title)}">
+<meta property="og:description" content="{ESC(desc)}">
+<meta property="og:type" content="{ESC(og_type)}">
+<meta property="og:url" content="{ESC(canon)}">
+<meta property="og:site_name" content="{ESC(site_name)}">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="{ESC(base)}assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{ESC(title)}">
+<meta name="twitter:description" content="{ESC(desc)}">
+<script type="application/ld+json">{ld_s}</script>
+{GA_SNIPPET}
+<meta name="google-site-verification" content="zXdcn_uuIMezFVBJylEO6_gY6u99-Y6v-V8RSkiqMLI">
+<meta name="naver-site-verification" content="df82cb86277613c4417d81f0bc88b224831c542a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link rel="stylesheet" href="{asset_href('base.css')}">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><p><i class="dot"></i><span>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준이며 최종 가격·재고는 판매처에서 확인하세요.</span></p></div></div>
+<header class="simplehead"><div class="wrap">
+  <a class="logo" href="/"><span class="mark"></span><span><b>{ESC(site_name)}</b><em>DEUKTEM</em></span></a>
+  <nav class="simplenav" aria-label="사이트 안내"><a href="/">전체 특가</a><a href="today.html">오늘의 핫딜</a><a href="coupang-goldbox.html">쿠팡 골드박스</a><a href="guides.html">질문별 가이드</a><a href="guide.html">쇼핑 가이드</a><a href="search.html">통합 검색</a></nav>
+  <form class="search" action="search.html" method="get" role="search"><input id="q" name="q" type="search" aria-label="특가 검색" placeholder="특가 검색"><button type="submit" aria-label="통합 검색"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></form>
+</div></header>
+<main class="spwrap">
+{body}
+</main>
+<footer class="simplefoot"><div class="wrap">
+  <p class="flinks"><a href="/">전체 특가</a> · <a href="today.html">오늘의 핫딜</a> · <a href="coupang-goldbox.html">쿠팡 골드박스</a> · <a href="guides.html">질문별 가이드</a> · <a href="guide.html">쇼핑 가이드</a> · <a href="search.html">통합 검색</a> · <a href="rss.xml">RSS</a></p>
+  <p class="fcat">카테고리: {cat_links}</p>
+  <p>이 페이지의 판매처 링크는 제휴 링크이며 구매 시 운영자가 수수료를 받습니다(판매처 부담 — 방문자 결제가는 동일). 표시 가격은 수집 시점({at.strftime('%Y.%m.%d %H:%M')} KST) 기준이며 이후 변동될 수 있습니다.</p>
+  <p>사업자등록번호 441-06-03229 · 통신판매업신고 제2026-경기시흥-2097호 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com<br><a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></p>
+</div></footer>
+<script src="{asset_href('site.js')}" defer></script>
+</body>
+</html>
+"""
+
+
+def _faq_ld(pairs: list[tuple[str, str]]) -> dict:
+    return {"@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs]}
+
+
+def _faq_block(pairs: list[tuple[str, str]], cls: str = "gfaq") -> str:
+    rows = "".join(f'<div class="step"><h3>{ESC(q)}</h3><p>{ESC(a)}</p></div>' for q, a in pairs)
+    return f'<section class="{cls}"><h2>자주 묻는 질문</h2>{rows}</section>'
+
+
+# ---- 질문형 가이드 6편 + 허브
+GUIDES: list[dict] = [
+    {
+        "slug": "guide-goldbox-time.html", "key": "goldbox",
+        "question": "쿠팡 골드박스는 몇 시에 열릴까? 오픈 시간과 이용 팁",
+        "desc": "쿠팡 골드박스는 매일 오전 7시에 새 상품으로 바뀌는 와우 회원 전용 하루 특가 코너입니다. 오픈 시간과 소진·배송비 체크 포인트를 정리했습니다.",
+        "body": """<p>쿠팡 골드박스는 쿠팡이 <b>매일 다른 상품을 하루 특가로 판매</b>하는 코너로, 쿠팡 공식 안내 기준 <b>매일 오전 7시</b>에 새 상품 구성으로 바뀌어 약 24시간 동안 열립니다. 쿠팡 와우 멤버십 회원을 대상으로 하며, 상품마다 정해진 시간과 수량이 있어 오전 7시에 열렸다고 해서 하루 종일 같은 가격으로 살 수 있는 것은 아닙니다.</p><h2>오픈 시간에 맞춰 살 때의 팁</h2><ul><li><b>오전 7시 직후:</b> 인기 품목은 수량이 적어 빠르게 품절됩니다. 목록을 먼저 훑고 원하는 품목이 있으면 장바구니 단계까지 미리 확인해 두세요.</li><li><b>와우 가격 확인:</b> 상품마다 일반회원가와 와우회원가가 다르게 표시될 수 있어 결제 직전 내가 받는 가격을 확인하세요.</li><li><b>한정 시간·한정 수량:</b> 골드박스 화면에 붙은 판매 시간과 남은 수량을 확인하고, 결제 직전 최종 가격·배송비를 다시 확인하세요.</li><li><b>배송비 포함 총액:</b> 표시 가격이 낮아도 배송비가 붙으면 총액이 달라집니다. 무료배송 여부와 도착 예정일을 함께 보세요.</li></ul><h2>득템에서는 어떻게 보나요?</h2><p>득템은 쿠팡 골드박스 포함 제휴 API로 수집한 특가를 매시간 정리하고, 판매처가 준 정가 대신 <b>우리가 직접 관측한 최고가·최저 가격</b>와 비교해 보여드립니다. 골드박스 특가 모음은 <a href="coupang-goldbox.html">쿠팡 골드박스 안내 페이지</a>에서, 전체 특가는 <a href="/">오늘의 핫딜</a>에서 볼 수 있습니다.</p><p class="gnote">※ 위 시간·대상은 쿠팡 공식 안내를 기준으로 정리했으며, 프로모션 사정에 따라 바뀔 수 있습니다. 결제 전 쿠팡 앱의 골드박스 화면에서 최종 조건을 확인하세요.</p>""",
+        "faq": [("쿠팡 골드박스는 언제 열리나요?", "쿠팡 공식 안내 기준 매일 오전 7시에 새 상품으로 바뀌어 약 24시간 동안 판매됩니다. 프로모션 사정에 따라 달라질 수 있습니다."),
+                ("골드박스는 누구나 살 수 있나요?", "쿠팡 와우 멤버십 회원 대상 코너로 안내되고 있습니다. 상품별로 일반회원가와 와우회원가가 다르게 표시될 수 있습니다."),
+                ("골드박스 인기 상품은 언제 품절되나요?", "수량이 한정되어 있어 오전 7시 직후 인기 품목이 빠르게 소진되는 경우가 많습니다. 남은 수량은 골드박스 화면에서 확인하세요.")],
+    },
+    {
+        "slug": "guide-observed-price.html", "key": "observed",
+        "question": "정말 싸진 걸까? 관측 가격으로 진짜 할인 구분하는 법",
+        "desc": "판매처 정가 대신 득템이 직접 쌓은 관측 최고·최저·평균으로 지금 가격이 진짜 내려간 것인지 구분하는 방법을 설명합니다.",
+        "body": """<p>쇼핑몰의 \"정가 대비 50%\"는 행사 직전에 정가를 올려 두고 만든 숫자인 경우가 있어, 할인율만으로는 정말 싸진 것인지 알기 어렵습니다. 득템은 판매처가 알려준 정가와 별개로, <b>매시간 수집하면서 직접 본 가격 이력</b>을 쌓습니다.</p><h2>관측 가격 4가지</h2><ul><li><b>관측 최저:</b> 지금까지 우리가 본 가장 낮은 가격. 현재가가 이 값과 같으면 카드에 '관측 최저'로 강조 표시됩니다.</li><li><b>관측 최고:</b> 지금까지 본 가장 높은 가격. '가격 하락순' 정렬과 하락폭 계산의 기준입니다.</li><li><b>관측 평균:</b> 가격 이력의 평균. 현재가가 평균보다 낮으면 하위권, 높으면 상위권으로 판정합니다.</li><li><b>현재가:</b> 이번 수집에서 확인한 판매처 가격.</li></ul><h2>상세 페이지 '관측 가격 위치 판정' 읽는 법</h2><p>상품 상세 페이지 맨 위의 막대는 현재가가 관측 최저와 관측 최고 사이에서 어디쯤에 있는지 보여줍니다. 막대가 왼쪽에 가까울수록 관측 최저 수준, 오른쪽에 가까울수록 관측 최고 수준입니다. 이력이 한 번뿐이면 판정을 보류하고 기록을 쌓습니다.</p><h2>그래도 결제 전에 확인할 것</h2><ul><li>표시 가격은 수집 시점 기준입니다. 결제 창의 최종 금액·배송비·쿠폰 적용 후 가격을 확인하세요.</li><li>정가 대비 할인율과 관측 하락률은 서로 다른 숫자입니다. 카드의 '특가' 배지는 판매처 정가 대비, 파란 변동 배지는 직전 관측가 대비 변동입니다.</li></ul><p>관측 가격으로 정리한 상품은 <a href="/">오늘의 핫딜</a>과 <a href="today.html">날짜별 핫딜</a>에서 볼 수 있습니다.</p>""",
+        "faq": [("관측 최저란 무엇인가요?", "득템이 매시간 수집하면서 직접 본 가장 낮은 가격입니다. 판매처가 제공한 정가와는 별개로 계산합니다."),
+                ("할인율이 큰데도 비싼 경우가 있나요?", "있습니다. 정가를 올린 뒤 할인율을 크게 표시하는 경우가 있어, 득템은 관측 최고가 대비 실제로 내려간 폭을 함께 보여줍니다."),
+                ("관측 이력이 적으면 어떻게 보나요?", "이력이 1회뿐이면 위치 판정을 보류하고, 수집이 쌓이면 평균·최저·최고와 함께 표시합니다.")],
+    },
+    {
+        "slug": "guide-coupon-card.html", "key": "coupon",
+        "question": "쿠폰과 카드 할인은 같이 쓸 수 있을까? 중복 할인 체크리스트",
+        "desc": "쿠폰·카드 할인·적립금을 겹쳐 쓸 때 결제 전에 확인해야 할 항목을 체크리스트로 정리했습니다.",
+        "body": """<p>표시 가격이 이미 낮아도, 결제 단계에서 쿠폰이나 카드 할인을 겹치면 실구매가가 더 내려가는 경우가 많습니다. 다만 중복 적용 여부는 판매처·상품·결제수단마다 달라서, 결제 직전에 직접 확인하는 것이 가장 정확합니다.</p><h2>결제 전 체크리스트</h2><ul><li><b>상품 쿠폰:</b> 상품 페이지의 '쿠폰 받기' 버튼을 눌렀는지, 쿠폰 적용 후 가격이 장바구니에 반영됐는지 확인합니다.</li><li><b>몰 장바구니 쿠폰:</b> 11번가·G마켓·SSG 같은 제휴몰은 장바구니·기획전 쿠폰을 따로 나눠 주는 경우가 있습니다.</li><li><b>카드 즉시 할인:</b> 특정 카드사·간편결제 수단에만 붙는 청구 할인·즉시 할인이 있는지 결제 창에서 확인합니다.</li><li><b>적립금·포인트:</b> 사용 가능한 적립금과 최소 사용 금액을 확인합니다.</li><li><b>배송비 조건:</b> 쿠폰 적용 후 무료배송 기준이 깨지는지, 묶음배송이 되는지 확인합니다.</li><li><b>최종 결제 금액:</b> 할인 전 가격이 아니라 카드·계좌 승인 직전 화면의 최종 금액을 캡처해 두면 나중에 비교하기 좋습니다.</li></ul><h2>주의할 점</h2><ul><li>쿠폰은 보통 유효기간과 사용 조건(최소 구매 금액·특정 상품·1인 1회)이 있습니다.</li><li>카드 할인은 전월 실적·결제일·할인 한도 같은 조건이 붙을 수 있습니다.</li><li>쿠폰가·카드가가 적용된 가격은 득템의 관측 가격과 다를 수 있으니, 상품 상세 페이지의 가격 이력과 함께 비교해 보세요.</li></ul><p><a href="today.html">오늘의 핫딜</a>에서 쿠폰 정보가 있는 특가를 확인해 보세요.</p>""",
+        "faq": [("쿠폰과 카드 할인을 같이 받을 수 있나요?", "판매처와 상품 조건에 따라 다릅니다. 보통 상품 쿠폰과 카드 즉시 할인은 결제 창에서 함께 적용될 수 있지만, 일부 쿠폰은 중복 적용이 제한됩니다."),
+                ("결제 전에 꼭 확인할 것은?", "쿠폰 적용 후 최종 금액, 배송비, 무료배송 기준 유지 여부, 카드 할인 한도·전월 실적 조건입니다.")],
+    },
+    {
+        "slug": "guide-expired-deal.html", "key": "expired",
+        "question": "만료된 딜을 봤을 때 대안 특가 찾는 법",
+        "desc": "종료된 특가 페이지에 들어왔다면 같은 카테고리의 진행 중인 대안 특가를 찾는 방법을 안내합니다.",
+        "body": """<p>핫딜은 시간이 지나면 판매처에서 내려가거나 가격이 바뀝니다. 검색으로 들어온 상품 페이지가 종료된 특가라면, 득템은 그 페이지를 지우지 않고 <b>'종료된 특가'</b> 배지와 함께 지금 진행 중인 대안 특가를 보여드립니다.</p><h2>종료된 딜 페이지에서 확인할 것</h2><ul><li><b>종료된 특가 배지:</b> 페이지 상단의 배지가 보이면 그 상품은 현재 수집 목록에서 내려간 상태입니다. 구조화 데이터도 품절(OutOfStock)로 표시합니다.</li><li><b>같은 카테고리 대안 특가:</b> 종료된 상품 페이지 상단에 같은 카테고리에서 지금 진행 중인 특가를 바로 연결해 드립니다.</li><li><b>판매처 현재 상태:</b> 판매처에서 다시 판매되거나 가격이 바뀌었을 수 있으니 '판매처에서 현재 상태 확인' 링크로 확인해 보세요.</li></ul><h2>다른 대안 찾는 순서</h2><ul><li><a href="today.html">오늘의 핫딜</a>에서 오늘 날짜 기준 유효한 특가를 봅니다.</li><li>원하는 품목이 있으면 <a href="keyword-water.html">생수</a> · <a href="keyword-tissue.html">물티슈</a> · <a href="keyword-egg.html">계란·식품</a> · <a href="keyword-ramen.html">라면·간편식</a> · <a href="keyword-coffee.html">커피·음료</a> 같은 품목별 페이지를 확인합니다.</li><li>카테고리 페이지에서 '가격 하락순'이나 '최근 수집순'으로 정렬해 새로 들어온 특가를 찾습니다.</li></ul><p>종료된 특가는 <a href="/">전체 특가</a> 목록과 <a href="rss.xml">RSS</a>에도 나오지 않습니다.</p>""",
+        "faq": [("종료된 특가는 왜 남아 있나요?", "검색으로 들어온 방문자가 빈 화면(404)을 보지 않도록 종료 상태를 남기고, 같은 카테고리의 진행 중인 대안 특가로 안내합니다."),
+                ("종료된 상품이 다시 판매될 수 있나요?", "판매처 사정에 따라 다시 판매되거나 가격이 바뀔 수 있습니다. 판매처 페이지에서 현재 상태를 확인하세요.")],
+    },
+    {
+        "slug": "guide-under-10000.html", "key": "under10000",
+        "question": "1만 원 이하 생필품, 어떤 기준으로 고를까?",
+        "desc": "1만 원 이하 생필품·식품 특가를 고를 때 확인할 기준과 득템 추천순이 1만 원 이하 상품을 우대하는 방식을 설명합니다.",
+        "body": """<p>1만 원 이하 생필품은 부담이 적어 자주 사게 되지만, 단위 가격과 배송비를 보지 않으면 오히려 비싸게 사기 쉽습니다. 득템은 <b>1만 원 이하 실용 특가</b>에 추천 점수를 더해 눈에 잘 띄게 정리합니다.</p><h2>1만 원 이하 생필품 고르는 기준</h2><ul><li><b>단위 가격:</b> 개당·100g당·1L당 가격을 따로 계산해 비교합니다. 묶음 구성이 커 보여도 단위 가격이 높을 수 있습니다.</li><li><b>배송비 포함 총액:</b> 1만 원 이하라도 배송비가 붙으면 총액이 올라갑니다. 무료배송 여부를 먼저 봅니다.</li><li><b>소비기한·유통기한:</b> 식품은 남은 기한과 보관 방법을 확인합니다.</li><li><b>구성품·옵션:</b> 색상·사이즈 랜덤 발송, 리필·교체용 구성인지 확인합니다.</li><li><b>최근 가격 흐름:</b> 상세 페이지의 관측 가격 위치 판정에서 지금이 관측 최저 수준인지 확인합니다.</li></ul><h2>득템 추천순에서 1만 원 이하가 유리한 이유</h2><p>추천순은 최근 48시간 실제 가격 하락, 수집 신선도, 그리고 <b>판매가 1만 원 이하 실용 특가 가점(10점)</b>을 합산합니다. 그래서 1만 원 이하 생필품 특가가 위로 올라오기 쉽고, 가격 미상(0원) 상품은 맨 뒤로 보냅니다.</p><p><a href="/?price=0-10000">1만 원 이하 특가만 모아 보기</a> · <a href="keyword-tissue.html">물티슈·화장지 특가</a> · <a href="keyword-egg.html">계란·식품 특가</a></p>""",
+        "faq": [("1만 원 이하 특가만 따로 볼 수 있나요?", "홈의 가격대 필터에서 '1만 원 이하'를 누르면 볼 수 있고, 주소 /?price=0-10000 으로도 바로 열립니다."),
+                ("추천순에서 1만 원 이하가 유리한가요?", "네. 0원 초과 1만 원 이하 상품에는 10점 가점이 붙습니다. 가격 미상 상품에는 붙지 않습니다.")],
+    },
+    {
+        "slug": "guide-shipping-total.html", "key": "shipping",
+        "question": "배송비까지 합친 실구매가는 얼마일까? 계산 체크",
+        "desc": "표시 가격·쿠폰·배송비·수량을 합친 실구매가를 계산하는 법과 특가 구매 전 체크 포인트를 정리했습니다.",
+        "body": """<p>특가를 비교할 때는 화면에 보이는 판매가보다 <b>실제 결제 금액</b>이 기준이어야 합니다. 배송비·쿠폰·수량 조건에 따라 순위가 뒤집히는 경우가 많습니다.</p><h2>실구매가 계산 순서</h2><ul><li>판매가 × 필요한 수량을 더합니다. 단위 가격이 더 낮은 묶음이 있는지도 비교합니다.</li><li>상품 쿠폰·장바구니 쿠폰을 적용한 뒤의 금액을 확인합니다.</li><li>배송비·묶음배송 조건을 더합니다. 무료배송 기준 금액에 못 미치면 다른 상품과 함께 담는 것도 방법입니다.</li><li>카드 즉시 할인·적립금을 반영한 <b>최종 결제금액</b>을 적어 둡니다.</li></ul><h2>놓치기 쉬운 조건</h2><ul><li>표시 가격은 수집 시점 기준이라 이후 변동될 수 있습니다. 결제 창이 기준입니다.</li><li>단위 가격 표기(개당·100g당)가 붙은 상품은 품질 대비 비교를 위해 단위 가격을 함께 보세요.</li><li>마감 임박·한정 수량 상품은 재고가 빠르게 줄 수 있습니다.</li></ul><p>득템 상세 페이지의 '관측 가격 위치 판정'과 함께 실구매가를 비교해 보세요. <a href="guide-coupon-card.html">쿠폰·카드 중복 할인 체크리스트</a>도 참고하세요.</p>""",
+        "faq": [("특가 상품은 배송비가 붙나요?", "상품마다 다릅니다. 카드에 무료배송 표시가 있는지, 결제 창에서 배송비 포함 총액이 얼마인지 확인하세요."),
+                ("묶음배송이 되나요?", "같은 판매처 상품을 함께 담으면 무료배송 기준을 채우거나 배송비를 한 번만 내는 경우가 있습니다. 판매처 장바구니에서 확인하세요.")],
+    },
+]
+
+
+def guide_article_page(g: dict, base: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
+    path = g["slug"]
+    title = f"{g['question']} — {site_name}"
+    body = (f'<nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="guides.html">질문별 쇼핑 가이드</a></nav>'
+            f'<article class="gd"><h1>{ESC(g["question"])}</h1>'
+            f'<div class="up">{at.strftime("%Y.%m.%d")} 기준 · {ESC(site_name)} 정리</div>'
+            f'{g["body"]}{_faq_block(g["faq"])}'
+            '<p class="gback"><a class="cta" href="/">오늘의 핫딜 전체 보기 →</a></p>'
+            '<p class="gnote">이 글은 일반적인 쇼핑 정보이며, 가격·조건은 판매처와 시점에 따라 달라질 수 있습니다.</p></article>')
+    nodes = [
+        {"@type": "Article", "headline": g["question"], "description": g["desc"],
+         "dateModified": at.isoformat(timespec="seconds"), "inLanguage": "ko-KR",
+         "mainEntityOfPage": base + path, "author": {"@type": "Organization", "name": site_name},
+         "publisher": {"@type": "Organization", "name": site_name}},
+        _faq_ld(g["faq"]),
+    ]
+    return _simple_shell(base=base, path=path, title=title, desc=g["desc"], body=body, site_name=site_name,
+                         at=at, cat_href_map=cat_href_map, ld_nodes=nodes)
+
+
+def guides_hub_page(base: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
+    cards = "".join(
+        f'<a class="guidecard" href="{ESC(g["slug"])}"><span class="gk">질문 가이드</span>'
+        f'<strong>{ESC(g["question"])}</strong><span class="gdsc">{ESC(g["desc"])}</span></a>'
+        for g in GUIDES)
+    faqs = [("쿠팡 골드박스는 몇 시에 열리나요?", "쿠팡 공식 안내 기준 매일 오전 7시에 새 상품으로 바뀝니다. 프로모션 사정에 따라 달라질 수 있습니다."),
+            ("득템의 '관측 최저'는 어떻게 정하나요?", "매시간 수집하면서 직접 본 가장 낮은 가격입니다. 판매처 정가와 별개로 계산합니다."),
+            ("종료된 특가는 어디서 대안을 찾나요?", "종료된 특가 페이지 상단에 같은 카테고리 진행 중인 대안 특가를 연결해 두었습니다.")]
+    body = (f'<nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › 질문별 쇼핑 가이드</nav>'
+            '<div class="gd"><h1>질문별 쇼핑 가이드</h1>'
+            f'<div class="up">{at.strftime("%Y.%m.%d")} 기준 · {ESC(site_name)} 정리</div>'
+            '<p>핫딜을 볼 때 자주 생기는 질문 6가지를 짧게 정리했습니다. 원하는 질문을 눌러 확인하세요.</p>'
+            f'<div class="guidegrid">{cards}</div>'
+            '<h2>품목별 특가 모아보기</h2>'
+            '<p><a href="keyword-water.html">생수 특가</a> · <a href="keyword-tissue.html">물티슈·화장지 특가</a> · '
+            '<a href="keyword-egg.html">계란·식품 특가</a> · <a href="keyword-ramen.html">라면·간편식 특가</a> · '
+            '<a href="keyword-coffee.html">커피·음료 특가</a> · <a href="keyword-snack.html">간식·과자 특가</a></p>'
+            f'{_faq_block(faqs)}'
+            '<p class="gback"><a class="cta" href="/">오늘의 핫딜 전체 보기 →</a> · <a href="guide.html">기본 쇼핑 가이드</a></p></div>')
+    nodes = [{"@type": "CollectionPage", "name": "질문별 쇼핑 가이드", "description": "핫딜·특가 쇼핑 질문별 가이드 모음", "inLanguage": "ko-KR"},
+             _faq_ld(faqs)]
+    return _simple_shell(base=base, path="guides.html", title=f"질문별 쇼핑 가이드 — {site_name}",
+                         desc="쿠팡 골드박스 오픈 시간, 관측 가격으로 진짜 할인 구분법, 쿠폰·카드 중복 할인, 만료된 딜 대안 찾기, 1만 원 이하 생필품 고르기 등 질문 6편을 정리했습니다.",
+                         body=body, site_name=site_name, at=at, cat_href_map=cat_href_map, ld_nodes=nodes)
+
+
+# ---- 품목별 특가 랜딩 (실제 매칭 딜 자동 필터 + 없으면 인기 특가 폴백)
+KEYWORD_TOPICS: list[dict] = [
+    {"slug": "keyword-water.html", "name": "생수", "cat": "식품",
+     "pattern": r"생수|광천수|삼다수|아이시스|백산수|탄산수|미네랄워터|정수기",
+     "title": "생수 특가·가격 비교 — 득템",
+     "h1": "생수·탄산수 특가",
+     "desc": "생수·탄산수·미네랄워터 특가를 관측 가격 이력과 함께 정리했습니다. 매칭 상품이 적으면 인기 특가로 보충합니다.",
+     "intro": "생수는 무거워서 배송비와 단위 가격이 중요합니다. 묶음 구성의 개당·1L당 가격과 무료배송 여부를 함께 비교해 보세요. 아래는 지금 수집된 생수·탄산수 관련 특가이며, 매칭 상품이 적으면 다른 인기 특가로 보충해 보여드립니다.",
+     "faq": [("생수 특가는 어떤 기준으로 모으나요?", "상품명에 생수·탄산수·먹는샘물 등 관련 단어가 있는 특가를 자동으로 모으고, 없거나 적으면 인기 특가로 보충합니다."),
+             ("생수 살 때 무엇을 비교해야 하나요?", "1L당 가격, 묶음 수량, 배송비 포함 총액, 무료배송 조건을 함께 비교하세요.")]},
+    {"slug": "keyword-tissue.html", "name": "물티슈·화장지", "cat": "생활",
+     "pattern": r"물티슈|미용티슈|화장지|키친타월|핸드타월|휴지|티슈",
+     "title": "물티슈·화장지 특가·가격 비교 — 득템",
+     "h1": "물티슈·화장지·키친타월 특가",
+     "desc": "물티슈·화장지·키친타월 특가를 관측 가격 이력과 함께 정리했습니다. 매칭 상품이 적으면 인기 특가로 보충합니다.",
+     "intro": "물티슈와 화장지는 개당 가격과 캡형·리필 여부, 휴대용인지 대용량인지에 따라 쓸 곳이 다릅니다. 아래는 지금 수집된 물티슈·화장지 관련 특가이며, 매칭 상품이 적으면 생활·식품 인기 특가로 보충해 보여드립니다.",
+     "faq": [("물티슈 특가는 어떤 기준으로 모으나요?", "상품명에 물티슈·화장지·키친타월 등 관련 단어가 있는 특가를 자동으로 모으고, 적으면 인기 특가로 보충합니다."),
+             ("물티슈는 무엇을 비교해야 하나요?", "매수·개당 가격, 캡형·리필 구분, 성분과 사용 용도를 함께 확인하세요.")]},
+    {"slug": "keyword-egg.html", "name": "계란·식품", "cat": "식품",
+     "pattern": r"계란|달걀|정란|구운란|메추리알|난각|반숙란",
+     "title": "계란·달걀·식품 특가·가격 비교 — 득템",
+     "h1": "계란·달걀·식품 특가",
+     "desc": "계란·달걀 특가와 함께 식품 카테고리 인기 특가를 관측 가격 이력으로 정리했습니다.",
+     "intro": "계란은 배송 중 파손 여부와 보관 방법, 알의 크기와 수량이 중요합니다. 아래는 지금 수집된 계란·달걀 관련 특가이고, 매칭 상품이 적으면 식품 카테고리 인기 특가로 함께 보충해 보여드립니다.",
+     "faq": [("계란 특가는 어떤 기준으로 모으나요?", "상품명에 계란·달걀·정란 등 관련 단어가 있는 특가를 먼저 모으고, 적으면 식품 카테고리 인기 특가로 보충합니다."),
+             ("계란 살 때 확인할 점은?", "수량·알 크기·보관 방법·파손 보상 조건과 배송비 포함 총액을 확인하세요.")]},
+    {"slug": "keyword-ramen.html", "name": "라면·간편식", "cat": "식품",
+     "pattern": r"라면|컵라면|우동|국수|파스타|만두|교자|떡볶이|밀키트|김밥|컵밥|알탕|누들|소바|짜장|짬뽕|햇반|볶음밥|만능",
+     "title": "라면·간편식 특가·가격 비교 — 득템",
+     "h1": "라면·간편식 특가",
+     "desc": "라면·떡볶이·만두·밀키트 등 간편식 특가를 관측 가격 이력과 함께 정리했습니다.",
+     "intro": "라면·간편식은 개당 가격과 유통기한, 묶음 구성이 중요합니다. 아래는 지금 수집된 라면·간편식 관련 특가이며, 매칭 상품이 적으면 식품 카테고리 인기 특가로 보충해 보여드립니다.",
+     "faq": [("간편식 특가는 어떤 기준으로 모으나요?", "상품명에 라면·만두·밀키트·떡볶이 등 관련 단어가 있는 특가를 자동으로 모으고, 적으면 식품 인기 특가로 보충합니다."),
+             ("라면 살 때 무엇을 비교해야 하나요?", "봉지당·개당 가격, 묶음 수량, 유통기한, 배송비 포함 총액을 비교하세요.")]},
+    {"slug": "keyword-coffee.html", "name": "커피·음료", "cat": "식품",
+     "pattern": r"커피|아메리카노|원두|드립백|네스프레소|돌체구스토|라테|카페|녹차|홍차|전통차|음료|주스|에이드|콜라|사이다|생강",
+     "title": "커피·음료 특가·가격 비교 — 득템",
+     "h1": "커피·음료 특가",
+     "desc": "커피·원두·캡슐커피·음료 특가를 관측 가격 이력과 함께 정리했습니다.",
+     "intro": "커피는 스틱·캡슐·원두·병음료 형태에 따라 환산 가격이 달라집니다. 아래는 지금 수집된 커피·음료 관련 특가이며, 매칭 상품이 적으면 식품 카테고리 인기 특가로 보충해 보여드립니다.",
+     "faq": [("커피 특가는 어떤 기준으로 모으나요?", "상품명에 커피·원두·캡슐·음료 등 관련 단어가 있는 특가를 자동으로 모으고, 적으면 식품 인기 특가로 보충합니다."),
+             ("커피 가격을 비교할 때 기준은?", "1잔·1스틱·100g당 가격으로 환산해 비교하고, 배송비와 유통기한을 함께 확인하세요.")]},
+    {"slug": "keyword-snack.html", "name": "간식·과자", "cat": "식품",
+     "pattern": r"간식|과자|스낵|초콜릿|젤리|도넛|호떡|빵|넛츠|팝콘|나쵸|후랑크|비엔나|김",
+     "title": "간식·과자 특가·가격 비교 — 득템",
+     "h1": "간식·과자·빵 특가",
+     "desc": "간식·과자·초콜릿·빵 특가를 관측 가격 이력과 함께 정리했습니다.",
+     "intro": "과자·간식은 묶음 수량과 개당 가격, 유통기한을 함께 봐야 합니다. 아래는 지금 수집된 간식·과자 관련 특가이며, 매칭 상품이 적으면 식품 카테고리 인기 특가로 보충해 보여드립니다.",
+     "faq": [("간식 특가는 어떤 기준으로 모으나요?", "상품명에 간식·과자·초콜릿·빵 등 관련 단어가 있는 특가를 자동으로 모으고, 적으면 식품 인기 특가로 보충합니다."),
+             ("간식 살 때 확인할 점은?", "개당 가격, 유통기한, 포장·랜덤 발송 여부를 확인하세요.")]},
+]
+
+
+def match_keyword_items(topic: dict, items: list[dict]) -> list[dict]:
+    pat = re.compile(topic["pattern"], re.I)
+    return [i for i in rec_first(items) if pat.search(str(i.get("name") or ""))]
+
+
+def keyword_page(topic: dict, items: list[dict], base: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
+    matched = match_keyword_items(topic, items)
+    fallback_used = False
+    shown = matched[:12]
+    if len(shown) < 6:
+        cat = topic.get("cat") or "식품"
+        pool = [i for i in rec_first(items) if (i.get("category") or "기타") == cat] + [i for i in rec_first(items)]
+        seen = {str(i.get("id")) for i in shown}
+        for i in pool:
+            if str(i.get("id")) in seen:
+                continue
+            seen.add(str(i.get("id")))
+            shown.append(i)
+            fallback_used = True
+            if len(shown) >= 8:
+                break
+    cards = "\n".join(card(i, eager=n < 2) for n, i in enumerate(shown)) or '<p class="empty">표시할 특가가 없습니다.</p>'
+    if matched:
+        head = f'<h2>{ESC(topic["name"])} 관련 특가 <span class="cnt">{len(matched)}건</span></h2>'
+    else:
+        head = f'<h2>{ESC(topic["name"])} 관련 특가 <span class="cnt">0건</span></h2>'
+    fallback_note = ""
+    if fallback_used:
+        fallback_note = (f'<p class="kwnote">지금 {ESC(topic["name"])} 매칭 특가가 {len(matched)}건뿐이라 '
+                         f'{ESC(topic.get("cat") or "식품")} 카테고리 인기 특가를 함께 보충했습니다. 매시간 새로 수집되면 자동으로 바뀝니다.</p>')
+    body = (f'<nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › 품목별 특가 › {ESC(topic["name"])}</nav>'
+            f'<div class="kwhead"><h1>{ESC(topic["h1"])} — <span class="hl">관측 가격으로 비교</span></h1>'
+            f'<p class="up">{at.strftime("%Y.%m.%d %H:%M")} KST 수집 · {ESC(site_name)} 정리</p>'
+            f'<p>{ESC(topic["intro"])}</p></div>'
+            f'<section class="kwlist">{head}{fallback_note}<div class="grid">{cards}</div></section>'
+            '<section class="kwlinks"><h2>함께 보면 좋은 페이지</h2>'
+            f'<p><a href="today.html">오늘의 핫딜</a> · <a href="keyword-water.html">생수</a> · <a href="keyword-tissue.html">물티슈·화장지</a> · '
+            '<a href="keyword-egg.html">계란·식품</a> · <a href="keyword-ramen.html">라면·간편식</a> · <a href="keyword-coffee.html">커피·음료</a> · '
+            '<a href="keyword-snack.html">간식·과자</a> · <a href="guides.html">질문별 가이드</a></p></section>'
+            f'{_faq_block(topic["faq"])}')
+    nodes = [{"@type": "CollectionPage", "name": topic["h1"], "description": topic["desc"], "inLanguage": "ko-KR"},
+             _faq_ld(topic["faq"])]
+    return _simple_shell(base=base, path=topic["slug"], title=topic["title"], desc=topic["desc"], body=body,
+                         site_name=site_name, at=at, cat_href_map=cat_href_map, ld_nodes=nodes)
+
+
+def goldbox_page(items: list[dict], base: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
+    gb = [i for i in rec_first(items) if i.get("source") == "goldbox" or i.get("platform") == "coupang"]
+    shown = gb[:12]
+    fallback = False
+    if len(shown) < 4:
+        seen = {str(i.get("id")) for i in shown}
+        for i in rec_first(items):
+            if str(i.get("id")) in seen:
+                continue
+            seen.add(str(i.get("id")))
+            shown.append(i)
+            fallback = True
+            if len(shown) >= 8:
+                break
+    cards = "\n".join(card(i, eager=n < 2) for n, i in enumerate(shown)) or '<p class="empty">표시할 특가가 없습니다.</p>'
+    faqs = [("쿠팡 골드박스는 몇 시에 열리나요?", "쿠팡 공식 안내 기준 매일 오전 7시에 새 상품으로 바뀌어 약 24시간 동안 판매됩니다. 프로모션 사정에 따라 달라질 수 있습니다."),
+            ("쿠팡 골드박스는 누구나 이용할 수 있나요?", "쿠팡 와우 멤버십 회원 대상 하루 특가 코너로 안내되고 있습니다. 상품별 와우회원가와 일반회원가가 다를 수 있습니다."),
+            ("골드박스 상품은 언제 품절되나요?", "한정 시간·한정 수량으로 판매되어 인기 상품은 오전에 빠르게 소진될 수 있습니다. 결제 전 남은 수량과 최종 가격을 확인하세요."),
+            ("득템의 골드박스 특가는 어떻게 정리되나요?", "제휴 API로 수집한 쿠팡 골드박스·쿠팡 특가를 매시간 반영하고, 관측 가격 이력과 함께 보여줍니다.")]
+    note = ""
+    if fallback:
+        note = ('<p class="kwnote">지금 수집된 쿠팡 골드박스 상품이 적어, 다른 플랫폼의 인기 특가로 함께 보충했습니다. '
+                '쿠팡 API 연동이 늘어나면 골드박스 상품이 자동으로 더 채워집니다.</p>')
+    body = (f'<nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › 쿠팡 골드박스</nav>'
+            '<div class="kwhead gbhead"><h1>쿠팡 골드박스 — 오픈 시간·이용 팁·인기 특가</h1>'
+            f'<p class="up">{at.strftime("%Y.%m.%d %H:%M")} KST 수집 · {ESC(site_name)} 정리</p>'
+            '<p>쿠팡 골드박스는 <b>매일 오전 7시</b>에 새 상품으로 바뀌는 쿠팡 와우 회원 대상 하루 특가 코너입니다(쿠팡 공식 안내 기준, 프로모션 사정에 따라 변경될 수 있음). 한정 시간·한정 수량으로 판매되어 인기 품목은 일찍 소진되는 경우가 많습니다.</p></div>'
+            '<section class="gb tips"><h2>골드박스 이용 팁</h2><ul>'
+            '<li><b>오전 7시 직후 먼저 확인:</b> 새 상품이 올라오는 시간에 맞춰 목록을 훑고, 원하는 상품은 조건을 미리 확인해 두세요.</li>'
+            '<li><b>와우 가격 확인:</b> 상품마다 회원 유형별 가격이 다를 수 있으니 결제 직전 가격을 확인하세요.</li>'
+            '<li><b>한정 수량·한정 시간:</b> 골드박스 화면의 남은 수량과 판매 시간을 확인하세요.</li>'
+            '<li><b>배송비 포함 총액:</b> 표시 가격만이 아니라 배송비·쿠폰·카드 할인까지 반영한 최종 결제금액을 비교하세요.</li>'
+            '<li><b>가격 이력 비교:</b> 득템 상세 페이지의 관측 가격 위치 판정에서 지금 가격이 관측 최저에 가까운지 확인하세요.</li></ul>'
+            '<p><a href="guide-goldbox-time.html">골드박스 오픈 시간 자세히 보기 →</a></p></section>'
+            f'<section class="kwlist"><h2>지금 수집된 골드박스·쿠팡 특가 <span class="cnt">{len(gb)}건</span></h2>{note}<div class="grid">{cards}</div></section>'
+            '<section class="kwlinks"><h2>함께 보면 좋은 페이지</h2>'
+            '<p><a href="today.html">오늘의 핫딜</a> · <a href="guides.html">질문별 가이드</a> · <a href="guide-goldbox-time.html">골드박스 오픈 시간</a> · <a href="guide-coupon-card.html">쿠폰·카드 중복 할인 체크</a></p></section>'
+            f'{_faq_block(faqs)}')
+    nodes = [{"@type": "CollectionPage", "name": "쿠팡 골드박스 오픈 시간·이용 팁·인기 특가", "description": "쿠팡 골드박스 오픈 시간, 이용 팁, 지금 수집된 골드박스·쿠팡 특가를 정리했습니다.", "inLanguage": "ko-KR"},
+             _faq_ld(faqs)]
+    return _simple_shell(base=base, path="coupang-goldbox.html", title=f"쿠팡 골드박스 오픈 시간·이용 팁·인기 특가 — {site_name}",
+                         desc="쿠팡 골드박스는 매일 오전 7시에 새 상품으로 바뀝니다. 오픈 시간, 이용 팁, 지금 수집된 골드박스·쿠팡 인기 특가를 한눈에 정리했습니다.",
+                         body=body, site_name=site_name, at=at, cat_href_map=cat_href_map, ld_nodes=nodes)
+
+
+def search_index(items: list[dict]) -> dict:
+    """경량 검색 인덱스 — 제목·쇼핑몰·카테고리·가격만 담는다(제휴 원링크 제외)."""
+    rows = []
+    for it in rec_first(items):
+        slug = DEAL_MAP.get(str(it.get("id") or "")) or deal_slug(it)
+        _p, sale_rate = price_panel(it)
+        rows.append({
+            "n": str(it.get("name") or ""),
+            "p": to_int(it.get("price")),
+            "c": str(it.get("category") or "기타"),
+            "m": plat_label(it),
+            "s": slug,
+            "r": sale_rate,
+            "d": observed_drop(it)[1],
+        })
+    return {"generated_at": BUILD_AT.isoformat(timespec="seconds"), "count": len(rows), "items": rows}
+
+
+def search_page(base: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
+    body = (f'<nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › 통합 검색</nav>'
+            '<div class="searchpage" id="searchPage">'
+            '<h1>득템 통합 검색</h1>'
+            f'<p class="up">{at.strftime("%Y.%m.%d %H:%M")} KST 수집 기준 · {ESC(site_name)}</p>'
+            '<form class="sform" action="search.html" method="get" role="search">'
+            '<input id="sq" name="q" type="search" placeholder="상품명·쇼핑몰·가격으로 검색 (예: 커피, 토스쇼핑, 5000)" aria-label="특가 검색" autocomplete="off">'
+            '<button type="submit">검색</button></form>'
+            '<div class="schips" id="schips" role="group" aria-label="빠른 검색">'
+            '<button type="button" data-sq="">전체</button><button type="button" data-sq="식품">식품</button><button type="button" data-sq="뷰티">뷰티</button>'
+            '<button type="button" data-sq="패션">패션</button><button type="button" data-sq="생활">생활</button><button type="button" data-sq="디지털">디지털</button>'
+            '<button type="button" data-sq="여행">여행</button><button type="button" data-sq="1만원 이하">1만원 이하</button></div>'
+            '<p class="scount" id="scount" aria-live="polite">검색어를 입력하면 실시간으로 결과가 바뀝니다.</p>'
+            '<div class="sresults" id="sresults"></div>'
+            '<noscript><p>통합 검색은 자바스크립트를 켜야 동작합니다. 대신 <a href="/">전체 특가</a>나 <a href="today.html">오늘의 핫딜</a>에서 찾아보세요.</p></noscript>'
+            '<p class="kwnote">검색은 상품명·쇼핑몰·카테고리·가격을 대상으로 합니다. 숫자만 입력하면 그 가격 이하의 특가를 찾습니다.</p>'
+            '</div>')
+    return _simple_shell(base=base, path="search.html", title=f"통합 검색 — {site_name}",
+                         desc="득템에 수집된 핫딜·특가를 상품명·쇼핑몰·카테고리·가격으로 실시간 검색합니다.",
+                         body=body, site_name=site_name, at=at, cat_href_map=cat_href_map,
+                         robots="noindex,follow", og_type="website")
+
+
+# 사이트 공통 외부 JS 뒤에 붙는 코드(상세 페이지 공유·검색·지연 이미지)
+EXTRA_JS = r"""
+(function(){
+  // ---- 상세 페이지 등(grid 가 없는 페이지) 공유 버튼: 링크 복사 + navigator.share ----
+  if(!document.getElementById("grid")){
+    document.addEventListener("click", function(e){
+      var btn = e.target.closest && e.target.closest(".sharebtn, .sharebtn2");
+      if(!btn) return;
+      e.preventDefault();
+      var name = btn.dataset.shareName || "득템 특가";
+      var url = btn.dataset.shareUrl || location.href;
+      var text = (btn.dataset.sharePrice ? btn.dataset.sharePrice + " · " : "") + name;
+      if(navigator.share){ navigator.share({title:name, text:text, url:url}).catch(function(){}); return; }
+      var done = function(){ var old = btn.getAttribute("aria-label"); btn.setAttribute("aria-label", "링크를 복사했습니다"); if(btn.classList.contains("sharebtn2")){ btn.classList.add("copied"); var t = btn.querySelector(".sharetxt"); if(t) t.textContent = "링크 복사됨"; setTimeout(function(){ btn.classList.remove("copied"); if(t) t.textContent = "공유하기"; }, 1800); } else { setTimeout(function(){ btn.setAttribute("aria-label", old || "이 상품 공유"); }, 1200); } };
+      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done, function(){ window.prompt("링크를 복사하세요", url); }); }
+      else { window.prompt("링크를 복사하세요", url); }
+    });
+    // grid 가 없는 페이지의 지연 이미지(data-src) 로딩
+    var ims = [].slice.call(document.querySelectorAll("img[data-src]"));
+    if(ims.length){
+      var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function(es){
+        es.forEach(function(en){ if(en.isIntersecting){ var im = en.target; im.src = im.dataset.src; delete im.dataset.src; io.unobserve(im); } });
+      }, {rootMargin:"500px 0px"}) : null;
+      ims.forEach(function(im){ if(io) io.observe(im); else { im.src = im.dataset.src; delete im.dataset.src; } });
+    }
+  }
+  // ---- 통합 검색(search.html) ----
+  var sp = document.getElementById("searchPage");
+  if(sp){
+    var all = [], qInput = document.getElementById("sq"), scount = document.getElementById("scount"), sres = document.getElementById("sresults");
+    function fmt(n){ return (n||0).toLocaleString("ko-KR"); }
+    function esc(s){ var d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+    function render(){
+      var q = (qInput.value || "").trim().toLowerCase();
+      var parts = q.split(/\s+/).filter(Boolean);
+      var maxP = 0;
+      parts.forEach(function(t){ var m = t.match(/^(\d[\d,]*)(원|원이하|이하)?$/); if(m){ maxP = parseInt(m[1].replace(/,/g, ""), 10); } });
+      var under10 = q.indexOf("1만원 이하") > -1 || q.indexOf("만원이하") > -1;
+      var rows = all.filter(function(it){
+        var price = +it.p || 0;
+        if(under10 && !(price > 0 && price <= 10000)) return false;
+        if(maxP > 0){ if(!(price > 0 && price <= maxP)) return false; }
+        if(!parts.length) return true;
+        var hay = (it.n + " " + it.m + " " + it.c + " " + (price ? fmt(price) : "가격확인")).toLowerCase();
+        return parts.every(function(t){
+          if(t.match(/^(\d[\d,]*)(원|원이하|이하)?$/)) return true;
+          if(t === "1만원" || t === "이하") return true;
+          return hay.indexOf(t) > -1;
+        });
+      });
+      scount.textContent = q ? ("'" + q + "' 검색 결과 " + rows.length + "건") : ("전체 " + rows.length + "건");
+      if(!rows.length){
+        sres.innerHTML = '<div class="noresult"><p class="notitle">조건에 맞는 특가가 없습니다.</p><p class="nodesc">검색어를 짧게 줄이거나 다른 말로 바꿔 보세요.</p><div class="suggest"><button type="button" data-sq="">전체 보기</button><button type="button" data-sq="커피">커피</button><button type="button" data-sq="물티슈">물티슈</button><button type="button" data-sq="1만원 이하">1만원 이하</button></div></div>';
+        return;
+      }
+      sres.innerHTML = rows.slice(0, 80).map(function(it){
+        var price = +it.p > 0 ? fmt(it.p) + "원" : "가격은 판매처에서 확인";
+        var badge = (it.r && it.r > 0 ? '<span class="sbadge">' + Math.round(it.r) + '% 특가</span>' : "");
+        return '<a class="sres" href="' + esc(it.s) + '?utm_source=deuktem&amp;utm_medium=search">' +
+          '<div class="sres-main"><strong>' + esc(it.n) + '</strong><div class="sres-meta"><span>' + esc(it.m) + '</span><span>' + esc(it.c) + '</span>' + badge + '</div></div>' +
+          '<div class="sres-price num">' + price + '</div></a>';
+      }).join("");
+    }
+    function sync(){
+      if(!history.replaceState) return;
+      var q = (qInput.value || "").trim();
+      var u = q ? ("?q=" + encodeURIComponent(q)) : location.pathname;
+      history.replaceState(null, "", u);
+    }
+    function apply(){ render(); sync(); }
+    fetch("search.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+      all = (d && d.items) || [];
+      var q0 = (new URLSearchParams(location.search).get("q") || "").trim();
+      if(q0 && !qInput.value) qInput.value = q0;
+      render();
+    }).catch(function(){ scount.textContent = "검색 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요."; });
+    var timer = null;
+    qInput.addEventListener("input", function(){ clearTimeout(timer); timer = setTimeout(apply, 80); });
+    document.addEventListener("click", function(e){
+      var b = e.target.closest && e.target.closest("[data-sq]");
+      if(!b) return;
+      qInput.value = b.dataset.sq || "";
+      if(!qInput.value) qInput.focus();
+      apply();
+    });
+  }
+})();
+"""
+
+
+NEW_CSS = r"""
+/* ---- 업그레이드 2026-12-19: 관측 가격 위치 판정 · 공유 · 가이드 · 품목 랜딩 · 검색 ---- */
+.posbox{margin:0 0 18px;padding:16px 18px 13px;border:1px solid #d5e2d9;border-radius:14px;background:linear-gradient(180deg,#f7fbf8,#eef6f1)}
+.poshead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.posk{font-size:12px;font-weight:800;color:#0b4a3b;letter-spacing:.02em}
+.posbadge{display:inline-flex;align-items:center;border-radius:20px;padding:3px 10px;font-size:11.5px;font-weight:800}
+.posbadge.pos-low{background:#dff3d0;color:#1d6b2f}
+.posbadge.pos-mid{background:#e8f0ea;color:#35594a}
+.posbadge.pos-high{background:#fbeee9;color:#a8482f}
+.posbadge.pos-na{background:#eceeed;color:#5c6b63}
+.posverdict{margin:0 0 12px;font-size:13px;line-height:1.6;color:#26332c;font-weight:700}
+.posbar{position:relative;height:12px;border-radius:8px;background:linear-gradient(90deg,#cfe9c4 0%,#f3e7b5 55%,#f0c7b4 100%);margin:26px 6px 10px}
+.posfill{position:absolute;left:0;top:0;bottom:0;border-radius:8px;background:rgba(11,74,59,.16)}
+.posavg{position:absolute;top:-5px;bottom:-5px;width:2px;background:#47665a;border-radius:2px;transform:translateX(-1px)}
+.poscur{position:absolute;top:-22px;transform:translateX(-50%);white-space:nowrap;z-index:2}
+.poscur b{display:inline-block;background:#0B4A3B;color:#fff;border-radius:6px;padding:2px 8px;font-size:11px;font-weight:800;font-variant-numeric:tabular-nums}
+.posscale{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:#4c6157;font-variant-numeric:tabular-nums}
+.posscale b{color:#0b4a3b;font-weight:800;margin-right:2px}
+.posmeta{font-size:11px;color:#6c7d74;margin-top:7px}
+.posbox-na .posverdict{font-weight:600;color:#4c6157;margin:2px 0 0}
+.dshare{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 2px}
+.sharebtn2{display:inline-flex;align-items:center;gap:6px;border:1px solid #cfded5;background:#fff;color:#0b4a3b;border-radius:20px;padding:8px 14px;font-size:12.5px;font-weight:800;cursor:pointer}
+.sharebtn2:hover,.sharebtn2.copied{background:#0b4a3b;color:#fff;border-color:#0b4a3b}
+.dshare-link{font-size:12px;font-weight:700;color:#0b4a3b}
+/* 카테고리 보완(작은 카테고리) */
+.catsupp{margin:8px 0 18px;padding:14px 16px;border:1px solid #e1e8e3;border-radius:14px;background:#f8fbf9}
+.catsupp h3{font-size:13px;margin:0 0 6px;color:#0b4a3b}
+.catsupp ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 12px}
+.catsupp li a{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:#26332c;text-decoration:none;border-bottom:1px dashed #dde6e0;padding:5px 0}
+.catsupp li a:hover{color:#0b4a3b}
+.catsupp .sp-cat{font-size:10.5px;color:#6c7d74;flex:none}
+.catsupp p{font-size:11.5px;color:#6c7d74;margin:8px 0 0;line-height:1.6}
+@media(max-width:600px){.catsupp ul{grid-template-columns:1fr}}
+/* 공통 간단 레이아웃 */
+.simplehead{border-bottom:1px solid var(--line);background:#fff}
+.simplehead .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.simplehead .logo{display:inline-flex;align-items:center;gap:8px}
+.simplehead .simplenav{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;font-weight:700}
+.simplehead .simplenav a{color:#35594a}
+.simplehead .search{flex:1 1 200px;max-width:300px;margin-left:auto}
+.spwrap{max-width:1080px;margin:0 auto;padding:22px 18px 46px}
+.simplefoot{margin-top:30px;border-top:1px solid var(--line);background:#f7faf8;padding:18px 0 28px;font-size:11.5px;color:#6c7d74;line-height:1.8}
+.simplefoot .flinks{font-size:12.5px;font-weight:700}
+.simplefoot .flinks a{color:#0b4a3b}
+.spwrap .dcrumb{font-size:12px;color:#64736b;margin-bottom:14px}
+.spwrap .dcrumb a{color:#0b4a3b;font-weight:700}
+.spwrap .gd{max-width:820px;margin:0 auto}
+.gd h1{font-size:24px;letter-spacing:-.4px;margin:6px 0 4px;line-height:1.4}
+.gd .up{font-size:12px;color:#8a948e;margin-bottom:20px}
+.gd h2{font-size:17px;margin:26px 0 8px}
+.gd ul,.gd ol{padding-left:20px;margin:8px 0}
+.gd li{margin:5px 0}
+.gd p{margin:9px 0;font-size:14px;line-height:1.85;color:#26332c}
+.gd a{color:#0b4a3b;font-weight:700}
+.gd .gnote{font-size:11.5px;color:#7b8a82;line-height:1.7}
+.gd .cta{display:inline-block;background:#0B4A3B;color:#fff;font-weight:800;padding:12px 18px;border-radius:10px;margin:10px 0;font-size:14px}
+.gd .gback{margin-top:20px}
+.gfaq{margin:30px 0 0;border-top:1px solid #e1e8e3;padding-top:16px}
+.gfaq .step{border:1px solid #e1e8e3;border-radius:12px;padding:12px 14px;margin:8px 0;background:#fafcfb}
+.gfaq h3{font-size:14px;margin:0 0 5px;color:#0b4a3b}
+.gfaq p{margin:0;font-size:13px;color:#3d4a43;line-height:1.75}
+.guidegrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0 22px}
+.guidecard{display:flex;flex-direction:column;gap:6px;border:1px solid #dce5df;border-radius:14px;padding:15px 16px;background:#fff;color:#26332c;text-decoration:none!important;transition:transform .15s,box-shadow .15s}
+.guidecard:hover{transform:translateY(-2px);box-shadow:0 8px 20px #133c2c14;border-color:#0b4a3b}
+.guidecard .gk{font-size:10.5px;font-weight:800;color:#0b4a3b;letter-spacing:.04em}
+.guidecard strong{font-size:14.5px;line-height:1.45}
+.guidecard .gdsc{font-size:12px;color:#64736b;line-height:1.65}
+@media(max-width:640px){.guidegrid{grid-template-columns:1fr}}
+.kwhead h1{font-size:24px;line-height:1.4;letter-spacing:-.4px;margin:4px 0 6px}
+.kwhead .hl{color:#0b4a3b}
+.kwhead .up{font-size:12px;color:#8a948e;margin:0 0 10px}
+.kwhead p{font-size:13.5px;line-height:1.8;color:#3d4a43;margin:0 0 8px}
+.kwlist{margin:20px 0 26px}
+.kwlist h2{font-size:17px;margin:0 0 10px}
+.kwlist .cnt{font-size:12px;color:#0b4a3b;background:#e8f2ec;border-radius:20px;padding:2px 8px;margin-left:4px;vertical-align:middle}
+.kwnote{font-size:12px;color:#6c7d74;background:#f6f9f7;border:1px dashed #dce5df;border-radius:10px;padding:9px 12px;line-height:1.65}
+.kwlinks{margin:24px 0}
+.kwlinks h2{font-size:15px;margin:0 0 6px}
+.kwlinks a{color:#0b4a3b;font-weight:700}
+.gb ul{padding-left:19px;font-size:13.5px;line-height:1.85;color:#3d4a43}
+.gb h2{font-size:17px;margin:18px 0 8px}
+/* 통합 검색 */
+.searchpage h1{font-size:24px;letter-spacing:-.4px;margin:4px 0 4px}
+.searchpage .up{font-size:12px;color:#8a948e;margin:0 0 14px}
+.sform{display:flex;gap:8px;margin:12px 0}
+.sform input{flex:1;height:46px;border:1px solid #cfded5;border-radius:12px;padding:0 14px;font-size:15px;background:#fff}
+.sform input:focus{outline:2px solid #0b4a3b;outline-offset:1px}
+.sform button{height:46px;padding:0 20px;border:0;border-radius:12px;background:#0b4a3b;color:#fff;font-weight:800;font-size:14px;cursor:pointer}
+.schips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
+.schips button{border:1px solid #dce5df;background:#fff;color:#0b4a3b;border-radius:20px;padding:6px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.schips button:hover{background:#eff6f1}
+.scount{font-size:12.5px;color:#4c6157;font-weight:700;margin:6px 0 10px}
+.sresults{display:flex;flex-direction:column;gap:8px}
+.sres{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #dce5df;border-radius:12px;background:#fff;padding:11px 14px;color:#26332c;text-decoration:none}
+.sres:hover{border-color:#0b4a3b;box-shadow:0 4px 12px #133c2c12}
+.sres-main{min-width:0}
+.sres-main strong{display:block;font-size:13.5px;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sres-meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;font-size:10.5px;color:#64736b}
+.sres-meta span{background:#eff6f1;color:#0b4a3b;border-radius:20px;padding:2px 7px;font-weight:700}
+.sres-meta .sbadge{background:#fbeee9;color:#a8482f}
+.sres-price{font-size:14px;font-weight:800;color:#0b4a3b;white-space:nowrap;flex:none}
+@media(max-width:600px){.sres{align-items:flex-start;flex-direction:column;gap:4px}.sres-price{font-size:14px}}
+"""
+
+
 # --------------------------------------------------------------------- main
 def main() -> int:
-    global BUILD_AT, GA_SNIPPET
+    global BUILD_AT, GA_SNIPPET, ASSET_VER, SHARE_BASE
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
     ap.add_argument("--out", default=str(ROOT / "docs"))
@@ -1689,9 +2443,25 @@ def main() -> int:
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
+    # 인라인 base64(data URI) 이미지를 docs/assets/thumbs/ 파일로 분리 — 홈 HTML 비대화 해소
+    n_ext = externalize_images(items, out)
+    if n_ext:
+        print(f"[img] 인라인 base64 이미지 {n_ext}건 → assets/thumbs 파일로 분리")
     tpl = (ROOT / "template.html").read_text(encoding="utf-8")
     css = (ROOT / "assets" / "base.css").read_text(encoding="utf-8")
     css += "\n.banner-thumb img{object-fit:contain;height:100%;width:100%}.banner-thumb{background:#fff}.card:hover .banner-thumb img{transform:none}"
+
+    # ---- 외부 캐시 파일: 인라인 CSS·JS 를 assets/base.css · assets/site.js 로 분리
+    _sm = re.search(r"<style>(.*?)</style>", tpl, re.S)
+    tpl_extra = _sm.group(1).replace("{{CSS}}", "") if _sm else ""
+    site_css = css + "\n" + tpl_extra + "\n" + NEW_CSS
+    ASSET_VER = hashlib.md5(site_css.encode("utf-8")).hexdigest()[:8]
+    (out / "assets").mkdir(parents=True, exist_ok=True)
+    (out / "assets" / "base.css").write_text(site_css, encoding="utf-8")
+    tpl_js_blocks = re.findall(r"<script>(.*?)</script>", tpl, re.S)
+    tpl_inline_js_full = re.findall(r"<script>.*?</script>", tpl, re.S)
+    site_js = "\n".join(tpl_js_blocks) + "\n" + EXTRA_JS
+    (out / "assets" / "site.js").write_text(site_js, encoding="utf-8")
 
     # 필터: 알려진 플랫폼을 먼저, 그 다음 애드픽 몰을 건수순으로
     counts: dict[str, int] = {}
@@ -1737,6 +2507,7 @@ def main() -> int:
                       '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
                       "gtag('js',new Date());gtag('config','" + ga_id + "');</script>")
     base = _site_base(site)
+    SHARE_BASE = base
     schedule_label = str(cfg.get("schedule_label", "매시간"))
     page_title = f"{site_name} — 오늘의 핫딜 · 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
     og_desc = (f"쿠팡 골드박스와 제휴몰 핫딜·특가를 {schedule_label} 자동 수집해 추천순으로 보여줍니다. "
@@ -1834,7 +2605,11 @@ def main() -> int:
     repl.update(v_tokens)
 
     def finalize(page_html: str, tokens: dict) -> str:
-        """남은 토큰 정리 + 방문 통계가 없으면 빈 섹션을 통째로 뺀다."""
+        """남은 토큰 정리 + 방문 통계가 없으면 빈 섹션을 통째로 뺀다.
+
+        템플릿에 인라인으로 있던 CSS·JS 는 외부 캐시 파일(assets/base.css · assets/site.js)로
+        빼고 HTML 에는 link·script 주소만 남긴다(홈 HTML 38KB+29KB 감소).
+        """
         if tokens.get("{{V_TOTAL}}") == "—":
             page_html = re.sub(r"<!--VISITOR_SECTION-->.*?<!--/VISITOR_SECTION-->", "", page_html, flags=re.S)
         else:
@@ -1844,6 +2619,15 @@ def main() -> int:
             page_html = re.sub(r"<!--RANKS_SECTION-->.*?<!--/RANKS_SECTION-->", "", page_html, flags=re.S)
         else:
             page_html = page_html.replace("<!--RANKS_SECTION-->", "").replace("<!--/RANKS_SECTION-->", "")
+        # 인라인 <style> → 외부 CSS 링크
+        page_html = re.sub(r"<style>.*?</style>",
+                           f'<link rel="stylesheet" href="{asset_href("base.css")}">',
+                           page_html, count=1, flags=re.S)
+        # 인라인 <script> 블록 제거 후 site.js 한 번만 로드
+        for blk in tpl_inline_js_full:
+            page_html = page_html.replace(blk, "")
+        page_html = page_html.replace("</body>",
+                                      f'<script src="{asset_href("site.js")}" defer></script>\n</body>', 1)
         return page_html
 
     def render(tokens: dict) -> str:
@@ -1880,6 +2664,28 @@ def main() -> int:
             + " · ".join(f'<a href="{ESC(cat_href_map[c])}">{ESC(c)}</a>' for c in cat_href_map if c != cname)
             + '</p></section>'
         )
+        # 상품이 너무 적은 카테고리(여행·생활·디지털 등)는 빈약해 보이지 않게 다른 카테고리 인기 특가를 보완 안내한다.
+        if len(subset) < 6:
+            sup_seen = {str(x.get("id")) for x in subset}
+            sup_rows = []
+            for o in rec_first([x for x in items if (x.get("category") or "기타") != cname]):
+                if str(o.get("id")) in sup_seen:
+                    continue
+                sup_seen.add(str(o.get("id")))
+                sup_rows.append(o)
+                if len(sup_rows) >= 4:
+                    break
+            if sup_rows:
+                rows_html = "".join(
+                    f'<li><a href="{ESC(DEAL_MAP.get(str(o.get("id") or "")) or deal_slug(o))}">'
+                    f'{ESC(str(o.get("name") or "")[:46])}'
+                    f'<span class="sp-cat">{ESC(o.get("category") or "기타")} · {display_price(o)}</span></a></li>'
+                    for o in sup_rows)
+                cat_intro += (
+                    f'  <section class="catsupp"><h3>{ESC(cname)} 카테고리는 지금 {len(subset)}건 — 다른 카테고리 인기 특가로 보충해 보세요</h3>'
+                    f'<p>수집된 상품이 적은 카테고리입니다. 매시간 새로 수집되면 자동으로 채워지며, 아래는 다른 카테고리의 인기 특가입니다.</p>'
+                    f'<ul>{rows_html}</ul></section>'
+                )
         sub_drops = [observed_drop(i)[1] for i in subset if observed_drop(i)[1] > 0]
         sub_avg = round(sum(sub_drops) / len(sub_drops)) if sub_drops else 0
         sub_rocket = sum(1 for i in subset if i.get("rocket"))
@@ -1926,7 +2732,7 @@ def main() -> int:
         (out / f"cat-{slug}.html").write_text(render(cat_repl), encoding="utf-8")
 
     # ---- 개별 상품 페이지 + 종료 상품 아카이브
-    pool = sorted(items, key=lambda x: (-observed_drop(x)[1], (x.get("price") or 10**12)))
+    pool = sorted(items, key=lambda x: (-observed_drop(x)[1], (x.get("price") or float("inf"))))
 
     def related_for(item: dict, limit: int = 6) -> list[tuple[str, str]]:
         out_rel: list[tuple[str, str]] = []
@@ -1937,6 +2743,32 @@ def main() -> int:
             if len(out_rel) >= limit:
                 break
         return out_rel
+
+    def related_alt_for(rec: dict, limit: int = 6) -> tuple[list[tuple[str, str, int]], str]:
+        """종료된 딜 상단 대안 특가 — 같은 카테고리 진행 중인 딜 우선, 부족하면 인기 특가로 보충."""
+        cat = str(rec.get("category") or "기타")
+        same = [x for x in rec_first(items) if (x.get("category") or "기타") == cat]
+        out_alt: list[tuple[str, str, int]] = []
+        seen_ids: set[str] = set()
+        for o in same:
+            oid = str(o.get("id") or "")
+            seen_ids.add(oid)
+            out_alt.append((str(o.get("name") or ""), DEAL_MAP.get(oid) or deal_slug(o), to_int(o.get("price"))))
+            if len(out_alt) >= limit:
+                break
+        title = f"같은 카테고리({cat}) 진행 중인 대안 특가" if out_alt else "지금 진행 중인 인기 특가"
+        if len(out_alt) < 3:
+            for o in rec_first(items):
+                oid = str(o.get("id") or "")
+                if oid in seen_ids:
+                    continue
+                seen_ids.add(oid)
+                out_alt.append((str(o.get("name") or ""), DEAL_MAP.get(oid) or deal_slug(o), to_int(o.get("price"))))
+                if len(out_alt) >= limit:
+                    break
+        if not out_alt:
+            title = ""
+        return out_alt, title
 
     deal_urls: list[str] = []
     arch = load_archive()
@@ -1984,9 +2816,10 @@ def main() -> int:
 
     for slug, rec in sorted(ended, key=lambda kv: str(kv[1].get("last_seen") or ""), reverse=True)[:ARCHIVE_MAX]:
         cname = str(rec.get("category") or "기타")
+        alt_rows, alt_title = related_alt_for(rec)
         (out / slug).write_text(
             ended_page(rec, base, css, at, site_name, cat_href_map.get(cname, "/"),
-                       related_for(rec)), encoding="utf-8")
+                       alt_rows, alt_title or None), encoding="utf-8")
     if ended:
         print(f"[archive] 종료 상품 페이지 {len(ended)}건 유지")
 
@@ -1999,6 +2832,112 @@ def main() -> int:
         terms_page(base, css, at, site_name, cat_href_map), encoding="utf-8")
     (out / "404.html").write_text(
         notfound_page(base, css, at, site_name, cat_href_map), encoding="utf-8")
+
+    # ---- 오늘의 핫딜(today.html) · 날짜별(daily-YYYY-MM-DD.html)
+    date_str = at.strftime("%Y-%m-%d")
+
+    def _listing_tokens(title: str, desc: str, path: str, subset: list[dict], h1: str,
+                        hero_sub: str, eyebrow: str, intro: str) -> dict:
+        cbase = base + path
+        sub_counts: dict[str, int] = {}
+        sub_labels: dict[str, str] = {}
+        for it in subset:
+            k = plat_key(it)
+            sub_counts[k] = sub_counts.get(k, 0) + 1
+            sub_labels.setdefault(k, plat_label(it))
+        sub_known = [p for p in PLAT_ORDER if p in sub_counts]
+        sub_malls = sorted((k for k in sub_counts if k not in sub_known), key=lambda k: -sub_counts[k])
+        sub_plats = sub_known + sub_malls
+        sub_cats = sorted({(it.get("category") or "기타") for it in subset})
+        sub_drops = [observed_drop(i)[1] for i in subset if observed_drop(i)[1] > 0]
+        sub_avg = round(sum(sub_drops) / len(sub_drops)) if sub_drops else 0
+        sub_rocket = sum(1 for i in subset if i.get("rocket"))
+        h_sub = hero_pick(subset)
+        t2 = dict(repl)
+        t2.update({
+            "{{TITLE}}": ESC(title),
+            "{{CANON}}": ESC(cbase),
+            "{{OG_DESC}}": ESC(desc),
+            "{{JSONLD}}": jsonld(subset, cbase, title, faq=FAQS,
+                                 breadcrumbs=[(f"{site_name} 홈", base), (title.split(" — ")[0], cbase)]),
+            "{{STATS}}": (
+                f'<div class="stat"><div class="v num">{len(subset)}<small>건</small></div><div class="k">표시 중인 특가</div></div>'
+                f'<div class="stat"><div class="v num">{sub_rocket}<small>건</small></div><div class="k">로켓배송</div></div>'
+                f'<div class="stat"><div class="v num">{sub_avg}<small>%</small></div><div class="k">평균 가격 하락</div></div>'
+            ),
+            "{{COUNT}}": str(len(subset)),
+            "{{CARD_COUNT}}": f"{len(subset)}건",
+            "{{CARD_TOTAL}}": f"{len(subset)}건",
+            "{{HERO}}": hero(h_sub) if h_sub else "",
+            "{{CARDS}}": ("\n".join(card(i, eager=n < 8, hot=str(i.get("id")) in hot_ids) for n, i in enumerate(subset))
+                          if subset else '<p class="empty">표시할 특가가 없습니다.</p>'),
+            "{{RANKS}}": "",
+            "{{PLAT_FILTERS}}": "".join(
+                f'<button data-plat="{ESC(pl)}" aria-pressed="false">{ESC(sub_labels[pl])}'
+                f'<span class="pcount num">{sub_counts[pl]}</span></button>' for pl in sub_plats),
+            "{{CATS}}": "".join(f'<button data-filter="{ESC(c)}" aria-pressed="false">{ESC(c)}</button>' for c in sub_cats),
+            "{{H1}}": h1,
+            "{{HERO_SUB}}": hero_sub,
+            "{{HERO_EYEBROW}}": eyebrow,
+            "{{CAT_INTRO}}": intro,
+            "{{FAQ_HTML}}": faq_html(FAQS),
+        })
+        return t2
+
+    daily_name = f"daily-{date_str}.html"
+    daily_links = sorted({p.name for p in out.glob("daily-*.html")} | {daily_name}, reverse=True)[:8]
+    recent_daily = " · ".join(
+        f'<a href="{ESC(nm)}">{ESC(nm[6:16].replace("-", "."))}</a>' for nm in sorted(daily_links, reverse=True))
+    today_intro = (
+        f'  <section class="catintro"><h2>오늘의 핫딜 — {ESC(at.strftime("%Y년 %m월 %d일"))}</h2>'
+        f'<p>지금 수집된 유효한 특가 <b>{len(items)}건</b>을 추천순으로 정리했습니다. {"· ".join(f"<a href={chr(34)}{ESC(cat_href_map[c])}{chr(34)}>{ESC(c)} 핫딜</a>" for c in cat_href_map)}</p>'
+        f'<p style="margin-top:8px">날짜별 핫딜: <a href="today.html">오늘</a> · {recent_daily} · '
+        f'<a href="coupang-goldbox.html">쿠팡 골드박스 오픈 시간</a> · <a href="guides.html">질문별 쇼핑 가이드</a> · <a href="rss.xml">RSS</a></p></section>'
+    )
+    today_title = f"오늘의 핫딜 — {at.strftime('%m월 %d일')} 특가 모음 — {site_name}"
+    today_desc = (f"오늘({at.strftime('%m.%d %H:%M')}) 기준 유효한 핫딜·특가 {len(items)}건을 추천순으로 모았습니다. "
+                  f"관측 가격 이력으로 실제로 내려간 특가를 정리합니다.")[:155]
+    t_today = _listing_tokens(
+        today_title, today_desc, "today.html", items,
+        f'오늘의 핫딜 — <span class="hl">지금 유효한 특가</span>만.',
+        f'지금 <b style="color:#fff">{len(items)}건</b>의 유효한 특가를 {ESC(schedule_label)} 다시 확인합니다.',
+        f"오늘의 핫딜 · {len(items)}건 · {upd} 수집", today_intro)
+    (out / "today.html").write_text(render(t_today), encoding="utf-8")
+
+    day_items = [i for i in rec_first(items) if str(i.get("last_seen") or "")[:10] == date_str]
+    if not day_items:
+        day_items = list(items)
+    daily_intro = (
+        f'  <section class="catintro"><h2>{ESC(at.strftime("%Y년 %m월 %d일"))} 핫딜 기록</h2>'
+        f'<p>이 날짜에 수집·업데이트된 특가 <b>{len(day_items)}건</b>입니다. 최신 유효 특가는 <a href="today.html">오늘의 핫딜</a>에서 볼 수 있습니다.</p>'
+        f'<p style="margin-top:8px">날짜별 핫딜: <a href="today.html">오늘</a> · {recent_daily}</p></section>'
+    )
+    daily_title = f"{at.strftime('%Y년 %m월 %d일')} 핫딜 — {site_name}"
+    daily_desc = (f"{at.strftime('%Y.%m.%d')} 수집·업데이트된 핫딜·특가 {len(day_items)}건을 정리했습니다. "
+                  f"관측 가격 이력으로 실제로 내려간 특가를 확인하세요.")[:155]
+    t_daily = _listing_tokens(
+        daily_title, daily_desc, daily_name, day_items,
+        f'{at.strftime("%Y년 %m월 %d일")} 핫딜 — <span class="hl">이 날의 특가</span>.',
+        f'{at.strftime("%m월 %d일")} 기준 <b style="color:#fff">{len(day_items)}건</b>의 특가를 정리했습니다.',
+        f"{date_str} · {len(day_items)}건 · {upd} 수집", daily_intro)
+    (out / daily_name).write_text(render(t_daily), encoding="utf-8")
+
+    # ---- 품목별 특가 랜딩 · 쿠팡 골드박스 · 질문형 가이드 · 통합 검색 · RSS
+    for topic in KEYWORD_TOPICS:
+        (out / topic["slug"]).write_text(
+            keyword_page(topic, items, base, at, site_name, cat_href_map), encoding="utf-8")
+    (out / "coupang-goldbox.html").write_text(
+        goldbox_page(items, base, at, site_name, cat_href_map), encoding="utf-8")
+    (out / "guides.html").write_text(
+        guides_hub_page(base, at, site_name, cat_href_map), encoding="utf-8")
+    for g in GUIDES:
+        (out / g["slug"]).write_text(
+            guide_article_page(g, base, at, site_name, cat_href_map), encoding="utf-8")
+    (out / "search.json").write_text(
+        json.dumps(search_index(items), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (out / "search.html").write_text(
+        search_page(base, at, site_name, cat_href_map), encoding="utf-8")
+    (out / "rss.xml").write_text(rss_xml(items, base, site_name, at), encoding="utf-8")
 
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
@@ -2026,9 +2965,17 @@ def main() -> int:
         sm.append(f"  <url><loc>{quote(base + slug, safe=':/')}</loc>"
                   f"<lastmod>{_lm(_parse_dt(i.get('last_seen')))}</lastmod>"
                   "<changefreq>daily</changefreq><priority>0.6</priority></url>")
-    for path, pri, freq in (("guide.html", "0.7", "weekly"), ("privacy.html", "0.3", "yearly"), ("terms.html", "0.3", "yearly")):
+    for path, pri, freq in (("today.html", "0.9", "hourly"), (daily_name, "0.7", "daily"),
+                            ("coupang-goldbox.html", "0.8", "daily"), ("guides.html", "0.7", "weekly"),
+                            ("guide.html", "0.7", "weekly"), ("privacy.html", "0.3", "yearly"), ("terms.html", "0.3", "yearly")):
         sm.append(f"  <url><loc>{quote(base + path, safe=':/')}</loc><lastmod>{_lm(at)}</lastmod>"
                   f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>")
+    for topic in KEYWORD_TOPICS:
+        sm.append(f"  <url><loc>{quote(base + topic['slug'], safe=':/')}</loc><lastmod>{_lm(at)}</lastmod>"
+                  "<changefreq>daily</changefreq><priority>0.7</priority></url>")
+    for g in GUIDES:
+        sm.append(f"  <url><loc>{quote(base + g['slug'], safe=':/')}</loc><lastmod>{_lm(at)}</lastmod>"
+                  "<changefreq>monthly</changefreq><priority>0.6</priority></url>")
     sm.append("</urlset>")
     (out / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
 
@@ -2059,6 +3006,19 @@ def main() -> int:
             stale_cat += 1
     if stale_cat:
         print(f"[cleanup] 비어 있는 카테고리 페이지 {stale_cat}건 삭제")
+    # 날짜별 페이지는 45일 보관 (오늘 것은 방금 생성)
+    stale_daily = 0
+    for old_pg in sorted(out.glob("daily-*.html")):
+        d = old_pg.stem[6:]
+        try:
+            dd = datetime.strptime(d, "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        if (at.date() - dd).days > 45:
+            old_pg.unlink()
+            stale_daily += 1
+    if stale_daily:
+        print(f"[cleanup] 오래된 날짜별 페이지 {stale_daily}건 삭제")
 
     if Path(args.manual).is_file():
         shutil.copy2(Path(args.manual), out / "manual_items.json")

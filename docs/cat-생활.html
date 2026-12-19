@@ -6,6 +6,7 @@
 <title>생활 핫딜 · 특가 — 득템</title>
 <meta name="description" content="생활 핫딜 7건을 추천순으로 정리했습니다. 12.19 13:12 갱신. 생필품·주방·욕실·세제처럼 자주 사는 물건의 특가를 모았습니다. 대용량·묶음 상품은 100g·100ml당 가격으로 환산해 비교하면 실제로 싼지 판단하기 쉽습니다.">
 <link rel="canonical" href="https://deuk-tem.co.kr/cat-생활.html">
+<link rel="alternate" type="application/rss+xml" title="득템 RSS" href="https://deuk-tem.co.kr/rss.xml">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0B4A3B">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -33,500 +34,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<style>
-:root{
-    --ink:#10150F; --ink2:#2A322C; --muted:#6B766F; --faint:#98A29B;
-    --paper:#F1F4F1; --card:#fff; --line:#DDE4DE;
-    --green:#0B4A3B; --green-deep:#062E25; --green-soft:#123F34;
-    --lime:#D8F25E; --lime-soft:#EFFAC6;
-    --urgent:#E33C22; --urgent-soft:#FDECE8;
-    --radius:14px;
-    --shadow:0 1px 2px rgba(16,21,15,.04), 0 8px 24px -16px rgba(16,21,15,.18);
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0; background:var(--paper); color:var(--ink);
-    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
-    font-size:15px; line-height:1.5; letter-spacing:-0.01em;
-    -webkit-font-smoothing:antialiased;
-  }
-  .num{font-family:Archivo,"Pretendard Variable",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-0.02em}
-  .mono{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:0.02em}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-  .wrap{max-width:1340px;margin:0 auto;padding:0 32px}
-  :focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
-
-  /* ---------- top notice bar ---------- */
-  .topbar{background:var(--lime);color:var(--ink)}
-  .topbar .wrap{display:flex;align-items:center;gap:16px;min-height:38px;height:auto;padding-top:6px;padding-bottom:6px;font-size:12.5px;line-height:1.45}
-  .topbar .dot{width:6px;height:6px;border-radius:50%;background:var(--urgent);flex:none;animation:blink 2s infinite}
-  .topbar p{margin:0;display:flex;align-items:center;gap:9px;min-width:0}
-  .topbar p span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .topbar .right{margin-left:auto;display:flex;align-items:center;gap:18px;flex:none;font-weight:600}
-  .topbar .right a{border-bottom:1px solid rgba(16,21,15,.35);padding-bottom:1px}
-  .topbar .right a:hover{border-color:var(--ink)}
-  @keyframes blink{0%,60%{opacity:1}80%{opacity:.25}100%{opacity:1}}
-
-  /* ---------- header ---------- */
-  header.site{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:60}
-  .head{display:flex;align-items:center;gap:22px;height:76px}
-  .logo{display:flex;align-items:center;gap:10px;flex:none}
-  .logo .mark{width:34px;height:34px;border-radius:9px;background:var(--green);position:relative;display:grid;place-items:center}
-  .logo .mark::after{content:"";width:11px;height:11px;border-radius:50%;background:var(--lime)}
-  .logo b{font-size:23px;font-weight:900;letter-spacing:-0.055em;line-height:1}
-  .logo em{display:block;font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:9px;letter-spacing:.24em;color:var(--muted);margin-top:3px}
-  .search{flex:1;max-width:470px;position:relative}
-  .search input{
-    width:100%;height:46px;border-radius:12px;border:1.5px solid var(--ink);
-    background:#fff;padding:0 46px 0 16px;font:inherit;font-size:14.5px;color:var(--ink)
-  }
-  .search input::placeholder{color:var(--faint)}
-  .search button{position:absolute;right:6px;top:6px;width:34px;height:34px;border-radius:8px;background:var(--green);display:grid;place-items:center}
-  .search button svg{stroke:var(--lime)}
-  .src-chips{display:flex;align-items:center;gap:6px;margin-left:auto;flex:none}
-  .src-chips .lbl{font-size:11px;color:var(--muted);margin-right:2px}
-  .chip-plat{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 11px;border-radius:99px;font-size:12px;font-weight:700;border:1px solid var(--line);background:#fff}
-  .chip-plat i{width:8px;height:8px;border-radius:2px;display:block}
-  .p-coupang i{background:#E63329}
-  .p-toss i{background:#0050E1}
-  .p-kakao i{background:#F7C600}
-  .head-icons{display:flex;align-items:center;gap:4px;flex:none}
-  .head-icons button{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:var(--ink2)}
-  .head-icons button:hover{background:var(--paper)}
-  .head-icons svg{stroke:currentColor;fill:none;stroke-width:1.6}
-  .count-badge{font-size:11px;font-weight:700;background:var(--green);color:var(--lime);padding:1px 5px;border-radius:99px;margin-left:-2px}
-
-  nav.cats{border-top:1px solid var(--line);background:#fff}
-  nav.cats .wrap{display:flex;align-items:center;gap:2px;height:49px;overflow-x:auto;scrollbar-width:none}
-  nav.cats .wrap::-webkit-scrollbar{display:none}
-  nav.cats a{flex:none;padding:0 15px;height:49px;display:flex;align-items:center;font-size:14px;font-weight:600;color:var(--ink2);position:relative;white-space:nowrap}
-  nav.cats a:first-child{padding-left:0;color:var(--ink);font-weight:800}
-  nav.cats a:first-child::after,nav.cats a:hover::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--ink)}
-  nav.cats .sep{width:1px;height:16px;background:var(--line);margin:0 8px;flex:none}
-  nav.cats .live{margin-left:auto;display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--green);flex:none}
-  nav.cats .live i{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(11,74,59,.14)}
-
-  /* ---------- hero ---------- */
-  .hero{padding:30px 0 0}
-  .hero-grid{display:grid;grid-template-columns:1.62fr 1fr;gap:18px}
-  .hero-main{
-    position:relative;overflow:hidden;border-radius:20px;padding:38px 40px 32px;color:#fff;
-    background:
-      radial-gradient(120% 90% at 100% 0%, rgba(216,242,94,.16) 0%, transparent 55%),
-      radial-gradient(90% 80% at 0% 100%, rgba(216,242,94,.10) 0%, transparent 60%),
-      var(--green-deep);
-    display:flex;flex-direction:column;
-  }
-  .hero-main::before{
-    content:"";position:absolute;inset:0;pointer-events:none;
-    background-image:linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px),linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
-    background-size:64px 64px;
-    mask-image:linear-gradient(160deg, rgba(0,0,0,.9), transparent 70%);
-  }
-  .eyebrow{display:flex;align-items:center;gap:10px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.62);position:relative}
-  .eyebrow .pip{width:5px;height:5px;background:var(--lime);border-radius:50%}
-  .hero-main h1{
-    margin:20px 0 0;font-size:clamp(34px,3.55vw,52px);line-height:1.06;font-weight:900;
-    letter-spacing:-0.045em;position:relative;max-width:14em;
-  }
-  .hero-main h1 .hl{
-    background:var(--lime);color:var(--green-deep);padding:.02em .14em .06em;
-    border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone;
-  }
-  .hero-sub{margin:16px 0 0;font-size:15px;line-height:1.68;color:rgba(255,255,255,.82);max-width:30em;position:relative}
-  .stats{display:flex;gap:0;margin:30px 0 0;position:relative;border-top:1px solid rgba(255,255,255,.16);padding-top:20px}
-  .stat{padding-right:30px;margin-right:30px;border-right:1px solid rgba(255,255,255,.14)}
-  .stat:last-child{border:0;padding:0;margin:0}
-  .stat .v{font-size:30px;font-weight:700;line-height:1;display:flex;align-items:baseline;gap:2px}
-  .stat .v small{font-size:14px;font-weight:600;margin-left:2px}
-  .stat .k{font-size:11.5px;color:rgba(255,255,255,.6);margin-top:7px;letter-spacing:.01em}
-  .hero-cta{display:flex;align-items:center;gap:20px;margin-top:auto;padding-top:26px;position:relative}
-  .btn-lime{
-    display:inline-flex;align-items:center;gap:9px;height:46px;padding:0 22px;border-radius:11px;
-    background:var(--lime);color:var(--green-deep);font-weight:800;font-size:14.5px;letter-spacing:-0.02em;
-    transition:transform .15s ease, box-shadow .15s ease;
-  }
-  .btn-lime:hover{transform:translateY(-1px);box-shadow:0 10px 22px -12px rgba(216,242,94,.9)}
-  .btn-lime svg{stroke:currentColor;fill:none;stroke-width:2.2}
-  .link-ghost{color:rgba(255,255,255,.78);font-size:13.5px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:2px}
-  .link-ghost:hover{color:#fff;border-color:var(--lime)}
-
-  /* featured card */
-  .feature{background:var(--card);border-radius:20px;padding:16px;display:flex;flex-direction:column;box-shadow:var(--shadow);border:1px solid var(--line)}
-  .feature .ftop{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
-  .tag-urgent{display:inline-flex;align-items:center;gap:6px;background:var(--urgent-soft);color:var(--urgent);font-size:11.5px;font-weight:800;padding:5px 9px;border-radius:6px}
-  .tag-urgent i{width:5px;height:5px;border-radius:50%;background:var(--urgent);animation:blink 1.6s infinite}
-  .feature .fimg{background:#F4F6F3;border-radius:12px;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
-  .feature .fimg img{width:100%;height:100%;object-fit:contain;transform:scale(1.02)}
-  .feature .ftitle{margin:14px 0 0;font-size:14.5px;font-weight:600;line-height:1.42;letter-spacing:-0.02em;color:var(--ink2)}
-  .clock{margin-top:14px;display:flex;align-items:flex-end;justify-content:space-between;border-top:1px dashed var(--line);padding-top:13px}
-  .clock .cl{font-size:11px;color:var(--muted);letter-spacing:.02em}
-  .clock .cv{font-size:26px;line-height:1;font-weight:500;color:var(--ink);letter-spacing:-0.01em}
-  .clock .cv b{font-weight:500}
-  .fprice{display:flex;align-items:baseline;gap:6px;margin-top:2px}
-  .fprice .pc{font-size:25px;font-weight:800;letter-spacing:-0.03em}
-  .fprice .pw{font-size:13px;font-weight:700;color:var(--muted)}
-  .fprice .po{font-size:12px;color:var(--faint);text-decoration:line-through;margin-left:auto}
-
-  /* ---------- ticker ---------- */
-  .ticker{margin-top:18px;background:var(--green);color:var(--lime);overflow:hidden;border-radius:12px;display:flex;align-items:center;height:44px}
-  .ticker .lead{flex:none;display:flex;align-items:center;gap:8px;height:100%;padding:0 16px;background:var(--lime);color:var(--green-deep);font-weight:800;font-size:12px;letter-spacing:-0.01em;position:relative;z-index:2}
-  .ticker .lead i{width:6px;height:6px;border-radius:50%;background:var(--urgent);animation:blink 1.6s infinite}
-  .ticker .track{display:flex;white-space:nowrap;animation:roll 46s linear infinite;will-change:transform}
-  .ticker .track span{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;padding:0 22px;opacity:.92}
-  .ticker .track span b{font-family:"IBM Plex Mono",monospace;font-weight:500;opacity:.62;font-size:11px}
-  .ticker .track span::after{content:"";width:3px;height:3px;border-radius:50%;background:rgba(216,242,94,.5);margin-left:14px}
-  .ticker:hover .track{animation-play-state:paused}
-  @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-  /* ---------- section shell ---------- */
-  section.block{padding:44px 0 0}
-  .sec-head{display:flex;align-items:flex-end;gap:16px;margin-bottom:20px}
-  .sec-head h2{margin:0;font-size:25px;font-weight:900;letter-spacing:-0.04em;display:flex;align-items:baseline;gap:9px}
-  .sec-head h2 .cnt{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:0}
-  .sec-head h2 .cnt.total{font-weight:500;color:var(--faint)}
-  .sec-head h2 .cnt.total[hidden]{display:none}
-  .sec-head .desc{font-size:12.5px;color:var(--muted);margin-bottom:3px}
-  .sec-head .spacer{margin-left:auto}
-  .sortbox{display:flex;align-items:center;gap:2px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:3px}
-  .sortbox button{height:30px;padding:0 12px;border-radius:7px;font-size:12.5px;font-weight:600;color:var(--muted)}
-  .sortbox button[aria-pressed="true"]{background:var(--ink);color:#fff}
-  .filters{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;margin-bottom:16px;scrollbar-width:none}
-  .filters::-webkit-scrollbar{display:none}
-  .filters button{
-    flex:none;height:36px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:#fff;
-    font-size:13px;font-weight:600;color:var(--ink2);transition:.15s;
-  }
-  .filters button:hover{border-color:var(--ink);color:var(--ink)}
-  .filters button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
-
-  /* ---------- grid cards ---------- */
-  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .card{
-    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
-    display:flex;flex-direction:column;position:relative;
-    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
-  }
-  .card:hover{transform:translateY(-3px);box-shadow:0 18px 34px -22px rgba(16,21,15,.4);border-color:#C7D0C9}
-  .thumb{position:relative;aspect-ratio:1/1;background:#F5F7F4;overflow:hidden}
-  .thumb img{width:100%;height:100%;object-fit:contain;transition:transform .4s ease}
-  .card:hover .thumb img{transform:scale(1.045)}
-  .pbadge{
-    position:absolute;left:10px;top:10px;display:inline-flex;align-items:center;gap:5px;height:23px;padding:0 8px;
-    border-radius:5px;font-size:10.5px;font-weight:800;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12);letter-spacing:-0.01em
-  }
-  .pbadge i{width:6px;height:6px;border-radius:1.5px}
-  .pbadge.coupang i{background:#E63329} .pbadge.toss i{background:#0050E1} .pbadge.kakao i{background:#F7C600}
-  .obadge{position:absolute;right:10px;top:10px;height:23px;padding:0 7px;border-radius:5px;background:rgba(16,21,15,.78);color:#fff;font-size:10.5px;font-weight:700;display:flex;align-items:center}
-  .cbody{padding:13px 14px 12px;display:flex;flex-direction:column;flex:1}
-  .ctitle{
-    margin:0;font-size:13.5px;font-weight:600;line-height:1.42;letter-spacing:-0.025em;color:var(--ink2);
-    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.84em;
-  }
-  .card:hover .ctitle{color:var(--ink)}
-  .prow{display:flex;align-items:baseline;gap:7px;margin-top:9px}
-  .disc{font-size:19px;font-weight:800;color:var(--urgent);letter-spacing:-0.04em;line-height:1}
-  .price{font-size:17.5px;font-weight:800;letter-spacing:-0.035em;line-height:1}
-  .price small{font-size:12.5px;font-weight:700;margin-left:1px}
-  .orig{font-size:11.5px;color:var(--faint);text-decoration:line-through;margin-left:auto;letter-spacing:0}
-  .meta{display:flex;align-items:center;gap:8px;margin-top:7px;font-size:11px;color:var(--muted)}
-  .meta .ship{color:var(--green);font-weight:700}
-  .meta .sepdot{width:2px;height:2px;border-radius:50%;background:var(--faint)}
-  .bar{margin-top:11px}
-  .bar .track{height:3px;border-radius:99px;background:#EAEFEB;overflow:hidden}
-  .bar .fill{height:100%;border-radius:99px;background:var(--green);transition:width 1s linear}
-  .bar.warm .fill{background:#E3A21F}
-  .bar.hot .fill{background:var(--urgent)}
-  .bar .lab{display:flex;justify-content:space-between;margin-top:6px;font-size:10.5px;color:var(--faint)}
-  .bar .lab b{font-weight:500;color:var(--muted)}
-  .bar.hot .lab b{color:var(--urgent)}
-
-  /* ---------- rank section ---------- */
-  .ranks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .rankcol{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 8px}
-  .rankcol h3{margin:0 0 12px;font-size:14px;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;justify-content:space-between}
-  .rankcol h3 span{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--faint);font-weight:400;letter-spacing:.08em}
-  .rrow{display:flex;align-items:center;gap:11px;padding:9px 0;border-top:1px solid #EDF1ED;cursor:pointer}
-  .rrow:first-of-type{border-top:0}
-  .rrow .rk{width:15px;font-family:Archivo,sans-serif;font-size:12.5px;font-weight:700;color:var(--faint);flex:none}
-  .rrow:nth-of-type(1) .rk{color:var(--green)}
-  .rrow img{width:44px;height:44px;border-radius:7px;object-fit:contain;background:#F5F7F4;flex:none}
-  .rrow .rt{font-size:12.5px;line-height:1.35;font-weight:600;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
-  .rrow .rp{font-size:12.5px;font-weight:800;margin-top:2px;letter-spacing:-0.03em}
-  .rrow:hover .rt{color:var(--green)}
-
-  /* ---------- pipeline (how it works) ---------- */
-  .how{background:var(--green-deep);color:#fff;border-radius:20px;padding:36px 36px 34px;margin-top:44px;position:relative;overflow:hidden}
-  .how::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle, rgba(216,242,94,.16), transparent 65%)}
-  .how .eyebrow{color:rgba(255,255,255,.55)}
-  .how h2{margin:14px 0 0;font-size:26px;font-weight:900;letter-spacing:-0.04em;position:relative}
-  .how p.lead{margin:10px 0 0;font-size:13.5px;color:rgba(255,255,255,.66);max-width:44em;line-height:1.65;position:relative}
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;position:relative}
-  .step{border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:16px 15px 15px;background:rgba(255,255,255,.03)}
-  .step .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--lime);letter-spacing:.1em}
-  .step h4{margin:10px 0 6px;font-size:14px;font-weight:800;letter-spacing:-0.02em}
-  .step p{margin:0;font-size:11.5px;line-height:1.6;color:rgba(255,255,255,.6)}
-  .step .src{margin-top:11px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--lime);opacity:.75;letter-spacing:.04em}
-
-  /* ---------- 광고·제휴 문의 슬롯 (본문 끝 · 푸터 바로 위) ---------- */
-  .adslot{margin-top:44px}
-  .adslot-card{
-    position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;
-    padding:20px 24px;border:1.5px dashed #C9D8CE;border-radius:var(--radius);
-    background:
-      radial-gradient(120% 160% at 0% 0%, rgba(11,74,59,.06), rgba(11,74,59,0) 62%),
-      linear-gradient(180deg,#fff 0%,#F7FAF7 100%);
-  }
-  .adslot-copy{flex:1 1 300px;min-width:0}
-  .adslot-badge{
-    display:inline-block;margin-bottom:8px;padding:3px 8px;border-radius:6px;
-    background:var(--lime-soft);color:var(--green);
-    font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:700;letter-spacing:.12em;
-  }
-  .adslot-copy h2{margin:0 0 5px;font-size:17px;font-weight:900;letter-spacing:-0.03em;color:var(--ink)}
-  .adslot-copy p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.6;word-break:keep-all}
-  .adslot-act{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
-  .adslot-cta{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    min-height:44px;padding:11px 20px;border-radius:11px;
-    background:var(--green);color:#fff;font-size:14px;font-weight:800;letter-spacing:-0.02em;
-    white-space:nowrap;box-shadow:0 12px 20px -16px rgba(11,74,59,.95);
-    transition:background .15s ease, transform .1s ease;
-  }
-  .adslot-cta::after{content:"\2192";font-size:13px;opacity:.85}
-  .adslot-cta:hover,.adslot-cta:focus-visible{background:var(--green-deep);color:#fff}
-  .adslot-cta:active{transform:translateY(1px)}
-  .adslot-mail{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);max-width:100%;overflow-wrap:anywhere}
-  .adslot-mail a{border-bottom:1px solid var(--line);padding-bottom:1px}
-  .adslot-mail a:hover{color:var(--green);border-color:var(--green)}
-  @media (max-width:640px){
-    .adslot{margin-top:32px}
-    .adslot-card{padding:16px 16px 18px;gap:14px}
-    .adslot-copy{flex-basis:100%}
-    .adslot-copy h2{font-size:16px}
-    .adslot-act{flex-basis:100%;width:100%;align-items:stretch}
-    .adslot-cta{width:100%}
-    .adslot-mail{text-align:center}
-  }
-
-  /* ---------- footer ---------- */
-  footer{margin-top:52px;background:#fff;border-top:1px solid var(--line);padding:38px 0 46px}
-  .fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
-  .fcol h5{margin:0 0 12px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
-  .fcol a,.fcol p{display:block;margin:0 0 8px;font-size:12.5px;color:var(--muted);line-height:1.6}
-  .fcol a:hover{color:var(--ink)}
-  .fnote{margin-top:30px;border-top:1px solid var(--line);padding-top:18px;font-size:11.5px;color:var(--faint);line-height:1.75}
-  .fnote b{color:var(--muted);font-weight:600}
-  .fnote .strong{color:var(--ink2);font-weight:600}
-
-  /* reveal */
-  .rv{opacity:1}
-
-  @media (max-width:1180px){
-    .grid{grid-template-columns:repeat(3,1fr)}
-    .src-chips .lbl{display:none}
-  }
-  @media (max-width:980px){
-    .wrap{padding:0 20px}
-    .hero-grid{grid-template-columns:1fr}
-    .hero-main{padding:30px 26px 26px}
-    .stats{flex-wrap:wrap;gap:18px}
-    .stat{border:0;padding:0;margin:0}
-    .ranks{grid-template-columns:1fr 1fr}
-    .steps{grid-template-columns:1fr 1fr}
-    .fgrid{grid-template-columns:1fr 1fr}
-    .src-chips{display:none}
-    .head{gap:14px;height:66px}
-  }
-  @media (max-width:720px){
-    .grid{grid-template-columns:repeat(2,1fr);gap:12px}
-    .hero-main h1{font-size:31px}
-    .ranks{grid-template-columns:1fr}
-    .steps{grid-template-columns:1fr}
-    .sec-head{flex-wrap:wrap;gap:10px}
-    /* 정렬 버튼이 4개(추천순·최근 수집순·낮은 가격순·가격 하락순)라 좁은 화면에서
-       칸을 넘칠 수 있다 → 필터 줄처럼 가로 스크롤로 두고 글자가 잘리지 않게 한다 */
-    .sortbox{max-width:100%;overflow-x:auto;scrollbar-width:none}
-    .sortbox::-webkit-scrollbar{display:none}
-    .sortbox button{flex:none;padding:0 10px;white-space:nowrap}
-    .fgrid{grid-template-columns:1fr}
-    .topbar .right{display:none}
-    /* 고지 문구를 말줄임으로 잘라내지 않고 접어서 다 보이게 한다 */
-    .topbar .wrap{align-items:flex-start;gap:8px;padding-top:7px;padding-bottom:7px;font-size:11.5px;line-height:1.45}
-    .topbar .dot{margin-top:5px}
-    .topbar p span{white-space:normal;overflow:visible;text-overflow:clip}
-    /* 헤더: 로고·갱신시각 한 줄, 검색창은 자기 줄 전체 폭 */
-    .head{flex-wrap:wrap;height:auto;gap:10px;padding-top:10px;padding-bottom:10px}
-    .head .search{order:3;flex:1 1 100%;max-width:none}
-    .search input{height:42px;font-size:14px;padding:0 44px 0 14px}
-    .search button{top:4px;width:34px;height:34px}
-    .head-icons{margin-left:auto}
-    .head-icons .note{font-size:10.5px}
-    /* 히어로 버튼 줄: 좁은 화면에서 버튼 글자가 줄바꿈되지 않게 */
-    .hero-cta{flex-wrap:wrap;gap:12px 16px}
-    .btn-lime{height:auto;min-height:46px;padding:12px 18px;white-space:nowrap}
-    /* 히어로 상단 킥커가 좁은 화면에서 '수/집'처럼 단어 중간에서 끊기지 않게 */
-    .eyebrow{font-size:10px;letter-spacing:.1em;word-break:keep-all}
-    .cbody{padding:11px 12px}
-    .disc{font-size:17px} .price{font-size:16px}
-    .how{padding:26px 22px}
-  }
-  @media (prefers-reduced-motion:reduce){
-    .ticker .track{animation:none}
-    .rv{opacity:1;transform:none}
-    .topbar .dot,.tag-urgent i,.ticker .lead i{animation:none}
-  }
-
-.banner-thumb img{object-fit:contain;height:100%;width:100%}.banner-thumb{background:#fff}.card:hover .banner-thumb img{transform:none}
-
-  /* ---- build-specific additions ---- */  .catnav{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.catnav a{font-size:12px;color:var(--faint);background:rgba(255,255,255,.06);padding:3px 8px;border-radius:6px}
-  .deallink{display:inline-flex;align-items:center;background:#0B4A3B;color:#fff;border-radius:20px;padding:3px 9px;font-size:10px;font-weight:800;text-decoration:none;letter-spacing:-.2px;white-space:nowrap;flex:none}
-  /* 카드 하단 줄: 본문 링크(<a class=card-link>) 밖에 두어 앵커 중첩을 피한다 */
-  .cardfoot{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding:0 14px 14px}
-  .deallink:hover{background:#0d5a48}
-  .card .meta{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:10px}
-  .card .meta .sepdot{display:none}
-  .card .meta .mono,.card .meta .ship,.card .meta>span:not(.sepdot){display:inline-flex;align-items:center;background:#EFF6F1;color:#0B4A3B;border-radius:20px;padding:3px 8px;font-size:10px;font-weight:700;letter-spacing:-.1px}
-  .card .meta .mono{font-variant-numeric:tabular-nums}
-  .stat .v{color:#fff}.stat .v small{color:#fff}.stat .k{color:rgba(255,255,255,.78)}
-  .hotbadge{position:absolute;bottom:10px;right:10px;z-index:2;background:#D8F25E;color:#0B4A3B;border-radius:6px;font-size:12px;font-weight:800;padding:4px 8px;letter-spacing:-.2px;box-shadow:0 2px 6px #133c2c22}
-  .lpsec{margin-top:22px;padding:16px 16px 8px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.55)}
-  .lpsec h2{font-size:16px}
-  .lpsec:not(.open) .lprow:nth-child(n+3){display:none}
-  .lpmore{display:inline-flex;align-items:center;gap:5px;margin:2px 0 10px;padding:7px 13px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--green);font-size:12px;font-weight:800;cursor:pointer}
-  .lpmore:hover{border-color:var(--green)}
-  .lpdesc{font-size:12.5px;color:var(--muted);margin:8px 0 16px;line-height:1.7}
-  .lprow{margin-bottom:14px}
-  .lprow h4{font-size:13px;margin:0 0 7px;color:var(--ink)}
-  .lprow h4 span{font-size:11px;color:var(--faint);font-weight:600;margin-left:4px}
-  .lpchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:9px}
-  .lpchip{display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 6px 9px;text-align:center;transition:transform .15s,box-shadow .15s;position:relative}
-  .lpchip:hover{transform:translateY(-3px);box-shadow:0 8px 16px #133c2c1a;border-color:var(--green)}
-  .lplogo{width:42px;height:42px;border-radius:11px;background:#F3F7F4;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
-  .lplogo img{width:30px;height:30px;object-fit:contain}
-  .lplogo-f{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:17px;font-weight:800;color:#0B4A3B}
-  .lpnm{font-size:10.5px;font-weight:700;color:var(--ink);line-height:1.3;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  /* ---- visitor card ---- */
-  .vsec{margin-top:26px}
-  .vtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
-  .vtile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-  .vtile.hl{background:var(--green);border-color:var(--green)}
-  .vtile.hl .v{color:var(--lime)}
-  .vk{font-size:12px;font-weight:700;color:var(--faint);letter-spacing:.02em}
-  .vtile.hl .vk{color:#BFE9CF}
-  .v{font-size:30px;font-weight:800;letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums;margin-top:4px}
-  .vchart-wrap{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-  .vchart-head{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:var(--faint);margin-bottom:8px}
-  .vnote{font-weight:500}
-  .vchart{display:block;width:100%;height:80px}
-  .vchart polyline.vline{fill:none;stroke:var(--green);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
-  .vchart polygon.vfill{fill:var(--green);opacity:.10}
-  .vchart line.vgrid{stroke:var(--line);stroke-width:1;stroke-dasharray:3 4}
-  @media (max-width:640px){.vtiles{grid-template-columns:1fr 1fr}.v{font-size:24px}}
-
-  .card-link{display:flex;flex-direction:column;flex:1 1 auto;height:auto;color:inherit}
-  .best-badge{display:inline-flex;align-items:center;height:19px;padding:0 6px;border-radius:4px;background:var(--lime-soft);color:var(--green);font-size:10.5px;font-weight:800;letter-spacing:-0.01em;border:1px solid #DCEBA8}
-  .sparkrow{display:flex;align-items:center;flex-wrap:wrap;gap:8px;row-gap:4px;margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);color:var(--faint)}
-  .sp{width:64px;height:18px;flex:none;color:#8C9A91}
-  .sparklab{font-size:10.5px;color:var(--faint);margin-left:auto;letter-spacing:0;white-space:nowrap;flex:none}
-  .rp-drop{font-size:10.5px;color:var(--urgent);font-weight:700}
-  .empty{padding:44px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:14px}
-  .rrow{border-top:1px solid #EDF1ED}
-  .rrow:first-of-type{border-top:0}
-  .rankcol a{display:flex;align-items:center;gap:11px;padding:9px 0;color:inherit}
-  .note{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--muted)}
-  .note b{color:var(--urgent);font-weight:700}
-  .how .step .src{word-break:break-all}
-  .filters.plat{margin-top:-8px}
-  .filters.plat button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink)}
-  .manualnote{font-size:10.5px;color:var(--muted);line-height:1.35;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
-  .card[data-plat="toss"] .pbadge, .card[data-plat="kakao"] .pbadge{background:#fff}
-  .pbadge.other i{background:#6B766F}
-  @media (max-width:720px){ .sp{display:none} }
-.prow{flex-wrap:wrap;gap:8px}.discount-pill{display:inline-flex;align-items:baseline;background:#e9f3ed;color:#0b4a3b;border-radius:7px;padding:5px 7px;font-size:22px;font-weight:800;line-height:1.15}.discount-pill small{font-size:10px;margin-left:2px}.discount-detail{margin:9px 0 12px;padding:10px 0;border-top:1px solid #e1e8e3;display:flex;flex-wrap:wrap;gap:5px 10px;justify-content:space-between;align-items:center;font-size:11px}.discount-original{color:#6c7972}.discount-original del{margin-left:3px}.discount-saving{color:#0b4a3b;font-weight:800}.discount-unknown{font-size:10px;color:#78847e;margin:8px 0 12px}.card .prow .price{white-space:nowrap}
-
-/* 정가·할인율·판매가의 읽는 순서를 고정한 가격 패널 */
-.card{border-radius:18px;overflow:hidden;border:1px solid #dce5df;box-shadow:0 3px 14px #133c2c08;transition:transform .18s,box-shadow .18s}.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px #133c2c16}.card .cbody{padding:18px}.card .ctitle{font-size:15px;line-height:1.55;margin-bottom:14px}.deal-pricing{padding-top:12px;border-top:1px solid #e0e8e2;min-width:0}.deal-original{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;color:#64736b;font-size:12px;min-height:22px}.deal-original del{font-size:16px;font-weight:600;text-decoration-thickness:1.5px}.deal-main{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:5px 0 11px}.deal-rate{font-size:32px;line-height:1.2;font-weight:800;letter-spacing:-1.5px;color:#d3472d;white-space:nowrap}.deal-rate small{font-size:20px;letter-spacing:-.5px}.deal-rate em{display:none}.deal-current{font-size:28px;font-weight:800;letter-spacing:-1px;line-height:1.3;color:#143c2e;white-space:nowrap}.deal-current small{font-size:15px;font-weight:600;margin-left:2px}.deal-savings{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 8px;background:#eaf3ed;border-radius:8px;padding:9px 11px;font-size:11px;color:#466a56;margin-bottom:13px}.deal-savings strong{font-size:14px;font-weight:800;color:#0b4a3b}.deal-neutral{font-size:11px;color:#77847c;padding:9px 0 13px}.deal-no-original{font-size:11px}.deal-missing{font-size:16px;font-weight:700;padding:16px 0}.feature{border-radius:20px!important;padding:22px!important}.feature-kicker{font-size:13px;font-weight:800;color:#0b4a3b}.feature-platform{font-size:11px;font-weight:700;color:#4c6b59;background:#eaf3ed;padding:4px 9px;border-radius:20px}.feature .fimg{height:170px;margin:8px 0}.feature .ftitle{font-size:17px;line-height:1.5;margin:8px 0 14px}.feature .deal-main{gap:14px}.feature .deal-rate{font-size:36px}.feature .deal-current{font-size:32px}.feature-action{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #dde7df;padding-top:12px;font-size:12px;font-weight:700;color:#0b4a3b}.feature .deal-savings{margin-bottom:12px}.card .meta{font-size:10px}.card .sparkrow{margin-top:9px}@media(max-width:600px){.card .cbody{padding:12px}.card .ctitle{font-size:13px}.cardfoot{padding:0 12px 12px}.deal-missing{font-size:14px;padding:12px 0}.deal-main{gap:5px;margin-top:6px}.deal-rate{font-size:25px}.deal-rate small{font-size:15px}.deal-current{font-size:23px}.deal-current small{font-size:12px}.deal-original{font-size:10px;gap:2px 5px}.deal-original del{font-size:13px}.deal-savings{padding:7px 8px;display:block}.deal-savings strong{display:block;font-size:13px}.feature .deal-savings{display:flex}.deal-neutral{font-size:10px}.deal-no-original{font-size:10px}}
-
-/* 제공된 참고 이미지와 같은 두 줄 가격 구성 */
-.reference-price{margin:7px 0 13px;padding:0;border:0;background:none;overflow:hidden}.reference-line{display:flex;align-items:baseline;gap:7px;row-gap:3px;flex-wrap:wrap;line-height:1.45}.reference-current{font-size:24px;font-weight:800;letter-spacing:-.7px;color:#151515;white-space:nowrap}.reference-original{font-size:16px;font-weight:400;letter-spacing:-.3px;color:#99999e;text-decoration-thickness:1px;white-space:nowrap}.reference-saving{font-size:16px;line-height:1.5;font-weight:600;color:#e33f43;margin-top:4px;letter-spacing:-.3px}.reference-note{font-size:10px;line-height:1.5;color:#8a8a8f;margin-top:3px}.reference-badge{position:absolute;top:10px;left:10px;z-index:2;background:#ec4148;color:#fff;border-radius:5px;font-size:13px;line-height:1.3;font-weight:750;padding:6px 8px;letter-spacing:-.3px}.card .thumb{position:relative}.card .pbadge{top:auto;bottom:10px;left:10px}.feature .fimg{position:relative}.feature .reference-current{font-size:28px}.feature .reference-original{font-size:19px}.feature .reference-saving{font-size:17px}.card .ctitle{margin-bottom:6px}.card .meta{margin-top:10px}@media(max-width:600px){.reference-line{gap:5px}.reference-current{font-size:20px;letter-spacing:-.6px}.reference-original{font-size:14px;letter-spacing:-.4px}.reference-saving{font-size:14px}.reference-badge{font-size:11px;top:8px;left:8px;padding:5px 6px}.reference-price{margin:6px 0 10px}.card .pbadge{bottom:8px;left:8px}.feature .reference-current{font-size:26px}.feature .reference-original{font-size:18px}}
-
-/* 직전 관측가 대비 변동 폭 */
-.chg{display:inline-flex;align-items:center;gap:2px;font-size:10.5px;font-weight:800;letter-spacing:-.2px;border-radius:5px;padding:1px 5px;line-height:1.6;white-space:nowrap}
-.chg.down{color:#0b6b45;background:#e6f4eb}
-.chg.up{color:#a8482f;background:#fbeee9}
-.sparkrow .chg{margin-left:2px}
-
-/* 카드 공유 버튼 */
-.card{position:relative}
-.sharebtn{position:absolute;right:9px;top:9px;z-index:3;display:none;align-items:center;justify-content:center;width:30px;height:30px;padding:0;border-radius:50%;border:1px solid #dce5df;background:rgba(255,255,255,.94);color:#5d6f66;box-shadow:0 2px 7px #133c2c14;cursor:pointer;transition:background .15s,color .15s}
-.sharebtn:hover{background:#0b4a3b;color:#fff;border-color:#0b4a3b}
-.sharebtn svg{stroke:currentColor}
-.share-on .sharebtn{display:inline-flex}
-.card:hover .sharebtn,.card:focus-within .sharebtn{display:inline-flex}
-@media (hover:none){.share-on .sharebtn{display:inline-flex}}
-.card .thumb .reference-badge{z-index:2}
-
-.noresult{padding:56px 24px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:14px;margin-bottom:8px}
-.noresult .notitle{font-size:15px;font-weight:800;color:var(--ink);margin:0 0 6px}
-.noresult .nodesc{margin:0 0 14px;font-size:12.5px;line-height:1.7;color:var(--muted)}
-.noresult .suggest{display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
-.noresult .suggest button{border:1px solid var(--line);background:#fff;color:var(--green);font-size:12px;font-weight:700;padding:7px 12px;border-radius:20px;cursor:pointer}
-.noresult .suggest button:hover{border-color:var(--green);background:#F3F7F4}
-/* 상단 카테고리 링크는 실제 카테고리 페이지로 연결한다(JS 없이 크롤 가능) */
-nav.cats .catlinks{display:contents}
-nav.cats .catlinks a{color:var(--ink2);font-weight:600}
-nav.cats .catlinks a:first-child{color:var(--ink2);font-weight:600}
-nav.cats .catlinks a:first-child::after{content:none}
-/* 모바일 상단 카테고리: 한 줄에 다 들어가지 않으면 두 줄로 접는다
-   — 384~390px 폰에서 디지털·기타가 화면 밖으로 밀려 사라지던 문제.
-   가로 스크롤에 숨기지 않으므로 잘린 메뉴가 있는지 몰라도 되고,
-   sticky 헤더 높이는 두 줄(30px×2)로 묶어 크게 늘지 않게 한다. */
-@media(max-width:720px){
-  nav.cats .wrap{flex-wrap:wrap;height:auto;overflow:visible;gap:4px 4px;padding-top:7px;padding-bottom:7px}
-  nav.cats a{height:30px;padding:0 10px;font-size:13px;line-height:1;border-radius:8px;background:#F1F5F2;color:var(--ink2)}
-  nav.cats a:first-child{padding-left:10px;background:var(--green);color:#fff}
-  /* .catlinks{display:contents} 때문에 카테고리 첫 링크(식품)도 :first-child가 된다 — 같은 알약으로 되돌린다 */
-  nav.cats .catlinks a:first-child{padding-left:10px;background:#F1F5F2;color:var(--ink2)}
-  nav.cats a:first-child::after,nav.cats a:hover::after{content:none}
-  nav.cats .sep{display:none}
-  /* '자동 갱신' 문구는 히어로·상단 고지에 이미 있어 좁은 화면에서는 자리를 비운다 */
-  nav.cats .live{display:none}
-  /* 카테고리가 두 줄이 된 만큼 헤더 위아래 여백을 줄여 sticky 높이를 비슷하게 유지 */
-  .head{padding-top:6px;padding-bottom:6px}
-  .head .search input{height:40px}
-}
-/* 마감 임박 배지 */
-.card .meta .endsoon{background:#fbeee9;color:#a8482f}
-/* 카테고리 페이지 고유 소개 */
-.catintro{margin:8px 0 18px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.6)}
-.catintro h2{font-size:15px;margin:0 0 6px}
-.catintro p{margin:0;font-size:13px;line-height:1.75;color:var(--muted)}
-.catintro a{color:var(--green);font-weight:700}
-
-/* 몰별 필터 버튼의 건수 표시 */
-.filters.plat button{display:inline-flex;align-items:center;gap:6px}
-.filters.plat .pcount{font-size:10px;font-weight:700;color:var(--muted);background:rgba(0,0,0,.045);border-radius:20px;padding:1px 6px;line-height:1.5}
-.filters.plat button[aria-pressed="true"] .pcount{background:rgba(255,255,255,.18);color:#fff}
-
-/* 이미지를 못 불러와도 카드가 깨져 보이지 않게 하는 대체 표시 */
-.thumb-fallback{display:none;position:absolute;inset:0;z-index:0;flex-direction:column;gap:7px;align-items:center;justify-content:center;font-size:11px;font-weight:600;letter-spacing:-.2px;color:#8a9990;background:linear-gradient(145deg,#f8fbf9,#eef4f0)}
-.tf-icon{width:26px;height:26px;border:1.5px solid #c6d4cb;border-radius:7px;background:radial-gradient(circle at 8px 8px,#c6d4cb 2.2px,transparent 2.6px)}
-.img-broken .thumb-fallback{display:flex}
-.img-broken img{visibility:hidden}
-.img-broken{background:#eef4f0}
-.rrow.img-broken img{visibility:hidden}
-  .fresh{background:#e6f4eb;color:#0b6b45;font-weight:800;font-size:10px;padding:2px 6px;border-radius:8px;white-space:nowrap}
-  .lowlab{background:#e6f4eb;color:#0b6b45;padding:1px 7px;border-radius:8px;font-weight:800}
-  .catgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 18px}
-  .catgrid a{display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 4px 10px;font-size:12px;font-weight:700;color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}
-  .catgrid a:hover{transform:translateY(-2px);border-color:var(--green);color:var(--accent)}
-  .catgrid a small{font-size:10px;font-weight:500;color:var(--muted)}
-  @media(max-width:480px){.catgrid{grid-template-columns:repeat(4,1fr);gap:6px}.catgrid a{padding:9px 2px 8px;font-size:11px}}
-</style>
+<link rel="stylesheet" href="assets/base.css?v=4bf5ab2b">
 </head>
 <body>
 
@@ -547,12 +55,12 @@ nav.cats .catlinks a:first-child::after{content:none}
       <span><b>득템</b><em>DEUKTEM</em></span>
     </a>
 
-    <div class="search">
-      <input id="q" type="search" placeholder="특가 검색 — 예: 식품, 패션" aria-label="특가 검색">
-      <button aria-label="검색">
+    <form class="search" action="search.html" method="get" role="search">
+      <input id="q" name="q" type="search" placeholder="특가 검색 — 예: 식품, 패션" aria-label="특가 검색">
+      <button type="submit" aria-label="통합 검색">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       </button>
-    </div>
+    </form>
 
     <div class="src-chips">
       <span class="lbl">수집</span>
@@ -648,160 +156,62 @@ nav.cats .catlinks a:first-child::after{content:none}
       <div class="suggest"><button type="button" data-suggest="식품">식품 특가 보기</button><button type="button" data-suggest="패션">패션 특가 보기</button><button type="button" data-suggest="뷰티">뷰티 특가 보기</button><button type="button" data-suggest="생활">생활 특가 보기</button><button type="button" data-suggest="여행">여행 특가 보기</button></div>
     </div>
     <div class="grid" id="grid">
-      <article class="card" data-cat="생활" data-price="6590" data-rec="40" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="mall:G마켓">
-        <a class="card-link" href="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4441849180" target="_blank" rel="nofollow sponsored noopener" aria-label="와이 액체세제 2.5L, 4개 (총 10L) 제조사 직접판매">
-          <div class="thumb">
-            <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
-            <img src="https://gdimg.gmarket.co.kr/4441849180/still/600" loading="eager" alt="와이 액체세제 2.5L, 4개 (총 10L) 제조사 직접판매" decoding="async" referrerpolicy="no-referrer">
-            <span class="pbadge other"><i></i>G마켓</span>
-            
-          </div>
-          <div class="cbody">
-            <p class="ctitle">와이 액체세제 2.5L, 4개 (총 10L) 제조사 직접판매</p>
-            <div class="reference-price"><div class="reference-line"><span class="reference-current num">6,590원</span></div><div class="reference-note">관측 최고가 7,560원 대비 970원 하락</div></div>
-            <div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div>
-            <div class="sparkrow"><span class="manualnote">WHY와이 제조사 직접판매 · 기존가 7,560원(12% 할인) · 6,590원은 쿠폰가(쿠폰 받기 필요) · 일반 · 드럼 겸용 · 총 10L · 평점 4.6(상품평 4,535) · 상품문의 52 · 무료배송 한진택배 · 12/22(화) 출발 · 12/23(수) 도착 확률 89% · 원산지 대한민국 · 최대구매수량 1개 · 뽐뿌 조회 358</span><span class="sparklab">직접 확인</span></div>
-          </div>
-        </a>
-        <div class="cardfoot"><a class="deallink" href="deal-f82fbc72e6a5.html">상세·가격이력</a></div>
-        <button class="sharebtn" type="button" aria-label="이 상품 공유"
-          data-share-name="와이 액체세제 2.5L, 4개 (총 10L) 제조사 직접판매" data-share-url="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4441849180"
-          data-share-price="6,590원">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
-        </button>
-      </article>
-      <article class="card" data-cat="생활" data-price="7900" data-rec="31.65" data-drop="0" data-dropamt="0" data-sale="29.9" data-ts="2026-12-18T23:51:13+09:00" data-plat="mall:11번가">
-        <a class="card-link" href="https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&amp;offer=c16a2&amp;url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9445131116%3FtrTypeCd%3DPW24%26trCtgrNo%3D585021%26priceCompare%3Dfalse" target="_blank" rel="nofollow sponsored noopener" aria-label="[11/9 발송]베베숲 휴대용 물티슈 랜덤박스(그린, 프리미어, 센시티브, 라이트, 제로)">
-          <div class="thumb">
-            <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
-            <img src="https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/1/1/1/6/PgaEx/9445131116_241947366.webp" loading="eager" alt="[11/9 발송]베베숲 휴대용 물티슈 랜덤박스(그린, 프리미어, 센시티브, 라이트, 제로)" decoding="async" referrerpolicy="no-referrer">
-            <span class="pbadge other"><i></i>11번가</span>
-            <span class="reference-badge num" title="판매처가 제공한 정가 대비">29.9% 특가</span>
-          </div>
-          <div class="cbody">
-            <p class="ctitle">[11/9 발송]베베숲 휴대용 물티슈 랜덤박스(그린, 프리미어, 센시티브, 라이트, 제로)</p>
-            <div class="reference-price"><div class="reference-line"><span class="reference-current num">7,900원</span><del class="reference-original num" title="판매처 제공 정가">11,280원</del></div><div class="reference-saving num">3,380원 할인</div></div>
-            <div class="meta"><span class="mono" title="12.18 23:51 KST 확인">13시간 전 확인</span></div>
-            <div class="sparkrow"><svg class="sp" viewBox="0 0 96 18" aria-hidden="true"></svg><span class="sparklab" title="지금까지 우리가 관측한 가장 낮은 가격입니다.">7,900원 관측 최저</span></div>
-          </div>
-        </a>
-        <div class="cardfoot"><a class="deallink" href="deal-865671d807f7.html">상세·가격이력</a></div>
-        <button class="sharebtn" type="button" aria-label="이 상품 공유"
-          data-share-name="[11/9 발송]베베숲 휴대용 물티슈 랜덤박스(그린, 프리미어, 센시티브, 라이트, 제로)" data-share-url="https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&amp;offer=c16a2&amp;url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9445131116%3FtrTypeCd%3DPW24%26trCtgrNo%3D585021%26priceCompare%3Dfalse"
-          data-share-price="7,900원">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
-        </button>
-      </article>
-      <article class="card" data-cat="생활" data-price="10890" data-rec="30" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="coupang">
-        <a class="card-link" href="https://link.coupang.com/a/js7v51wuke" target="_blank" rel="nofollow sponsored noopener" aria-label="코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30롤, 1팩">
-          <div class="thumb">
-            <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
-            <img src="https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/9832046468730-bf03a689-14e9-44b1-a27c-eeb3368b3856.jpg" loading="eager" alt="코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30롤, 1팩" decoding="async" referrerpolicy="no-referrer">
-            <span class="pbadge coupang"><i></i>쿠팡</span>
-            
-          </div>
-          <div class="cbody">
-            <p class="ctitle">코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30롤, 1팩</p>
-            <div class="reference-price"><div class="reference-line"><span class="reference-current num">10,890원</span></div><div class="reference-note">관측 최고가 19,900원 대비 9,010원 하락</div></div>
-            <div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span class="ship">로켓배송</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div>
-            <div class="sparkrow"><span class="manualnote">로켓배송 · 3겹 30m 30롤(총 900m) · 라벤더 바닐라 향 · 정가 19,900원</span><span class="sparklab">직접 확인</span></div>
-          </div>
-        </a>
-        <div class="cardfoot"><a class="deallink" href="deal-c150530b0b74.html">상세·가격이력</a></div>
-        <button class="sharebtn" type="button" aria-label="이 상품 공유"
-          data-share-name="코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30롤, 1팩" data-share-url="https://link.coupang.com/a/js7v51wuke"
-          data-share-price="10,890원">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
-        </button>
-      </article>
-      <article class="card" data-cat="생활" data-price="12840" data-rec="30" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="mall:G마켓">
-        <a class="card-link" href="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2923034107" target="_blank" rel="nofollow sponsored noopener" aria-label="위드네이처 소프트 캡형 물티슈, 100매, 20팩">
-          <div class="thumb">
-            <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
-            <img src="https://gdimg.gmarket.co.kr/2923034107/still/600" loading="eager" alt="위드네이처 소프트 캡형 물티슈, 100매, 20팩" decoding="async" referrerpolicy="no-referrer">
-            <span class="pbadge other"><i></i>G마켓</span>
-            
-          </div>
-          <div class="cbody">
-            <p class="ctitle">위드네이처 소프트 캡형 물티슈, 100매, 20팩</p>
-            <div class="reference-price"><div class="reference-line"><span class="reference-current num">12,840원</span></div><div class="reference-note">관측 최고가 14,580원 대비 1,740원 하락</div></div>
-            <div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div>
-            <div class="sparkrow"><span class="manualnote">100매 20팩(2,000매) · 쿠폰 적용가(기존가 14,580원) · 1매당 6.4원 · 딜바고 4곳 비교 중 가장 낮은 편 · 무료배송(롯데택배) · 오늘출발(오후 2시 전) · 12/16 도착 · 국내산(제일참)</span><span class="sparklab">직접 확인</span></div>
-          </div>
-        </a>
-        <div class="cardfoot"><a class="deallink" href="deal-1cfb340a68ac.html">상세·가격이력</a></div>
-        <button class="sharebtn" type="button" aria-label="이 상품 공유"
-          data-share-name="위드네이처 소프트 캡형 물티슈, 100매, 20팩" data-share-url="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2923034107"
-          data-share-price="12,840원">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
-        </button>
-      </article>
-      <article class="card" data-cat="생활" data-price="23900" data-rec="30" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="mall:G마켓">
-        <a class="card-link" href="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2551993406" target="_blank" rel="nofollow sponsored noopener" aria-label="비트 딥클린파워 액체세탁세제 일반·드럼 겸용 용기 4L, 3개">
-          <div class="thumb">
-            <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
-            <img src="https://gdimg.gmarket.co.kr/2551993406/still/600" loading="eager" alt="비트 딥클린파워 액체세탁세제 일반·드럼 겸용 용기 4L, 3개" decoding="async" referrerpolicy="no-referrer">
-            <span class="pbadge other"><i></i>G마켓</span>
-            
-          </div>
-          <div class="cbody">
-            <p class="ctitle">비트 딥클린파워 액체세탁세제 일반·드럼 겸용 용기 4L, 3개</p>
-            <div class="reference-price"><div class="reference-line"><span class="reference-current num">23,900원</span></div><div class="reference-note">관측 최고가 49,810원 대비 25,910원 하락</div></div>
-            <div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div>
-            <div class="sparkrow"><span class="manualnote">4L×3개(총 12L) · G마켓 22% 중복쿠폰 적용가(기존가 49,810원) · 라이온 10% 결제할인 시 21,510원 · 100ml당 199원 · 평점 4.7 상품평 1만507 · 무료배송(1.5만원 이상) · 내일(12/16) 도착보장 · 뽐뿌 조회 207</span><span class="sparklab">직접 확인</span></div>
-          </div>
-        </a>
-        <div class="cardfoot"><a class="deallink" href="deal-094cf0c27c77.html">상세·가격이력</a></div>
-        <button class="sharebtn" type="button" aria-label="이 상품 공유"
-          data-share-name="비트 딥클린파워 액체세탁세제 일반·드럼 겸용 용기 4L, 3개" data-share-url="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2551993406"
-          data-share-price="23,900원">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
-        </button>
-      </article>
-      <article class="card" data-cat="생활" data-price="32680" data-rec="30" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="mall:G마켓">
-        <a class="card-link" href="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921753600" target="_blank" rel="nofollow sponsored noopener" aria-label="송월타올 뱀부얀P 호텔수건 180g, 10장 (색상 5종 택1)">
-          <div class="thumb">
-            <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
-            <img src="https://gdimg.gmarket.co.kr/4921753600/still/600" loading="eager" alt="송월타올 뱀부얀P 호텔수건 180g, 10장 (색상 5종 택1)" decoding="async" referrerpolicy="no-referrer">
-            <span class="pbadge other"><i></i>G마켓</span>
-            
-          </div>
-          <div class="cbody">
-            <p class="ctitle">송월타올 뱀부얀P 호텔수건 180g, 10장 (색상 5종 택1)</p>
-            <div class="reference-price"><div class="reference-line"><span class="reference-current num">32,680원</span></div><div class="reference-note">관측 최고가 46,670원 대비 13,990원 하락</div></div>
-            <div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div>
-            <div class="sparkrow"><span class="manualnote">뱀부얀 100% 180g 호텔수건 10장(옵션 06, 파랑 · 회색 · 아이보리 · 갈색 · 진밤색 5색) · 기존가 46,670원(30% 할인) · 쿠폰 적용가 32,680원 · 평점 4.6(상품평 19) · 송월갤러리 판매 · 무료배송 롯데택배 · 오늘출발(오후 4시 전 주문 시) · 12/19 도착 94% · 원산지 경남 양산 · 뽐뿌 조회 3,309</span><span class="sparklab">직접 확인</span></div>
-          </div>
-        </a>
-        <div class="cardfoot"><a class="deallink" href="deal-b51d3419cb89.html">상세·가격이력</a></div>
-        <button class="sharebtn" type="button" aria-label="이 상품 공유"
-          data-share-name="송월타올 뱀부얀P 호텔수건 180g, 10장 (색상 5종 택1)" data-share-url="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921753600"
-          data-share-price="32,680원">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
-        </button>
-      </article>
-      <article class="card" data-cat="생활" data-price="0" data-rec="-1" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="coupang">
-        <a class="card-link" href="https://link.coupang.com/a/jpzHMZw6cC/?style=kakao_existing_ui" target="_blank" rel="nofollow sponsored noopener" aria-label="블루나 본 퓨어 저자극 물티슈 캡형">
-          <div class="thumb img-broken">
-            <span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>
-            
-            <span class="pbadge coupang"><i></i>쿠팡</span>
-            
-          </div>
-          <div class="cbody">
-            <p class="ctitle">블루나 본 퓨어 저자극 물티슈 캡형</p>
-            <div class="deal-pricing"><div class="deal-missing">가격은 판매처에서 확인</div></div>
-            <div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span class="ship">로켓배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div>
-            <div class="sparkrow"><span class="manualnote">저자극 물티슈</span><span class="sparklab">직접 확인</span></div>
-          </div>
-        </a>
-        <div class="cardfoot"><a class="deallink" href="deal-c867373696ea.html">상세·가격이력</a></div>
-        <button class="sharebtn" type="button" aria-label="이 상품 공유"
-          data-share-name="블루나 본 퓨어 저자극 물티슈 캡형" data-share-url="https://link.coupang.com/a/jpzHMZw6cC/?style=kakao_existing_ui"
-          data-share-price="가격은 판매처에서 확인">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg>
-        </button>
-      </article>
+<article class="card" data-cat="생활" data-price="6590" data-rec="40" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="mall:G마켓">
+<a class="card-link" href="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4441849180" target="_blank" rel="nofollow sponsored noopener" aria-label="와이 액체세제 2.5L, 4개 (총 10L) 제조사 직접판매">
+<div class="thumb"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span><img src="https://gdimg.gmarket.co.kr/4441849180/still/600" loading="eager" alt="와이 액체세제 2.5L, 4개 (총 10L) 제조사 직접판매" decoding="async" referrerpolicy="no-referrer" onerror="var b=this.closest('.thumb,.fimg,.rrow');if(b)b.classList.add('img-broken')"><span class="pbadge other"><i></i>G마켓</span></div>
+<div class="cbody"><p class="ctitle">와이 액체세제 2.5L, 4개 (총 10L) 제조사 직접판매</p><div class="reference-price"><div class="reference-line"><span class="reference-current num">6,590원</span></div><div class="reference-note">관측 최고가 7,560원 대비 970원 하락</div></div><div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div><div class="sparkrow"><span class="manualnote">WHY와이 제조사 직접판매 · 기존가 7,560원(12% 할인) · 6,590원은 쿠폰가(쿠폰 받기 필요) · 일반 · 드럼 겸용 · 총 10L · 평점 4.6(상품평 4,535) · 상품문의 52 · 무료배송 한진택배 · 12/22(화) 출발 · 12/23(수) 도착 확률 89% · 원산지 대한민국 · 최대구매수량 1개 · 뽐뿌 조회 358</span><span class="sparklab">직접 확인</span></div></div>
+</a>
+<div class="cardfoot"><a class="deallink" href="deal-f82fbc72e6a5.html">상세·가격이력</a></div>
+<button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="와이 액체세제 2.5L, 4개 (총 10L) 제조사 직접판매" data-share-url="https://deuk-tem.co.kr/deal-f82fbc72e6a5.html?utm_source=deuktem&amp;utm_medium=share" data-share-price="6,590원"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
+</article>
+<article class="card" data-cat="생활" data-price="7900" data-rec="31.65" data-drop="0" data-dropamt="0" data-sale="29.9" data-ts="2026-12-18T23:51:13+09:00" data-plat="mall:11번가">
+<a class="card-link" href="https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&amp;offer=c16a2&amp;url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9445131116%3FtrTypeCd%3DPW24%26trCtgrNo%3D585021%26priceCompare%3Dfalse" target="_blank" rel="nofollow sponsored noopener" aria-label="[11/9 발송]베베숲 휴대용 물티슈 랜덤박스(그린, 프리미어, 센시티브, 라이트, 제로)">
+<div class="thumb"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span><img src="https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/3/1/1/1/6/PgaEx/9445131116_241947366.webp" loading="eager" alt="[11/9 발송]베베숲 휴대용 물티슈 랜덤박스(그린, 프리미어, 센시티브, 라이트, 제로)" decoding="async" referrerpolicy="no-referrer" onerror="var b=this.closest('.thumb,.fimg,.rrow');if(b)b.classList.add('img-broken')"><span class="pbadge other"><i></i>11번가</span><span class="reference-badge num" title="판매처가 제공한 정가 대비">29.9% 특가</span></div>
+<div class="cbody"><p class="ctitle">[11/9 발송]베베숲 휴대용 물티슈 랜덤박스(그린, 프리미어, 센시티브, 라이트, 제로)</p><div class="reference-price"><div class="reference-line"><span class="reference-current num">7,900원</span><del class="reference-original num" title="판매처 제공 정가">11,280원</del></div><div class="reference-saving num">3,380원 할인</div></div><div class="meta"><span class="mono" title="12.18 23:51 KST 확인">13시간 전 확인</span></div><div class="sparkrow"><svg class="sp" viewBox="0 0 96 18" aria-hidden="true"></svg><span class="sparklab" title="지금까지 우리가 관측한 가장 낮은 가격입니다.">7,900원 관측 최저</span></div></div>
+</a>
+<div class="cardfoot"><a class="deallink" href="deal-865671d807f7.html">상세·가격이력</a></div>
+<button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="[11/9 발송]베베숲 휴대용 물티슈 랜덤박스(그린, 프리미어, 센시티브, 라이트, 제로)" data-share-url="https://deuk-tem.co.kr/deal-865671d807f7.html?utm_source=deuktem&amp;utm_medium=share" data-share-price="7,900원"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
+</article>
+<article class="card" data-cat="생활" data-price="10890" data-rec="30" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="coupang">
+<a class="card-link" href="https://link.coupang.com/a/js7v51wuke" target="_blank" rel="nofollow sponsored noopener" aria-label="코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30롤, 1팩">
+<div class="thumb"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span><img src="https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/9832046468730-bf03a689-14e9-44b1-a27c-eeb3368b3856.jpg" loading="eager" alt="코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30롤, 1팩" decoding="async" referrerpolicy="no-referrer" onerror="var b=this.closest('.thumb,.fimg,.rrow');if(b)b.classList.add('img-broken')"><span class="pbadge coupang"><i></i>쿠팡</span></div>
+<div class="cbody"><p class="ctitle">코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30롤, 1팩</p><div class="reference-price"><div class="reference-line"><span class="reference-current num">10,890원</span></div><div class="reference-note">관측 최고가 19,900원 대비 9,010원 하락</div></div><div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span class="ship">로켓배송</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div><div class="sparkrow"><span class="manualnote">로켓배송 · 3겹 30m 30롤(총 900m) · 라벤더 바닐라 향 · 정가 19,900원</span><span class="sparklab">직접 확인</span></div></div>
+</a>
+<div class="cardfoot"><a class="deallink" href="deal-c150530b0b74.html">상세·가격이력</a></div>
+<button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30롤, 1팩" data-share-url="https://deuk-tem.co.kr/deal-c150530b0b74.html?utm_source=deuktem&amp;utm_medium=share" data-share-price="10,890원"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
+</article>
+<article class="card" data-cat="생활" data-price="12840" data-rec="30" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="mall:G마켓">
+<a class="card-link" href="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2923034107" target="_blank" rel="nofollow sponsored noopener" aria-label="위드네이처 소프트 캡형 물티슈, 100매, 20팩">
+<div class="thumb"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span><img src="https://gdimg.gmarket.co.kr/2923034107/still/600" loading="eager" alt="위드네이처 소프트 캡형 물티슈, 100매, 20팩" decoding="async" referrerpolicy="no-referrer" onerror="var b=this.closest('.thumb,.fimg,.rrow');if(b)b.classList.add('img-broken')"><span class="pbadge other"><i></i>G마켓</span></div>
+<div class="cbody"><p class="ctitle">위드네이처 소프트 캡형 물티슈, 100매, 20팩</p><div class="reference-price"><div class="reference-line"><span class="reference-current num">12,840원</span></div><div class="reference-note">관측 최고가 14,580원 대비 1,740원 하락</div></div><div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div><div class="sparkrow"><span class="manualnote">100매 20팩(2,000매) · 쿠폰 적용가(기존가 14,580원) · 1매당 6.4원 · 딜바고 4곳 비교 중 가장 낮은 편 · 무료배송(롯데택배) · 오늘출발(오후 2시 전) · 12/16 도착 · 국내산(제일참)</span><span class="sparklab">직접 확인</span></div></div>
+</a>
+<div class="cardfoot"><a class="deallink" href="deal-1cfb340a68ac.html">상세·가격이력</a></div>
+<button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="위드네이처 소프트 캡형 물티슈, 100매, 20팩" data-share-url="https://deuk-tem.co.kr/deal-1cfb340a68ac.html?utm_source=deuktem&amp;utm_medium=share" data-share-price="12,840원"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
+</article>
+<article class="card" data-cat="생활" data-price="23900" data-rec="30" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="mall:G마켓">
+<a class="card-link" href="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2551993406" target="_blank" rel="nofollow sponsored noopener" aria-label="비트 딥클린파워 액체세탁세제 일반·드럼 겸용 용기 4L, 3개">
+<div class="thumb"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span><img src="https://gdimg.gmarket.co.kr/2551993406/still/600" loading="eager" alt="비트 딥클린파워 액체세탁세제 일반·드럼 겸용 용기 4L, 3개" decoding="async" referrerpolicy="no-referrer" onerror="var b=this.closest('.thumb,.fimg,.rrow');if(b)b.classList.add('img-broken')"><span class="pbadge other"><i></i>G마켓</span></div>
+<div class="cbody"><p class="ctitle">비트 딥클린파워 액체세탁세제 일반·드럼 겸용 용기 4L, 3개</p><div class="reference-price"><div class="reference-line"><span class="reference-current num">23,900원</span></div><div class="reference-note">관측 최고가 49,810원 대비 25,910원 하락</div></div><div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div><div class="sparkrow"><span class="manualnote">4L×3개(총 12L) · G마켓 22% 중복쿠폰 적용가(기존가 49,810원) · 라이온 10% 결제할인 시 21,510원 · 100ml당 199원 · 평점 4.7 상품평 1만507 · 무료배송(1.5만원 이상) · 내일(12/16) 도착보장 · 뽐뿌 조회 207</span><span class="sparklab">직접 확인</span></div></div>
+</a>
+<div class="cardfoot"><a class="deallink" href="deal-094cf0c27c77.html">상세·가격이력</a></div>
+<button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="비트 딥클린파워 액체세탁세제 일반·드럼 겸용 용기 4L, 3개" data-share-url="https://deuk-tem.co.kr/deal-094cf0c27c77.html?utm_source=deuktem&amp;utm_medium=share" data-share-price="23,900원"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
+</article>
+<article class="card" data-cat="생활" data-price="32680" data-rec="30" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="mall:G마켓">
+<a class="card-link" href="https://linkmoa.kr/click.php?m=gmarket&amp;a=A100711437&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921753600" target="_blank" rel="nofollow sponsored noopener" aria-label="송월타올 뱀부얀P 호텔수건 180g, 10장 (색상 5종 택1)">
+<div class="thumb"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span><img src="https://gdimg.gmarket.co.kr/4921753600/still/600" loading="eager" alt="송월타올 뱀부얀P 호텔수건 180g, 10장 (색상 5종 택1)" decoding="async" referrerpolicy="no-referrer" onerror="var b=this.closest('.thumb,.fimg,.rrow');if(b)b.classList.add('img-broken')"><span class="pbadge other"><i></i>G마켓</span></div>
+<div class="cbody"><p class="ctitle">송월타올 뱀부얀P 호텔수건 180g, 10장 (색상 5종 택1)</p><div class="reference-price"><div class="reference-line"><span class="reference-current num">32,680원</span></div><div class="reference-note">관측 최고가 46,670원 대비 13,990원 하락</div></div><div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span>무료배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div><div class="sparkrow"><span class="manualnote">뱀부얀 100% 180g 호텔수건 10장(옵션 06, 파랑 · 회색 · 아이보리 · 갈색 · 진밤색 5색) · 기존가 46,670원(30% 할인) · 쿠폰 적용가 32,680원 · 평점 4.6(상품평 19) · 송월갤러리 판매 · 무료배송 롯데택배 · 오늘출발(오후 4시 전 주문 시) · 12/19 도착 94% · 원산지 경남 양산 · 뽐뿌 조회 3,309</span><span class="sparklab">직접 확인</span></div></div>
+</a>
+<div class="cardfoot"><a class="deallink" href="deal-b51d3419cb89.html">상세·가격이력</a></div>
+<button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="송월타올 뱀부얀P 호텔수건 180g, 10장 (색상 5종 택1)" data-share-url="https://deuk-tem.co.kr/deal-b51d3419cb89.html?utm_source=deuktem&amp;utm_medium=share" data-share-price="32,680원"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
+</article>
+<article class="card" data-cat="생활" data-price="0" data-rec="-1" data-drop="0" data-dropamt="0" data-sale="0" data-ts="2026-12-19T13:12:37+09:00" data-plat="coupang">
+<a class="card-link" href="https://link.coupang.com/a/jpzHMZw6cC/?style=kakao_existing_ui" target="_blank" rel="nofollow sponsored noopener" aria-label="블루나 본 퓨어 저자극 물티슈 캡형">
+<div class="thumb img-broken"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span><span class="pbadge coupang"><i></i>쿠팡</span></div>
+<div class="cbody"><p class="ctitle">블루나 본 퓨어 저자극 물티슈 캡형</p><div class="deal-pricing"><div class="deal-missing">가격은 판매처에서 확인</div></div><div class="meta"><span class="fresh">오늘 업데이트</span><span class="sepdot"></span><span class="ship">로켓배송</span><span class="sepdot"></span><span class="mono" title="12.19 13:12 KST 확인">방금 확인</span></div><div class="sparkrow"><span class="manualnote">저자극 물티슈</span><span class="sparklab">직접 확인</span></div></div>
+</a>
+<div class="cardfoot"><a class="deallink" href="deal-c867373696ea.html">상세·가격이력</a></div>
+<button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="블루나 본 퓨어 저자극 물티슈 캡형" data-share-url="https://deuk-tem.co.kr/deal-c867373696ea.html?utm_source=deuktem&amp;utm_medium=share" data-share-price="가격은 판매처에서 확인"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
+</article>
     </div>
   </section>
 
@@ -859,7 +269,8 @@ nav.cats .catlinks a:first-child::after{content:none}
         <div class="logo" style="margin-bottom:14px"><span class="mark"></span><span><b>득템</b><em>DEUKTEM</em></span></div>
         <p>여러 쇼핑몰 제일 싼 것만<br>가격은 각 플랫폼에서 실시간으로 확인하세요.</p>
       </div>
-      <div class="fcol"><h5>특가</h5><a href="/">전체 특가</a><a href="#how">수집 방식</a><a href="guide.html">쇼핑 가이드</a><div class="catnav"><a href="cat-식품.html">식품 핫딜</a><a href="cat-패션.html">패션 핫딜</a><a href="cat-뷰티.html">뷰티 핫딜</a><a href="cat-생활.html">생활 핫딜</a><a href="cat-여행.html">여행 핫딜</a><a href="cat-기타.html">기타 핫딜</a></div></div>
+      <div class="fcol"><h5>특가</h5><a href="/">전체 특가</a><a href="today.html">오늘의 핫딜</a><a href="coupang-goldbox.html">쿠팡 골드박스</a><a href="search.html">통합 검색</a><a href="guides.html">질문별 쇼핑 가이드</a><a href="guide.html">쇼핑 가이드</a><div class="catnav"><a href="cat-식품.html">식품 핫딜</a><a href="cat-패션.html">패션 핫딜</a><a href="cat-뷰티.html">뷰티 핫딜</a><a href="cat-생활.html">생활 핫딜</a><a href="cat-여행.html">여행 핫딜</a><a href="cat-기타.html">기타 핫딜</a></div></div>
+      <div class="fcol"><h5>품목별 특가</h5><a href="keyword-water.html">생수 특가</a><a href="keyword-tissue.html">물티슈·화장지</a><a href="keyword-egg.html">계란·식품</a><a href="keyword-ramen.html">라면·간편식</a><a href="keyword-coffee.html">커피·음료</a><a href="keyword-snack.html">간식·과자</a></div>
       <div class="fcol"><h5>안내</h5><a href="#how">제휴 안내</a><a href="mailto:k.doowon@gmail.com?subject=%EA%B0%80%EA%B2%A9%20%EC%98%A4%EB%A5%98%20%EC%8B%A0%EA%B3%A0">가격 오류 신고</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a></div>
       <div class="fcol"><h5>고지</h5><a href="#how">광고 표시 정책</a><a href="privacy.html#cookie">쿠키·통계 안내</a><a href="mailto:k.doowon@gmail.com">문의하기</a></div>
     </div>
@@ -873,276 +284,9 @@ nav.cats .catlinks a:first-child::after{content:none}
 </footer>
 
 <script type="application/json" id="deuktem-data">{"count": 7, "generated_at": "2026-12-19T13:12:37+09:00"}</script>
-<script>
-(function(){
-  "use strict";
-  var grid = document.getElementById("grid");
-  var cards = [].slice.call(grid.querySelectorAll(".card"));
-  var countEl = document.getElementById("dealCount");
-  var totalEl = document.getElementById("dealTotal");
-  var state = {filter:"all", plat:"all", sort:"rec", q:"", prange:"all"};
 
-  // 화면 약 900px 전부터 미리 불러오기
-  function loadImage(img){
-    if(!img.dataset.src) return;
-    img.loading = "eager";
-    img.src = img.dataset.src;
-    delete img.dataset.src;
-    if(imageObserver) imageObserver.unobserve(img);
-  }
-  var imageObserver = 'IntersectionObserver' in window ? new IntersectionObserver(function(entries){
-    entries.forEach(function(entry){ if(entry.isIntersecting) loadImage(entry.target); });
-  }, {rootMargin:"900px 0px", threshold:0}) : null;
-  var deferredImages = [].slice.call(document.querySelectorAll('img[data-src]'));
-  deferredImages.forEach(function(img){ if(imageObserver) imageObserver.observe(img); else loadImage(img); });
 
-  // 이미지 로드 실패 시 안내 표시 (카드가 빈칸으로 남지 않게)
-  // 주의: 아직 화면 밖이라 data-src 만 가진 이미지는 실패가 아니다.
-  function markBroken(img){
-    if(!img.src || img.dataset.src) return;
-    var box = img.closest(".thumb, .fimg, .rrow");
-    if(box) box.classList.add("img-broken");
-  }
-  document.addEventListener("error", function(e){
-    var t = e.target;
-    if(t && t.tagName === "IMG") markBroken(t);
-  }, true);
-  document.addEventListener("load", function(e){
-    var t = e.target;
-    if(!t || t.tagName !== "IMG") return;
-    var box = t.closest(".img-broken");
-    if(box && t.naturalWidth > 0){ box.classList.remove("img-broken"); t.removeAttribute("aria-hidden"); }
-  }, true);
-  function sweepBroken(){
-    [].slice.call(document.querySelectorAll("img")).forEach(function(img){
-      if(img.dataset.src || !img.src) return;
-      if(img.complete && img.naturalWidth === 0) markBroken(img);
-    });
-  }
-  window.addEventListener("load", sweepBroken);
-  function prioritizeVisible(){
-    var visible = cards.filter(function(card){ return card.style.display !== "none"; });
-    [].slice.call(grid.querySelectorAll('.card')).filter(function(card){return card.style.display !== "none";}).slice(0,8).forEach(function(card){
-      card.querySelectorAll('img[data-src]').forEach(loadImage);
-    });
-    visible.forEach(function(card){card.querySelectorAll('img[data-src]').forEach(function(img){
-      var rect=img.getBoundingClientRect();
-      if(rect.top < window.innerHeight+900 && rect.bottom > -900) loadImage(img);
-    });});
-  }
-
-  // 상단 카테고리 링크는 서버에서 실제 cat-*.html 로 렌더링한다(크롤 경로 확보).
-
-  var noResult = document.getElementById("noResult");
-  var ranksSec = document.getElementById("ranks");
-  // TOP 3 섹션에 오른 상품은 data-top3="1" 로 표시되어 기본 목록에서 빠진다.
-  // 기본 화면(검색·필터 없음)에서는 TOP 3 섹션에 오른 상품을 본 목록에서 빼서
-  // 같은 상품이 두 번 보이지 않게 한다. 검색·필터를 걸면 TOP 3 섹션을 숨기고
-  // 해당 상품도 조건에 맞으면 목록에 다시 보여준다.
-  function isDefaultView(){
-    // '가격 하락순' 정렬은 실제로 내려간 상품을 보려고 누르는 것이다. 이때 TOP 3 섹션에
-    // 오른 상품까지 목록에서 빼면 정작 내려간 상품이 전부 가려지고 하락 0원인
-    // 상품만 남는다 → '가격 하락순' 정렬에서는 TOP 3 중복 제거를 하지 않는다(섹션은 숨김).
-    return state.filter === "all" && state.plat === "all" && state.prange === "all" && !state.q
-      && state.sort !== "drop";
-  }
-  function apply(){
-    var shown = 0;
-    var plain = isDefaultView();
-    cards.forEach(function(c){
-      var okCat = state.filter === "all" || c.dataset.cat === state.filter;
-      var okPlat = state.plat === "all" || c.dataset.plat === state.plat;
-      var okPrice = state.prange === "all" || (function(){
-        var t = state.prange.split("-"), mn = +t[0], mx = +t[1], v = +c.dataset.price || 0;
-        // 가격 미상(빈값·0) 상품은 어떤 가격대에도 넣지 않는다 (호텔이 '1만원 이하'에 뜨던 버그)
-        if (!(v > 0)) return false;
-        return v >= mn && (mx === 0 || v < mx);
-      })();
-      var okQ = !state.q || (c.querySelector(".ctitle").textContent + " " + (c.dataset.cat||"")).toLowerCase().indexOf(state.q) > -1;
-      var show = okCat && okPlat && okQ && okPrice && !(plain && c.dataset.top3 === "1");
-      c.style.display = show ? "" : "none";
-      if(show) shown++;
-    });
-    var key = state.sort;
-    var sorted = cards.slice().sort(function(a,b){
-      if(key === "price") return ((+a.dataset.price) || Infinity) - ((+b.dataset.price) || Infinity);
-      if(key === "ts") return (b.dataset.ts||"").localeCompare(a.dataset.ts||"");
-      if(key === "rec"){
-        // data-rec 은 서버(build.py rec_score)가 계산한 추천 점수다. 점수가 같으면
-        // 서버와 같은 문턱으로 관측 하락분 → 낮은 가격 → 최근 수집 순을 본다.
-        var dr = (parseFloat(b.dataset.rec)||0) - (parseFloat(a.dataset.rec)||0);
-        if(dr) return dr;
-        var dda = (parseFloat(b.dataset.dropamt)||0) - (parseFloat(a.dataset.dropamt)||0);
-        if(dda) return dda;
-        return ((+a.dataset.price) || Infinity) - ((+b.dataset.price) || Infinity);
-      }
-      // data-drop 은 우리가 관측한 최고가 대비 실제 하락률이다(정가 대비 할인율과 별개, 가격이 오른 상품은 0).
-      var dd = (parseFloat(b.dataset.drop)||0) - (parseFloat(a.dataset.drop)||0);
-      if(dd) return dd;
-      return (parseFloat(b.dataset.dropamt)||0) - (parseFloat(a.dataset.dropamt)||0) || ((+a.dataset.price) || Infinity) - ((+b.dataset.price) || Infinity);
-    });
-    sorted.forEach(function(c){ grid.appendChild(c); });
-    // 건수는 '아래 목록에 실제로 보이는 카드 수'와 맞춘다. TOP 3 섹션까지 합친 전체 수는
-    // 따로 보여준다(기본 화면에서만) — 예전에는 합계를 목록 건수 자리에 넣어 숫자가 어긋났다.
-    countEl.textContent = shown + "건";
-    if(totalEl){
-      totalEl.hidden = !plain || cards.length === shown;
-      totalEl.textContent = " · 전체 " + cards.length + "건";
-    }
-    if(ranksSec) ranksSec.style.display = plain ? "" : "none";
-    if(noResult){ noResult.hidden = shown !== 0; grid.style.display = shown === 0 ? "none" : ""; }
-    prioritizeVisible();
-    syncUrl();
-  }
-
-  document.querySelectorAll("#catFilters button").forEach(function(b){
-    b.addEventListener("click", function(){
-      document.querySelectorAll("#catFilters button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
-      b.setAttribute("aria-pressed","true");
-      state.filter = b.dataset.filter; apply();
-    });
-  });
-  document.querySelectorAll("#platFilters button").forEach(function(b){
-    b.addEventListener("click", function(){
-      document.querySelectorAll("#platFilters button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
-      b.setAttribute("aria-pressed","true");
-      state.plat = b.dataset.plat; apply();
-    });
-  });
-  document.querySelectorAll("#priceFilters button").forEach(function(b){
-    b.addEventListener("click", function(){
-      document.querySelectorAll("#priceFilters button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
-      b.setAttribute("aria-pressed","true");
-      state.prange = b.dataset.prange; apply();
-    });
-  });
-  document.querySelectorAll(".sortbox button").forEach(function(b){
-    b.addEventListener("click", function(){
-      document.querySelectorAll(".sortbox button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
-      b.setAttribute("aria-pressed","true");
-      state.sort = b.dataset.sort; apply();
-    });
-  });
-  document.getElementById("q").addEventListener("input", function(e){
-    state.q = e.target.value.trim().toLowerCase(); apply();
-  });
-
-  // ---- 상품 공유 (모바일 공유 시트, 없으면 링크 복사) ----
-  if(navigator.share) document.documentElement.classList.add("share-on");
-  grid.addEventListener("click", function(e){
-    var btn = e.target.closest(".sharebtn");
-    if(!btn) return;
-    e.preventDefault(); e.stopPropagation();
-    var name = btn.dataset.shareName || "득템 특가";
-    var url = btn.dataset.shareUrl || location.href;
-    var text = (btn.dataset.sharePrice ? btn.dataset.sharePrice + " · " : "") + name;
-    if(navigator.share){
-      navigator.share({title:name, text:text, url:url}).catch(function(){});
-      return;
-    }
-    var done = function(){ btn.setAttribute("aria-label","링크를 복사했습니다"); };
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(url).then(done, function(){ window.prompt("링크를 복사하세요", url); });
-    }else{ window.prompt("링크를 복사하세요", url); }
-  });
-
-  // ---- 필터·정렬 상태를 주소에 반영 (?cat=식품&plat=mall:11번가&sort=price&q=물티슈) ----
-  // 우리가 다루지 않는 파라미터(utm_* 등)는 그대로 둔다.
-  var URL_KEYS = ["cat", "plat", "sort", "price", "q"];
-  function syncUrl(){
-    if(!history.replaceState) return;
-    var p = new URLSearchParams(location.search);
-    URL_KEYS.forEach(function(k){ p.delete(k); });
-    if(state.filter !== "all") p.set("cat", state.filter);
-    if(state.plat !== "all") p.set("plat", state.plat);
-    if(state.sort !== "rec") p.set("sort", state.sort);
-    if(state.prange !== "all") p.set("price", state.prange);
-    if(state.q) p.set("q", state.q);
-    var qs = p.toString();
-    history.replaceState(null, "", (qs ? "?" + qs : location.pathname) + (location.hash || ""));
-  }
-  // 주소의 값을 상태에 먼저 채운다. 버튼을 click() 하지 않는다 —
-  // 클릭은 apply() 를 불러 syncUrl() 이 아직 읽지 않은 주소를 지워 버린다.
-  function readUrl(){
-    var p = new URLSearchParams(location.search);
-    var keyOf = {cat: "filter", plat: "plat", sort: "sort", price: "prange"};
-    var pick = function(sel, attr, key){
-      var val = p.get(key);
-      if(!val) return;
-      var b = document.querySelector(sel + '[' + attr + '="' + CSS.escape(val) + '"]');
-      if(!b) return;
-      document.querySelectorAll(sel).forEach(function(x){ x.setAttribute("aria-pressed", "false"); });
-      b.setAttribute("aria-pressed", "true");
-      state[keyOf[key]] = val;
-    };
-    pick("#catFilters button", "data-filter", "cat");
-    pick("#platFilters button", "data-plat", "plat");
-    pick(".sortbox button", "data-sort", "sort");
-    pick("#priceFilters button", "data-prange", "price");
-    var q = (p.get("q") || "").trim();
-    if(q){ var inp = document.getElementById("q"); inp.value = q; state.q = q.toLowerCase(); }
-  }
-  document.addEventListener("click", function(e){
-    // 검색 0건 안내의 추천 키워드 → 검색어로 넣고 다시 걸러 보여준다
-    var s = e.target.closest("[data-suggest]");
-    if(!s) return;
-    var inp = document.getElementById("q");
-    inp.value = s.dataset.suggest;
-    state.q = s.dataset.suggest.toLowerCase();
-    apply();
-    document.getElementById("deals").scrollIntoView({behavior:"smooth", block:"start"});
-  });
-
-  // 시계는 더 이상 돌리지 않는다 — 화면의 시각은 실제 수집 시각(빌드 시각) 고정값이다.
-  // 주소를 먼저 읽고 한 번만 적용한다. (예전에는 apply() 가 먼저 돌면서
-  // syncUrl() 이 쿼리스트링을 지워 ?q=·?price= 로 들어온 값이 사라졌다)
-  readUrl();
-  apply();
-})();
-</script>
-<script>
-  (function(){
-    var s=document.getElementById('partners'); if(!s) return;
-    var b=document.getElementById('lpMore');
-    if(b) b.addEventListener('click',function(){
-      var open=s.classList.toggle('open');
-      b.innerHTML = open ? '제휴몰 접기 ▲' : '전체 제휴몰 펼치기 ▼';
-    });
-  })();
-</script>
+<script src="assets/site.js?v=4bf5ab2b" defer></script>
 </body>
-<script>
-  // ---- 방문자 카드: 라이브 카운터 동기화 ----
-  (function(){
-    var $t=document.getElementById('vToday'),$m=document.getElementById('vMonth'),$to=document.getElementById('vTotal');
-    function fmt(n){return n.toLocaleString('ko-KR')}
-    function set(el,v){if(el&&typeof v==='number'&&isFinite(v))el.textContent=fmt(v)}
-    function parseCount(body){
-      var live=null;
-      try{
-        var d=JSON.parse(body),c=null;
-        if(d){ if(typeof d.value!=='undefined')c=d.value; else if(d.data&&typeof d.data.count!=='undefined')c=d.data.count; else if(typeof d.count!=='undefined')c=d.count; }
-        if(typeof c==='number'||typeof c==='string')live=parseInt(c,10);
-      }catch(e){}
-      if(live==null){var m=body.replace(/<[^>]*>/g,' ').match(/\d[\d, ]{2,}/); if(m)live=parseInt(m[0].replace(/[^\d]/g,''),10);}
-      return live;
-    }
-    function use(live,base){
-      if(live==null||!isFinite(live))return;
-      if($to)set($to,live);
-      if($t&&base)set($t,Math.max(0,live-base));
-    }
-    fetch('visitors.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(hist){
-      if(!Array.isArray(hist)||!hist.length)return;
-      var base=hist[hist.length-1].total;
-      var urls=['https://count.getloli.com/get/@deuktem-doowoki1'];
-      (function next(i){
-        if(i>=urls.length)return;
-        fetch(urls[i],{cache:'no-store'}).then(function(r){return r.text()}).then(function(b){
-          var l=parseCount(b); if(l==null)throw 0; use(l,base);
-        }).catch(function(){ next(i+1); });
-      })(0);
-    }).catch(function(){});
-  })();
-</script>
+
 </html>

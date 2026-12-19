@@ -6,6 +6,7 @@
 <title>{{TITLE}}</title>
 <meta name="description" content="{{OG_DESC}}">
 <link rel="canonical" href="{{CANON}}">
+<link rel="alternate" type="application/rss+xml" title="득템 RSS" href="https://deuk-tem.co.kr/rss.xml">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0B4A3B">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -200,12 +201,12 @@ nav.cats .catlinks a:first-child::after{content:none}
       <span><b>{{SITE}}</b><em>DEUKTEM</em></span>
     </a>
 
-    <div class="search">
-      <input id="q" type="search" placeholder="{{SEARCH_PLACEHOLDER}}" aria-label="특가 검색">
-      <button aria-label="검색">
+    <form class="search" action="search.html" method="get" role="search">
+      <input id="q" name="q" type="search" placeholder="{{SEARCH_PLACEHOLDER}}" aria-label="특가 검색">
+      <button type="submit" aria-label="통합 검색">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       </button>
-    </div>
+    </form>
 
     <div class="src-chips">
       <span class="lbl">수집</span>
@@ -374,7 +375,8 @@ nav.cats .catlinks a:first-child::after{content:none}
         <div class="logo" style="margin-bottom:14px"><span class="mark"></span><span><b>{{SITE}}</b><em>DEUKTEM</em></span></div>
         <p>{{TAGLINE}}<br>가격은 각 플랫폼에서 실시간으로 확인하세요.</p>
       </div>
-      <div class="fcol"><h5>특가</h5><a href="/">전체 특가</a><a href="#how">수집 방식</a><a href="guide.html">쇼핑 가이드</a><div class="catnav">{{CAT_NAV}}</div></div>
+      <div class="fcol"><h5>특가</h5><a href="/">전체 특가</a><a href="today.html">오늘의 핫딜</a><a href="coupang-goldbox.html">쿠팡 골드박스</a><a href="search.html">통합 검색</a><a href="guides.html">질문별 쇼핑 가이드</a><a href="guide.html">쇼핑 가이드</a><div class="catnav">{{CAT_NAV}}</div></div>
+      <div class="fcol"><h5>품목별 특가</h5><a href="keyword-water.html">생수 특가</a><a href="keyword-tissue.html">물티슈·화장지</a><a href="keyword-egg.html">계란·식품</a><a href="keyword-ramen.html">라면·간편식</a><a href="keyword-coffee.html">커피·음료</a><a href="keyword-snack.html">간식·과자</a></div>
       <div class="fcol"><h5>안내</h5><a href="#how">제휴 안내</a><a href="mailto:k.doowon@gmail.com?subject=%EA%B0%80%EA%B2%A9%20%EC%98%A4%EB%A5%98%20%EC%8B%A0%EA%B3%A0">가격 오류 신고</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a></div>
       <div class="fcol"><h5>고지</h5><a href="#how">광고 표시 정책</a><a href="privacy.html#cookie">쿠키·통계 안내</a><a href="mailto:k.doowon@gmail.com">문의하기</a></div>
     </div>
@@ -392,6 +394,7 @@ nav.cats .catlinks a:first-child::after{content:none}
 (function(){
   "use strict";
   var grid = document.getElementById("grid");
+  if(!grid) return;
   var cards = [].slice.call(grid.querySelectorAll(".card"));
   var countEl = document.getElementById("dealCount");
   var totalEl = document.getElementById("dealTotal");
