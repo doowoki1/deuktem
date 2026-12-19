@@ -2047,7 +2047,7 @@ def keyword_page(topic: dict, items: list[dict], base: str, at: datetime, site_n
     shown = matched[:12]
     if len(shown) < 6:
         cat = topic.get("cat") or "식품"
-        pool = [i for i in rec_first(items) if (i.get("category") or "기타") == cat] + [i for i in rec_first(items)]
+        pool = [i for i in rec_first(items) if (i.get("category") or "기타") == cat]
         seen = {str(i.get("id")) for i in shown}
         for i in pool:
             if str(i.get("id")) in seen:
