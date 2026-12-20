@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T03:10:25+09:00",
- "generated_at_label": "12.21 03:10",
+ "generated_at": "2026-12-21T03:49:59+09:00",
+ "generated_at_label": "12.21 03:49",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -269,7 +269,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T03:10:25+09:00",
+   "last_seen": "2026-12-21T03:49:59+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -331,7 +331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T03:10:25+09:00",
+   "last_seen": "2026-12-21T03:49:59+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1033,7 +1033,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-21T03:10:25+09:00",
+   "last_seen": "2026-12-21T03:49:59+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -1295,6 +1295,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-1d9d1080500f",
+   "name": "[아임닭] 한입 볼 닭가슴살 떡갈비맛 100g 3팩",
+   "price": 3660,
+   "base_price": 4880,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/4/7/3/2/8/IAGvo/8631147328_244140121_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8631147328%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T03:49:59+09:00",
+   "history": [
+    [
+     "2026-12-21T03:49:59+09:00",
+     3660
+    ]
+   ],
+   "low": 3660,
+   "high": 3660,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-3a885b95db49",
+   "name": "[아임닭] 한입 쫄깃 닭안심 오리지널 100g 3팩",
+   "price": 3660,
+   "base_price": 4880,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/5/3/1/1/8/PzjSP/8380153118_244770492.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8380153118%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T03:49:59+09:00",
+   "history": [
+    [
+     "2026-12-21T03:49:59+09:00",
+     3660
+    ]
+   ],
+   "low": 3660,
+   "high": 3660,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-a16eec1f9bce",
    "name": "[아임닭] 맛있는 저당 닭가슴살 김치 볶음밥 3팩",
    "price": 3900,
@@ -1431,7 +1491,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-21T03:10:25+09:00",
+   "last_seen": "2026-12-21T03:49:59+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1461,7 +1521,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-21T03:10:25+09:00",
+   "last_seen": "2026-12-21T03:49:59+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -2737,7 +2797,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T03:10:25+09:00",
+   "last_seen": "2026-12-21T03:49:59+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2827,7 +2887,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T00:41:04+09:00",
-   "last_seen": "2026-12-21T03:10:25+09:00",
+   "last_seen": "2026-12-21T03:49:59+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
@@ -3016,66 +3076,6 @@
    ],
    "low": 9210,
    "high": 9210,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-42fddfb65945",
-   "name": "리벤스 사선컷팅 테이프크리너 리필 3입x5개(총 15개)",
-   "price": 9440,
-   "base_price": 17370,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/4/1/9/8/5/riJiD/2076841985_244955452_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2076841985%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-20T23:24:13+09:00",
-   "history": [
-    [
-     "2026-12-20T23:24:13+09:00",
-     9440
-    ]
-   ],
-   "low": 9440,
-   "high": 9440,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-90ce8b8cdd00",
-   "name": "김시월 유기농 우리아이 김(유기농 오일소금), 24봉",
-   "price": 9450,
-   "base_price": 15240,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9351127544/B.webp?814936068",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9351127544%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T12:44:20+09:00",
-   "history": [
-    [
-     "2026-12-19T12:44:20+09:00",
-     9450
-    ]
-   ],
-   "low": 9450,
-   "high": 9450,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
