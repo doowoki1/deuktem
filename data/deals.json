@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T22:56:10+09:00",
- "generated_at_label": "12.20 22:56",
+ "generated_at": "2026-12-20T23:24:13+09:00",
+ "generated_at_label": "12.20 23:24",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -197,7 +197,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T22:56:10+09:00",
+   "last_seen": "2026-12-20T23:24:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -259,7 +259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T22:56:10+09:00",
+   "last_seen": "2026-12-20T23:24:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -777,7 +777,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-20T20:58:26+09:00",
+   "last_seen": "2026-12-20T23:24:13+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -941,36 +941,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-6405bf1d9c38",
-   "name": "맥심 TOP 스위트 아메리카노 380ml  SSG.COM",
-   "price": 2880,
-   "base_price": 2880,
-   "image": "https://sitem.ssgcdn.com/00/69/79/item/1000017796900_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000017796900%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T22:56:27+09:00",
-   "last_seen": "2026-12-18T22:56:27+09:00",
-   "history": [
-    [
-     "2026-12-18T22:29:24+09:00",
-     2880
-    ]
-   ],
-   "low": 2880,
-   "high": 2880,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-75ab80b4b04e",
    "name": "[자농의뜨락] 소포장떡 취향대로 골라담기 (송편/한천꿀설기,꿀떡,인절미)",
    "price": 2899,
@@ -1016,8 +986,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-20T22:56:10+09:00",
+   "first_seen": "2026-12-20T23:24:13+09:00",
+   "last_seen": "2026-12-20T23:24:13+09:00",
    "history": [
     [
      "2026-12-20T22:56:10+09:00",
@@ -1026,36 +996,6 @@
    ],
    "low": 2899,
    "high": 2899,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d25cecf07a72",
-   "name": "백설 찹쌀 호떡믹스 400g",
-   "price": 2945,
-   "base_price": 3980,
-   "image": "https://img.cjthemarket.com/images/file/product/20260128/597_208597_1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40125301",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T07:39:54+09:00",
-   "last_seen": "2026-12-18T22:56:27+09:00",
-   "history": [
-    [
-     "2026-12-18T03:48:11+09:00",
-     2945
-    ]
-   ],
-   "low": 2945,
-   "high": 2945,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1205,7 +1145,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-20T22:56:10+09:00",
+   "last_seen": "2026-12-20T23:24:13+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1445,7 +1385,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-20T20:58:26+09:00",
+   "last_seen": "2026-12-20T23:24:13+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1475,7 +1415,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-20T19:59:27+09:00",
+   "last_seen": "2026-12-20T23:24:13+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1819,6 +1759,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-493dad64e04e",
+   "name": "CJ 한섬만두320g  SSG.COM",
+   "price": 6980,
+   "base_price": 6980,
+   "image": "https://sitem.ssgcdn.com/25/76/65/item/1000524657625_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000524657625",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T23:24:13+09:00",
+   "history": [
+    [
+     "2026-12-20T23:24:13+09:00",
+     6980
+    ]
+   ],
+   "low": 6980,
+   "high": 6980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-865d8ec8fcee",
    "name": "26년수확 해남 꿀고구마 베니하루카 3kg 한입  중량/크기별",
    "price": 7500,
@@ -2135,7 +2105,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T16:29:04+09:00",
-   "last_seen": "2026-12-20T16:29:04+09:00",
+   "last_seen": "2026-12-20T23:24:13+09:00",
    "history": [
     [
      "2026-12-20T08:53:59+09:00",
@@ -2271,7 +2241,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T22:56:10+09:00",
+   "last_seen": "2026-12-20T23:24:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2580,6 +2550,36 @@
    ],
    "low": 9200,
    "high": 9200,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-42fddfb65945",
+   "name": "리벤스 사선컷팅 테이프크리너 리필 3입x5개(총 15개)",
+   "price": 9440,
+   "base_price": 17370,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/4/1/9/8/5/riJiD/2076841985_244955452_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2076841985%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T23:24:13+09:00",
+   "history": [
+    [
+     "2026-12-20T23:24:13+09:00",
+     9440
+    ]
+   ],
+   "low": 9440,
+   "high": 9440,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
