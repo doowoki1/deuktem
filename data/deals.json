@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T01:03:43+09:00",
- "generated_at_label": "12.21 01:03",
+ "generated_at": "2026-12-21T01:58:45+09:00",
+ "generated_at_label": "12.21 01:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 4,
-  "avg_drop": 21,
+  "drops": 5,
+  "avg_drop": 18,
   "min_price": 126,
   "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
@@ -15,8 +15,8 @@
   {
    "id": "sdk-01fb1c953aa7",
    "name": "오브맘 피부건강 면역톡톡 장건강 면역력증진 2g x 30포",
-   "price": 532,
-   "base_price": 532,
+   "price": 534,
+   "base_price": 534,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662127",
    "category": "식품",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-20T19:03:12+09:00",
+   "last_seen": "2026-12-21T01:58:45+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -138,11 +138,15 @@
     [
      "2026-12-20T17:46:53+09:00",
      532
+    ],
+    [
+     "2026-12-21T01:58:45+09:00",
+     534
     ]
    ],
    "low": 400,
    "high": 1699,
-   "drop": 1167,
+   "drop": 1165,
    "drop_pct": 69,
    "best_price": false
   },
@@ -181,6 +185,40 @@
    "best_price": true
   },
   {
+   "id": "sdk-a3e8acdaae16",
+   "name": "아이숲 겨울맞이 세일 / 실내복&외출복&긴팔&칠부&수면조끼 + 이월특가",
+   "price": 4890,
+   "base_price": 45000,
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P370126453/2_P370126453_basic_1794297585598.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F369084521%3F_n_m2%3Db_linkprice%26gSeq%3D3500518381%26partnerid%3Db_linkprice%26mt%3D20261118173127",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-21T00:41:04+09:00",
+   "last_seen": "2026-12-21T01:58:45+09:00",
+   "history": [
+    [
+     "2026-12-21T00:13:31+09:00",
+     5140
+    ],
+    [
+     "2026-12-21T01:58:45+09:00",
+     4890
+    ]
+   ],
+   "low": 4890,
+   "high": 5140,
+   "drop": 250,
+   "drop_pct": 5,
+   "best_price": true
+  },
+  {
    "id": "reco-1cfd8902a445",
    "name": "[50% 할인] 일본 eSIM 무제한 데이터｜Softbank / KDDI",
    "price": 644,
@@ -197,7 +235,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T01:03:43+09:00",
+   "last_seen": "2026-12-21T01:58:45+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -259,7 +297,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T01:03:43+09:00",
+   "last_seen": "2026-12-21T01:58:45+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -901,7 +939,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-21T01:03:43+09:00",
+   "last_seen": "2026-12-21T01:58:45+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1433,6 +1471,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-cdb3cfa6563f",
+   "name": "사계절 신생아 아기옷 출산용품 출산선물 배냇저고리&슈트&가운 속싸개 손싸개 배냇 스와들 침받이 손수건",
+   "price": 4890,
+   "base_price": 39000,
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P405318458/2_P405318458_basic_1760496477120.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F392700828",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T01:58:45+09:00",
+   "history": [
+    [
+     "2026-12-21T01:58:45+09:00",
+     4890
+    ]
+   ],
+   "low": 4890,
+   "high": 4890,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-df48ee47065c",
+   "name": "[아임닭] 쉐프메이드2 닭가슴살 허브바베큐 100g 3팩",
+   "price": 4950,
+   "base_price": 6600,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/5/2/6/6/9/pGCMK/8698552669_241355738.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8698552669%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T01:58:45+09:00",
+   "history": [
+    [
+     "2026-12-21T01:58:45+09:00",
+     4950
+    ]
+   ],
+   "low": 4950,
+   "high": 4950,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c858df52d871",
    "name": "햇반컵반 골라담기",
    "price": 4980,
@@ -1509,7 +1607,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T03:48:11+09:00",
-   "last_seen": "2026-12-20T21:52:21+09:00",
+   "last_seen": "2026-12-21T01:58:45+09:00",
    "history": [
     [
      "2026-12-17T23:22:42+09:00",
@@ -1643,31 +1741,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-a3e8acdaae16",
-   "name": "아이숲 겨울맞이 세일 / 실내복&외출복&긴팔&칠부&수면조끼 + 이월특가",
-   "price": 5140,
-   "base_price": 45000,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P370126453/2_P370126453_basic_1794297585598.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F369084521%3F_n_m2%3Db_linkprice%26gSeq%3D3500518381%26partnerid%3Db_linkprice%26mt%3D20261118173127",
-   "category": "기타",
+   "id": "sdk-de829e67754b",
+   "name": "[아임닭] 맛있는 소시지 숯불갈비 100g 4팩",
+   "price": 5250,
+   "base_price": 7000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/2/7/8/7/3/vIMOh/7810627873_244140154_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7810627873%3FtrTypeCd%3D42",
+   "category": "식품",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "2026-12-21T00:41:04+09:00",
-   "last_seen": "2026-12-21T00:41:04+09:00",
+   "first_seen": "",
+   "last_seen": "2026-12-21T01:58:45+09:00",
    "history": [
     [
-     "2026-12-21T00:13:31+09:00",
-     5140
+     "2026-12-21T01:58:45+09:00",
+     5250
     ]
    ],
-   "low": 5140,
-   "high": 5140,
+   "low": 5250,
+   "high": 5250,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1719,7 +1817,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-20T14:39:48+09:00",
+   "last_seen": "2026-12-21T01:58:45+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1899,7 +1997,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T05:38:43+09:00",
-   "last_seen": "2026-12-21T00:41:04+09:00",
+   "last_seen": "2026-12-21T01:58:45+09:00",
    "history": [
     [
      "2026-12-20T00:59:37+09:00",
@@ -2305,7 +2403,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T01:03:43+09:00",
+   "last_seen": "2026-12-21T01:58:45+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2524,36 +2622,6 @@
    ],
    "low": 8900,
    "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4c62745f3885",
-   "name": "[택가 45,000원] 언리미트 LIBERTY TEE (U26BTTS610) 남녀공용",
-   "price": 8940,
-   "base_price": 14900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/7/5/3/7/3/aLfmQ/9261375373_244279745_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9261375373%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-19T01:09:09+09:00",
-   "last_seen": "2026-12-19T01:09:09+09:00",
-   "history": [
-    [
-     "2026-12-19T00:14:55+09:00",
-     8940
-    ]
-   ],
-   "low": 8940,
-   "high": 8940,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -3004,66 +3072,6 @@
    ],
    "low": 9900,
    "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a909700deb5d",
-   "name": "켈로그 프로틴 그래놀라 제로슈거 350g, 2개",
-   "price": 9900,
-   "base_price": 19160,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8276024108/B.webp?731107226",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8276024108",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-20T15:01:47+09:00",
-   "last_seen": "2026-12-20T22:22:00+09:00",
-   "history": [
-    [
-     "2026-12-20T10:49:44+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-27f6dca6c098",
-   "name": "[1+1]소바바 황금홀릭 순살 240g",
-   "price": 9980,
-   "base_price": 19960,
-   "image": "https://img.cjthemarket.com/images/file/product/174/20260331180533787.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40225459%26spclCtgrId%3D%26ctgrId%3D%26plnId%3D700004%26areaNum%3D1",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T17:43:15+09:00",
-   "history": [
-    [
-     "2026-12-19T17:43:15+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
