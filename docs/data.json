@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T14:39:48+09:00",
- "generated_at_label": "12.20 14:39",
+ "generated_at": "2026-12-20T15:01:47+09:00",
+ "generated_at_label": "12.20 15:01",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -193,7 +193,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T14:39:48+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -255,7 +255,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T14:39:48+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -353,7 +353,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T17:11:36+09:00",
-   "last_seen": "2026-12-20T13:44:12+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-19T13:30:11+09:00",
@@ -421,7 +421,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T11:50:32+09:00",
-   "last_seen": "2026-12-20T14:09:11+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-18T04:19:03+09:00",
@@ -877,7 +877,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-20T11:07:51+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -907,7 +907,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-20T11:43:55+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -1395,7 +1395,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-20T11:07:51+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1425,7 +1425,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-20T09:58:12+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1854,36 +1854,6 @@
    ],
    "low": 6580,
    "high": 6580,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4adbd574ea55",
-   "name": "[30%행사]BYC여성팬티/5+5 여성팬티 2박스/최다종류/무형광/똥배커버/위생/노라인/보정/W민망방지/엉뽕/나시속바지/(사)(은)(품)",
-   "price": 7000,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/1/0/1/2/5/yWqiQ/1923410125_244848024_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1923410125%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T14:46:14+09:00",
-   "history": [
-    [
-     "2026-12-18T14:46:14+09:00",
-     7000
-    ]
-   ],
-   "low": 7000,
-   "high": 7000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2341,7 +2311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T14:39:48+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2940,8 +2910,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-20T10:49:44+09:00",
+   "first_seen": "2026-12-20T15:01:47+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-20T10:49:44+09:00",
@@ -3031,7 +3001,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T08:32:46+09:00",
-   "last_seen": "2026-12-20T14:39:48+09:00",
+   "last_seen": "2026-12-20T15:01:47+09:00",
    "history": [
     [
      "2026-12-20T06:57:42+09:00",
@@ -3040,6 +3010,36 @@
    ],
    "low": 9999,
    "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ca9d5c13ac1e",
+   "name": "우리곡물 크리스피 23곡 660g(약 66개입) /후기보장 /건강한 온가족간",
+   "price": 10490,
+   "base_price": 13110,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/9/3/9/2/3/teTWg/8037393923_244956105.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8037393923%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T15:01:47+09:00",
+   "history": [
+    [
+     "2026-12-20T15:01:47+09:00",
+     10490
+    ]
+   ],
+   "low": 10490,
+   "high": 10490,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
