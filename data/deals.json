@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T04:42:08+09:00",
- "generated_at_label": "12.21 04:42",
+ "generated_at": "2026-12-21T05:00:24+09:00",
+ "generated_at_label": "12.21 05:00",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-21T01:58:45+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -201,7 +201,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T00:41:04+09:00",
-   "last_seen": "2026-12-21T04:16:21+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
@@ -269,7 +269,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T04:42:08+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -331,7 +331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T04:42:08+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1445,6 +1445,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-86ea0dec4229",
+   "name": "[아임닭] 맛있는 저당 닭가슴살 감자탕 볶음밥 3팩",
+   "price": 3900,
+   "base_price": 5200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/2/2/6/6/2/ehdWp/7810722662_245225571_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7810722662%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T05:00:24+09:00",
+   "history": [
+    [
+     "2026-12-21T05:00:24+09:00",
+     3900
+    ]
+   ],
+   "low": 3900,
+   "high": 3900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c312abdba29c",
    "name": "국내산 한우 100프로! 반골 2kg",
    "price": 3999,
@@ -1491,7 +1521,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T17:50:24+09:00",
-   "last_seen": "2026-12-21T04:42:08+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-07T00:52:13+09:00",
@@ -1701,7 +1731,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T02:53:54+09:00",
-   "last_seen": "2026-12-21T02:53:54+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-21T00:41:04+09:00",
@@ -1851,7 +1881,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-21T03:10:25+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1881,7 +1911,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T03:48:11+09:00",
-   "last_seen": "2026-12-21T01:58:45+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-17T23:22:42+09:00",
@@ -1941,7 +1971,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-21T04:42:08+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2120,8 +2150,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T02:27:08+09:00",
+   "first_seen": "2026-12-21T05:00:24+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-21T02:27:08+09:00",
@@ -2240,8 +2270,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T04:16:21+09:00",
+   "first_seen": "2026-12-21T05:00:24+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-21T04:16:21+09:00",
@@ -2301,7 +2331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T01:40:58+09:00",
-   "last_seen": "2026-12-20T19:59:27+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-20T00:59:37+09:00",
@@ -2439,7 +2469,7 @@
    "name": "멜로우 30수 TR실내복(3color)",
    "price": 7360,
    "base_price": 40000,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P438082700/2_P438082700_basic_1789450674048.jpg",
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P438082700/2_P438082700_basic_1795412825566.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F438082700",
    "category": "기타",
    "keyword": "",
@@ -2450,11 +2480,41 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T02:27:08+09:00",
+   "first_seen": "2026-12-21T05:00:24+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-21T02:27:08+09:00",
+     7360
+    ]
+   ],
+   "low": 7360,
+   "high": 7360,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-fd002341e5f9",
+   "name": "믹스 30수 후라이스실내복(7color)",
+   "price": 7360,
+   "base_price": 30000,
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P344407651/2_P344407651_basic_1791423165246.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F344407651",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T05:00:24+09:00",
+   "history": [
+    [
+     "2026-12-21T05:00:24+09:00",
      7360
     ]
    ],
@@ -2481,7 +2541,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T05:38:43+09:00",
-   "last_seen": "2026-12-21T04:42:08+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-20T00:59:37+09:00",
@@ -2887,7 +2947,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T04:42:08+09:00",
+   "last_seen": "2026-12-21T05:00:24+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3016,66 +3076,6 @@
    ],
    "low": 8720,
    "high": 8720,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d9adedbe1763",
-   "name": "만두 골라담기",
-   "price": 8780,
-   "base_price": 8780,
-   "image": "https://img.cjthemarket.com/images/file/product/481/20260318111350106.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002735",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T01:11:15+09:00",
-   "last_seen": "2026-12-20T23:52:32+09:00",
-   "history": [
-    [
-     "2026-12-17T22:59:55+09:00",
-     8780
-    ]
-   ],
-   "low": 8780,
-   "high": 8780,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1c534e1d2c37",
-   "name": "국내산 돈소창 쫄깃 탱글 하늘빛 찰순대 1kg, 국내산 돈지방 사용",
-   "price": 8900,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/product/9455128217/B.webp?998579592",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9455128217%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T23:38:05+09:00",
-   "history": [
-    [
-     "2026-12-19T23:38:05+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
