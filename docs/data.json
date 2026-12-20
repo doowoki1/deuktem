@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T16:29:04+09:00",
- "generated_at_label": "12.20 16:29",
+ "generated_at": "2026-12-20T16:53:17+09:00",
+ "generated_at_label": "12.20 16:53",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,7 +8,7 @@
   "rocket": 0,
   "drops": 4,
   "avg_drop": 21,
-  "min_price": 114,
+  "min_price": 120,
   "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
  "items": [
@@ -193,7 +193,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T16:29:04+09:00",
+   "last_seen": "2026-12-20T16:53:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -255,7 +255,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T16:29:04+09:00",
+   "last_seen": "2026-12-20T16:53:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -339,8 +339,8 @@
   {
    "id": "sdk-6edb77df158d",
    "name": "[정성담은] 뼈없는 칼집 돼지왕구이 600g",
-   "price": 114,
-   "base_price": 114,
+   "price": 120,
+   "base_price": 120,
    "image": "http://www.eyoumall.co.kr/shop/img/goods663751.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663751",
    "category": "기타",
@@ -353,7 +353,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T17:11:36+09:00",
-   "last_seen": "2026-12-20T15:01:47+09:00",
+   "last_seen": "2026-12-20T16:53:17+09:00",
    "history": [
     [
      "2026-12-19T13:30:11+09:00",
@@ -366,10 +366,14 @@
     [
      "2026-12-20T13:44:12+09:00",
      114
+    ],
+    [
+     "2026-12-20T16:53:17+09:00",
+     120
     ]
    ],
    "low": 102,
-   "high": 114,
+   "high": 120,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -787,7 +791,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-20T13:13:58+09:00",
+   "last_seen": "2026-12-20T16:53:17+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1095,7 +1099,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-20T04:58:14+09:00",
+   "last_seen": "2026-12-20T16:53:17+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1769,36 +1773,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-81e785661432",
-   "name": "햇반 만능김치볶음밥 400g - SSG.COM",
-   "price": 6580,
-   "base_price": 6580,
-   "image": "https://sitem.ssgcdn.com/66/87/35/item/1000617358766_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000617358766%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-18T16:41:48+09:00",
-   "history": [
-    [
-     "2026-12-18T16:41:48+09:00",
-     6580
-    ]
-   ],
-   "low": 6580,
-   "high": 6580,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-8fce84c061e0",
    "name": "CJ제일제당 햇반 만능계란볶음밥 400g",
    "price": 6580,
@@ -2281,7 +2255,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T16:29:04+09:00",
+   "last_seen": "2026-12-20T16:53:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3040,6 +3014,36 @@
    ],
    "low": 10490,
    "high": 10490,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-28bbb6cb9647",
+   "name": "켈로그 프로틴 그래놀라 다크초코, 450g, 2개",
+   "price": 10900,
+   "base_price": 24900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5853790518/B.jpg?94403999",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5853790518%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T16:53:17+09:00",
+   "history": [
+    [
+     "2026-12-20T16:53:17+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
