@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T17:46:53+09:00",
- "generated_at_label": "12.20 17:46",
+ "generated_at": "2026-12-20T18:09:05+09:00",
+ "generated_at_label": "12.20 18:09",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -197,7 +197,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T17:46:53+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -259,7 +259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T17:46:53+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -859,7 +859,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:03:23+09:00",
-   "last_seen": "2026-12-20T16:29:04+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1227,7 +1227,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-20T11:43:55+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-12-04T16:36:42+09:00",
@@ -1317,7 +1317,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-20T17:02:45+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1451,36 +1451,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-89e4054d5aea",
-   "name": "[그림아이] 가을신상 얼리버드 특 가! /파자마/유아실내복/아동내의/상하복/치즈실내복/등원룩",
-   "price": 4720,
-   "base_price": 5900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/6/9/5/9/1/RkGlJ/7419069591_239134530_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7419069591",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T17:06:30+09:00",
-   "last_seen": "2026-12-18T17:57:32+09:00",
-   "history": [
-    [
-     "2026-12-18T17:02:32+09:00",
-     4720
-    ]
-   ],
-   "low": 4720,
-   "high": 4720,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-c858df52d871",
    "name": "햇반컵반 골라담기",
    "price": 4980,
@@ -1497,7 +1467,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-20T13:13:58+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1617,7 +1587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-20T17:11:33+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2233,7 +2203,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T07:57:25+09:00",
-   "last_seen": "2026-12-20T17:02:45+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-12-20T02:03:08+09:00",
@@ -2263,7 +2233,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T17:46:53+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2863,7 +2833,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T15:01:47+09:00",
-   "last_seen": "2026-12-20T17:46:53+09:00",
+   "last_seen": "2026-12-20T18:09:05+09:00",
    "history": [
     [
      "2026-12-20T10:49:44+09:00",
@@ -3047,6 +3017,36 @@
    "history": [
     [
      "2026-12-20T16:53:17+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-732d10f07785",
+   "name": "코디 기름먹는 UKP 키친타월, 140매, 4롤, 3개",
+   "price": 10900,
+   "base_price": 21900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6905636071/B.webp?119741585",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2Fpa%2F6905636071%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T18:09:05+09:00",
+   "history": [
+    [
+     "2026-12-20T18:09:05+09:00",
      10900
     ]
    ],
