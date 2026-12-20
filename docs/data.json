@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T17:11:33+09:00",
- "generated_at_label": "12.20 17:11",
+ "generated_at": "2026-12-20T17:46:53+09:00",
+ "generated_at_label": "12.20 17:46",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,15 +8,15 @@
   "rocket": 0,
   "drops": 4,
   "avg_drop": 21,
-  "min_price": 120,
+  "min_price": 126,
   "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
  "items": [
   {
    "id": "sdk-01fb1c953aa7",
    "name": "오브맘 피부건강 면역톡톡 장건강 면역력증진 2g x 30포",
-   "price": 522,
-   "base_price": 522,
+   "price": 532,
+   "base_price": 532,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662127",
    "category": "식품",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-20T13:13:58+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -134,11 +134,15 @@
     [
      "2026-12-20T13:13:58+09:00",
      522
+    ],
+    [
+     "2026-12-20T17:46:53+09:00",
+     532
     ]
    ],
    "low": 400,
    "high": 1699,
-   "drop": 1177,
+   "drop": 1167,
    "drop_pct": 69,
    "best_price": false
   },
@@ -193,7 +197,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T17:11:33+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -255,7 +259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T17:11:33+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -339,8 +343,8 @@
   {
    "id": "sdk-6edb77df158d",
    "name": "[정성담은] 뼈없는 칼집 돼지왕구이 600g",
-   "price": 120,
-   "base_price": 120,
+   "price": 126,
+   "base_price": 126,
    "image": "http://www.eyoumall.co.kr/shop/img/goods663751.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663751",
    "category": "기타",
@@ -353,7 +357,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T17:11:36+09:00",
-   "last_seen": "2026-12-20T16:53:17+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-19T13:30:11+09:00",
@@ -370,10 +374,14 @@
     [
      "2026-12-20T16:53:17+09:00",
      120
+    ],
+    [
+     "2026-12-20T17:46:53+09:00",
+     126
     ]
    ],
    "low": 102,
-   "high": 120,
+   "high": 126,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -671,7 +679,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-20T10:26:46+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-16T21:56:28+09:00",
@@ -1099,7 +1107,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-20T17:11:33+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1339,7 +1347,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-20T17:02:45+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1369,7 +1377,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-20T15:01:47+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1519,7 +1527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-20T17:11:33+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1849,7 +1857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-20T12:10:00+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2255,7 +2263,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T17:11:33+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2855,7 +2863,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T15:01:47+09:00",
-   "last_seen": "2026-12-20T15:01:47+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-20T10:49:44+09:00",
@@ -2945,7 +2953,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T08:32:46+09:00",
-   "last_seen": "2026-12-20T17:02:45+09:00",
+   "last_seen": "2026-12-20T17:46:53+09:00",
    "history": [
     [
      "2026-12-20T06:57:42+09:00",
