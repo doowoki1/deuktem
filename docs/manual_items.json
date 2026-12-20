@@ -618,8 +618,68 @@
    "image": "https://img.cjthemarket.com/images/file/product/699/20261026100907864.jpg?SF=webp&RS=600x600",
    "ends_at": null,
    "free_shipping": false
+  },
+  {
+   "platform": "other",
+   "mall_name": "이마트몰",
+   "name": "대추방울토마토 1kg 팩",
+   "url": "https://linkmoa.kr/click.php?m=emart&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000017850945",
+   "price": 5980,
+   "base_price": 6980,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "이마트몰(SSG) · 6,980원→5,980원(14% 할인, 최고판매가 13,980원) · 1kg 팩 · 100g당 598원 · 국내산 · 평점 4.7(리뷰 74,739) · 신선보장 · 배송비 3,000원 별도(4만 원 이상 무료, 배송비 포함 8,980원) · 식비세이버 추적 47일 기록 중 가장 낮은 가격 유지(12/20 09:19 확인)",
+   "image": "https://sitem.ssgcdn.com/45/09/85/item/1000017850945_i1_600.jpg",
+   "ends_at": null,
+   "free_shipping": false
+  },
+  {
+   "platform": "other",
+   "mall_name": "이마트몰",
+   "name": "알찬란 30구 (L, 1560g)",
+   "url": "https://linkmoa.kr/click.php?m=emart&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000057539310",
+   "price": 5980,
+   "base_price": 7680,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "이마트몰(SSG) · 7,680원→5,980원(22% 할인, 최고판매가 7,980원) · 30구 L(1,560g) · 1구당 199원·100g당 383원 · 국내산 계란 · 평점 4.7(리뷰 56,267) · 주문 시점 재고에 따라 갈색란·백색란 중 배송 · 0~10℃ 냉장보관 · 배송비 3,000원 별도(4만 원 이상 무료, 배송비 포함 8,980원) · 식비세이버 추적 47일(가격 확인 3일) 기록 중 가장 낮은 가격 유지(12/20 09:19 확인)",
+   "image": "https://sitem.ssgcdn.com/10/93/53/item/1000057539310_i1_600.jpg",
+   "ends_at": null,
+   "free_shipping": false
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "(신선집중) 단단하고 저장성이 좋은 양파 햇양파 5kg (특상중혼합)",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2485049166",
+   "price": 7970,
+   "base_price": 10900,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "G마켓 · 쿠폰 적용가(기존가 10,900원, 26% 할인) · 국내산 전북 익산시 · 5kg(특상중혼합) · 100g당 159원 · 평점 4.4(상품평 3,382)·상품문의 18 · 익산시마을전자거래 판매 · 무료배송 한진택배·12/22(화) 출발·12/23(수) 도착 예정(98%) · 식비세이버 추적 16일 기록 중 가장 낮은 가격·16일 평균 9,421원보다 15% 낮음(12/20 13:00 확인)",
+   "image": "https://gdimg.gmarket.co.kr/2485049166/still/600",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "강화산지직송 순무김치 1kg",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4922740227",
+   "price": 9990,
+   "base_price": 11680,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "G마켓 · 쿠폰 적용가(기존가 11,680원, 14% 할인, 쿠폰 미적용 시 10,570원) · 1kg · 강화 특산물·HACCP · 평점 4.3(상품평 24)·상품문의 1 · 반장마켓 판매 · 무료배송 CJ택배·12/22(화) 출발·12/23(수) 도착 예정(97%) · 딜바고 가격 흐름 '선택 기간 최저 9,990원' = 이 딜 가격(12/20 12:35 확인)·원본글 뽐뿌 757727",
+   "image": "https://gdimg.gmarket.co.kr/4922740227/still/600",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-20T07:06:10+09:00"
+ "updated_at": "2026-12-20T17:01:58+09:00"
 }
