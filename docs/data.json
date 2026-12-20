@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T00:13:31+09:00",
- "generated_at_label": "12.21 00:13",
+ "generated_at": "2026-12-21T00:41:04+09:00",
+ "generated_at_label": "12.21 00:41",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -197,7 +197,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T00:13:31+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -259,7 +259,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T00:13:31+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -447,36 +447,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-1a83c456e9b6",
-   "name": "실속정란(절란) 1kg",
-   "price": 581,
-   "base_price": 581,
-   "image": "https://eyoumall.godohosting.com/pages/asu/220218/b/100.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D973",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T11:20:57+09:00",
-   "last_seen": "2026-12-19T00:14:55+09:00",
-   "history": [
-    [
-     "2026-12-04T08:52:17+09:00",
-     581
-    ]
-   ],
-   "low": 581,
-   "high": 581,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-4225f4a7435c",
    "name": "스티키 테이프 크리너 10cm 돌돌이 색상랜덤 1개",
    "price": 1299,
@@ -509,8 +479,8 @@
   {
    "id": "sdk-cfab838eda70",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
-   "price": 1498,
-   "base_price": 1498,
+   "price": 1547,
+   "base_price": 1547,
    "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435",
    "category": "식품",
@@ -523,7 +493,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-20T20:58:26+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-14T18:47:36+09:00",
@@ -632,10 +602,14 @@
     [
      "2026-12-20T20:58:26+09:00",
      1498
+    ],
+    [
+     "2026-12-21T00:41:04+09:00",
+     1547
     ]
    ],
    "low": 632,
-   "high": 1498,
+   "high": 1547,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -987,7 +961,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T23:24:13+09:00",
-   "last_seen": "2026-12-20T23:24:13+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-20T22:56:10+09:00",
@@ -1429,6 +1403,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-4218673d7acc",
+   "name": "삼립 미니 미니 꿀호떡 요요 192g  SSG.COM",
+   "price": 4480,
+   "base_price": 4480,
+   "image": "https://sitem.ssgcdn.com/33/61/30/item/0000008306133_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D0000008306133",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T00:41:04+09:00",
+   "history": [
+    [
+     "2026-12-21T00:41:04+09:00",
+     4480
+    ]
+   ],
+   "low": 4480,
+   "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c858df52d871",
    "name": "햇반컵반 골라담기",
    "price": 4980,
@@ -1475,7 +1479,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-20T22:22:00+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1565,7 +1569,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-20T22:22:00+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -1654,8 +1658,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T00:13:31+09:00",
+   "first_seen": "2026-12-21T00:41:04+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
@@ -1865,7 +1869,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T05:38:43+09:00",
-   "last_seen": "2026-12-21T00:13:31+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-20T00:59:37+09:00",
@@ -2271,7 +2275,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T00:13:31+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2360,8 +2364,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T00:13:31+09:00",
+   "first_seen": "2026-12-21T00:41:04+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
@@ -2705,6 +2709,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-e63c5848b82a",
+   "name": "고급형 심리스 핀턱 여성 기모 레깅스 바지 팬츠",
+   "price": 9620,
+   "base_price": 14800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/1/0/7/9/7/ECJtV/2265810797_244854423_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2265810797%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T00:41:04+09:00",
+   "history": [
+    [
+     "2026-12-21T00:41:04+09:00",
+     9620
+    ]
+   ],
+   "low": 9620,
+   "high": 9620,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-b69cffd584b4",
    "name": "[3+가이드증정]리르 포크 아이브로우 눈썹 타투펜 3개+3종 눈썹 가이드",
    "price": 9810,
@@ -2991,7 +3025,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T07:36:17+09:00",
-   "last_seen": "2026-12-21T00:13:31+09:00",
+   "last_seen": "2026-12-21T00:41:04+09:00",
    "history": [
     [
      "2026-12-20T05:58:44+09:00",
@@ -3025,36 +3059,6 @@
    "history": [
     [
      "2026-12-20T06:57:42+09:00",
-     9999
-    ]
-   ],
-   "low": 9999,
-   "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1f84fc1be4c5",
-   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
-   "price": 9999,
-   "base_price": 33000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-20T20:37:28+09:00",
-   "last_seen": "2026-12-20T23:52:32+09:00",
-   "history": [
-    [
-     "2026-12-20T16:29:04+09:00",
      9999
     ]
    ],
