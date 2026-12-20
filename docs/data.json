@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T01:58:45+09:00",
- "generated_at_label": "12.21 01:58",
+ "generated_at": "2026-12-21T02:27:08+09:00",
+ "generated_at_label": "12.21 02:27",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
-  "drops": 5,
-  "avg_drop": 18,
+  "drops": 6,
+  "avg_drop": 16,
   "min_price": 126,
   "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
@@ -219,6 +219,40 @@
    "best_price": true
   },
   {
+   "id": "sdk-aa29bc4a01cf",
+   "name": "크리스도트 30수 후라이스실내복(4color)",
+   "price": 8590,
+   "base_price": 36000,
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P369419071/2_P369419071_basic_1789519018444.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F369419071",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-21T02:27:08+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
+   "history": [
+    [
+     "2026-12-21T01:03:43+09:00",
+     9040
+    ],
+    [
+     "2026-12-21T02:27:08+09:00",
+     8590
+    ]
+   ],
+   "low": 8590,
+   "high": 9040,
+   "drop": 450,
+   "drop_pct": 5,
+   "best_price": true
+  },
+  {
    "id": "reco-1cfd8902a445",
    "name": "[50% 할인] 일본 eSIM 무제한 데이터｜Softbank / KDDI",
    "price": 644,
@@ -235,7 +269,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T01:58:45+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -297,7 +331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T01:58:45+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -789,7 +823,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-20T23:24:13+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -1059,7 +1093,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-20T19:37:59+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1157,7 +1191,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-20T23:24:13+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1196,6 +1230,36 @@
    ],
    "low": 3510,
    "high": 3510,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-a16eec1f9bce",
+   "name": "[아임닭] 맛있는 저당 닭가슴살 김치 볶음밥 3팩",
+   "price": 3900,
+   "base_price": 5200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/2/2/2/1/8/ndxss/7810722218_245225560_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7810722218%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T02:27:08+09:00",
+   "history": [
+    [
+     "2026-12-21T02:27:08+09:00",
+     3900
+    ]
+   ],
+   "low": 3900,
+   "high": 3900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1307,7 +1371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-20T23:52:32+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1367,7 +1431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-20T17:46:53+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1667,7 +1731,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-21T00:41:04+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -1741,6 +1805,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-7ba1e4b2e760",
+   "name": "맛있는 저당 두부 볶음밥 부드러운계란 200g 3팩",
+   "price": 5100,
+   "base_price": 6800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/9/2/3/9/1/SZpXn/7797892391_237555214.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7797892391",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T02:27:08+09:00",
+   "history": [
+    [
+     "2026-12-21T02:27:08+09:00",
+     5100
+    ]
+   ],
+   "low": 5100,
+   "high": 5100,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-de829e67754b",
    "name": "[아임닭] 맛있는 소시지 숯불갈비 100g 4팩",
    "price": 5250,
@@ -1801,6 +1895,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-3b9b7ed393d6",
+   "name": "(골라담기) 아워홈 온더고 정통 일식 가츠동 330g, 1개",
+   "price": 5390,
+   "base_price": 6980,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9717847473/B.webp?483899801",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9717847473",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T02:27:08+09:00",
+   "history": [
+    [
+     "2026-12-21T02:27:08+09:00",
+     5390
+    ]
+   ],
+   "low": 5390,
+   "high": 5390,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1dc60fa62911",
+   "name": "(골라담기) 아워홈 온더고 김치제육덮밥 290g, 1개",
+   "price": 5390,
+   "base_price": 6980,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/product/8168000943/B.webp?343978767",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8168000943%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T02:27:08+09:00",
+   "history": [
+    [
+     "2026-12-21T02:27:08+09:00",
+     5390
+    ]
+   ],
+   "low": 5390,
+   "high": 5390,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-038952e6b5c4",
    "name": "1분링 골라담기",
    "price": 5480,
@@ -1817,7 +1971,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-21T01:58:45+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -1971,6 +2125,36 @@
    "history": [
     [
      "2026-12-21T01:03:43+09:00",
+     7360
+    ]
+   ],
+   "low": 7360,
+   "high": 7360,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c2ce220f2dfd",
+   "name": "멜로우 30수 TR실내복(3color)",
+   "price": 7360,
+   "base_price": 40000,
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P438082700/2_P438082700_basic_1789450674048.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F438082700",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T02:27:08+09:00",
+   "history": [
+    [
+     "2026-12-21T02:27:08+09:00",
      7360
     ]
    ],
@@ -2373,7 +2557,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T07:57:25+09:00",
-   "last_seen": "2026-12-20T22:56:10+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-20T02:03:08+09:00",
@@ -2403,7 +2587,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T01:58:45+09:00",
+   "last_seen": "2026-12-21T02:27:08+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -2622,66 +2806,6 @@
    ],
    "low": 8900,
    "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3bbb0823778a",
-   "name": "[택가 42,000원] 언리미트 RUBBER TEE (U26BTTS624) 남녀공용",
-   "price": 8940,
-   "base_price": 14900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/7/4/3/7/7/LeZBK/9261374377_244279751_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9261374377%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T02:07:22+09:00",
-   "history": [
-    [
-     "2026-12-19T02:07:22+09:00",
-     8940
-    ]
-   ],
-   "low": 8940,
-   "high": 8940,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-aa29bc4a01cf",
-   "name": "크리스도트 30수 후라이스실내복(4color)",
-   "price": 9040,
-   "base_price": 36000,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P369419071/2_P369419071_basic_1789519018444.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F369419071",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T01:03:43+09:00",
-   "history": [
-    [
-     "2026-12-21T01:03:43+09:00",
-     9040
-    ]
-   ],
-   "low": 9040,
-   "high": 9040,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2947,126 +3071,6 @@
    "history": [
     [
      "2026-12-19T14:07:31+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f3e0e1bcfa29",
-   "name": "vu.ca 고불소 구취케어 아쿠아민트향 112g 4개+치약 110g 1개 구강/치실 모음전",
-   "price": 9900,
-   "base_price": 13900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/6/5/9/4/8/fiDnN/6657165948_245015508_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6657165948",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-19T23:59:21+09:00",
-   "last_seen": "2026-12-19T23:59:21+09:00",
-   "history": [
-    [
-     "2026-12-19T15:03:25+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e223fb6b9d8e",
-   "name": "켈로그 아몬드 푸레이크 600g, 2개",
-   "price": 9900,
-   "base_price": 14160,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4922384619/B.webp?374094437",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4922384619%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-20T03:42:49+09:00",
-   "last_seen": "2026-12-20T08:53:59+09:00",
-   "history": [
-    [
-     "2026-12-20T02:56:17+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c066278d4fda",
-   "name": "켈로그 고소한큐브 현미 그래놀라 500g, 2개",
-   "price": 9900,
-   "base_price": 19960,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4299057579/B.jpg?180499844",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4299057579%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-20T05:58:44+09:00",
-   "last_seen": "2026-12-20T11:43:55+09:00",
-   "history": [
-    [
-     "2026-12-20T03:42:49+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d82969d48811",
-   "name": "켈로그 콘푸로스트 라이트 530g, 2개",
-   "price": 9900,
-   "base_price": 14360,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4299179163/B.jpg?32561945",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4299179163%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-20T08:53:59+09:00",
-   "history": [
-    [
-     "2026-12-20T08:53:59+09:00",
      9900
     ]
    ],
