@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T12:44:34+09:00",
- "generated_at_label": "12.20 12:44",
+ "generated_at": "2026-12-20T13:13:58+09:00",
+ "generated_at_label": "12.20 13:13",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
   "drops": 4,
-  "avg_drop": 22,
+  "avg_drop": 21,
   "min_price": 108,
   "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
@@ -15,8 +15,8 @@
   {
    "id": "sdk-01fb1c953aa7",
    "name": "오브맘 피부건강 면역톡톡 장건강 면역력증진 2g x 30포",
-   "price": 506,
-   "base_price": 506,
+   "price": 522,
+   "base_price": 522,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/8.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662127",
    "category": "식품",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-20T12:44:34+09:00",
+   "last_seen": "2026-12-20T13:13:58+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -130,12 +130,16 @@
     [
      "2026-12-20T02:34:30+09:00",
      506
+    ],
+    [
+     "2026-12-20T13:13:58+09:00",
+     522
     ]
    ],
    "low": 400,
    "high": 1699,
-   "drop": 1193,
-   "drop_pct": 70,
+   "drop": 1177,
+   "drop_pct": 69,
    "best_price": false
   },
   {
@@ -189,7 +193,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T12:44:34+09:00",
+   "last_seen": "2026-12-20T13:13:58+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -251,7 +255,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T12:44:34+09:00",
+   "last_seen": "2026-12-20T13:13:58+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -779,7 +783,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-20T12:44:34+09:00",
+   "last_seen": "2026-12-20T13:13:58+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -809,7 +813,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-20T12:10:00+09:00",
+   "last_seen": "2026-12-20T13:13:58+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1507,7 +1511,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-20T12:10:00+09:00",
+   "last_seen": "2026-12-20T13:13:58+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1567,7 +1571,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T03:48:11+09:00",
-   "last_seen": "2026-12-20T11:43:55+09:00",
+   "last_seen": "2026-12-20T13:13:58+09:00",
    "history": [
     [
      "2026-12-17T23:22:42+09:00",
@@ -2333,7 +2337,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T12:44:34+09:00",
+   "last_seen": "2026-12-20T13:13:58+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
