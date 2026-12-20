@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T03:49:59+09:00",
- "generated_at_label": "12.21 03:49",
+ "generated_at": "2026-12-21T04:16:21+09:00",
+ "generated_at_label": "12.21 04:16",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -186,10 +186,10 @@
   },
   {
    "id": "sdk-a3e8acdaae16",
-   "name": "아이숲 겨울맞이 세일 / 실내복&외출복&긴팔&칠부&수면조끼 + 이월특가",
+   "name": "아이숲 겨울 세일 / 실내복&외출복&긴팔&칠부&수면조끼 + 이월특가",
    "price": 4890,
    "base_price": 45000,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P370126453/2_P370126453_basic_1794297585598.jpg",
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P370126453/2_P370126453_basic_1796958944551.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F369084521%3F_n_m2%3Db_linkprice%26gSeq%3D3500518381%26partnerid%3Db_linkprice%26mt%3D20261118173127",
    "category": "기타",
    "keyword": "",
@@ -201,7 +201,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T00:41:04+09:00",
-   "last_seen": "2026-12-21T03:10:25+09:00",
+   "last_seen": "2026-12-21T04:16:21+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
@@ -269,7 +269,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T03:49:59+09:00",
+   "last_seen": "2026-12-21T04:16:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -331,7 +331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T03:49:59+09:00",
+   "last_seen": "2026-12-21T04:16:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1221,7 +1221,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-21T02:53:54+09:00",
+   "last_seen": "2026-12-21T04:16:21+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1269,7 +1269,7 @@
    "name": "[아임닭] 한입 쫄깃 닭안심 허브페퍼 100g 3팩",
    "price": 3660,
    "base_price": 4880,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/7/8/7/6/QwadH/8387057876_244770491_05.jpg",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/7/8/7/6/alklD/8387057876_245225527_05.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8387057876",
    "category": "기타",
    "keyword": "",
@@ -1280,8 +1280,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T02:53:54+09:00",
+   "first_seen": "2026-12-21T04:16:21+09:00",
+   "last_seen": "2026-12-21T04:16:21+09:00",
    "history": [
     [
      "2026-12-21T02:53:54+09:00",
@@ -1405,6 +1405,36 @@
    "history": [
     [
      "2026-12-21T02:53:54+09:00",
+     3900
+    ]
+   ],
+   "low": 3900,
+   "high": 3900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1b8d2f498bfa",
+   "name": "[아임닭] 맛있는 저당 닭가슴살 닭갈비 볶음밥 3팩",
+   "price": 3900,
+   "base_price": 5200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/2/2/7/8/5/wgEPy/7810722785_244140102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7810722785%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T04:16:21+09:00",
+   "history": [
+    [
+     "2026-12-21T04:16:21+09:00",
      3900
     ]
    ],
@@ -2165,6 +2195,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-1f17fa80c3b2",
+   "name": "[아임닭] 바쁘닭 현미 주먹밥 소불고기 100g 5팩",
+   "price": 5850,
+   "base_price": 7800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/4/5/5/8/0/XsYSK/7798445580_245225550_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7798445580",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T04:16:21+09:00",
+   "history": [
+    [
+     "2026-12-21T04:16:21+09:00",
+     5850
+    ]
+   ],
+   "low": 5850,
+   "high": 5850,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-ab40fb205eec",
    "name": "[아임닭] 프랑크 오리지널 소시지 120g 3팩",
    "price": 5930,
@@ -2691,7 +2751,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-08T07:05:42+09:00",
-   "last_seen": "2026-12-20T22:56:10+09:00",
+   "last_seen": "2026-12-21T04:16:21+09:00",
    "history": [
     [
      "2026-12-07T17:50:24+09:00",
@@ -2797,7 +2857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T03:49:59+09:00",
+   "last_seen": "2026-12-21T04:16:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3016,66 +3076,6 @@
    ],
    "low": 9200,
    "high": 9200,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8ce49eb41739",
-   "name": "플레인 30수 골지실내복(2color)",
-   "price": 9210,
-   "base_price": 42000,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P438082701/2_P438082701_basic_1789450673069.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F438082701",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T00:13:31+09:00",
-   "history": [
-    [
-     "2026-12-21T00:13:31+09:00",
-     9210
-    ]
-   ],
-   "low": 9210,
-   "high": 9210,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-136a7ba9667d",
-   "name": "크리미 30수 골지실내복(3color)",
-   "price": 9210,
-   "base_price": 42000,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P438082704/2_P438082704_basic_1789450671392.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F438082704",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T01:03:43+09:00",
-   "history": [
-    [
-     "2026-12-21T01:03:43+09:00",
-     9210
-    ]
-   ],
-   "low": 9210,
-   "high": 9210,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
