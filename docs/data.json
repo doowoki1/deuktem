@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T06:21:42+09:00",
- "generated_at_label": "12.21 06:21",
+ "generated_at": "2026-12-21T06:50:54+09:00",
+ "generated_at_label": "12.21 06:50",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -167,7 +167,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-21T05:58:22+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -269,7 +269,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -331,7 +331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1161,7 +1161,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-21T04:42:08+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1880,8 +1880,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T06:21:42+09:00",
+   "first_seen": "2026-12-21T06:50:54+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-21T06:21:42+09:00",
@@ -1941,7 +1941,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-21T05:00:24+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -2001,7 +2001,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-21T04:42:08+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -2345,6 +2345,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-021b391bb37f",
+   "name": "[아임닭] 바쁘닭 현미 주먹밥 전주식비빔밥 100g 5팩",
+   "price": 5850,
+   "base_price": 7800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/4/5/8/2/5/YQTky/7798445825_245225551_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7798445825%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T06:50:54+09:00",
+   "history": [
+    [
+     "2026-12-21T06:50:54+09:00",
+     5850
+    ]
+   ],
+   "low": 5850,
+   "high": 5850,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-ab40fb205eec",
    "name": "[아임닭] 프랑크 오리지널 소시지 120g 3팩",
    "price": 5930,
@@ -2391,7 +2421,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T01:40:58+09:00",
-   "last_seen": "2026-12-21T05:00:24+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-20T00:59:37+09:00",
@@ -2571,7 +2601,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T06:21:42+09:00",
-   "last_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-21T05:00:24+09:00",
@@ -3007,7 +3037,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T06:50:54+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3046,36 +3076,6 @@
    ],
    "low": 8046,
    "high": 8046,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b5e0aff6ff28",
-   "name": "회전 삼각헤드 다용도 밀대 걸래 대걸레 막대걸레 3종 세트",
-   "price": 8160,
-   "base_price": 16500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/9/3/7/3/7/tMrdO/8832893737_241401747_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8832893737%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T01:03:43+09:00",
-   "history": [
-    [
-     "2026-12-21T01:03:43+09:00",
-     8160
-    ]
-   ],
-   "low": 8160,
-   "high": 8160,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
