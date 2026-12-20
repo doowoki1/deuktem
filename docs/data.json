@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T05:58:22+09:00",
- "generated_at_label": "12.21 05:58",
+ "generated_at": "2026-12-21T06:21:42+09:00",
+ "generated_at_label": "12.21 06:21",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -269,7 +269,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T05:58:22+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -331,7 +331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T05:58:22+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -429,7 +429,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T17:11:36+09:00",
-   "last_seen": "2026-12-21T02:53:54+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-19T13:30:11+09:00",
@@ -535,7 +535,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-20T14:39:48+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -1370,8 +1370,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T03:49:59+09:00",
+   "first_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-21T03:49:59+09:00",
@@ -1701,7 +1701,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-20T23:52:32+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1731,7 +1731,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-21T02:53:54+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1855,6 +1855,36 @@
    "history": [
     [
      "2026-12-21T03:10:25+09:00",
+     4950
+    ]
+   ],
+   "low": 4950,
+   "high": 4950,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-4f06de0f3429",
+   "name": "[아임닭] 바쁘닭 현미 주먹밥 마제소바맛 100g 5팩",
+   "price": 4950,
+   "base_price": 6600,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/4/5/9/5/0/pkVYQ/7798445950_244140107_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7798445950%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T06:21:42+09:00",
+   "history": [
+    [
+     "2026-12-21T06:21:42+09:00",
      4950
     ]
    ],
@@ -2480,8 +2510,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T01:03:43+09:00",
+   "first_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-21T01:03:43+09:00",
@@ -2540,8 +2570,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T05:00:24+09:00",
+   "first_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-21T05:00:24+09:00",
@@ -2571,7 +2601,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T05:38:43+09:00",
-   "last_seen": "2026-12-21T05:00:24+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-20T00:59:37+09:00",
@@ -2601,7 +2631,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-12T05:47:38+09:00",
-   "last_seen": "2026-12-20T17:46:53+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-12T03:46:30+09:00",
@@ -2947,7 +2977,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T07:57:25+09:00",
-   "last_seen": "2026-12-21T02:27:08+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-20T02:03:08+09:00",
@@ -2977,7 +3007,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T05:58:22+09:00",
+   "last_seen": "2026-12-21T06:21:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3046,36 +3076,6 @@
    ],
    "low": 8160,
    "high": 8160,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-971534450532",
-   "name": "하트팝 30수 후라이스실내복(2color)",
-   "price": 8590,
-   "base_price": 42000,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P438082699/2_P438082699_basic_1793260245496.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F438082699",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-21T00:41:04+09:00",
-   "last_seen": "2026-12-21T05:58:22+09:00",
-   "history": [
-    [
-     "2026-12-21T00:13:31+09:00",
-     8590
-    ]
-   ],
-   "low": 8590,
-   "high": 8590,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
