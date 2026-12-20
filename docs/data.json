@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T08:53:59+09:00",
- "generated_at_label": "12.20 08:53",
+ "generated_at": "2026-12-20T09:58:12+09:00",
+ "generated_at_label": "12.20 09:58",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -189,7 +189,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T08:53:59+09:00",
+   "last_seen": "2026-12-20T09:58:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -237,8 +237,8 @@
   {
    "id": "reco-186b6055a2e6",
    "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8292,
-   "base_price": 8292,
+   "price": 8305,
+   "base_price": 8305,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
    "category": "여행",
@@ -251,7 +251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T08:53:59+09:00",
+   "last_seen": "2026-12-20T09:58:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -320,11 +320,15 @@
     [
      "2026-12-19T11:47:31+09:00",
      8292
+    ],
+    [
+     "2026-12-20T09:58:12+09:00",
+     8305
     ]
    ],
    "low": 8184,
    "high": 8356,
-   "drop": 64,
+   "drop": 51,
    "drop_pct": 1,
    "best_price": false
   },
@@ -1303,36 +1307,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-99bbd7e597f4",
-   "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
-   "price": 3999,
-   "base_price": 40000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/8.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662402",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T11:01:47+09:00",
-   "last_seen": "2026-12-18T08:57:14+09:00",
-   "history": [
-    [
-     "2026-12-16T10:42:48+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-6d6cfa8d831b",
    "name": "사바티노 트러플 오일 250ml",
    "price": 3999,
@@ -1379,7 +1353,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-20T06:57:42+09:00",
+   "last_seen": "2026-12-20T09:58:12+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1409,7 +1383,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-20T07:07:04+09:00",
+   "last_seen": "2026-12-20T09:58:12+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1889,7 +1863,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T05:38:43+09:00",
-   "last_seen": "2026-12-20T06:35:57+09:00",
+   "last_seen": "2026-12-20T09:58:12+09:00",
    "history": [
     [
      "2026-12-20T00:59:37+09:00",
@@ -2158,8 +2132,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T12:07:50+09:00",
+   "first_seen": "2026-12-20T09:58:12+09:00",
+   "last_seen": "2026-12-20T09:58:12+09:00",
    "history": [
     [
      "2026-12-19T12:07:50+09:00",
@@ -2325,7 +2299,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-20T08:53:59+09:00",
+   "last_seen": "2026-12-20T09:58:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -3024,6 +2998,36 @@
    ],
    "low": 9999,
    "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e69adc602578",
+   "name": "[참도깨비]사누끼 우동 10인분 / 우동면 5개입x2봉+우동소스10봉",
+   "price": 10880,
+   "base_price": 13600,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/1/9/6/6/0/gwzWO/4047019660_245183322_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4047019660",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-20T09:58:12+09:00",
+   "history": [
+    [
+     "2026-12-20T09:58:12+09:00",
+     10880
+    ]
+   ],
+   "low": 10880,
+   "high": 10880,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
