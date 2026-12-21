@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T10:57:17+09:00",
- "generated_at_label": "12.21 10:57",
+ "generated_at": "2026-12-21T11:55:58+09:00",
+ "generated_at_label": "12.21 11:55",
  "source": "coupang-partners",
  "note": "",
  "stats": {
   "count": 90,
   "rocket": 0,
   "drops": 6,
-  "avg_drop": 16,
+  "avg_drop": 18,
   "min_price": 126,
   "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
@@ -153,7 +153,7 @@
   {
    "id": "sdk-41e5ec4d3d0f",
    "name": "오리온 종합간식 (포장가방 색상 랜덤)",
-   "price": 5999,
+   "price": 4999,
    "base_price": 35000,
    "image": "https://eyoumall.godohosting.com/pages/asu/261202/b/22.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662265",
@@ -167,7 +167,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T15:53:13+09:00",
-   "last_seen": "2026-12-21T07:49:05+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-10T15:18:08+09:00",
@@ -176,12 +176,16 @@
     [
      "2026-12-14T17:23:49+09:00",
      5999
+    ],
+    [
+     "2026-12-21T11:55:58+09:00",
+     4999
     ]
    ],
-   "low": 5999,
+   "low": 4999,
    "high": 6999,
-   "drop": 1000,
-   "drop_pct": 14,
+   "drop": 2000,
+   "drop_pct": 29,
    "best_price": true
   },
   {
@@ -201,7 +205,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T00:41:04+09:00",
-   "last_seen": "2026-12-21T05:00:24+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
@@ -269,7 +273,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T10:57:17+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -331,7 +335,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T10:57:17+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -551,8 +555,8 @@
   {
    "id": "sdk-cfab838eda70",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
-   "price": 1550,
-   "base_price": 1550,
+   "price": 1556,
+   "base_price": 1556,
    "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435",
    "category": "식품",
@@ -565,7 +569,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-21T10:31:08+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-14T18:47:36+09:00",
@@ -682,10 +686,14 @@
     [
      "2026-12-21T08:44:27+09:00",
      1550
+    ],
+    [
+     "2026-12-21T11:55:58+09:00",
+     1556
     ]
    ],
    "low": 632,
-   "high": 1550,
+   "high": 1556,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -767,7 +775,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-20T23:52:32+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-16T21:56:28+09:00",
@@ -1037,7 +1045,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-21T07:15:09+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1255,7 +1263,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-21T07:15:09+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -2035,7 +2043,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-21T10:57:17+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2335,7 +2343,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-21T02:53:54+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-16T05:24:10+09:00",
@@ -2575,7 +2583,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T05:00:24+09:00",
-   "last_seen": "2026-12-21T05:00:24+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-21T04:16:21+09:00",
@@ -2724,8 +2732,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T00:13:31+09:00",
+   "first_seen": "2026-12-21T11:55:58+09:00",
+   "last_seen": "2026-12-21T11:55:58+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
