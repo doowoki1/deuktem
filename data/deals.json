@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T09:10:27+09:00",
- "generated_at_label": "12.21 09:10",
+ "generated_at": "2026-12-21T10:31:08+09:00",
+ "generated_at_label": "12.21 10:31",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -269,7 +269,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T09:10:27+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -331,7 +331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T09:10:27+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -565,7 +565,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-21T08:44:27+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-12-14T18:47:36+09:00",
@@ -857,7 +857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-21T09:10:27+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -1195,7 +1195,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-21T09:10:27+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1539,6 +1539,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-657f88f9eff8",
+   "name": "다양한 인문도서와 재밌는 소설과 에세이 및 실용서",
+   "price": 3900,
+   "base_price": 13000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/6/1/3/3/1/ofVfh/2430861331_241175960_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2430861331",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T10:31:08+09:00",
+   "history": [
+    [
+     "2026-12-21T10:31:08+09:00",
+     3900
+    ]
+   ],
+   "low": 3900,
+   "high": 3900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c312abdba29c",
    "name": "국내산 한우 100프로! 반골 2kg",
    "price": 3999,
@@ -1705,7 +1735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-21T02:53:54+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1739,6 +1769,36 @@
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e664ad23170c",
+   "name": "어헤즈 폴리니크 프리미엄 스칼프 샴푸 500ml",
+   "price": 3999,
+   "base_price": 38000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/20-1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663155%26category%3D035",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T10:31:08+09:00",
+   "history": [
+    [
+     "2026-12-21T10:31:08+09:00",
      3999
     ]
    ],
@@ -1795,7 +1855,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T02:53:54+09:00",
-   "last_seen": "2026-12-21T07:15:09+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-12-21T00:41:04+09:00",
@@ -2095,7 +2155,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:09:02+09:00",
-   "last_seen": "2026-12-21T08:12:37+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-12-14T15:34:34+09:00",
@@ -2409,6 +2469,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-efe7a49258b1",
+   "name": "(골라담기) 아워홈 온더고 우삼겹불고기덮밥 290g, 1개",
+   "price": 5390,
+   "base_price": 6980,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8170754814/B.webp?197659706",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8170754814%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T10:31:08+09:00",
+   "history": [
+    [
+     "2026-12-21T10:31:08+09:00",
+     5390
+    ]
+   ],
+   "low": 5390,
+   "high": 5390,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-038952e6b5c4",
    "name": "1분링 골라담기",
    "price": 5480,
@@ -2425,7 +2515,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-21T08:12:37+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -2605,7 +2695,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T01:40:58+09:00",
-   "last_seen": "2026-12-21T06:50:54+09:00",
+   "last_seen": "2026-12-21T10:31:08+09:00",
    "history": [
     [
      "2026-12-20T00:59:37+09:00",
@@ -2974,96 +3064,6 @@
    ],
    "low": 7920,
    "high": 7920,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-48ba58890df4",
-   "name": "[최종 6,740원] 3M 물온도에 따라 변하는 스카치 브라이트 플렉스 스크럽 스펀지 수세미 1입x2개+천연펄프 수세미(SW)",
-   "price": 7920,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/6/1/0/7/1/HLLfv/8940561071_229933598_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8940561071%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-20T08:53:59+09:00",
-   "history": [
-    [
-     "2026-12-20T08:53:59+09:00",
-     7920
-    ]
-   ],
-   "low": 7920,
-   "high": 7920,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-263438508f68",
-   "name": "CJ 진한고기만두 327G  SSG.COM",
-   "price": 7980,
-   "base_price": 7980,
-   "image": "https://sitem.ssgcdn.com/01/46/05/item/1000551054601_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000551054601%26siteNo%3D7009%26sale%3D",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T19:47:42+09:00",
-   "last_seen": "2026-12-20T13:44:12+09:00",
-   "history": [
-    [
-     "2026-12-18T09:58:50+09:00",
-     7980
-    ]
-   ],
-   "low": 7980,
-   "high": 7980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2bb38d87d511",
-   "name": "CJ 김치왕교자 315g  SSG.COM",
-   "price": 7980,
-   "base_price": 7980,
-   "image": "https://sitem.ssgcdn.com/33/75/41/item/1000544417533_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000544417533%26siteNo%3D7009%26salestrNo%3D2551",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-20T09:58:12+09:00",
-   "last_seen": "2026-12-20T09:58:12+09:00",
-   "history": [
-    [
-     "2026-12-19T12:07:50+09:00",
-     7980
-    ]
-   ],
-   "low": 7980,
-   "high": 7980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
