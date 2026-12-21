@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T01:51:50+09:00",
- "generated_at_label": "12.22 01:51",
+ "generated_at": "2026-12-22T02:15:01+09:00",
+ "generated_at_label": "12.22 02:15",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -277,7 +277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T01:51:50+09:00",
+   "last_seen": "2026-12-22T02:15:01+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -339,7 +339,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T01:51:50+09:00",
+   "last_seen": "2026-12-22T02:15:01+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -845,7 +845,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-22T01:51:50+09:00",
+   "last_seen": "2026-12-22T02:15:01+09:00",
    "history": [
     [
      "2026-12-16T21:56:28+09:00",
@@ -1813,7 +1813,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-22T01:51:50+09:00",
+   "last_seen": "2026-12-22T02:15:01+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1903,7 +1903,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T10:57:17+09:00",
-   "last_seen": "2026-12-22T00:17:53+09:00",
+   "last_seen": "2026-12-22T02:15:01+09:00",
    "history": [
     [
      "2026-12-21T10:31:08+09:00",
@@ -2203,7 +2203,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-22T00:52:43+09:00",
+   "last_seen": "2026-12-22T02:15:01+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -2353,7 +2353,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-22T01:18:34+09:00",
+   "last_seen": "2026-12-22T02:15:01+09:00",
    "history": [
     [
      "2026-12-21T15:27:16+09:00",
@@ -2757,6 +2757,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-608b05da87d4",
+   "name": "[십일절 체험특가] 이브네 퓨어스킨 생리대/입는오버나이트 1+1팩 모음 + 사은품 (2세트구매시 본품1팩 / 3세트구매시 본품2팩)",
+   "price": 5500,
+   "base_price": 6700,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/6/2/9/1/4/aYynT/9338462914_243114709.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9338462914",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-22T02:15:01+09:00",
+   "history": [
+    [
+     "2026-12-22T02:15:01+09:00",
+     5500
+    ]
+   ],
+   "low": 5500,
+   "high": 5500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-2b053e60c934",
    "name": "베이직 골지 레깅스(3color)",
    "price": 5510,
@@ -3082,36 +3112,6 @@
    ],
    "low": 6720,
    "high": 6720,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-493dad64e04e",
-   "name": "CJ 한섬만두320g  SSG.COM",
-   "price": 6980,
-   "base_price": 6980,
-   "image": "https://sitem.ssgcdn.com/25/76/65/item/1000524657625_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000524657625",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-22T01:51:50+09:00",
-   "last_seen": "2026-12-22T01:51:50+09:00",
-   "history": [
-    [
-     "2026-12-22T00:17:53+09:00",
-     6980
-    ]
-   ],
-   "low": 6980,
-   "high": 6980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
