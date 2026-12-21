@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T08:44:27+09:00",
- "generated_at_label": "12.21 08:44",
+ "generated_at": "2026-12-21T09:10:27+09:00",
+ "generated_at_label": "12.21 09:10",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-07T19:24:41+09:00",
-   "last_seen": "2026-12-21T05:00:24+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-07T12:03:47+09:00",
@@ -235,7 +235,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T02:27:08+09:00",
-   "last_seen": "2026-12-21T02:27:08+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-21T01:03:43+09:00",
@@ -269,7 +269,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T08:44:27+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -331,7 +331,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T08:44:27+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -505,7 +505,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T11:50:32+09:00",
-   "last_seen": "2026-12-21T07:49:05+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-18T04:19:03+09:00",
@@ -737,7 +737,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T08:12:37+09:00",
-   "last_seen": "2026-12-21T08:12:37+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-21T02:53:54+09:00",
@@ -857,7 +857,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-21T02:27:08+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -1195,7 +1195,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T16:00:00+09:00",
-   "last_seen": "2026-12-21T06:50:54+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-18T13:51:20+09:00",
@@ -1405,7 +1405,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T06:21:42+09:00",
-   "last_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-21T03:49:59+09:00",
@@ -1735,7 +1735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T02:39:39+09:00",
-   "last_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-17T02:13:16+09:00",
@@ -1765,7 +1765,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1804,6 +1804,36 @@
    ],
    "low": 4480,
    "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ff7cd384173b",
+   "name": "닭가슴살 치킨팝콘 돈까스맛 100g 3팩",
+   "price": 4650,
+   "base_price": 6200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/0/3/1/2/0/xBKau/7808403120_235776325.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7808403120",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T09:10:27+09:00",
+   "history": [
+    [
+     "2026-12-21T09:10:27+09:00",
+     4650
+    ]
+   ],
+   "low": 4650,
+   "high": 4650,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1975,7 +2005,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-21T06:50:54+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -2365,7 +2395,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T08:12:37+09:00",
-   "last_seen": "2026-12-21T08:12:37+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-21T07:49:05+09:00",
@@ -2484,8 +2514,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T06:50:54+09:00",
+   "first_seen": "2026-12-21T09:10:27+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-21T06:50:54+09:00",
@@ -2545,7 +2575,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T07:11:12+09:00",
-   "last_seen": "2026-12-21T07:49:05+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-21T03:10:25+09:00",
@@ -2785,7 +2815,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T05:38:43+09:00",
-   "last_seen": "2026-12-21T06:21:42+09:00",
+   "last_seen": "2026-12-21T09:10:27+09:00",
    "history": [
     [
      "2026-12-20T00:59:37+09:00",
@@ -3029,36 +3059,6 @@
    "history": [
     [
      "2026-12-19T12:07:50+09:00",
-     7980
-    ]
-   ],
-   "low": 7980,
-   "high": 7980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2e450140abb4",
-   "name": "CJ 비비고 한입교자 434g",
-   "price": 7980,
-   "base_price": 7980,
-   "image": "https://sitem.ssgcdn.com/92/48/78/item/1000882784892_i1_290.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000882784892%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-20T16:29:04+09:00",
-   "last_seen": "2026-12-20T23:52:32+09:00",
-   "history": [
-    [
-     "2026-12-20T08:53:59+09:00",
      7980
     ]
    ],
