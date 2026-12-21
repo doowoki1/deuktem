@@ -843,8 +843,38 @@
    "image": "https://gdimg.gmarket.co.kr/4563639224/still/600",
    "ends_at": "2026-12-21T23:59:59+09:00",
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "국내산 완숙토마토 5Kg 가정용/혼합랜덤과/주스용 1박스 포장",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4883780207",
+   "price": 9680,
+   "base_price": 11000,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "G마켓 · 11,000원→9,680원(12% 할인) · 5kg · 100g당 194원 · 평점 4.5(상품평 3,025)·상품문의 222 · 해바람비 판매 · 무료배송 CJ택배 · 가정용/혼합랜덤과·주스용 · 식비세이버 추적 29일 기록 중 가장 낮은 가격·새 최저(12/21 21:13 확인, 최고 13,620·평균 11,026원)",
+   "image": "https://gdimg.gmarket.co.kr/4883780207/still/600",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "풀무원샵",
+   "name": "오동통 콘치즈어묵 핫바 미니 (60g)",
+   "url": "https://linkmoa.kr/click.php?m=pulmuone&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshop.pulmuone.co.kr%2Fshop%2FgoodsView%2F47169",
+   "price": 1140,
+   "base_price": 1200,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "풀무원샵 · 1,200원→1,140원(5% 할인) · 60g · 100g당 1,900원 · 평점 4.8(후기 12) BEST · 풀스키즈 · 냉동보관 · 배송비 3,000원 별도(4만 원 이상 무료, 배송비 포함 4,140원) · 식비세이버 추적 28일 기록 중 가장 낮은 가격 유지(12/21 18:16 확인)",
+   "image": "https://shop-pulmuone.edge.naverncp.com/BOS/il/2026/11/11/640_8DE825F5F8D243FEB157.jpg",
+   "ends_at": null,
+   "free_shipping": false
   }
  ],
  "version": 1,
- "updated_at": "2026-12-21T17:03:48+09:00"
+ "updated_at": "2026-12-21T22:03:02+09:00"
 }
