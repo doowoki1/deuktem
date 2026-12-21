@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T12:20:50+09:00",
- "generated_at_label": "12.21 12:20",
+ "generated_at": "2026-12-21T12:57:21+09:00",
+ "generated_at_label": "12.21 12:57",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,7 +8,7 @@
   "rocket": 0,
   "drops": 6,
   "avg_drop": 18,
-  "min_price": 126,
+  "min_price": 132,
   "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
  "items": [
@@ -273,7 +273,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T12:20:50+09:00",
+   "last_seen": "2026-12-21T12:57:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -335,7 +335,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T12:20:50+09:00",
+   "last_seen": "2026-12-21T12:57:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -423,8 +423,8 @@
   {
    "id": "sdk-6edb77df158d",
    "name": "[정성담은] 뼈없는 칼집 돼지왕구이 600g",
-   "price": 126,
-   "base_price": 126,
+   "price": 132,
+   "base_price": 132,
    "image": "http://www.eyoumall.co.kr/shop/img/goods663751.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663751",
    "category": "기타",
@@ -437,7 +437,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T17:11:36+09:00",
-   "last_seen": "2026-12-21T10:57:17+09:00",
+   "last_seen": "2026-12-21T12:57:21+09:00",
    "history": [
     [
      "2026-12-19T13:30:11+09:00",
@@ -458,10 +458,14 @@
     [
      "2026-12-20T17:46:53+09:00",
      126
+    ],
+    [
+     "2026-12-21T12:57:21+09:00",
+     132
     ]
    ],
    "low": 102,
-   "high": 126,
+   "high": 132,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -779,7 +783,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-21T11:55:58+09:00",
+   "last_seen": "2026-12-21T12:57:21+09:00",
    "history": [
     [
      "2026-12-16T21:56:28+09:00",
@@ -869,7 +873,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-21T10:31:08+09:00",
+   "last_seen": "2026-12-21T12:57:21+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -1049,7 +1053,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-21T11:55:58+09:00",
+   "last_seen": "2026-12-21T12:57:21+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1241,6 +1245,36 @@
    "history": [
     [
      "2026-12-19T17:11:36+09:00",
+     2999
+    ]
+   ],
+   "low": 2999,
+   "high": 2999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d27aab81d675",
+   "name": "웰리즈 식물성 NMN 트리플에스 파이토 500mg x 60정 (2개월분)",
+   "price": 2999,
+   "base_price": 13900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261216/b/28.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664022",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T12:57:21+09:00",
+   "history": [
+    [
+     "2026-12-21T12:57:21+09:00",
      2999
     ]
    ],
@@ -1747,7 +1781,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-21T10:31:08+09:00",
+   "last_seen": "2026-12-21T12:57:21+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -2046,8 +2080,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T12:20:50+09:00",
+   "first_seen": "2026-12-21T12:57:21+09:00",
+   "last_seen": "2026-12-21T12:57:21+09:00",
    "history": [
     [
      "2026-12-21T12:20:50+09:00",
@@ -2321,6 +2355,36 @@
    "history": [
     [
      "2026-12-21T08:44:27+09:00",
+     5180
+    ]
+   ],
+   "low": 5180,
+   "high": 5180,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-7c7e9d97a955",
+   "name": "[아임닭]소스퐁닭 불닭크림 100g 3팩",
+   "price": 5180,
+   "base_price": 6900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/8/2/8/5/1/hiRqc/7797782851_244140075_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7797782851%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T12:57:21+09:00",
+   "history": [
+    [
+     "2026-12-21T12:57:21+09:00",
      5180
     ]
    ],
@@ -2755,7 +2819,7 @@
    "name": "하트 골지 티셔츠(3color)",
    "price": 6120,
    "base_price": 27900,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P439174296/2_P439174296_basic_1794370665976.jpg",
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P439174296/2_P439174296_basic_1795766434801.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F439174296",
    "category": "패션",
    "keyword": "",
@@ -2767,7 +2831,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T11:55:58+09:00",
-   "last_seen": "2026-12-21T11:55:58+09:00",
+   "last_seen": "2026-12-21T12:57:21+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
@@ -3016,66 +3080,6 @@
    ],
    "low": 7690,
    "high": 7690,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5342ddc1ce09",
-   "name": "[1+1] 살림시대 버블 톡 변기 클리너 - 변기청소 배관청소",
-   "price": 7920,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/0/7/5/8/9/FkIhG/6058007589_244882105_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6058007589%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T18:07:13+09:00",
-   "history": [
-    [
-     "2026-12-19T18:07:13+09:00",
-     7920
-    ]
-   ],
-   "low": 7920,
-   "high": 7920,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-17406aed8b85",
-   "name": "[2개] 리르 글레이즈 립 틴트 - 듀이 멜팅 시럽 틴트",
-   "price": 7920,
-   "base_price": 8800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/2/3/1/4/0/FLLbc/9387423140_245067983_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9387423140",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-19T20:58:49+09:00",
-   "last_seen": "2026-12-19T21:49:01+09:00",
-   "history": [
-    [
-     "2026-12-19T20:37:18+09:00",
-     7920
-    ]
-   ],
-   "low": 7920,
-   "high": 7920,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
