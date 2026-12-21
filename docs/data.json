@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T03:08:57+09:00",
- "generated_at_label": "12.22 03:08",
+ "generated_at": "2026-12-22T03:53:12+09:00",
+ "generated_at_label": "12.22 03:53",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -277,7 +277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T03:08:57+09:00",
+   "last_seen": "2026-12-22T03:53:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -339,7 +339,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T03:08:57+09:00",
+   "last_seen": "2026-12-22T03:53:12+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -649,7 +649,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-22T02:45:40+09:00",
+   "last_seen": "2026-12-22T03:53:12+09:00",
    "history": [
     [
      "2026-12-14T18:47:36+09:00",
@@ -1321,6 +1321,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-e53a38972705",
+   "name": "황기족발로 만든 황기족발 편육200g (+새우젓1:1)",
+   "price": 3590,
+   "base_price": 4220,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/6/9/0/7/4/CqwhH/6682269074_242991604.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6682269074%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-22T03:53:12+09:00",
+   "history": [
+    [
+     "2026-12-22T03:53:12+09:00",
+     3590
+    ]
+   ],
+   "low": 3590,
+   "high": 3590,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-f9f5b51f568f",
    "name": "겨울 난방 실내복 특가 긴팔&칠부 + 이월특가",
    "price": 3650,
@@ -1877,7 +1907,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T10:57:17+09:00",
-   "last_seen": "2026-12-22T02:15:01+09:00",
+   "last_seen": "2026-12-22T03:53:12+09:00",
    "history": [
     [
      "2026-12-21T10:31:08+09:00",
@@ -2717,7 +2747,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T22:02:06+09:00",
-   "last_seen": "2026-12-22T02:45:40+09:00",
+   "last_seen": "2026-12-22T03:53:12+09:00",
    "history": [
     [
      "2026-12-06T06:52:32+09:00",
@@ -3086,36 +3116,6 @@
    ],
    "low": 6720,
    "high": 6720,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6aeec62cf5b6",
-   "name": "환이네김치 쪽파김치 2kg",
-   "price": 7690,
-   "base_price": 21400,
-   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8b61/8eaaaca1e09c207a92c4b825f2515aac8b39d0a368739fa519f5c91be7b1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662878%26category%3D012004",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-22T03:08:57+09:00",
-   "history": [
-    [
-     "2026-12-22T03:08:57+09:00",
-     7690
-    ]
-   ],
-   "low": 7690,
-   "high": 7690,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
