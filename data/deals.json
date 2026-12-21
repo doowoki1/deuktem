@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T07:12:41+09:00",
- "generated_at_label": "12.22 07:12",
+ "generated_at": "2026-12-22T07:44:42+09:00",
+ "generated_at_label": "12.22 07:44",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -277,7 +277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T07:12:41+09:00",
+   "last_seen": "2026-12-22T07:44:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -339,7 +339,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T07:12:41+09:00",
+   "last_seen": "2026-12-22T07:44:42+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -853,7 +853,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-22T06:14:10+09:00",
+   "last_seen": "2026-12-22T07:44:42+09:00",
    "history": [
     [
      "2026-12-16T21:56:28+09:00",
@@ -1213,7 +1213,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-11T03:52:42+09:00",
-   "last_seen": "2026-12-22T04:48:48+09:00",
+   "last_seen": "2026-12-22T07:44:42+09:00",
    "history": [
     [
      "2026-12-10T18:17:04+09:00",
@@ -1311,7 +1311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T16:54:22+09:00",
-   "last_seen": "2026-12-22T07:12:41+09:00",
+   "last_seen": "2026-12-22T07:44:42+09:00",
    "history": [
     [
      "2026-12-21T14:30:18+09:00",
@@ -1359,7 +1359,7 @@
    "name": "황기족발로 만든 황기족발 편육200g (+새우젓1:1)",
    "price": 3590,
    "base_price": 4220,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/6/9/0/7/4/CqwhH/6682269074_242991604.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/6/9/0/7/4/XWYax/6682269074_245262963.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6682269074%3FtrTypeCd%3D42",
    "category": "식품",
    "keyword": "",
@@ -1371,7 +1371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T04:23:05+09:00",
-   "last_seen": "2026-12-22T04:23:05+09:00",
+   "last_seen": "2026-12-22T07:44:42+09:00",
    "history": [
     [
      "2026-12-22T03:53:12+09:00",
@@ -2435,36 +2435,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-58ad64762b95",
-   "name": "어헤즈 리페어 두피 샴푸 1000ml",
-   "price": 4999,
-   "base_price": 23000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/21.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663156",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T14:15:22+09:00",
-   "last_seen": "2026-12-20T07:36:17+09:00",
-   "history": [
-    [
-     "2026-12-18T13:51:20+09:00",
-     4999
-    ]
-   ],
-   "low": 4999,
-   "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-f91d712504c8",
    "name": "어헤즈 리페어 두피 샴푸 1000ml",
    "price": 4999,
@@ -3120,6 +3090,36 @@
    ],
    "low": 5970,
    "high": 5970,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-2f7bb6fb05d8",
+   "name": "해운대 블루라인파크 스카이캡슐 / 해변열차 탑승권",
+   "price": 8000,
+   "base_price": 8000,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_123012%2F20230515090628_hHZTs%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F123012",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-22T07:44:42+09:00",
+   "history": [
+    [
+     "2026-12-22T07:44:42+09:00",
+     8000
+    ]
+   ],
+   "low": 8000,
+   "high": 8000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
