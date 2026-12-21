@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T16:25:30+09:00",
- "generated_at_label": "12.21 16:25",
+ "generated_at": "2026-12-21T16:54:22+09:00",
+ "generated_at_label": "12.21 16:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -205,7 +205,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T00:41:04+09:00",
-   "last_seen": "2026-12-21T11:55:58+09:00",
+   "last_seen": "2026-12-21T16:54:22+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
@@ -273,7 +273,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T16:25:30+09:00",
+   "last_seen": "2026-12-21T16:54:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -335,7 +335,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T16:25:30+09:00",
+   "last_seen": "2026-12-21T16:54:22+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1342,8 +1342,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T14:30:18+09:00",
+   "first_seen": "2026-12-21T16:54:22+09:00",
+   "last_seen": "2026-12-21T16:54:22+09:00",
    "history": [
     [
      "2026-12-21T14:30:18+09:00",
@@ -2243,7 +2243,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-21T15:00:16+09:00",
+   "last_seen": "2026-12-21T16:54:22+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2273,7 +2273,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-21T13:29:31+09:00",
+   "last_seen": "2026-12-21T16:54:22+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -2423,7 +2423,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-21T15:27:16+09:00",
+   "last_seen": "2026-12-21T16:54:22+09:00",
    "history": [
     [
      "2026-12-21T15:27:16+09:00",
@@ -3023,7 +3023,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T11:55:58+09:00",
-   "last_seen": "2026-12-21T14:30:18+09:00",
+   "last_seen": "2026-12-21T16:54:22+09:00",
    "history": [
     [
      "2026-12-21T00:13:31+09:00",
@@ -3032,36 +3032,6 @@
    ],
    "low": 6120,
    "high": 6120,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8fce84c061e0",
-   "name": "CJ제일제당 햇반 만능계란볶음밥 400g",
-   "price": 6580,
-   "base_price": 6580,
-   "image": "https://sitem.ssgcdn.com/23/21/49/item/1000562492123_i1_290.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000562492123%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-19T16:50:22+09:00",
-   "history": [
-    [
-     "2026-12-19T16:50:22+09:00",
-     6580
-    ]
-   ],
-   "low": 6580,
-   "high": 6580,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -3092,6 +3062,36 @@
    ],
    "low": 6720,
    "high": 6720,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-fd002341e5f9",
+   "name": "믹스 30수 후라이스실내복(7color)",
+   "price": 7360,
+   "base_price": 30000,
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P344407651/2_P344407651_basic_1795763555463.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F344407651",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T16:54:22+09:00",
+   "history": [
+    [
+     "2026-12-21T16:54:22+09:00",
+     7360
+    ]
+   ],
+   "low": 7360,
+   "high": 7360,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
