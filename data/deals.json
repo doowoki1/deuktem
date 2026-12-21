@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T14:30:18+09:00",
- "generated_at_label": "12.21 14:30",
+ "generated_at": "2026-12-21T15:00:16+09:00",
+ "generated_at_label": "12.21 15:00",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -273,7 +273,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T14:30:18+09:00",
+   "last_seen": "2026-12-21T15:00:16+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -335,7 +335,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-21T14:30:18+09:00",
+   "last_seen": "2026-12-21T15:00:16+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1304,8 +1304,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T12:57:21+09:00",
+   "first_seen": "2026-12-21T15:00:16+09:00",
+   "last_seen": "2026-12-21T15:00:16+09:00",
    "history": [
     [
      "2026-12-21T12:57:21+09:00",
@@ -1549,6 +1549,36 @@
    "history": [
     [
      "2026-12-21T14:30:18+09:00",
+     3660
+    ]
+   ],
+   "low": 3660,
+   "high": 3660,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-3ac14c2705d5",
+   "name": "[아임닭] 한입 쫄깃 닭안심 허브페퍼 100g 3팩",
+   "price": 3660,
+   "base_price": 4880,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/7/8/7/6/alklD/8387057876_245225527_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8387057876",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T15:00:16+09:00",
+   "history": [
+    [
+     "2026-12-21T15:00:16+09:00",
      3660
     ]
    ],
@@ -2205,7 +2235,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-21T11:55:58+09:00",
+   "last_seen": "2026-12-21T15:00:16+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2969,6 +2999,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-36c79206520e",
+   "name": "[월튼키즈](15%+20%+3장이상4%)겨울맞이 겨울상하복/티셔츠/팬츠외 전품목 특가",
+   "price": 6720,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/0/3/2/7/5/YGVCz/1585603275_245344028_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1585603275",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-21T15:00:16+09:00",
+   "history": [
+    [
+     "2026-12-21T15:00:16+09:00",
+     6720
+    ]
+   ],
+   "low": 6720,
+   "high": 6720,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-493dad64e04e",
    "name": "CJ 한섬만두320g  SSG.COM",
    "price": 6980,
@@ -3019,66 +3079,6 @@
    "history": [
     [
      "2026-12-21T01:03:43+09:00",
-     7360
-    ]
-   ],
-   "low": 7360,
-   "high": 7360,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c2ce220f2dfd",
-   "name": "멜로우 30수 TR실내복(3color)",
-   "price": 7360,
-   "base_price": 40000,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P438082700/2_P438082700_basic_1795412825566.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F438082700",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-21T05:00:24+09:00",
-   "last_seen": "2026-12-21T05:00:24+09:00",
-   "history": [
-    [
-     "2026-12-21T02:27:08+09:00",
-     7360
-    ]
-   ],
-   "low": 7360,
-   "high": 7360,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-fd002341e5f9",
-   "name": "믹스 30수 후라이스실내복(7color)",
-   "price": 7360,
-   "base_price": 30000,
-   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P344407651/2_P344407651_basic_1791423165246.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F344407651",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-21T06:21:42+09:00",
-   "last_seen": "2026-12-21T13:29:31+09:00",
-   "history": [
-    [
-     "2026-12-21T05:00:24+09:00",
      7360
     ]
    ],
