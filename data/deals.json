@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T18:18:28+09:00",
- "generated_at_label": "12.22 18:18",
+ "generated_at": "2026-12-23T01:40:26+09:00",
+ "generated_at_label": "12.23 01:40",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -311,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T18:18:28+09:00",
+   "last_seen": "2026-12-23T01:40:26+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -377,7 +377,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T18:18:28+09:00",
+   "last_seen": "2026-12-23T01:40:26+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -665,7 +665,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-22T05:09:31+09:00",
+   "last_seen": "2026-12-23T01:40:26+09:00",
    "history": [
     [
      "2026-12-16T16:59:55+09:00",
@@ -711,8 +711,8 @@
   {
    "id": "sdk-cfab838eda70",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
-   "price": 1739,
-   "base_price": 1739,
+   "price": 1784,
+   "base_price": 1784,
    "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435",
    "category": "식품",
@@ -725,7 +725,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-22T10:41:07+09:00",
+   "last_seen": "2026-12-23T01:40:26+09:00",
    "history": [
     [
      "2026-12-14T18:47:36+09:00",
@@ -882,11 +882,15 @@
     [
      "2026-12-22T10:41:07+09:00",
      1739
+    ],
+    [
+     "2026-12-23T01:40:26+09:00",
+     1784
     ]
    ],
    "low": 632,
-   "high": 1741,
-   "drop": 2,
+   "high": 1784,
+   "drop": 0,
    "drop_pct": 0,
    "best_price": false
   },
@@ -1041,36 +1045,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-55efe16e5a01",
-   "name": "행복한콩 부드러운 찌개용 두부 300g, 2개",
-   "price": 2240,
-   "base_price": 3200,
-   "image": "https://img.cjthemarket.com/images/file/product/949/20260619153911444.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40167568",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-20T17:02:45+09:00",
-   "last_seen": "2026-12-20T23:52:32+09:00",
-   "history": [
-    [
-     "2026-12-20T12:44:34+09:00",
-     2240
-    ]
-   ],
-   "low": 2240,
-   "high": 2240,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-2dcbaaa8754b",
    "name": "다담 양념 골라담기",
    "price": 2550,
@@ -1117,7 +1091,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-22T08:40:06+09:00",
+   "last_seen": "2026-12-23T01:40:26+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -1829,36 +1803,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-c312abdba29c",
-   "name": "국내산 한우 100프로! 반골 2kg",
-   "price": 3999,
-   "base_price": 14000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/251224/b/110.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D616112%26mode%3Devent",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-04T23:26:05+09:00",
-   "last_seen": "2026-12-20T23:52:32+09:00",
-   "history": [
-    [
-     "2026-12-04T16:36:42+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-f846c3be9b7f",
    "name": "카리브 화이트 플레이크 컴파운드 초콜릿 1kg",
    "price": 3999,
@@ -1965,7 +1909,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-22T12:20:03+09:00",
+   "last_seen": "2026-12-23T01:40:26+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -2085,7 +2029,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T10:57:17+09:00",
-   "last_seen": "2026-12-22T17:16:54+09:00",
+   "last_seen": "2026-12-23T01:40:26+09:00",
    "history": [
     [
      "2026-12-21T10:31:08+09:00",
@@ -2539,7 +2483,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-22T17:16:54+09:00",
+   "last_seen": "2026-12-23T01:40:26+09:00",
    "history": [
     [
      "2026-12-21T15:27:16+09:00",
@@ -2569,7 +2513,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T03:08:57+09:00",
-   "last_seen": "2026-12-22T17:16:54+09:00",
+   "last_seen": "2026-12-23T01:40:26+09:00",
    "history": [
     [
      "2026-12-22T00:52:43+09:00",
@@ -3148,6 +3092,66 @@
    ],
    "low": 5930,
    "high": 5930,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-7df845121d73",
+   "name": "소피스런던 퍼퓸드 바디워시 002 500ml",
+   "price": 5999,
+   "base_price": 38000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662311",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T01:40:26+09:00",
+   "history": [
+    [
+     "2026-12-23T01:40:26+09:00",
+     5999
+    ]
+   ],
+   "low": 5999,
+   "high": 5999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2e450140abb4",
+   "name": "CJ 비비고 한입교자 434g",
+   "price": 7980,
+   "base_price": 7980,
+   "image": "https://sitem.ssgcdn.com/92/48/78/item/1000882784892_i1_290.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000882784892%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T01:40:26+09:00",
+   "history": [
+    [
+     "2026-12-23T01:40:26+09:00",
+     7980
+    ]
+   ],
+   "low": 7980,
+   "high": 7980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
