@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T02:07:15+09:00",
- "generated_at_label": "12.23 02:07",
+ "generated_at": "2026-12-23T06:54:49+09:00",
+ "generated_at_label": "12.23 06:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -311,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-23T02:07:15+09:00",
+   "last_seen": "2026-12-23T06:54:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -377,7 +377,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-23T02:07:15+09:00",
+   "last_seen": "2026-12-23T06:54:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -631,7 +631,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-23T02:07:15+09:00",
+   "last_seen": "2026-12-23T06:54:49+09:00",
    "history": [
     [
      "2026-12-21T14:00:40+09:00",
@@ -711,8 +711,8 @@
   {
    "id": "sdk-cfab838eda70",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
-   "price": 1784,
-   "base_price": 1784,
+   "price": 1787,
+   "base_price": 1787,
    "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435",
    "category": "식품",
@@ -725,12 +725,8 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T21:48:19+09:00",
-   "last_seen": "2026-12-23T01:40:26+09:00",
+   "last_seen": "2026-12-23T06:54:49+09:00",
    "history": [
-    [
-     "2026-12-14T18:47:36+09:00",
-     632
-    ],
     [
      "2026-12-14T21:48:19+09:00",
      663
@@ -886,10 +882,14 @@
     [
      "2026-12-23T01:40:26+09:00",
      1784
+    ],
+    [
+     "2026-12-23T06:54:49+09:00",
+     1787
     ]
    ],
    "low": 632,
-   "high": 1784,
+   "high": 1787,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -1503,66 +1503,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-e19fa25aee46",
-   "name": "[아임닭] 한입 쫄깃 닭안심 허브페퍼 100g 3팩",
-   "price": 3660,
-   "base_price": 4880,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/7/8/7/6/alklD/8387057876_245225527_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8387057876",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-21T04:16:21+09:00",
-   "last_seen": "2026-12-21T04:16:21+09:00",
-   "history": [
-    [
-     "2026-12-21T02:53:54+09:00",
-     3660
-    ]
-   ],
-   "low": 3660,
-   "high": 3660,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1d9d1080500f",
-   "name": "[아임닭] 한입 볼 닭가슴살 떡갈비맛 100g 3팩",
-   "price": 3660,
-   "base_price": 4880,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/4/7/3/2/8/IAGvo/8631147328_244140121_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8631147328%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T03:49:59+09:00",
-   "history": [
-    [
-     "2026-12-21T03:49:59+09:00",
-     3660
-    ]
-   ],
-   "low": 3660,
-   "high": 3660,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-3a885b95db49",
    "name": "[아임닭] 한입 쫄깃 닭안심 오리지널 100g 3팩",
    "price": 3660,
@@ -1648,126 +1588,6 @@
    ],
    "low": 3660,
    "high": 3660,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a16eec1f9bce",
-   "name": "[아임닭] 맛있는 저당 닭가슴살 김치 볶음밥 3팩",
-   "price": 3900,
-   "base_price": 5200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/2/2/2/1/8/ndxss/7810722218_245225560_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7810722218%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-21T02:53:54+09:00",
-   "last_seen": "2026-12-21T02:53:54+09:00",
-   "history": [
-    [
-     "2026-12-21T02:27:08+09:00",
-     3900
-    ]
-   ],
-   "low": 3900,
-   "high": 3900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-70e3f445d7b9",
-   "name": "[아임닭] 맛있는 저당 닭가슴살 불고기 볶음밥 3팩",
-   "price": 3900,
-   "base_price": 5200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/2/2/5/3/5/zsxXe/7810722535_239796162_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7810722535%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T02:53:54+09:00",
-   "history": [
-    [
-     "2026-12-21T02:53:54+09:00",
-     3900
-    ]
-   ],
-   "low": 3900,
-   "high": 3900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1b8d2f498bfa",
-   "name": "[아임닭] 맛있는 저당 닭가슴살 닭갈비 볶음밥 3팩",
-   "price": 3900,
-   "base_price": 5200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/2/2/7/8/5/wgEPy/7810722785_244140102.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7810722785%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T04:16:21+09:00",
-   "history": [
-    [
-     "2026-12-21T04:16:21+09:00",
-     3900
-    ]
-   ],
-   "low": 3900,
-   "high": 3900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-86ea0dec4229",
-   "name": "[아임닭] 맛있는 저당 닭가슴살 감자탕 볶음밥 3팩",
-   "price": 3900,
-   "base_price": 5200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/2/2/6/6/2/ehdWp/7810722662_245225571_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7810722662%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T05:00:24+09:00",
-   "history": [
-    [
-     "2026-12-21T05:00:24+09:00",
-     3900
-    ]
-   ],
-   "low": 3900,
-   "high": 3900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1909,7 +1729,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-22T10:41:07+09:00",
+   "last_seen": "2026-12-23T06:54:49+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -2043,6 +1863,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-c312abdba29c",
+   "name": "국내산 한우 100프로! 반골 2kg",
+   "price": 3999,
+   "base_price": 14000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/251224/b/110.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D616112%26mode%3Devent",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-e664ad23170c",
    "name": "어헤즈 폴리니크 프리미엄 스칼프 샴푸 500ml",
    "price": 4299,
@@ -2059,7 +1909,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T10:57:17+09:00",
-   "last_seen": "2026-12-23T01:40:26+09:00",
+   "last_seen": "2026-12-23T06:54:49+09:00",
    "history": [
     [
      "2026-12-21T10:31:08+09:00",
@@ -2127,6 +1977,36 @@
    "history": [
     [
      "2026-12-21T00:41:04+09:00",
+     4480
+    ]
+   ],
+   "low": 4480,
+   "high": 4480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ea932f39b4d7",
+   "name": "삼립 상쾌한아침 우유식빵 300g  SSG.COM",
+   "price": 4480,
+   "base_price": 4480,
+   "image": "https://sitem.ssgcdn.com/92/84/56/item/1000011568492_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000011568492%26siteNo%3D7009%26salestrNo%3D2551",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
      4480
     ]
    ],
@@ -2257,66 +2137,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-957675ed540f",
-   "name": "[아임닭] 한입가득 소스스팀 닭가슴살 소이갈릭맛 100g 3팩",
-   "price": 4950,
-   "base_price": 6600,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/4/7/1/1/3/RKnzY/7797747113_241355743_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7797747113%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T03:10:25+09:00",
-   "history": [
-    [
-     "2026-12-21T03:10:25+09:00",
-     4950
-    ]
-   ],
-   "low": 4950,
-   "high": 4950,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4f06de0f3429",
-   "name": "[아임닭] 바쁘닭 현미 주먹밥 마제소바맛 100g 5팩",
-   "price": 4950,
-   "base_price": 6600,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/4/5/9/5/0/pkVYQ/7798445950_244140107_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7798445950%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-21T06:50:54+09:00",
-   "last_seen": "2026-12-21T06:50:54+09:00",
-   "history": [
-    [
-     "2026-12-21T06:21:42+09:00",
-     4950
-    ]
-   ],
-   "low": 4950,
-   "high": 4950,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-5c849705abef",
    "name": "MD추천 쉐프메이드2 닭가슴살 오리지널 100g 3팩",
    "price": 4950,
@@ -2363,7 +2183,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-22T14:53:57+09:00",
+   "last_seen": "2026-12-23T06:54:49+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -2423,7 +2243,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T03:48:11+09:00",
-   "last_seen": "2026-12-22T16:42:44+09:00",
+   "last_seen": "2026-12-23T06:54:49+09:00",
    "history": [
     [
      "2026-12-17T23:22:42+09:00",
@@ -2513,7 +2333,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T03:08:57+09:00",
-   "last_seen": "2026-12-23T02:07:15+09:00",
+   "last_seen": "2026-12-23T06:54:49+09:00",
    "history": [
     [
      "2026-12-22T00:52:43+09:00",
@@ -2697,66 +2517,6 @@
    "history": [
     [
      "2026-12-21T02:27:08+09:00",
-     5390
-    ]
-   ],
-   "low": 5390,
-   "high": 5390,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1dc60fa62911",
-   "name": "(골라담기) 아워홈 온더고 김치제육덮밥 290g, 1개",
-   "price": 5390,
-   "base_price": 6980,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/product/8168000943/B.webp?343978767",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8168000943%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-21T05:00:24+09:00",
-   "last_seen": "2026-12-21T05:00:24+09:00",
-   "history": [
-    [
-     "2026-12-21T02:27:08+09:00",
-     5390
-    ]
-   ],
-   "low": 5390,
-   "high": 5390,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3d7350cfa44c",
-   "name": "(골라담기) 아워홈 온더고X편스토랑 감자가득 짚불향 돼지덮밥 315g, 1개",
-   "price": 5390,
-   "base_price": 6980,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9718195315/B.webp?157112431",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9718195315%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-21T02:53:54+09:00",
-   "history": [
-    [
-     "2026-12-21T02:53:54+09:00",
      5390
     ]
    ],
@@ -3152,6 +2912,246 @@
    ],
    "low": 7980,
    "high": 7980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-2f7bb6fb05d8",
+   "name": "해운대 블루라인파크 스카이캡슐 / 해변열차 탑승권",
+   "price": 8000,
+   "base_price": 8000,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_123012%2F20230515090628_hHZTs%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F123012",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     8000
+    ]
+   ],
+   "low": 8000,
+   "high": 8000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-41f584492e2a",
+   "name": "파스타소스 골라담기",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://img.cjthemarket.com/images/file/product/221/20260625132547704.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005618%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D26",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12862,
+   "base_price": 12862,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     12862
+    ]
+   ],
+   "low": 12862,
+   "high": 12862,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-735fff46bd74",
+   "name": "청정원 카레여왕 (분말) 마늘양파, 108g, 3개 + 망고바나나, 108g, 3개",
+   "price": 15900,
+   "base_price": 21900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5649784328/B.jpg?655761726",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5649784328%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     15900
+    ]
+   ],
+   "low": 15900,
+   "high": 15900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-633800c2fd3a",
+   "name": "100채 매도 경험, 부동산 법인 투자 스킬",
+   "price": 19000,
+   "base_price": 19000,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fd2v80xjmx68n4w.cloudfront.net%2Fgigs%2FHwzA01653265732.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b3347&url=https%3A%2F%2Fkmong.com%2Fgig%2F386310",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kmong",
+   "platform_label": "크몽",
+   "mall_name": "크몽",
+   "commission": "최대 3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     19000
+    ]
+   ],
+   "low": 19000,
+   "high": 19000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-829747889611",
+   "name": "그리카야 그릭요거트 100g, 6개",
+   "price": 23120,
+   "base_price": 28900,
+   "image": "https://img.cjthemarket.com/images/file/product/617/20261008174801646.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40215499",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     23120
+    ]
+   ],
+   "low": 23120,
+   "high": 23120,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-13c29b2dabef",
+   "name": "대구 아쿠아리움 입장권",
+   "price": 24000,
+   "base_price": 24000,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_21443%2F20210616073428_002Ko%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F21443",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     24000
+    ]
+   ],
+   "low": 24000,
+   "high": 24000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ee144de1a15d",
+   "name": "닥터피네젠 톤업 인샤워 폼클렌저 50ml + 50ml",
+   "price": 26010,
+   "base_price": 64000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/9/4/1/1/2/FivOD/9765294112_245429501_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9765294112%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T06:54:49+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     26010
+    ]
+   ],
+   "low": 26010,
+   "high": 26010,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
