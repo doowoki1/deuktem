@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T16:06:00+09:00",
- "generated_at_label": "12.22 16:06",
+ "generated_at": "2026-12-22T16:42:44+09:00",
+ "generated_at_label": "12.22 16:42",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -171,7 +171,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-10T20:09:51+09:00",
-   "last_seen": "2026-12-22T15:19:00+09:00",
+   "last_seen": "2026-12-22T16:42:44+09:00",
    "history": [
     [
      "2026-12-10T11:54:00+09:00",
@@ -297,8 +297,8 @@
   {
    "id": "reco-1cfd8902a445",
    "name": "[50% 할인] 일본 eSIM 무제한 데이터｜Softbank / KDDI",
-   "price": 644,
-   "base_price": 1289,
+   "price": 639,
+   "base_price": 1279,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_121004%2F20260821090357_tL8OO%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F121004-unlimited-data-esim-japan",
    "category": "여행",
@@ -311,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T16:06:00+09:00",
+   "last_seen": "2026-12-22T16:42:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -348,12 +348,16 @@
     [
      "2026-12-19T16:25:27+09:00",
      644
+    ],
+    [
+     "2026-12-22T16:42:44+09:00",
+     639
     ]
    ],
    "low": 630,
    "high": 650,
-   "drop": 6,
-   "drop_pct": 1,
+   "drop": 11,
+   "drop_pct": 2,
    "best_price": false
   },
   {
@@ -373,7 +377,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T16:06:00+09:00",
+   "last_seen": "2026-12-22T16:42:44+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -537,7 +541,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T10:42:48+09:00",
-   "last_seen": "2026-12-22T11:57:02+09:00",
+   "last_seen": "2026-12-22T16:42:44+09:00",
    "history": [
     [
      "2026-12-16T07:03:56+09:00",
@@ -627,7 +631,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-22T08:40:06+09:00",
+   "last_seen": "2026-12-22T16:42:44+09:00",
    "history": [
     [
      "2026-12-21T14:00:40+09:00",
@@ -947,36 +951,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-253b27cfee7c",
-   "name": "파모빗 무설탕 생강 착즙 원액 100프로 500ml",
-   "price": 1999,
-   "base_price": 10000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/260325/b/17-4.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D627712",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T14:15:22+09:00",
-   "last_seen": "2026-12-20T16:29:04+09:00",
-   "history": [
-    [
-     "2026-12-18T08:37:14+09:00",
-     1999
-    ]
-   ],
-   "low": 1999,
-   "high": 1999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-1f732d82989d",
    "name": "인기 후랑크/비엔나 골라담기",
    "price": 2080,
@@ -1203,7 +1177,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T01:43:03+09:00",
-   "last_seen": "2026-12-22T14:22:22+09:00",
+   "last_seen": "2026-12-22T16:42:44+09:00",
    "history": [
     [
      "2026-12-15T21:36:52+09:00",
@@ -2095,6 +2069,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-603cdf7ea42a",
+   "name": "위드바이오 바른 쌀마그네슘 850mg x 90정(45일분)",
+   "price": 3999,
+   "base_price": 24900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261214/b/3.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663460",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-22T16:42:44+09:00",
+   "history": [
+    [
+     "2026-12-22T16:42:44+09:00",
+     3999
+    ]
+   ],
+   "low": 3999,
+   "high": 3999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-f0e4aba505f0",
    "name": "햇반솥반 골라담기",
    "price": 4480,
@@ -2471,7 +2475,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T03:48:11+09:00",
-   "last_seen": "2026-12-22T05:45:16+09:00",
+   "last_seen": "2026-12-22T16:42:44+09:00",
    "history": [
     [
      "2026-12-17T23:22:42+09:00",
@@ -2531,7 +2535,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-22T16:06:00+09:00",
+   "last_seen": "2026-12-22T16:42:44+09:00",
    "history": [
     [
      "2026-12-21T15:27:16+09:00",
@@ -2951,7 +2955,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T08:40:06+09:00",
-   "last_seen": "2026-12-22T12:06:59+09:00",
+   "last_seen": "2026-12-22T16:42:44+09:00",
    "history": [
     [
      "2026-12-22T02:15:01+09:00",
