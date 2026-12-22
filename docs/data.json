@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T12:06:59+09:00",
- "generated_at_label": "12.22 12:06",
+ "generated_at": "2026-12-22T12:20:03+09:00",
+ "generated_at_label": "12.22 12:20",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -277,7 +277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T12:06:59+09:00",
+   "last_seen": "2026-12-22T12:20:03+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -325,7 +325,7 @@
   {
    "id": "reco-186b6055a2e6",
    "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8311,
+   "price": 8245,
    "base_price": 8311,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
@@ -339,7 +339,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-22T12:06:59+09:00",
+   "last_seen": "2026-12-22T12:20:03+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -416,11 +416,15 @@
     [
      "2026-12-21T12:20:50+09:00",
      8311
+    ],
+    [
+     "2026-12-22T12:20:03+09:00",
+     8245
     ]
    ],
    "low": 8184,
    "high": 8356,
-   "drop": 45,
+   "drop": 111,
    "drop_pct": 1,
    "best_price": false
   },
@@ -1379,7 +1383,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-22T06:14:10+09:00",
+   "last_seen": "2026-12-22T12:20:03+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1469,7 +1473,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T06:45:03+09:00",
-   "last_seen": "2026-12-22T11:05:07+09:00",
+   "last_seen": "2026-12-22T12:20:03+09:00",
    "history": [
     [
      "2026-12-22T04:23:05+09:00",
@@ -1949,7 +1953,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-22T12:06:59+09:00",
+   "last_seen": "2026-12-22T12:20:03+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -2369,7 +2373,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-22T06:45:03+09:00",
+   "last_seen": "2026-12-22T12:20:03+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -2519,7 +2523,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T03:08:57+09:00",
-   "last_seen": "2026-12-22T08:40:06+09:00",
+   "last_seen": "2026-12-22T12:20:03+09:00",
    "history": [
     [
      "2026-12-22T00:52:43+09:00",
