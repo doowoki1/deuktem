@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T03:06:46+09:00",
- "generated_at_label": "12.24 03:06",
+ "generated_at": "2026-12-24T07:51:10+09:00",
+ "generated_at_label": "12.24 07:51",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-24T03:06:46+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -133,7 +133,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-24T03:06:46+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -243,7 +243,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T12:02:56+09:00",
-   "last_seen": "2026-12-23T12:02:56+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-23T11:48:09+09:00",
@@ -335,7 +335,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T10:42:48+09:00",
-   "last_seen": "2026-12-22T16:42:44+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-16T07:03:56+09:00",
@@ -364,8 +364,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T02:12:45+09:00",
+   "first_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-24T02:12:45+09:00",
@@ -395,7 +395,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T12:06:59+09:00",
-   "last_seen": "2026-12-23T22:02:03+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-22T10:01:56+09:00",
@@ -765,7 +765,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-24T02:12:45+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-23T22:02:03+09:00",
@@ -1019,36 +1019,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-b0cc115c0a22",
-   "name": "행복 감자메밀생면 비빔막국수 200g (메밀면150g+비빔장50g)",
-   "price": 2900,
-   "base_price": 3410,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/9/3/4/7/5/UpOcj/7890493475_235071304_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7890493475%3FtrTypeCd%3DSTP06",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-22T07:12:41+09:00",
-   "history": [
-    [
-     "2026-12-22T07:12:41+09:00",
-     2900
-    ]
-   ],
-   "low": 2900,
-   "high": 2900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-63322d2ab694",
    "name": "뵤도 유기농 토마토 어린이용 케첩 300ml",
    "price": 2999,
@@ -1271,36 +1241,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-50cd069bb106",
-   "name": "단짠단짠 명태회무침 100g 1팩",
-   "price": 3900,
-   "base_price": 4580,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/0/2/1/9/3/MMDSJ/7890502193_245262962_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7890502193%3Forigin%3Dppomppu_hotdeal",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-22T05:45:16+09:00",
-   "history": [
-    [
-     "2026-12-22T05:45:16+09:00",
-     3900
-    ]
-   ],
-   "low": 3900,
-   "high": 3900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-b8518e3ae79b",
    "name": "로트리 루스파우더 바이올렛 20g",
    "price": 3999,
@@ -1441,7 +1381,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-22T13:54:56+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1805,7 +1745,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-23T01:40:26+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-21T15:27:16+09:00",
@@ -1835,7 +1775,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T03:08:57+09:00",
-   "last_seen": "2026-12-24T03:06:46+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-22T00:52:43+09:00",
@@ -1899,6 +1839,36 @@
    "history": [
     [
      "2026-12-16T05:24:10+09:00",
+     5315
+    ]
+   ],
+   "low": 5315,
+   "high": 5315,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-0c9f7380e238",
+   "name": "냉장 생선구이 골라담기",
+   "price": 5315,
+   "base_price": 5480,
+   "image": "https://img.cjthemarket.com/images/file/product/356/20260827142147591.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002294%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D14",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T07:51:10+09:00",
+   "history": [
+    [
+     "2026-12-24T07:51:10+09:00",
      5315
     ]
    ],
@@ -2135,7 +2105,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-24T03:06:46+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2174,6 +2144,36 @@
    ],
    "low": 8330,
    "high": 8330,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-baef2e60af8d",
+   "name": "[메디케이] 국산 치간칫솔 I형 50p SSSS(0.4mm) 케이스 포함",
+   "price": 8500,
+   "base_price": 10890,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/7/1/2/5/9/VuBdW/8466271259_244832151_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8466271259",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T07:51:10+09:00",
+   "history": [
+    [
+     "2026-12-24T07:51:10+09:00",
+     8500
+    ]
+   ],
+   "low": 8500,
+   "high": 8500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2324,6 +2324,66 @@
    ],
    "low": 9380,
    "high": 9380,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-da78d3229b8e",
+   "name": "[50박스한정] 최대15brix 고당도 제주 감귤 5kg (실중량 4.5kg) 중대과",
+   "price": 9510,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/1/5/1/5/7/gXEaG/9710515157_241811357.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9710515157%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T07:51:10+09:00",
+   "history": [
+    [
+     "2026-12-24T07:51:10+09:00",
+     9510
+    ]
+   ],
+   "low": 9510,
+   "high": 9510,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-8b8504592fcc",
+   "name": "[품질보장] 호정가 흑임자도나스 (16개입) / 고소한 풍미의 달콤 촉촉한 옛날과자",
+   "price": 9900,
+   "base_price": 13200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/8/1/7/0/4/ymwlY/7161481704_245459098_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7161481704",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T07:51:10+09:00",
+   "history": [
+    [
+     "2026-12-24T07:51:10+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2539,6 +2599,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-2364f835e084",
+   "name": "VT 에어리 선크림",
+   "price": 11700,
+   "base_price": 25000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/2/2/5/2/7/yBTem/8170322527_245531255_05.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8170322527",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T07:51:10+09:00",
+   "history": [
+    [
+     "2026-12-24T07:51:10+09:00",
+     11700
+    ]
+   ],
+   "low": 11700,
+   "high": 11700,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-18839cfded33",
    "name": "[2세트구매시 보온물주머니 증정] 시크릿데이 베스트 입는 생리대 6PX8팩 한정 외 러브플러스/유기농커버 미피/순한코튼 슬림핏/린넨에어",
    "price": 12720,
@@ -2659,6 +2749,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-ff27df3bf466",
+   "name": "[품질보장] 호정가 하루단백질바 (20개입) / 맛있는 에너지 견과가득 프로틴바",
+   "price": 12900,
+   "base_price": 17200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/7/0/6/0/7/5/wBLxx/9384706075_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9384706075%3FtrTypeCd%3DMAS101%26trCtgrNo%3D585021%26checkCtlgPrd%3Dtrue",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T07:51:10+09:00",
+   "history": [
+    [
+     "2026-12-24T07:51:10+09:00",
+     12900
+    ]
+   ],
+   "low": 12900,
+   "high": 12900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "reco-a499438a2ebb",
    "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
    "price": 12906,
@@ -2675,7 +2795,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-24T03:06:46+09:00",
+   "last_seen": "2026-12-24T07:51:10+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2813,6 +2933,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-367c1e5d88c6",
+   "name": "[40개 커플세트] 내손에핫한 90g 160g 다봉산업 국내생산 핫팩",
+   "price": 14690,
+   "base_price": 21280,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/2/9/1/1/1/TlNaY/9744029111_244272927_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9744029111%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T07:51:10+09:00",
+   "history": [
+    [
+     "2026-12-24T07:51:10+09:00",
+     14690
+    ]
+   ],
+   "low": 14690,
+   "high": 14690,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-2be0428d4288",
    "name": "배색 후리스 티셔츠(P2545T117_11)",
    "price": 14700,
@@ -2898,156 +3048,6 @@
    ],
    "low": 14900,
    "high": 14900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e46dc5b711ee",
-   "name": "[30%쿠폰] 블루레이스 윈터페스타! 연말룩부터 니트/아우터 빅 세일!",
-   "price": 15000,
-   "base_price": 15000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/3/1/6/8/PcNkb/2059243168_245427362_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2059243168",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     15000
-    ]
-   ],
-   "low": 15000,
-   "high": 15000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-735fff46bd74",
-   "name": "청정원 카레여왕 (분말) 마늘양파, 108g, 3개 + 망고바나나, 108g, 3개",
-   "price": 15900,
-   "base_price": 21900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5649784328/B.jpg?655761726",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5649784328%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-23T12:02:56+09:00",
-   "history": [
-    [
-     "2026-12-23T06:54:49+09:00",
-     15900
-    ]
-   ],
-   "low": 15900,
-   "high": 15900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-099a5a55c649",
-   "name": "[30%즉시할인] 엘라모 26FW 가을신상 맨투맨 후드티 와이드 데님/트레이닝 팬츠 82종 남녀공용 빅사이즈 긴팔티/라운드/오버핏",
-   "price": 15960,
-   "base_price": 22800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/1/2/7/7/0/TcQwO/2157012770_241151383_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2157012770",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-23T22:02:03+09:00",
-   "last_seen": "2026-12-23T22:02:03+09:00",
-   "history": [
-    [
-     "2026-12-23T19:43:54+09:00",
-     15960
-    ]
-   ],
-   "low": 15960,
-   "high": 15960,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c5efb6a71539",
-   "name": "VT 피다알엔 하이드로겔 마스크 5매",
-   "price": 16200,
-   "base_price": 30000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/5/3/9/4/9/MRBCp/7681253949_245531253_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7681253949%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T03:06:46+09:00",
-   "history": [
-    [
-     "2026-12-24T03:06:46+09:00",
-     16200
-    ]
-   ],
-   "low": 16200,
-   "high": 16200,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b48971d9b430",
-   "name": "로얄라이프 순수 3겹 천연펄프 화장지(30m 30롤) x 2팩",
-   "price": 16900,
-   "base_price": 16900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/4/9/4/4/4/3/tvMWE/9652494443_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9652494443",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-24T03:06:46+09:00",
-   "last_seen": "2026-12-24T03:06:46+09:00",
-   "history": [
-    [
-     "2026-12-24T02:12:45+09:00",
-     16900
-    ]
-   ],
-   "low": 16900,
-   "high": 16900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
