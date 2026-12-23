@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T11:13:25+09:00",
- "generated_at_label": "12.23 11:13",
+ "generated_at": "2026-12-23T11:48:09+09:00",
+ "generated_at_label": "12.23 11:48",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,8 +8,8 @@
   "rocket": 0,
   "drops": 7,
   "avg_drop": 21,
-  "min_price": 144,
-  "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
+  "min_price": 134,
+  "cheapest": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)"
  },
  "items": [
   {
@@ -311,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-23T11:13:25+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -377,7 +377,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-23T11:13:25+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -467,10 +467,40 @@
    "best_price": false
   },
   {
+   "id": "sdk-a9c2b991b0db",
+   "name": "[진공포장] 비늘이 제거된 반건조 민어(가이석태속) 10미(미당 100~150g)",
+   "price": 134,
+   "base_price": 134,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240311/b/141.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D509782",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T11:48:09+09:00",
+   "history": [
+    [
+     "2026-12-23T11:48:09+09:00",
+     134
+    ]
+   ],
+   "low": 134,
+   "high": 134,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6edb77df158d",
    "name": "[정성담은] 뼈없는 칼집 돼지왕구이 600g",
-   "price": 144,
-   "base_price": 144,
+   "price": 150,
+   "base_price": 150,
    "image": "http://www.eyoumall.co.kr/shop/img/goods663751.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663751",
    "category": "기타",
@@ -483,7 +513,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T17:11:36+09:00",
-   "last_seen": "2026-12-22T13:22:29+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-19T13:30:11+09:00",
@@ -516,10 +546,14 @@
     [
      "2026-12-22T13:22:29+09:00",
      144
+    ],
+    [
+     "2026-12-23T11:48:09+09:00",
+     150
     ]
    ],
    "low": 102,
-   "high": 144,
+   "high": 150,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -571,7 +605,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T12:06:59+09:00",
-   "last_seen": "2026-12-23T11:13:25+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-22T10:01:56+09:00",
@@ -1323,6 +1357,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-b8518e3ae79b",
+   "name": "로트리 루스파우더 바이올렛 20g",
+   "price": 3299,
+   "base_price": 32000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261216/b/21.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663918",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T11:48:09+09:00",
+   "history": [
+    [
+     "2026-12-23T11:48:09+09:00",
+     3299
+    ]
+   ],
+   "low": 3299,
+   "high": 3299,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-1cabc097d2c4",
    "name": "닭가슴살 골라담기",
    "price": 3480,
@@ -1668,8 +1732,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-22T16:42:44+09:00",
+   "first_seen": "2026-12-23T11:48:09+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-22T16:42:44+09:00",
@@ -2033,7 +2097,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-18T03:48:11+09:00",
-   "last_seen": "2026-12-23T06:54:49+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-17T23:22:42+09:00",
@@ -2122,8 +2186,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T07:21:00+09:00",
+   "first_seen": "2026-12-23T11:48:09+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-23T07:21:00+09:00",
@@ -2453,7 +2517,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-23T11:13:25+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2482,8 +2546,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T07:21:00+09:00",
+   "first_seen": "2026-12-23T11:48:09+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-23T07:21:00+09:00",
@@ -2587,36 +2651,6 @@
    "best_price": true
   },
   {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12862,
-   "base_price": 12862,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T06:54:49+09:00",
-     12862
-    ]
-   ],
-   "low": 12862,
-   "high": 12862,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-8c151f3b4171",
    "name": "닥터피네젠 톤업 인샤워 폼클렌저 50ml",
    "price": 12880,
@@ -2645,6 +2679,40 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12906,
+   "base_price": 12906,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-23T07:21:00+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
+   "history": [
+    [
+     "2026-12-23T06:54:49+09:00",
+     12862
+    ],
+    [
+     "2026-12-23T11:48:09+09:00",
+     12906
+    ]
+   ],
+   "low": 12862,
+   "high": 12906,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
   },
   {
    "id": "sdk-bdcd192d9b9d",
@@ -2797,6 +2865,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-832e3a625e2a",
+   "name": "[SSG단독]더 리얼 피터루거소스 바베큐 폭립 450g  SSG.COM",
+   "price": 17900,
+   "base_price": 17900,
+   "image": "https://sitem.ssgcdn.com/68/31/04/item/1000857043168_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000857043168%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T11:48:09+09:00",
+   "history": [
+    [
+     "2026-12-23T11:48:09+09:00",
+     17900
+    ]
+   ],
+   "low": 17900,
+   "high": 17900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d57998ab55fe",
+   "name": "밥클럽 아침밥 210g 24개 / 즉석밥",
+   "price": 18900,
+   "base_price": 23620,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/7/8/4/2/1/6/OWcCY/8083784216_238823276_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8083784216%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T11:48:09+09:00",
+   "history": [
+    [
+     "2026-12-23T11:48:09+09:00",
+     18900
+    ]
+   ],
+   "low": 18900,
+   "high": 18900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "reco-633800c2fd3a",
    "name": "100채 매도 경험, 부동산 법인 투자 스킬",
    "price": 19000,
@@ -2812,8 +2940,8 @@
    "commission": "최대 3.5%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
+   "first_seen": "2026-12-23T11:48:09+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-23T11:13:25+09:00",
@@ -2822,6 +2950,36 @@
    ],
    "low": 19000,
    "high": 19000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-70094b937eb8",
+   "name": "[닥터방기원] 클리니컬 지루성 두피용 탈모샴푸 1000ml 지루성두피 대상 임상완료 탈모케어",
+   "price": 19350,
+   "base_price": 24800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9013219101/B.webp?601393420",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9013219101%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T11:48:09+09:00",
+   "history": [
+    [
+     "2026-12-23T11:48:09+09:00",
+     19350
+    ]
+   ],
+   "low": 19350,
+   "high": 19350,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2887,6 +3045,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-46bdba0473b9",
+   "name": "[박스특가]비비고 저염 사골곰탕 500g, 18개",
+   "price": 21513,
+   "base_price": 44820,
+   "image": "https://img.cjthemarket.com/images/file/product/905/20261112104935997.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40192135%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D41%26code%3DLP1",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T11:48:09+09:00",
+   "history": [
+    [
+     "2026-12-23T11:48:09+09:00",
+     21513
+    ]
+   ],
+   "low": 21513,
+   "high": 21513,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-4e7599caf75c",
    "name": "[박스특가]비비고 한달 김박스 더 고소한 참기름김 4.5g, 12봉x4개(총48봉)",
    "price": 22386,
@@ -2902,8 +3090,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
+   "first_seen": "2026-12-23T11:48:09+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-23T11:13:25+09:00",
@@ -2912,6 +3100,36 @@
    ],
    "low": 22386,
    "high": 22386,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-d65ce07e1f66",
+   "name": "필립스 멀티탭 고용량 과부하차단 서지보호 맥스 6구 2M 4000W 개별스위치 멀티 콘센트",
+   "price": 23650,
+   "base_price": 33900,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/dl/v2/5/0/8/4/8/1/PfNUp/9180508481_237745120_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9180508481%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-23T11:48:09+09:00",
+   "history": [
+    [
+     "2026-12-23T11:48:09+09:00",
+     23650
+    ]
+   ],
+   "low": 23650,
+   "high": 23650,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2932,8 +3150,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
+   "first_seen": "2026-12-23T11:48:09+09:00",
+   "last_seen": "2026-12-23T11:48:09+09:00",
    "history": [
     [
      "2026-12-23T11:13:25+09:00",
@@ -2942,216 +3160,6 @@
    ],
    "low": 23900,
    "high": 23900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-13c29b2dabef",
-   "name": "대구 아쿠아리움 입장권",
-   "price": 24000,
-   "base_price": 24000,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_21443%2F20210616073428_002Ko%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F21443",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     24000
-    ]
-   ],
-   "low": 24000,
-   "high": 24000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a841d1db1635",
-   "name": "[무료배송]소바바 순살 4종(황금홀릭+레드핫+마쏘킥+소이허니 375g) (총 4개)(마쏘킥 소비기한2027.01.22)",
-   "price": 31622,
-   "base_price": 43920,
-   "image": "https://img.cjthemarket.com/images/file/product/087/20260706145826807.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40226688",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     31622
-    ]
-   ],
-   "low": 31622,
-   "high": 31622,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-bb12244e05a7",
-   "name": "2026 최단기간 한번에 합격하는 정보보안기사",
-   "price": 39000,
-   "base_price": 39000,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fd2v80xjmx68n4w.cloudfront.net%2Fgigs%2FPDx201681280006.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b3347&url=https%3A%2F%2Fkmong.com%2Fgig%2F265513",
-   "category": "서비스",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kmong",
-   "platform_label": "크몽",
-   "mall_name": "크몽",
-   "commission": "최대 3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     39000
-    ]
-   ],
-   "low": 39000,
-   "high": 39000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-1a4f79ee1beb",
-   "name": "팔리는 마케팅이 포함된 상세페이지 템플릿 +가이드북",
-   "price": 45000,
-   "base_price": 45000,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fstatic.cdn.kmong.com%2Fgigs%2FWlm2I1789375399.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b3347&url=https%3A%2F%2Fkmong.com%2Fgig%2F409964",
-   "category": "서비스",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kmong",
-   "platform_label": "크몽",
-   "mall_name": "크몽",
-   "commission": "최대 3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     45000
-    ]
-   ],
-   "low": 45000,
-   "high": 45000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-3c792e54fcd4",
-   "name": "유니버설 스튜디오 재팬 입장권",
-   "price": 48700,
-   "base_price": 48700,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_35992%2F20260731094936_6R8OP%2Fpng",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F2247-osaka-universal-studios-harry-potter-world-super-nintendo-world-ticket-japan",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     48700
-    ]
-   ],
-   "low": 48700,
-   "high": 48700,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-9ac8de803541",
-   "name": "도쿄 해리포터 스튜디오 투어 입장권",
-   "price": 54699,
-   "base_price": 54699,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_144383%2F20261106032554_vuKhW%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F144383-warner-bros-studio-tour-tokyo-the-making-of-harry-potter-ticket",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     54699
-    ]
-   ],
-   "low": 54699,
-   "high": 54699,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-19e866b9e1cc",
-   "name": "[4더즌 48구] 스릭슨 NEW AD333 2피스 골프공 고반발 비거리 저압축 비주얼 퍼포먼스 골프볼",
-   "price": 66000,
-   "base_price": 66000,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fdealpang.mwerp.kr%2Fgoods%2F23%2F04%2F16%2F1000031348%2F1000031348_main_072.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=e4338&url=https%3A%2F%2Fwww.dealpang.com%2Fgoods%2Fgoods_view.php%3FgoodsNo%3D1000031348%26NbParam%3D55696c5a586c745a4d6c553655773d3d",
-   "category": "서비스",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "dealpang",
-   "platform_label": "딜팡",
-   "mall_name": "딜팡",
-   "commission": "10%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     66000
-    ]
-   ],
-   "low": 66000,
-   "high": 66000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
