@@ -933,8 +933,23 @@
    "image": "https://product-image.prod-nsmall.com/new/35853982_0.jpg",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "[쿡솜씨] 쓰촨마라탕 신선야채 밀키트",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3606097990",
+   "price": 5890,
+   "base_price": 7360,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "11번가 쇼킹딜(12/23 12시 기준 12일 11시간 남음, ~2027-01-05 00:00 예정) · 7,360원→5,890원(19% 즉시할인, 조건 없는 판매가) · 배송비 3,500원 별도(25,000원 이상 무료, 배송비 포함 9,390원) · 평점 4.6(리뷰 1,687)·Q&A 85·누적 구매 53,664 · 쿡솜씨 공식 판매처(판매자만족 96.7%·응답률 100%) · CJ대한통운·지금 주문 시 12/28(월) 발송(택배 없는 날 휴무 지연) · 식비세이버 11번가 추적 최저·관측 20일(가격 확인 6일) 새 최저 기록·20일 평균 6,557원 대비 10%↓·B 특가(90일 최고 7,000원) · 딜바고 14582357 등재 · 11번가 내 가격비교 최저 표시",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/0/9/7/9/9/0/SaEEx/3606097990_245427261.webp",
+   "ends_at": "2027-01-05T00:00:00+09:00",
+   "free_shipping": false
   }
  ],
  "version": 1,
- "updated_at": "2026-12-22T12:06:00+09:00"
+ "updated_at": "2026-12-23T12:06:00+09:00"
 }
