@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T07:51:10+09:00",
- "generated_at_label": "12.24 07:51",
+ "generated_at": "2026-12-24T08:25:25+09:00",
+ "generated_at_label": "12.24 08:25",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -133,7 +133,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -365,7 +365,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T07:51:10+09:00",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-24T02:12:45+09:00",
@@ -459,7 +459,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T22:02:03+09:00",
-   "last_seen": "2026-12-24T03:06:46+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-23T18:51:04+09:00",
@@ -1107,7 +1107,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:00:16+09:00",
-   "last_seen": "2026-12-23T07:21:00+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-21T12:57:21+09:00",
@@ -1167,7 +1167,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-24T03:06:46+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1381,7 +1381,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1411,7 +1411,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T11:48:09+09:00",
-   "last_seen": "2026-12-24T02:12:45+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-22T16:42:44+09:00",
@@ -1819,6 +1819,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-d13ede4fe885",
+   "name": "백관정 600mg x 60정(1개월분)",
+   "price": 4999,
+   "base_price": 69000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/260701/b/13.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D640033",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T08:25:25+09:00",
+   "history": [
+    [
+     "2026-12-24T08:25:25+09:00",
+     4999
+    ]
+   ],
+   "low": 4999,
+   "high": 4999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-14d0dbc6f3ce",
    "name": "냉장 생선구이 골라담기",
    "price": 5315,
@@ -2105,7 +2135,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2389,6 +2419,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-46db17f9296b",
+   "name": "[품질보장] 호정가 군고구마도나스 (16개입) / 겉바속촉 깊이 있는 달콤함",
+   "price": 9900,
+   "base_price": 13200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/9/3/0/0/8/vPzin/8359493008_244273541_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8359493008%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T08:25:25+09:00",
+   "history": [
+    [
+     "2026-12-24T08:25:25+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-0801b29a5bf6",
+   "name": "비비안 외 고탄력 팬티 스타킹 기모 양모 타이즈 융 겨울 벌크 10매 7매 무발 유발 학생 압박 검정 여자 여성",
+   "price": 9900,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/5/6/4/5/4/xfTmH/1136856454_244101555_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1136856454%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T08:25:25+09:00",
+   "history": [
+    [
+     "2026-12-24T08:25:25+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-fd7b23dbdcab",
    "name": "원물그대로! 건강한 간식 은행튀김&대추칩 150g 2팩",
    "price": 9920,
@@ -2539,6 +2629,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-c8777884fcfd",
+   "name": "종근당 바이탈프로그램 비타민C 1000mg 200정, 1개",
+   "price": 10900,
+   "base_price": 14900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9326836240/B.webp?547307196",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9326836240",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T08:25:25+09:00",
+   "history": [
+    [
+     "2026-12-24T08:25:25+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6d16024f3110",
    "name": "치킨 골라담기",
    "price": 10980,
@@ -2559,6 +2679,36 @@
    "history": [
     [
      "2026-12-23T11:13:25+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-03a9f0d93a73",
+   "name": "고메 크리스피 너겟 450g  SSG.COM",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://sitem.ssgcdn.com/48/11/88/item/1000017881148_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000017881148%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T08:25:25+09:00",
+   "history": [
+    [
+     "2026-12-24T08:25:25+09:00",
      10980
     ]
    ],
@@ -2624,6 +2774,36 @@
    ],
    "low": 11700,
    "high": 11700,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-319feb7447ce",
+   "name": "[아가방 겨울]로키슬림내의(O/WHITE)_01S757611",
+   "price": 12600,
+   "base_price": 19900,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/80f90d283c1747201395.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F437264666",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T08:25:25+09:00",
+   "history": [
+    [
+     "2026-12-24T08:25:25+09:00",
+     12600
+    ]
+   ],
+   "low": 12600,
+   "high": 12600,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2795,7 +2975,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-24T08:25:25+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2868,186 +3048,6 @@
    ],
    "low": 13300,
    "high": 13300,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-13660f1d6df4",
-   "name": "[마감행사] 국내산 골드키위 2kg 특대과 최대18brix 15-20과 박스포함 (실중량 1.5kg) 국내산",
-   "price": 13350,
-   "base_price": 13900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/1/1/1/0/4/IYIJL/9710011104_244965172.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9710011104%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T03:06:46+09:00",
-   "history": [
-    [
-     "2026-12-24T03:06:46+09:00",
-     13350
-    ]
-   ],
-   "low": 13350,
-   "high": 13350,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-761586d8a035",
-   "name": "[60분러시]조선제일떡집 한정판매 초콜릿 가득 채운 초코 브라우니 설기 1kg (100g*10개)",
-   "price": 13900,
-   "base_price": 16900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9788227220/B.webp?682069640",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9788227220",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T19:43:54+09:00",
-   "history": [
-    [
-     "2026-12-23T19:43:54+09:00",
-     13900
-    ]
-   ],
-   "low": 13900,
-   "high": 13900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-367c1e5d88c6",
-   "name": "[40개 커플세트] 내손에핫한 90g 160g 다봉산업 국내생산 핫팩",
-   "price": 14690,
-   "base_price": 21280,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/2/9/1/1/1/TlNaY/9744029111_244272927_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9744029111%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T07:51:10+09:00",
-   "history": [
-    [
-     "2026-12-24T07:51:10+09:00",
-     14690
-    ]
-   ],
-   "low": 14690,
-   "high": 14690,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2be0428d4288",
-   "name": "배색 후리스 티셔츠(P2545T117_11)",
-   "price": 14700,
-   "base_price": 70000,
-   "image": "https://cdn2.halfclub.com/cdn/product/A9974/P408610371/2_P408610371_basic_1762932395008.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F408610371",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T18:51:04+09:00",
-   "history": [
-    [
-     "2026-12-23T18:51:04+09:00",
-     14700
-    ]
-   ],
-   "low": 14700,
-   "high": 14700,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ceecd5f9489d",
-   "name": "크리넥스 마이비데 퓨어, 캡형, 40매, 9입, 1개(360매)",
-   "price": 14900,
-   "base_price": 20900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8030187601/B.webp?503734456",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8030187601%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T12:02:56+09:00",
-   "history": [
-    [
-     "2026-12-23T12:02:56+09:00",
-     14900
-    ]
-   ],
-   "low": 14900,
-   "high": 14900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-886cd15be693",
-   "name": "[청정원] 카레여왕 마늘양파분말, 108g, 5개",
-   "price": 14900,
-   "base_price": 18900,
-   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/product/9735950459/B.webp?49651380",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9735950459",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T22:02:03+09:00",
-   "history": [
-    [
-     "2026-12-23T22:02:03+09:00",
-     14900
-    ]
-   ],
-   "low": 14900,
-   "high": 14900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
