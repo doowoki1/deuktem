@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T22:03:09+09:00",
- "generated_at_label": "12.24 22:03",
+ "generated_at": "2026-12-25T03:41:00+09:00",
+ "generated_at_label": "12.25 03:41",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-24T22:03:09+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -133,7 +133,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-24T22:03:09+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -803,7 +803,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-24T20:51:37+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -812,36 +812,6 @@
    ],
    "low": 2180,
    "high": 2180,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5f76d33c6aac",
-   "name": "C타입 케이블 고속 충전 2M 1.5M 1M USB A to C-Type",
-   "price": 2200,
-   "base_price": 4000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/7/1/9/3/0/lMggR/8995071930_240912712_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8995071930%3FtrTypeCd%3D42",
-   "category": "디지털",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T02:07:15+09:00",
-   "history": [
-    [
-     "2026-12-23T02:07:15+09:00",
-     2200
-    ]
-   ],
-   "low": 2200,
-   "high": 2200,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -892,8 +862,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T22:03:09+09:00",
+   "first_seen": "2026-12-25T03:41:00+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-24T22:03:09+09:00",
@@ -1043,7 +1013,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T23:24:13+09:00",
-   "last_seen": "2026-12-23T22:02:03+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-20T22:56:10+09:00",
@@ -1201,7 +1171,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-15T22:00:20+09:00",
-   "last_seen": "2026-12-23T06:54:49+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-15T15:43:03+09:00",
@@ -1261,7 +1231,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-24T22:03:09+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1565,7 +1535,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-24T22:03:09+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-21T15:27:16+09:00",
@@ -1655,7 +1625,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:03:39+09:00",
-   "last_seen": "2026-12-24T12:03:39+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-24T08:25:25+09:00",
@@ -1699,36 +1669,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-14d0dbc6f3ce",
-   "name": "냉장 생선구이 골라담기",
-   "price": 5315,
-   "base_price": 5480,
-   "image": "https://img.cjthemarket.com/images/file/product/356/20260827142147591.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002294%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D16",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T07:03:56+09:00",
-   "last_seen": "2026-12-23T02:07:15+09:00",
-   "history": [
-    [
-     "2026-12-16T05:24:10+09:00",
-     5315
-    ]
-   ],
-   "low": 5315,
-   "high": 5315,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-0c9f7380e238",
    "name": "냉장 생선구이 골라담기",
    "price": 5315,
@@ -1754,66 +1694,6 @@
    ],
    "low": 5315,
    "high": 5315,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-7df845121d73",
-   "name": "소피스런던 퍼퓸드 바디워시 002 500ml",
-   "price": 5999,
-   "base_price": 38000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662311",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T01:40:26+09:00",
-   "history": [
-    [
-     "2026-12-23T01:40:26+09:00",
-     5999
-    ]
-   ],
-   "low": 5999,
-   "high": 5999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ef26cfbd8029",
-   "name": "청춘 경량 거꾸로 접는 고품격 우산 대형 튼튼한 접이식 3단 자동우산",
-   "price": 6550,
-   "base_price": 14900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/1/1/9/9/9/fqroD/4682011999_244303176_05.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4682011999%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T02:07:15+09:00",
-   "history": [
-    [
-     "2026-12-23T02:07:15+09:00",
-     6550
-    ]
-   ],
-   "low": 6550,
-   "high": 6550,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1955,7 +1835,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-24T02:12:45+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-23T19:43:54+09:00",
@@ -2015,7 +1895,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-24T22:03:09+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2324,6 +2204,36 @@
    ],
    "low": 9510,
    "high": 9510,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-7298b15a200d",
+   "name": "여아 벨로아 골지 후드 점퍼 21W5751_BE",
+   "price": 9680,
+   "base_price": 49800,
+   "image": "https://cdn2.halfclub.com/cdn/product/A8667/P406470860/2_P406470860_basic_1758606086691.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F406470860",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T03:41:00+09:00",
+   "history": [
+    [
+     "2026-12-25T03:41:00+09:00",
+     9680
+    ]
+   ],
+   "low": 9680,
+   "high": 9680,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2869,6 +2779,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-3153953c35df",
+   "name": "매직캔 호환 반값 리필봉투 250 10개입 매직캔 호환 (무향)",
+   "price": 11040,
+   "base_price": 13800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/1/7/6/7/4/Ngjbq/7817117674_243080004_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7817117674%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T03:41:00+09:00",
+   "history": [
+    [
+     "2026-12-25T03:41:00+09:00",
+     11040
+    ]
+   ],
+   "low": 11040,
+   "high": 11040,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-4d8de319f1db",
    "name": "25년 부사 사과 가정용 2kg 9-11과/2세트구입시4.5kg /미색/상처과/소과크기",
    "price": 11300,
@@ -3035,7 +2975,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T20:51:37+09:00",
-   "last_seen": "2026-12-24T22:03:09+09:00",
+   "last_seen": "2026-12-25T03:41:00+09:00",
    "history": [
     [
      "2026-12-24T20:24:06+09:00",
@@ -3044,6 +2984,66 @@
    ],
    "low": 12898,
    "high": 12898,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6f060e344bbc",
+   "name": "닥터포헤어 폴리젠 오리지널 샴푸 300mlx2",
+   "price": 12900,
+   "base_price": 15170,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/6/5/9/6/1/lvHmn/9762465961_244832824.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9762465961",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T03:41:00+09:00",
+   "history": [
+    [
+     "2026-12-25T03:41:00+09:00",
+     12900
+    ]
+   ],
+   "low": 12900,
+   "high": 12900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ff51e653f3d3",
+   "name": "오리온 비쵸비 2mix 6입, 1개",
+   "price": 14900,
+   "base_price": 17900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9589996502/B.webp?798021162",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9589996502",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T03:41:00+09:00",
+   "history": [
+    [
+     "2026-12-25T03:41:00+09:00",
+     14900
+    ]
+   ],
+   "low": 14900,
+   "high": 14900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
