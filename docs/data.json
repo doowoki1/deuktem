@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T08:26:31+09:00",
- "generated_at_label": "12.25 08:26",
+ "generated_at": "2026-12-25T08:42:38+09:00",
+ "generated_at_label": "12.25 08:42",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -133,7 +133,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -403,7 +403,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T12:06:59+09:00",
-   "last_seen": "2026-12-24T12:38:02+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-22T10:01:56+09:00",
@@ -432,8 +432,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "first_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
@@ -677,7 +677,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-25T04:09:06+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -951,7 +951,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-24T08:25:25+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1285,7 +1285,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-25T04:09:06+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1375,7 +1375,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T03:08:57+09:00",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-22T00:52:43+09:00",
@@ -1615,7 +1615,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T08:26:31+09:00",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-24T12:03:39+09:00",
@@ -1735,7 +1735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -1855,7 +1855,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:12:18+09:00",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-23T12:02:56+09:00",
@@ -2094,8 +2094,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "first_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
@@ -2159,6 +2159,36 @@
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
+     9680
+    ]
+   ],
+   "low": 9680,
+   "high": 9680,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-978f608323f6",
+   "name": "여아 자수 양털 본딩 후드 점퍼 21W0152_MT",
+   "price": 9680,
+   "base_price": 120000,
+   "image": "https://cdn2.halfclub.com/cdn/product/A8667/P406470844/2_P406470844_basic_1758606046546.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F406470844",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T08:42:38+09:00",
+   "history": [
+    [
+     "2026-12-25T08:42:38+09:00",
      9680
     ]
    ],
@@ -2364,8 +2394,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T22:02:03+09:00",
+   "first_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-25T08:42:38+09:00",
    "history": [
     [
      "2026-12-23T22:02:03+09:00",
@@ -2739,6 +2769,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-8b1b805e3903",
+   "name": "남아 기모 아노락 후드 점퍼 22D5731_BK",
+   "price": 11180,
+   "base_price": 57800,
+   "image": "https://cdn2.halfclub.com/cdn/product/A8667/P444614742/2_P444614742_basic_1794880737137.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F444614742",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T08:42:38+09:00",
+   "history": [
+    [
+     "2026-12-25T08:42:38+09:00",
+     11180
+    ]
+   ],
+   "low": 11180,
+   "high": 11180,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-4d8de319f1db",
    "name": "25년 부사 사과 가정용 2kg 9-11과/2세트구입시4.5kg /미색/상처과/소과크기",
    "price": 11300,
@@ -2824,66 +2884,6 @@
    ],
    "low": 11500,
    "high": 11500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-319feb7447ce",
-   "name": "[아가방 겨울]로키슬림내의(O/WHITE)_01S757611",
-   "price": 12600,
-   "base_price": 19900,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/80f90d283c1747201395.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F437264666",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T20:24:06+09:00",
-   "history": [
-    [
-     "2026-12-24T20:24:06+09:00",
-     12600
-    ]
-   ],
-   "low": 12600,
-   "high": 12600,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1b937ae955bd",
-   "name": "[아가방 겨울]로라디내의(PINK)_01S757651",
-   "price": 12600,
-   "base_price": 19900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A1586/P437448976/2_P437448976_basic_1788856017968.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F437448976",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T20:51:37+09:00",
-   "history": [
-    [
-     "2026-12-24T20:51:37+09:00",
-     12600
-    ]
-   ],
-   "low": 12600,
-   "high": 12600,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
