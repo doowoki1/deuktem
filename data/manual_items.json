@@ -993,8 +993,53 @@
    "image": "https://gdimg.gmarket.co.kr/4147428471/still/600",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "한돈 돼지찌개용 300g+불고기용300g",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7831129788",
+   "price": 8420,
+   "base_price": 9900,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "돈팡(판매자만족 93.9%·응답률 100%·스토어 찜 1,340) · 9,900원→8,420원(14% 즉시할인, 조건 없는 판매가) · 300g+300g(총 600g)·100g당 1,403원 · 평점 4.4(리뷰 588)·Q&A 19 · 신선밥상·품질보장·무료반품 행사 · 무료배송(CJ대한통운)·12/28(월) 발송 예정(택배 없는 날 휴무 지연, 제주 50,000원·도서산간 50,000원 별도) · 11번가 내 가격비교 표시 · 식비세이버 11번가 기록상 최저·관측 40일 평균 9,022원 대비 7%↓(12/24 11:59 확인)",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/1/2/9/7/8/8/keiov/7831129788_244140718.webp",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "호정가 찹쌀약과세트 1KG",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3152710531",
+   "price": 8900,
+   "base_price": 11860,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "호정가 제조사 직판매(판매자만족 95.2%·응답률 100%) · 11,860원→8,900원(24% 즉시할인 2,960원, 조건 없는 판매가) · 1KG·100g당 890원 · 평점 4.6(리뷰 44,167)·Q&A 2,799 · HACCP 인증 · 크리스마스 포장 · 무료배송(CJ대한통운)·모레 12/26(토) 도착 예정(13:00 주문 시, 제주 4,000원·도서산간 5,000원 별도) · 2개 이상 구매 시 1,000원 추가 할인 · 신선밥상 · 11번가 내 가격비교 표시 · 식비세이버 11번가 기록상 최저·B 특가·관측 49일 평균 10,387원 대비 14%↓(12/24 11:59 확인)",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/3152710531/B.webp?106178151",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "호정가 단팥도나스 16개입",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8359495779",
+   "price": 9900,
+   "base_price": 13200,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "호정가 제조사 직판매(판매자만족 95.2%·응답률 100%) · 11번가 쇼킹딜(12/24 12:00 기준 1일 12시간 남음 → 12/26 00:00 마감 예정) · 13,200원→9,900원(25% 즉시할인 3,300원, 조건 없는 판매가) · 16개입·개당 619원 · 평점 4.6(리뷰 706)·Q&A 11 · 누적 13,216개 구매 · HACCP 인증 · 무료배송(CJ대한통운)·모레 12/26(토) 도착 예정(13:00 주문 시, 제주 4,000원·도서산간 5,000원 별도) · 2개 이상 구매 시 1,000원 추가 할인 · 신선밥상 · 11번가 내 가격비교 표시 · 식비세이버 11번가 기록상 최저·B 특가·관측 34일 평균 11,305원 대비 12%↓(12/24 11:59 확인)",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/4/9/5/7/7/9/fXdNO/8359495779_244273537.webp",
+   "ends_at": "2026-12-26T00:00:00+09:00",
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-23T22:05:00+09:00"
+ "updated_at": "2026-12-24T12:05:00+09:00"
 }
