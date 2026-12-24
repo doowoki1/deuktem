@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T12:12:18+09:00",
- "generated_at_label": "12.24 12:12",
+ "generated_at": "2026-12-24T12:38:02+09:00",
+ "generated_at_label": "12.24 12:38",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-24T12:12:18+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -133,7 +133,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-24T12:12:18+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -263,8 +263,8 @@
   {
    "id": "sdk-6edb77df158d",
    "name": "[정성담은] 뼈없는 칼집 돼지왕구이 600g",
-   "price": 150,
-   "base_price": 150,
+   "price": 156,
+   "base_price": 156,
    "image": "http://www.eyoumall.co.kr/shop/img/goods663751.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663751",
    "category": "기타",
@@ -277,7 +277,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-19T17:11:36+09:00",
-   "last_seen": "2026-12-23T11:48:09+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-12-19T13:30:11+09:00",
@@ -314,10 +314,14 @@
     [
      "2026-12-23T11:48:09+09:00",
      150
+    ],
+    [
+     "2026-12-24T12:38:02+09:00",
+     156
     ]
    ],
    "low": 102,
-   "high": 150,
+   "high": 156,
    "drop": 0,
    "drop_pct": 0,
    "best_price": false
@@ -399,7 +403,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T12:06:59+09:00",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-12-22T10:01:56+09:00",
@@ -1355,7 +1359,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-23T07:21:00+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1539,7 +1543,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-28T11:57:02+09:00",
-   "last_seen": "2026-12-24T02:12:45+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-11-28T05:03:34+09:00",
@@ -1629,7 +1633,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-23T06:54:49+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1749,7 +1753,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T03:08:57+09:00",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-12-22T00:52:43+09:00",
@@ -1898,8 +1902,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "first_seen": "2026-12-24T12:38:02+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-12-24T07:51:10+09:00",
@@ -1998,6 +2002,36 @@
    ],
    "low": 6550,
    "high": 6550,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-493dad64e04e",
+   "name": "CJ 한섬만두320g  SSG.COM",
+   "price": 6980,
+   "base_price": 6980,
+   "image": "https://sitem.ssgcdn.com/25/76/65/item/1000524657625_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000524657625",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T12:38:02+09:00",
+   "history": [
+    [
+     "2026-12-24T12:38:02+09:00",
+     6980
+    ]
+   ],
+   "low": 6980,
+   "high": 6980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2139,7 +2173,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-24T12:12:18+09:00",
+   "last_seen": "2026-12-24T12:38:02+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2203,6 +2237,36 @@
    "history": [
     [
      "2026-12-24T07:51:10+09:00",
+     8500
+    ]
+   ],
+   "low": 8500,
+   "high": 8500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-f2266ab82457",
+   "name": "숨지킴이 100매 블랙 화이트 컬러 성인용 어린이용 새부리형 국내생산 일회용마스크",
+   "price": 8500,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/3254878289/B.webp?10814664",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3254878289%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T12:38:02+09:00",
+   "history": [
+    [
+     "2026-12-24T12:38:02+09:00",
      8500
     ]
    ],
@@ -2813,6 +2877,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-d45dbb2b3c1e",
+   "name": "[품질보장] 호정가 하루영양바 (20개입) / 견과류 가득 프리미엄 뉴트리션바",
+   "price": 10900,
+   "base_price": 14530,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/4/9/8/7/4/6/uyZin/7767498746_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7767498746%3Fts%3D1797513406302",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T12:38:02+09:00",
+   "history": [
+    [
+     "2026-12-24T12:38:02+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6d16024f3110",
    "name": "치킨 골라담기",
    "price": 10980,
@@ -2903,6 +2997,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-4d8de319f1db",
+   "name": "25년 부사 사과 가정용 2kg 9-11과/2세트구입시4.5kg /미색/상처과/소과크기",
+   "price": 11300,
+   "base_price": 13900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/8/8/3/8/3/iFkBd/8624488383_235636225.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8624488383%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-24T12:38:02+09:00",
+   "history": [
+    [
+     "2026-12-24T12:38:02+09:00",
+     11300
+    ]
+   ],
+   "low": 11300,
+   "high": 11300,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-d906576f6269",
    "name": "[코코블랑]겨울완벽준비 예쁜룩단독할인/니트/가디건/아우터/팬츠/기모 외 데일리룩 출근룩 데이트룩",
    "price": 11500,
@@ -2928,126 +3052,6 @@
    ],
    "low": 11500,
    "high": 11500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2364f835e084",
-   "name": "VT 에어리 선크림",
-   "price": 11700,
-   "base_price": 25000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/2/2/5/2/7/yBTem/8170322527_245531255_05.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8170322527",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T07:51:10+09:00",
-   "history": [
-    [
-     "2026-12-24T07:51:10+09:00",
-     11700
-    ]
-   ],
-   "low": 11700,
-   "high": 11700,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-319feb7447ce",
-   "name": "[아가방 겨울]로키슬림내의(O/WHITE)_01S757611",
-   "price": 12600,
-   "base_price": 19900,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/80f90d283c1747201395.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F437264666",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T08:25:25+09:00",
-   "history": [
-    [
-     "2026-12-24T08:25:25+09:00",
-     12600
-    ]
-   ],
-   "low": 12600,
-   "high": 12600,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-18839cfded33",
-   "name": "[2세트구매시 보온물주머니 증정] 시크릿데이 베스트 입는 생리대 6PX8팩 한정 외 러브플러스/유기농커버 미피/순한코튼 슬림핏/린넨에어",
-   "price": 12720,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7848269580/B.webp?783953989",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7848269580",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T19:43:54+09:00",
-   "history": [
-    [
-     "2026-12-23T19:43:54+09:00",
-     12720
-    ]
-   ],
-   "low": 12720,
-   "high": 12720,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8c151f3b4171",
-   "name": "닥터피네젠 톤업 인샤워 폼클렌저 50ml",
-   "price": 12880,
-   "base_price": 32000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/5/8/5/2/4/kXAVn/9762758524_245429500_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9762758524%3FtrTypeCd%3D42",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T07:21:00+09:00",
-   "history": [
-    [
-     "2026-12-23T07:21:00+09:00",
-     12880
-    ]
-   ],
-   "low": 12880,
-   "high": 12880,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
