@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T08:42:38+09:00",
- "generated_at_label": "12.25 08:42",
+ "generated_at": "2026-12-25T12:05:16+09:00",
+ "generated_at_label": "12.25 12:05",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -133,7 +133,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -387,6 +387,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-cfab838eda70",
+   "name": "키키쿼카 하삐 코코넛치즈빵 40g",
+   "price": 299,
+   "base_price": 1000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/24.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663435",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T12:05:16+09:00",
+   "history": [
+    [
+     "2026-12-25T12:05:16+09:00",
+     299
+    ]
+   ],
+   "low": 299,
+   "high": 299,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-1a83c456e9b6",
    "name": "실속정란(절란) 1kg",
    "price": 581,
@@ -447,40 +477,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-d3de108d050f",
-   "name": "프리미엄  비비고 초사리 곱창돌김 5g*2개입",
-   "price": 899,
-   "base_price": 3000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261218/b/5.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664243",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-21T14:00:40+09:00",
-     699
-    ],
-    [
-     "2026-12-21T15:27:16+09:00",
-     899
-    ]
-   ],
-   "low": 699,
-   "high": 899,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": false
-  },
-  {
    "id": "sdk-bc459387a8a0",
    "name": "나이샷 질소 콜드브루 커피 20ml",
    "price": 999,
@@ -497,7 +493,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T22:02:03+09:00",
-   "last_seen": "2026-12-24T12:03:39+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
      "2026-12-23T18:51:04+09:00",
@@ -506,36 +502,6 @@
    ],
    "low": 999,
    "high": 999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4225f4a7435c",
-   "name": "스티키 테이프 크리너 10cm 돌돌이 색상랜덤 1개",
-   "price": 1299,
-   "base_price": 4000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261214/b/5.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663462",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T17:59:13+09:00",
-   "last_seen": "2026-12-23T12:02:56+09:00",
-   "history": [
-    [
-     "2026-12-16T16:59:55+09:00",
-     1299
-    ]
-   ],
-   "low": 1299,
-   "high": 1299,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -686,36 +652,6 @@
    ],
    "low": 2180,
    "high": 2180,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-55efe16e5a01",
-   "name": "행복한콩 부드러운 찌개용 두부 300g, 2개",
-   "price": 2240,
-   "base_price": 3200,
-   "image": "https://img.cjthemarket.com/images/file/product/949/20260619153911444.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40167568",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-23T12:02:56+09:00",
-   "last_seen": "2026-12-23T12:02:56+09:00",
-   "history": [
-    [
-     "2026-12-23T07:21:00+09:00",
-     2240
-    ]
-   ],
-   "low": 2240,
-   "high": 2240,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1015,7 +951,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T09:28:10+09:00",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
      "2026-12-14T00:41:47+09:00",
@@ -1179,36 +1115,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-2016aedc509f",
-   "name": "어헤즈 폴리니크 프리미엄 스칼프 샴푸 500ml",
-   "price": 4299,
-   "base_price": 38000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/20-1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663155%26amp%253Bcategory%3D035",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     4299
-    ]
-   ],
-   "low": 4299,
-   "high": 4299,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-f0e4aba505f0",
    "name": "햇반솥반 골라담기",
    "price": 4480,
@@ -1289,36 +1195,6 @@
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
-     4980
-    ]
-   ],
-   "low": 4980,
-   "high": 4980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-9ffaef9b4809",
-   "name": "소스닭가슴살 골라담기",
-   "price": 4980,
-   "base_price": 4980,
-   "image": "https://img.cjthemarket.com/images/file/product/005/20261217172156593.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0005111%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D24",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-18T03:48:11+09:00",
-   "last_seen": "2026-12-23T11:48:09+09:00",
-   "history": [
-    [
-     "2026-12-17T23:22:42+09:00",
      4980
     ]
    ],
@@ -1495,7 +1371,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:38:02+09:00",
-   "last_seen": "2026-12-25T04:09:06+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
      "2026-12-24T07:51:10+09:00",
@@ -1615,7 +1491,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T08:26:31+09:00",
-   "last_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
      "2026-12-24T12:03:39+09:00",
@@ -1735,7 +1611,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -1869,36 +1745,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-2a9c88ea510c",
-   "name": "[단,하루] 비긴에코 안심세탁 이염방지시트 30매입 × 7개 ( 총210매 ) 외 세탁용품",
-   "price": 8900,
-   "base_price": 11120,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/6/0/3/8/2/wHJkO/5994460382_245437884.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5994460382%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-23T11:48:09+09:00",
-   "last_seen": "2026-12-23T12:02:56+09:00",
-   "history": [
-    [
-     "2026-12-23T07:21:00+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-42fa1ea7ee97",
    "name": "[품질보장] 호정가 옛날도나스 (16개입) / 달콤하고 부드러운 추억의 전통과자",
    "price": 8900,
@@ -1929,31 +1775,31 @@
    "best_price": true
   },
   {
-   "id": "sdk-5f819de63f68",
-   "name": "심플 코일카매트 코일매트 확장형 맞춤제작 운전석",
-   "price": 9300,
-   "base_price": 9300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/2/4/5/8/9/lpJbC/4021624589_242084272_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4021624589%3FtrTypeCd%3D42",
-   "category": "생활",
+   "id": "sdk-4df81a619d38",
+   "name": "메티에 뱅쇼향시럽 1.1L",
+   "price": 9120,
+   "base_price": 15200,
+   "image": "https://img.cjthemarket.com/images/file/product/192/20261028092335712.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40050504",
+   "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-23T11:13:25+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
-     "2026-12-23T11:13:25+09:00",
-     9300
+     "2026-12-25T12:05:16+09:00",
+     9120
     ]
    ],
-   "low": 9300,
-   "high": 9300,
+   "low": 9120,
+   "high": 9120,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2184,8 +2030,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-25T08:42:38+09:00",
+   "first_seen": "2026-12-25T12:05:16+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
      "2026-12-25T08:42:38+09:00",
@@ -2665,7 +2511,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T20:24:06+09:00",
-   "last_seen": "2026-12-25T08:26:31+09:00",
+   "last_seen": "2026-12-25T12:05:16+09:00",
    "history": [
     [
      "2026-12-23T11:13:25+09:00",
@@ -2799,6 +2645,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-c222a25681a2",
+   "name": "여아 벨로아 후드 점퍼 22R0781_PU",
+   "price": 11180,
+   "base_price": 70000,
+   "image": "https://cdn2.halfclub.com/cdn/product/A8667/P444614737/2_P444614737_basic_1794880733488.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F444614737",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T12:05:16+09:00",
+   "history": [
+    [
+     "2026-12-25T12:05:16+09:00",
+     11180
+    ]
+   ],
+   "low": 11180,
+   "high": 11180,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-4d8de319f1db",
    "name": "25년 부사 사과 가정용 2kg 9-11과/2세트구입시4.5kg /미색/상처과/소과크기",
    "price": 11300,
@@ -2884,6 +2760,126 @@
    ],
    "low": 11500,
    "high": 11500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12855,
+   "base_price": 12855,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T12:05:16+09:00",
+   "history": [
+    [
+     "2026-12-25T12:05:16+09:00",
+     12855
+    ]
+   ],
+   "low": 12855,
+   "high": 12855,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ab1dbeacf697",
+   "name": "[3M] 스카치 다용도 테이프 550 리필(12mm x 20m) 8 + 1롤(총9롤)",
+   "price": 13300,
+   "base_price": 13300,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/5/6/9/8/1/kOpVF/1682256981_232455245.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1682256981%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T12:05:16+09:00",
+   "history": [
+    [
+     "2026-12-25T12:05:16+09:00",
+     13300
+    ]
+   ],
+   "low": 13300,
+   "high": 13300,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-5bdcc7248da0",
+   "name": "[신지모루] 갤럭시탭 강화유리 액정보호필름 S9/S8/S7/S6/S5e A8/A7/A10.1 울트라/플러스/라이트/FE 케이스",
+   "price": 15900,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/1/8/5/7/4/iXoFx/3640118574_167243260_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3640118574%3FtrTypeCd%3D42",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T12:05:16+09:00",
+   "history": [
+    [
+     "2026-12-25T12:05:16+09:00",
+     15900
+    ]
+   ],
+   "low": 15900,
+   "high": 15900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2784bf8255b1",
+   "name": "[리퍼상품] 비스카 저전력 스탠드 에어서큘레이터 VK-SF1000PB",
+   "price": 17900,
+   "base_price": 57200,
+   "image": "http://www.eyoumall.co.kr/shop/img/goods626742.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D626742",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-25T12:05:16+09:00",
+   "history": [
+    [
+     "2026-12-25T12:05:16+09:00",
+     17900
+    ]
+   ],
+   "low": 17900,
+   "high": 17900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
