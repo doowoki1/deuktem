@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T00:03:12+09:00",
- "generated_at_label": "12.26 00:03",
+ "generated_at": "2026-12-26T04:46:13+09:00",
+ "generated_at_label": "12.26 04:46",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-26T00:03:12+09:00",
+   "last_seen": "2026-12-26T04:46:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -137,7 +137,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-26T00:03:12+09:00",
+   "last_seen": "2026-12-26T04:46:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -531,7 +531,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T22:02:03+09:00",
-   "last_seen": "2026-12-26T00:03:12+09:00",
+   "last_seen": "2026-12-26T04:46:13+09:00",
    "history": [
     [
      "2026-12-23T18:51:04+09:00",
@@ -969,6 +969,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-f42540d68881",
+   "name": "미정당 밀 국물떡볶이 401.2g",
+   "price": 3452,
+   "base_price": 5480,
+   "image": "https://img.cjthemarket.com/images/file/product/839/20261110114335644.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40187662%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D4",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T04:46:13+09:00",
+   "history": [
+    [
+     "2026-12-26T04:46:13+09:00",
+     3452
+    ]
+   ],
+   "low": 3452,
+   "high": 3452,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-1cabc097d2c4",
    "name": "닭가슴살 골라담기",
    "price": 3480,
@@ -1183,36 +1213,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-c312abdba29c",
-   "name": "국내산 한우 100프로! 반골 2kg",
-   "price": 3999,
-   "base_price": 14000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/251224/b/110.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D616112%26mode%3Devent",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-24T02:12:45+09:00",
-   "history": [
-    [
-     "2026-12-23T06:54:49+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-e664ad23170c",
    "name": "어헤즈 폴리니크 프리미엄 스칼프 샴푸 500ml",
    "price": 4299,
@@ -1273,6 +1273,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-e8284535c829",
+   "name": "26FW 실내복 보리단독 할인/내의/잠옷 상하세트",
+   "price": 4500,
+   "base_price": 20000,
+   "image": "https://cdn2.halfclub.com/cdn/product/A7506/P439534129/2_P439534129_basic_1794380823785.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F439534129",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T04:46:13+09:00",
+   "history": [
+    [
+     "2026-12-26T04:46:13+09:00",
+     4500
+    ]
+   ],
+   "low": 4500,
+   "high": 4500,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c858df52d871",
    "name": "햇반컵반 골라담기",
    "price": 4980,
@@ -1289,7 +1319,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T20:07:59+09:00",
-   "last_seen": "2026-12-26T00:03:12+09:00",
+   "last_seen": "2026-12-26T04:46:13+09:00",
    "history": [
     [
      "2026-11-25T20:02:09+09:00",
@@ -1319,7 +1349,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-26T04:46:13+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1423,36 +1453,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-58ad64762b95",
-   "name": "어헤즈 리페어 두피 샴푸 1000ml",
-   "price": 4999,
-   "base_price": 23000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/21.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663156",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-23T11:48:09+09:00",
-   "last_seen": "2026-12-24T03:06:46+09:00",
-   "history": [
-    [
-     "2026-12-23T07:21:00+09:00",
-     4999
-    ]
-   ],
-   "low": 4999,
-   "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-d13ede4fe885",
    "name": "백관정 600mg x 60정(1개월분)",
    "price": 4999,
@@ -1543,6 +1543,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-abd9811840bb",
+   "name": "비비고 김말이 500g",
+   "price": 5452,
+   "base_price": 7680,
+   "image": "https://img.cjthemarket.com/images/file/product/034/20260319183222923.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40181869%26plnId%3D606129",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T04:46:13+09:00",
+   "history": [
+    [
+     "2026-12-26T04:46:13+09:00",
+     5452
+    ]
+   ],
+   "low": 5452,
+   "high": 5452,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-2fc4ee97d268",
    "name": "1분링 골라담기",
    "price": 5480,
@@ -1559,7 +1589,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T22:35:30+09:00",
-   "last_seen": "2026-12-25T22:35:30+09:00",
+   "last_seen": "2026-12-26T04:46:13+09:00",
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
@@ -1693,36 +1723,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-884274302a49",
-   "name": "[로로샤] 유아 아동 여아 남아 주니어 할로윈 코스튬 마녀원피스 공주드레스 사자보이즈 파티룩 악세사리",
-   "price": 7600,
-   "base_price": 10900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/9/3/3/9/9/4/qvmCk/2729933994_B.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2729933994%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T02:12:45+09:00",
-   "history": [
-    [
-     "2026-12-24T02:12:45+09:00",
-     7600
-    ]
-   ],
-   "low": 7600,
-   "high": 7600,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-75132f118cce",
    "name": "떡갈비완자 골라담기",
    "price": 7680,
@@ -1748,6 +1748,36 @@
    ],
    "low": 7680,
    "high": 7680,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-60db4f2f350b",
+   "name": "[체험딜] 덴트릭스 잇몸플러스치약 (휴대용) 60g 3개",
+   "price": 7900,
+   "base_price": 19900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6566540928/B.webp?154860141",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6566540928%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T04:46:13+09:00",
+   "history": [
+    [
+     "2026-12-26T04:46:13+09:00",
+     7900
+    ]
+   ],
+   "low": 7900,
+   "high": 7900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1829,7 +1859,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-26T00:03:12+09:00",
+   "last_seen": "2026-12-26T04:46:13+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -1838,6 +1868,36 @@
    ],
    "low": 8000,
    "high": 8000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-0b02a717d6c4",
+   "name": "햇반 김치치즈 주먹밥 500g",
+   "price": 8002,
+   "base_price": 9880,
+   "image": "https://img.cjthemarket.com/images/file/product/20260227/828_206828_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40164878",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T04:46:13+09:00",
+   "history": [
+    [
+     "2026-12-26T04:46:13+09:00",
+     8002
+    ]
+   ],
+   "low": 8002,
+   "high": 8002,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2018,6 +2078,36 @@
    ],
    "low": 8999,
    "high": 8999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-3bebfe7d6369",
+   "name": "[컴포트랩]~UP TO 80% 26년 F/W 베스트 모음전! 브라렛/팬티/이너웨어 모음전",
+   "price": 9000,
+   "base_price": 12850,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/0/3/5/3/5/NFFjS/1718803535_244274319.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1718803535%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T04:46:13+09:00",
+   "history": [
+    [
+     "2026-12-26T04:46:13+09:00",
+     9000
+    ]
+   ],
+   "low": 9000,
+   "high": 9000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2473,6 +2563,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-426560e3120a",
+   "name": "[1+1]마더스홈 매일 빨아쓰는 피그먼트 베개커버 밴드형/지퍼형",
+   "price": 9920,
+   "base_price": 12400,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/5/3/4/6/0/BGZdm/7301553460_245064235_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7301553460%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T04:46:13+09:00",
+   "history": [
+    [
+     "2026-12-26T04:46:13+09:00",
+     9920
+    ]
+   ],
+   "low": 9920,
+   "high": 9920,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-ebd938774b08",
    "name": "파스타소스 골라담기",
    "price": 9980,
@@ -2563,6 +2683,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-b9dfc0c19f83",
+   "name": "CJ 슈크림 붕어빵 300g  SSG.COM",
+   "price": 9980,
+   "base_price": 9980,
+   "image": "https://sitem.ssgcdn.com/99/49/84/item/1000554844999_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000554844999%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T04:46:13+09:00",
+   "history": [
+    [
+     "2026-12-26T04:46:13+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-a0c218960b05",
    "name": "[30%+5%] 패션라인 겨울아우터/니트/맨투맨/자켓/가디건/기모/루즈핏/밴딩/패딩/팬츠/코트/점퍼/세트",
    "price": 10000,
@@ -2588,6 +2738,36 @@
    ],
    "low": 10000,
    "high": 10000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-68708106c302",
+   "name": "오리온 예감 치즈 64g, 10개",
+   "price": 10100,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167340841/B.webp?495650262",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167340841",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T04:46:13+09:00",
+   "history": [
+    [
+     "2026-12-26T04:46:13+09:00",
+     10100
+    ]
+   ],
+   "low": 10100,
+   "high": 10100,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2708,186 +2888,6 @@
    ],
    "low": 10900,
    "high": 10900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6d16024f3110",
-   "name": "치킨 골라담기",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-24T20:24:06+09:00",
-   "last_seen": "2026-12-25T12:05:16+09:00",
-   "history": [
-    [
-     "2026-12-23T11:13:25+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-03a9f0d93a73",
-   "name": "고메 크리스피 너겟 450g  SSG.COM",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://sitem.ssgcdn.com/48/11/88/item/1000017881148_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000017881148%26siteNo%3D6001%26salestrNo%3D2037",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T08:25:25+09:00",
-   "history": [
-    [
-     "2026-12-24T08:25:25+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-42f26abe642b",
-   "name": "경양식돈까스 340g  SSG.COM",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://sitem.ssgcdn.com/76/59/81/item/1000586815976_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000586815976",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-25T04:09:06+09:00",
-   "history": [
-    [
-     "2026-12-25T04:09:06+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3153953c35df",
-   "name": "매직캔 호환 반값 리필봉투 250 10개입 매직캔 호환 (무향)",
-   "price": 11040,
-   "base_price": 13800,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/1/7/6/7/4/Ngjbq/7817117674_243080004_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7817117674%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-25T04:09:06+09:00",
-   "last_seen": "2026-12-25T04:09:06+09:00",
-   "history": [
-    [
-     "2026-12-25T03:41:00+09:00",
-     11040
-    ]
-   ],
-   "low": 11040,
-   "high": 11040,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-8b1b805e3903",
-   "name": "남아 기모 아노락 후드 점퍼 22D5731_BK",
-   "price": 11180,
-   "base_price": 57800,
-   "image": "https://cdn2.halfclub.com/cdn/product/A8667/P444614742/2_P444614742_basic_1794880737137.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F444614742",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-25T22:35:30+09:00",
-   "last_seen": "2026-12-25T22:35:30+09:00",
-   "history": [
-    [
-     "2026-12-25T08:42:38+09:00",
-     11180
-    ]
-   ],
-   "low": 11180,
-   "high": 11180,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c222a25681a2",
-   "name": "여아 벨로아 후드 점퍼 22R0781_PU",
-   "price": 11180,
-   "base_price": 70000,
-   "image": "https://cdn2.halfclub.com/cdn/product/A8667/P444614737/2_P444614737_basic_1794880733488.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F444614737",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-25T14:49:42+09:00",
-   "last_seen": "2026-12-25T15:50:16+09:00",
-   "history": [
-    [
-     "2026-12-25T12:05:16+09:00",
-     11180
-    ]
-   ],
-   "low": 11180,
-   "high": 11180,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
