@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T07:05:56+09:00",
- "generated_at_label": "12.26 07:05",
+ "generated_at": "2026-12-26T08:54:06+09:00",
+ "generated_at_label": "12.26 08:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-26T07:05:56+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -137,7 +137,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-26T07:05:56+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -335,36 +335,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-f423e2d3fa4c",
-   "name": "[홈쇼핑판매상품] 더블모 어성초 샴푸 모음전",
-   "price": 162,
-   "base_price": 162,
-   "image": "https://eyoumall.godohosting.com/pages/asu/210205/b/71.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D347902",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T10:42:48+09:00",
-   "last_seen": "2026-12-24T07:51:10+09:00",
-   "history": [
-    [
-     "2026-12-16T07:03:56+09:00",
-     162
-    ]
-   ],
-   "low": 162,
-   "high": 162,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-7471b5a1c415",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
    "price": 299,
@@ -441,7 +411,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T12:06:59+09:00",
-   "last_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-22T10:01:56+09:00",
@@ -560,8 +530,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-25T14:49:42+09:00",
+   "first_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-25T14:49:42+09:00",
@@ -591,7 +561,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T05:47:28+09:00",
-   "last_seen": "2026-12-26T05:47:28+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-25T22:35:30+09:00",
@@ -1423,36 +1393,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-bffdfd2ef7ad",
-   "name": "내추럴빈 동결건조 하스카프 베리 c3g 안토시아닌 450mg x 120정 (4개월분)",
-   "price": 4999,
-   "base_price": 35000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261218/b/10.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664248",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-22T03:08:57+09:00",
-   "last_seen": "2026-12-25T08:42:38+09:00",
-   "history": [
-    [
-     "2026-12-22T00:52:43+09:00",
-     4999
-    ]
-   ],
-   "low": 4999,
-   "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-d13ede4fe885",
    "name": "백관정 600mg x 60정(1개월분)",
    "price": 4999,
@@ -1473,6 +1413,36 @@
    "history": [
     [
      "2026-12-24T08:25:25+09:00",
+     4999
+    ]
+   ],
+   "low": 4999,
+   "high": 4999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-58ad64762b95",
+   "name": "어헤즈 리페어 두피 샴푸 1000ml",
+   "price": 4999,
+   "base_price": 23000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/21.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663156",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T08:54:06+09:00",
+   "history": [
+    [
+     "2026-12-26T08:54:06+09:00",
      4999
     ]
    ],
@@ -1558,8 +1528,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T04:46:13+09:00",
+   "first_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-26T04:46:13+09:00",
@@ -1631,6 +1601,40 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
+  },
+  {
+   "id": "sdk-bffdfd2ef7ad",
+   "name": "내추럴빈 동결건조 하스카프 베리 c3g 안토시아닌 450mg x 120정 (4개월분)",
+   "price": 5999,
+   "base_price": 35000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261218/b/10.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664248",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-22T03:08:57+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
+   "history": [
+    [
+     "2026-12-22T00:52:43+09:00",
+     4999
+    ],
+    [
+     "2026-12-26T08:54:06+09:00",
+     5999
+    ]
+   ],
+   "low": 4999,
+   "high": 5999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
   },
   {
    "id": "sdk-332309b385bd",
@@ -1739,7 +1743,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T08:26:31+09:00",
-   "last_seen": "2026-12-26T05:47:28+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-24T12:03:39+09:00",
@@ -1799,7 +1803,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-26T07:05:56+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-23T19:43:54+09:00",
@@ -1949,7 +1953,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-26T07:05:56+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2023,13 +2027,13 @@
    "best_price": true
   },
   {
-   "id": "sdk-baef2e60af8d",
-   "name": "[메디케이] 국산 치간칫솔 I형 50p SSSS(0.4mm) 케이스 포함",
-   "price": 8500,
-   "base_price": 10890,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/7/1/2/5/9/VuBdW/8466271259_244832151_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8466271259",
-   "category": "디지털",
+   "id": "sdk-d0f50fbd6a4d",
+   "name": "제주 감귤 10kg(가정용)",
+   "price": 8400,
+   "base_price": 8900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/2/2/2/8/5/uVhcI/3804622285_245577390_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3804622285",
+   "category": "식품",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
@@ -2039,15 +2043,15 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-24T07:51:10+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
-     "2026-12-24T07:51:10+09:00",
-     8500
+     "2026-12-26T08:54:06+09:00",
+     8400
     ]
    ],
-   "low": 8500,
-   "high": 8500,
+   "low": 8400,
+   "high": 8400,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2099,7 +2103,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:12:18+09:00",
-   "last_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-23T12:02:56+09:00",
@@ -2353,36 +2357,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-da78d3229b8e",
-   "name": "[50박스한정] 최대15brix 고당도 제주 감귤 5kg (실중량 4.5kg) 중대과",
-   "price": 9510,
-   "base_price": 9900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/1/5/1/5/7/gXEaG/9710515157_241811357.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9710515157%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T07:51:10+09:00",
-   "history": [
-    [
-     "2026-12-24T07:51:10+09:00",
-     9510
-    ]
-   ],
-   "low": 9510,
-   "high": 9510,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-7298b15a200d",
    "name": "여아 벨로아 골지 후드 점퍼 21W5751_BE",
    "price": 9680,
@@ -2533,96 +2507,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-8b8504592fcc",
-   "name": "[품질보장] 호정가 흑임자도나스 (16개입) / 고소한 풍미의 달콤 촉촉한 옛날과자",
-   "price": 9900,
-   "base_price": 13200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/8/1/7/0/4/ymwlY/7161481704_245459098_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7161481704",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T07:51:10+09:00",
-   "history": [
-    [
-     "2026-12-24T07:51:10+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-46db17f9296b",
-   "name": "[품질보장] 호정가 군고구마도나스 (16개입) / 겉바속촉 깊이 있는 달콤함",
-   "price": 9900,
-   "base_price": 13200,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/9/3/0/0/8/vPzin/8359493008_244273541_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8359493008%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T08:25:25+09:00",
-   "history": [
-    [
-     "2026-12-24T08:25:25+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-0801b29a5bf6",
-   "name": "비비안 외 고탄력 팬티 스타킹 기모 양모 타이즈 융 겨울 벌크 10매 7매 무발 유발 학생 압박 검정 여자 여성",
-   "price": 9900,
-   "base_price": 10000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/5/6/4/5/4/xfTmH/1136856454_244101555_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1136856454%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-24T08:25:25+09:00",
-   "history": [
-    [
-     "2026-12-24T08:25:25+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-860de2adc808",
    "name": "[품질보장] 호정가 단팥도나스 (16개입) / 추억이 녹아든 단팥맛 옛날도넛",
    "price": 9900,
@@ -2698,8 +2582,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T05:47:28+09:00",
+   "first_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T08:54:06+09:00",
    "history": [
     [
      "2026-12-26T05:47:28+09:00",
@@ -2888,6 +2772,126 @@
    ],
    "low": 9980,
    "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-1f84fc1be4c5",
+   "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
+   "price": 9999,
+   "base_price": 33000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T08:54:06+09:00",
+   "history": [
+    [
+     "2026-12-26T08:54:06+09:00",
+     9999
+    ]
+   ],
+   "low": 9999,
+   "high": 9999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-0f279e476efa",
+   "name": "오리온 예감 오리지널 64g, 10개",
+   "price": 10100,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167337169/B.webp?714901762",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167337169",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T08:54:06+09:00",
+   "history": [
+    [
+     "2026-12-26T08:54:06+09:00",
+     10100
+    ]
+   ],
+   "low": 10100,
+   "high": 10100,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-fe3fc53d6035",
+   "name": "덴트릭스 에티즘 잇몸칫솔 5입 2박스",
+   "price": 11900,
+   "base_price": 17500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/6/4/5/7/0/WKWkN/5634664570_245049932.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5634664570%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T08:54:06+09:00",
+   "history": [
+    [
+     "2026-12-26T08:54:06+09:00",
+     11900
+    ]
+   ],
+   "low": 11900,
+   "high": 11900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c86c0d7df51b",
+   "name": "[몰리멜리프렌즈] 26 여름신상 BEST 모음 반팔/7부/실내복/파자마/디즈니 외",
+   "price": 12530,
+   "base_price": 64900,
+   "image": "https://cdn2.halfclub.com/cdn/product/A3996/P418468475/2_P418468475_basic_1773039035226.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F344717872%3F_n_m2%3Db_linkprice%26gSeq%3D3276224389%26partnerid%3Db_linkprice%26mt%3D20260711111134",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T08:54:06+09:00",
+   "history": [
+    [
+     "2026-12-26T08:54:06+09:00",
+     12530
+    ]
+   ],
+   "low": 12530,
+   "high": 12530,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
