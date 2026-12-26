@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T08:54:06+09:00",
- "generated_at_label": "12.26 08:54",
+ "generated_at": "2026-12-26T10:32:13+09:00",
+ "generated_at_label": "12.26 10:32",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -137,7 +137,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -471,7 +471,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T22:35:30+09:00",
-   "last_seen": "2026-12-25T22:35:30+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-25T15:50:16+09:00",
@@ -501,7 +501,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T22:02:03+09:00",
-   "last_seen": "2026-12-26T05:47:28+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-23T18:51:04+09:00",
@@ -531,7 +531,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T08:54:06+09:00",
-   "last_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-25T14:49:42+09:00",
@@ -1139,7 +1139,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-26T05:47:28+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1273,6 +1273,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-a3e8acdaae16",
+   "name": "아이숲 겨울 세일 / 실내복&외출복&긴팔&칠부&수면조끼 + 이월특가",
+   "price": 4890,
+   "base_price": 45000,
+   "image": "https://cdn2.halfclub.com/cdn/product/SA001700/P370126453/2_P370126453_basic_1796958944551.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F369084521%3F_n_m2%3Db_linkprice%26gSeq%3D3500518381%26partnerid%3Db_linkprice%26mt%3D20261118173127",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "보리보리",
+   "mall_name": "보리보리",
+   "commission": "3%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T10:32:13+09:00",
+   "history": [
+    [
+     "2026-12-26T10:32:13+09:00",
+     4890
+    ]
+   ],
+   "low": 4890,
+   "high": 4890,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-c858df52d871",
    "name": "햇반컵반 골라담기",
    "price": 4980,
@@ -1319,7 +1349,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-13T03:24:42+09:00",
-   "last_seen": "2026-12-26T04:46:13+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-12T22:23:38+09:00",
@@ -1409,7 +1439,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:03:39+09:00",
-   "last_seen": "2026-12-26T07:05:56+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-24T08:25:25+09:00",
@@ -1619,7 +1649,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T03:08:57+09:00",
-   "last_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-22T00:52:43+09:00",
@@ -1803,7 +1833,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-23T19:43:54+09:00",
@@ -1923,7 +1953,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T00:03:12+09:00",
-   "last_seen": "2026-12-26T00:03:12+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-25T22:35:30+09:00",
@@ -1953,7 +1983,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2103,7 +2133,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:12:18+09:00",
-   "last_seen": "2026-12-26T08:54:06+09:00",
+   "last_seen": "2026-12-26T10:32:13+09:00",
    "history": [
     [
      "2026-12-23T12:02:56+09:00",
@@ -2862,36 +2892,6 @@
    ],
    "low": 11900,
    "high": 11900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c86c0d7df51b",
-   "name": "[몰리멜리프렌즈] 26 여름신상 BEST 모음 반팔/7부/실내복/파자마/디즈니 외",
-   "price": 12530,
-   "base_price": 64900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A3996/P418468475/2_P418468475_basic_1773039035226.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F344717872%3F_n_m2%3Db_linkprice%26gSeq%3D3276224389%26partnerid%3Db_linkprice%26mt%3D20260711111134",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T08:54:06+09:00",
-   "history": [
-    [
-     "2026-12-26T08:54:06+09:00",
-     12530
-    ]
-   ],
-   "low": 12530,
-   "high": 12530,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
