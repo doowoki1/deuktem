@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T14:43:02+09:00",
- "generated_at_label": "12.26 14:43",
+ "generated_at": "2026-12-26T16:42:48+09:00",
+ "generated_at_label": "12.26 16:42",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -63,7 +63,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-26T14:43:02+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -137,7 +137,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-26T14:43:02+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -681,7 +681,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T08:54:06+09:00",
-   "last_seen": "2026-12-25T08:42:38+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-11-26T02:10:23+09:00",
@@ -1559,7 +1559,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T22:35:30+09:00",
-   "last_seen": "2026-12-26T04:46:13+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
@@ -1923,7 +1923,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-26T14:43:02+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -1968,7 +1968,7 @@
   },
   {
    "id": "sdk-55ff10902be8",
-   "name": "26FW신상 아동실내복/파자마/원마일웨어",
+   "name": "[20%즉시할인][해피버스] 26FW신상 아동실내복/파자마/원마일웨어",
    "price": 8290,
    "base_price": 37900,
    "image": "https://cdn2.halfclub.com/cdn/product/A4032/P439984356/2_P439984356_basic_1795125227070.jpg",
@@ -1982,8 +1982,8 @@
    "commission": "3%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T05:47:28+09:00",
+   "first_seen": "2026-12-26T16:42:48+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-12-26T05:47:28+09:00",
@@ -2118,10 +2118,10 @@
   },
   {
    "id": "sdk-3bebfe7d6369",
-   "name": "[컴포트랩]~UP TO 80% 26년 F/W 베스트 모음전! 브라렛/팬티/이너웨어 모음전",
+   "name": "컴포트랩_ 가슴을 잡아주는 여름속옷 브라렛 BEST 모음",
    "price": 9000,
    "base_price": 12850,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/0/3/5/3/5/NFFjS/1718803535_244274319.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/21/8/0/3/5/3/5/URcXp/1718803535_L300.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1718803535%3FtrTypeCd%3D42",
    "category": "패션",
    "keyword": "",
@@ -2132,8 +2132,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T04:46:13+09:00",
+   "first_seen": "2026-12-26T16:42:48+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-12-26T04:46:13+09:00",
@@ -2492,8 +2492,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T07:05:56+09:00",
+   "first_seen": "2026-12-26T16:42:48+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-12-26T07:05:56+09:00",
@@ -2673,7 +2673,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T14:43:02+09:00",
-   "last_seen": "2026-12-26T14:43:02+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-12-26T08:54:06+09:00",
@@ -2682,6 +2682,66 @@
    ],
    "low": 10100,
    "high": 10100,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e9e1c165cda7",
+   "name": "오리온 예감 오리지널 64g, 5개 + 예감 치즈 64g, 5개",
+   "price": 10100,
+   "base_price": 15900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8614044937/B.webp?241251230",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8614044937%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T16:42:48+09:00",
+   "history": [
+    [
+     "2026-12-26T16:42:48+09:00",
+     10100
+    ]
+   ],
+   "low": 10100,
+   "high": 10100,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-42f26abe642b",
+   "name": "경양식돈까스 340g  SSG.COM",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://sitem.ssgcdn.com/76/59/81/item/1000586815976_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=http%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000586815976",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-26T16:42:48+09:00",
+   "history": [
+    [
+     "2026-12-26T16:42:48+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2792,8 +2852,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T14:43:02+09:00",
+   "first_seen": "2026-12-26T16:42:48+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
      "2026-12-26T14:43:02+09:00",
@@ -2807,43 +2867,13 @@
    "best_price": true
   },
   {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12855,
-   "base_price": 12855,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T14:43:02+09:00",
-   "history": [
-    [
-     "2026-12-26T14:43:02+09:00",
-     12855
-    ]
-   ],
-   "low": 12855,
-   "high": 12855,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-0723dcb7e367",
-   "name": "[본사직영] 광동 진한 헛개차 무라벨 1.5L 12개 (유/무라벨 랜덤발송) G",
-   "price": 14900,
-   "base_price": 17730,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/4/1/7/7/1/tVeKO/9302441771_245514468_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9302441771%3FtrTypeCd%3D42",
-   "category": "기타",
+   "id": "sdk-ad1df8f20fda",
+   "name": "도브 시어버터바디워시 1L 2개+샤워볼",
+   "price": 11900,
+   "base_price": 14000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9000966039/B.webp?413526765",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9000966039%3FtrTypeCd%3D42",
+   "category": "뷰티",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
@@ -2853,45 +2883,15 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-26T14:43:02+09:00",
+   "last_seen": "2026-12-26T16:42:48+09:00",
    "history": [
     [
-     "2026-12-26T14:43:02+09:00",
-     14900
+     "2026-12-26T16:42:48+09:00",
+     11900
     ]
    ],
-   "low": 14900,
-   "high": 14900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2784bf8255b1",
-   "name": "[리퍼상품] 비스카 저전력 스탠드 에어서큘레이터 VK-SF1000PB",
-   "price": 17900,
-   "base_price": 57200,
-   "image": "http://www.eyoumall.co.kr/shop/img/goods626742.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D626742",
-   "category": "디지털",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T14:43:02+09:00",
-   "history": [
-    [
-     "2026-12-26T14:43:02+09:00",
-     17900
-    ]
-   ],
-   "low": 17900,
-   "high": 17900,
+   "low": 11900,
+   "high": 11900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
