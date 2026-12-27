@@ -6,12 +6,13 @@
   var cards = [].slice.call(grid.querySelectorAll(".card"));
   var countEl = document.getElementById("dealCount");
   var totalEl = document.getElementById("dealTotal");
-  var state = {filter:"all", plat:"all", sort:"rec", q:"", prange:"all"};
+  var state = {filter:"all", plat:"all", sort:"rec", q:"", prange:"all", fav:false};
 
   // 화면 약 900px 전부터 미리 불러오기
   function loadImage(img){
     if(!img.dataset.src) return;
     img.loading = "eager";
+    if(img.dataset.srcset) img.srcset = img.dataset.srcset;
     img.src = img.dataset.src;
     delete img.dataset.src;
     if(imageObserver) imageObserver.unobserve(img);
@@ -69,7 +70,7 @@
     // '가격 하락순' 정렬은 실제로 내려간 상품을 보려고 누르는 것이다. 이때 TOP 3 섹션에
     // 오른 상품까지 목록에서 빼면 정작 내려간 상품이 전부 가려지고 하락 0원인
     // 상품만 남는다 → '가격 하락순' 정렬에서는 TOP 3 중복 제거를 하지 않는다(섹션은 숨김).
-    return state.filter === "all" && state.plat === "all" && state.prange === "all" && !state.q
+    return state.filter === "all" && state.plat === "all" && state.prange === "all" && !state.q && !state.fav
       && state.sort !== "drop";
   }
   function apply(){
@@ -85,7 +86,8 @@
         return v >= mn && (mx === 0 || v < mx);
       })();
       var okQ = !state.q || (c.querySelector(".ctitle").textContent + " " + (c.dataset.cat||"")).toLowerCase().indexOf(state.q) > -1;
-      var show = okCat && okPlat && okQ && okPrice && !(plain && c.dataset.top3 === "1");
+      var okFav = !state.fav || !!(window.__deuktemFavs && window.__deuktemFavs[c.dataset.favid]);
+      var show = okCat && okPlat && okQ && okPrice && okFav && !(plain && c.dataset.top3 === "1");
       c.style.display = show ? "" : "none";
       if(show) shown++;
     });
@@ -153,24 +155,14 @@
     state.q = e.target.value.trim().toLowerCase(); apply();
   });
 
-  // ---- 상품 공유 (모바일 공유 시트, 없으면 링크 복사) ----
-  if(navigator.share) document.documentElement.classList.add("share-on");
-  grid.addEventListener("click", function(e){
-    var btn = e.target.closest(".sharebtn");
-    if(!btn) return;
-    e.preventDefault(); e.stopPropagation();
-    var name = btn.dataset.shareName || "득템 특가";
-    var url = btn.dataset.shareUrl || location.href;
-    var text = (btn.dataset.sharePrice ? btn.dataset.sharePrice + " · " : "") + name;
-    if(navigator.share){
-      navigator.share({title:name, text:text, url:url}).catch(function(){});
-      return;
-    }
-    var done = function(){ btn.setAttribute("aria-label","링크를 복사했습니다"); };
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(url).then(done, function(){ window.prompt("링크를 복사하세요", url); });
-    }else{ window.prompt("링크를 복사하세요", url); }
+  // 공유·찜은 site.js 공통 코드가 처리한다 (토스트 포함)
+  var favFilterBtn=document.getElementById("favFilter");
+  if(favFilterBtn) favFilterBtn.addEventListener("click",function(){
+    state.fav=!state.fav;
+    favFilterBtn.setAttribute("aria-pressed",state.fav?"true":"false");
+    apply();
   });
+  document.addEventListener("deuktem:favs",function(){ if(state.fav) apply(); });
 
   // ---- 필터·정렬 상태를 주소에 반영 (?cat=식품&plat=mall:11번가&sort=price&q=물티슈) ----
   // 우리가 다루지 않는 파라미터(utm_* 등)는 그대로 둔다.
@@ -272,85 +264,146 @@
 
 
 (function(){
-  // ---- 상세 페이지 등(grid 가 없는 페이지) 공유 버튼: 링크 복사 + navigator.share ----
-  if(!document.getElementById("grid")){
-    document.addEventListener("click", function(e){
-      var btn = e.target.closest && e.target.closest(".sharebtn, .sharebtn2");
-      if(!btn) return;
-      e.preventDefault();
-      var name = btn.dataset.shareName || "득템 특가";
-      var url = btn.dataset.shareUrl || location.href;
-      var text = (btn.dataset.sharePrice ? btn.dataset.sharePrice + " · " : "") + name;
-      if(navigator.share){ navigator.share({title:name, text:text, url:url}).catch(function(){}); return; }
-      var done = function(){ var old = btn.getAttribute("aria-label"); btn.setAttribute("aria-label", "링크를 복사했습니다"); if(btn.classList.contains("sharebtn2")){ btn.classList.add("copied"); var t = btn.querySelector(".sharetxt"); if(t) t.textContent = "링크 복사됨"; setTimeout(function(){ btn.classList.remove("copied"); if(t) t.textContent = "공유하기"; }, 1800); } else { setTimeout(function(){ btn.setAttribute("aria-label", old || "이 상품 공유"); }, 1200); } };
-      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done, function(){ window.prompt("링크를 복사하세요", url); }); }
-      else { window.prompt("링크를 복사하세요", url); }
+  // ---- 토스트 (복사·찜 안내) ----
+  function toast(msg){
+    var t=document.getElementById("deuktemToast");
+    if(!t){ t=document.createElement("div"); t.id="deuktemToast"; t.className="toast"; t.setAttribute("role","status"); document.body.appendChild(t); }
+    t.textContent=msg; t.classList.add("show");
+    clearTimeout(t._h); t._h=setTimeout(function(){ t.classList.remove("show"); },2200);
+  }
+  window.__deuktemToast=toast;
+  // ---- 공유: 모바일 공유시트(카카오톡 포함) / 데스크톱 링크 복사+토스트 ----
+  document.addEventListener("click", function(e){
+    var btn=e.target.closest && e.target.closest(".sharebtn,.sharebtn2,.pageshare");
+    if(!btn) return;
+    e.preventDefault(); e.stopPropagation();
+    var name=btn.dataset.shareName||document.title||"득템 특가";
+    var url=btn.dataset.shareUrl||location.href;
+    var text=(btn.dataset.sharePrice?btn.dataset.sharePrice+" · ":"")+name;
+    if(navigator.share){ navigator.share({title:name,text:text,url:url}).catch(function(){}); return; }
+    var done=function(){ toast("링크가 복사됐어요. 카카오톡 등에 붙여넣어 공유하세요."); };
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){ window.prompt("링크를 복사하세요",url); });
+    }else{ window.prompt("링크를 복사하세요",url); }
+  });
+  // ---- 찜하기 (이 브라우저에만 저장) ----
+  var FKEY="deuktem-favs-v1";
+  function loadFavs(){ try{ return JSON.parse(localStorage.getItem(FKEY)||"{}"); }catch(e){ return {}; } }
+  function saveFavs(f){ try{ localStorage.setItem(FKEY,JSON.stringify(f)); }catch(e){} }
+  window.__deuktemFavs=loadFavs();
+  function paintFavs(){
+    document.querySelectorAll("[data-fav-id]").forEach(function(btn){
+      var on=!!window.__deuktemFavs[btn.dataset.favId];
+      btn.setAttribute("aria-pressed",on?"true":"false");
+      btn.classList.toggle("on",on);
+      btn.textContent=on?"♥ 찜함":(btn.classList.contains("favbtn-lg")?"♡ 찜하기":"♡ 찜");
     });
-    // grid 가 없는 페이지의 지연 이미지(data-src) 로딩
-    var ims = [].slice.call(document.querySelectorAll("img[data-src]"));
+    var fc=document.getElementById("favCount");
+    if(fc) fc.textContent=Object.keys(window.__deuktemFavs).length;
+  }
+  document.addEventListener("click",function(e){
+    var btn=e.target.closest && e.target.closest("[data-fav-id]");
+    if(!btn) return;
+    e.preventDefault(); e.stopPropagation();
+    var id=btn.dataset.favId, favs=window.__deuktemFavs;
+    if(favs[id]){ delete favs[id]; toast("찜을 해제했어요."); }
+    else{ favs[id]={name:btn.dataset.favName||"",url:btn.dataset.favUrl||"",price:+btn.dataset.favPrice||0,at:Date.now()}; toast("찜했어요. 이 브라우저에만 저장됩니다."); }
+    saveFavs(favs); paintFavs();
+    document.dispatchEvent(new CustomEvent("deuktem:favs"));
+  });
+  paintFavs();
+  // ---- GA4 끄기/켜기 토글 ----
+  document.querySelectorAll("[data-ga-toggle]").forEach(function(btn){
+    function paint(){ var off=false; try{ off=localStorage.getItem("deuktem-ga-off")==="1"; }catch(e){}
+      btn.textContent=off?"방문 통계(GA4) 다시 켜기":"방문 통계(GA4) 끄기"; btn.setAttribute("aria-pressed",off?"true":"false"); }
+    paint();
+    btn.addEventListener("click",function(){
+      var off=false; try{ off=localStorage.getItem("deuktem-ga-off")==="1"; }catch(e){}
+      try{ if(off) localStorage.removeItem("deuktem-ga-off"); else localStorage.setItem("deuktem-ga-off","1"); }catch(e){}
+      paint();
+      if(off){ toast("방문 통계를 다시 켰어요."); location.reload(); }
+      else toast("이 브라우저에서는 방문 통계를 껐어요.");
+    });
+  });
+  // ---- 맨 위로 버튼 + 고정 필터바 오프셋 ----
+  var topBtn=document.createElement("button");
+  topBtn.type="button"; topBtn.className="totop"; topBtn.textContent="↑ 맨 위로"; topBtn.setAttribute("aria-label","맨 위로 이동");
+  topBtn.addEventListener("click",function(){ window.scrollTo({top:0,behavior:"smooth"}); });
+  document.body.appendChild(topBtn);
+  function onScroll(){ topBtn.classList.toggle("show",window.scrollY>900); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  function setHeadH(){ var h=document.querySelector("header.site"); if(h) document.documentElement.style.setProperty("--head-h",h.offsetHeight+"px"); }
+  setHeadH(); window.addEventListener("resize",setHeadH);
+  // grid 없는 페이지 지연 이미지
+  if(!document.getElementById("grid")){
+    var ims=[].slice.call(document.querySelectorAll("img[data-src]"));
     if(ims.length){
-      var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function(es){
-        es.forEach(function(en){ if(en.isIntersecting){ var im = en.target; im.src = im.dataset.src; delete im.dataset.src; io.unobserve(im); } });
-      }, {rootMargin:"500px 0px"}) : null;
-      ims.forEach(function(im){ if(io) io.observe(im); else { im.src = im.dataset.src; delete im.dataset.src; } });
+      var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){
+        es.forEach(function(en){ if(en.isIntersecting){ var im=en.target; if(im.dataset.srcset) im.srcset=im.dataset.srcset; im.src=im.dataset.src; delete im.dataset.src; io.unobserve(im); } });
+      },{rootMargin:"500px 0px"}):null;
+      ims.forEach(function(im){ if(io) io.observe(im); else { im.src=im.dataset.src; delete im.dataset.src; } });
     }
   }
-  // ---- 통합 검색(search.html) ----
-  var sp = document.getElementById("searchPage");
+  // ---- 통합 검색: 더보기 + 종료 아카이브 ----
+  var sp=document.getElementById("searchPage");
   if(sp){
-    var all = [], qInput = document.getElementById("sq"), scount = document.getElementById("scount"), sres = document.getElementById("sresults");
+    var all=[],shown=80,qInput=document.getElementById("sq"),scount=document.getElementById("scount"),sres=document.getElementById("sresults");
     function fmt(n){ return (n||0).toLocaleString("ko-KR"); }
-    function esc(s){ var d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+    function esc(s){ var d=document.createElement("div"); d.textContent=s==null?"":String(s); return d.innerHTML; }
     function render(){
-      var q = (qInput.value || "").trim().toLowerCase();
-      var parts = q.split(/\s+/).filter(Boolean);
-      var maxP = 0;
-      parts.forEach(function(t){ var m = t.match(/^(\d[\d,]*)(원|원이하|이하)?$/); if(m){ maxP = parseInt(m[1].replace(/,/g, ""), 10); } });
-      var under10 = q.indexOf("1만원 이하") > -1 || q.indexOf("만원이하") > -1;
-      var rows = all.filter(function(it){
-        var price = +it.p || 0;
-        if(under10 && !(price > 0 && price <= 10000)) return false;
-        if(maxP > 0){ if(!(price > 0 && price <= maxP)) return false; }
+      var q=(qInput.value||"").trim().toLowerCase();
+      var parts=q.split(/\s+/).filter(Boolean);
+      var maxP=0;
+      parts.forEach(function(t){ var m=t.match(/^(\d[\d,]*)(원|원이하|이하)?$/); if(m) maxP=parseInt(m[1].replace(/,/g,""),10); });
+      var under10=q.indexOf("1만원 이하")>-1||q.indexOf("만원이하")>-1;
+      var rows=all.filter(function(it){
+        var price=+it.p||0;
+        if(under10&&!(price>0&&price<=10000)) return false;
+        if(maxP>0&&!(price>0&&price<=maxP)) return false;
         if(!parts.length) return true;
-        var hay = (it.n + " " + it.m + " " + it.c + " " + (price ? fmt(price) : "가격확인")).toLowerCase();
+        var hay=(it.n+" "+it.m+" "+it.c+" "+(price?fmt(price):"가격확인")+(it.e?" 종료":"")).toLowerCase();
         return parts.every(function(t){
           if(t.match(/^(\d[\d,]*)(원|원이하|이하)?$/)) return true;
-          if(t === "1만원" || t === "이하") return true;
-          return hay.indexOf(t) > -1;
+          if(t==="1만원"||t==="이하") return true;
+          return hay.indexOf(t)>-1;
         });
       });
-      scount.textContent = q ? ("'" + q + "' 검색 결과 " + rows.length + "건") : ("전체 " + rows.length + "건");
+      var endedN=rows.filter(function(r){return r.e;}).length;
+      scount.textContent=(q?("'"+q+"' 검색 결과 "+rows.length+"건"):("전체 "+rows.length+"건"))+(endedN?" (종료된 특가 "+endedN+"건 포함)":"");
       if(!rows.length){
-        sres.innerHTML = '<div class="noresult"><p class="notitle">조건에 맞는 특가가 없습니다.</p><p class="nodesc">검색어를 짧게 줄이거나 다른 말로 바꿔 보세요.</p><div class="suggest"><button type="button" data-sq="">전체 보기</button><button type="button" data-sq="커피">커피</button><button type="button" data-sq="물티슈">물티슈</button><button type="button" data-sq="1만원 이하">1만원 이하</button></div></div>';
+        sres.innerHTML='<div class="noresult"><p class="notitle">조건에 맞는 특가가 없습니다.</p><p class="nodesc">검색어를 짧게 줄이거나 다른 말로 바꿔 보세요.</p><div class="suggest"><button type="button" data-sq="">전체 보기</button><button type="button" data-sq="커피">커피</button><button type="button" data-sq="물티슈">물티슈</button><button type="button" data-sq="1만원 이하">1만원 이하</button></div></div>';
         return;
       }
-      sres.innerHTML = rows.slice(0, 80).map(function(it){
-        var price = +it.p > 0 ? fmt(it.p) + "원" : "가격은 판매처에서 확인";
-        var badge = (it.r && it.r > 0 ? '<span class="sbadge">' + Math.round(it.r) + '% 특가</span>' : "");
-        return '<a class="sres" href="' + esc(it.s) + '?utm_source=deuktem&amp;utm_medium=search">' +
-          '<div class="sres-main"><strong>' + esc(it.n) + '</strong><div class="sres-meta"><span>' + esc(it.m) + '</span><span>' + esc(it.c) + '</span>' + badge + '</div></div>' +
-          '<div class="sres-price num">' + price + '</div></a>';
+      var html=rows.slice(0,shown).map(function(it){
+        var price=+it.p>0?fmt(it.p)+"원":"가격은 판매처에서 확인";
+        var badge=(it.r&&it.r>0?'<span class="sbadge">'+Math.round(it.r)+'% 특가</span>':"")+(it.e?'<span class="sbadge ended">종료된 특가</span>':"");
+        return '<a class="sres" href="'+esc(it.s)+'?utm_source=deuktem&amp;utm_medium=search">'+
+          '<div class="sres-main"><strong>'+esc(it.n)+'</strong><div class="sres-meta"><span>'+esc(it.m)+'</span><span>'+esc(it.c)+'</span>'+badge+'</div></div>'+
+          '<div class="sres-price num">'+price+'</div></a>';
       }).join("");
+      if(rows.length>shown) html+='<button type="button" class="smore" id="sMore">결과 더 보기 ('+shown+' / '+rows.length+'건)</button>';
+      sres.innerHTML=html;
+      var more=document.getElementById("sMore");
+      if(more) more.addEventListener("click",function(){ shown+=80; render(); });
     }
     function sync(){
       if(!history.replaceState) return;
-      var q = (qInput.value || "").trim();
-      var u = q ? ("?q=" + encodeURIComponent(q)) : location.pathname;
-      history.replaceState(null, "", u);
+      var q=(qInput.value||"").trim();
+      history.replaceState(null,"",q?("?q="+encodeURIComponent(q)):location.pathname);
     }
-    function apply(){ render(); sync(); }
-    fetch("search.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
-      all = (d && d.items) || [];
-      var q0 = (new URLSearchParams(location.search).get("q") || "").trim();
-      if(q0 && !qInput.value) qInput.value = q0;
+    function apply(){ shown=80; render(); sync(); }
+    fetch("search.json",{cache:"no-store"}).then(function(r){ return r.ok?r.json():null; }).then(function(d){
+      all=(d&&d.items)||[];
+      var q0=(new URLSearchParams(location.search).get("q")||"").trim();
+      if(q0&&!qInput.value) qInput.value=q0;
       render();
-    }).catch(function(){ scount.textContent = "검색 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요."; });
-    var timer = null;
-    qInput.addEventListener("input", function(){ clearTimeout(timer); timer = setTimeout(apply, 80); });
-    document.addEventListener("click", function(e){
-      var b = e.target.closest && e.target.closest("[data-sq]");
-      if(!b) return;
-      qInput.value = b.dataset.sq || "";
+    }).catch(function(){ scount.textContent="검색 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요."; });
+    var timer=null;
+    qInput.addEventListener("input",function(){ clearTimeout(timer); timer=setTimeout(apply,80); });
+    document.addEventListener("click",function(e){
+      var bb=e.target.closest&&e.target.closest("[data-sq]");
+      if(!bb) return;
+      qInput.value=bb.dataset.sq||"";
       if(!qInput.value) qInput.focus();
       apply();
     });
