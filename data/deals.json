@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T22:51:09+09:00",
- "generated_at_label": "12.27 22:51",
+ "generated_at": "2026-12-28T01:03:21+09:00",
+ "generated_at_label": "12.28 01:03",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T01:03:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -103,7 +103,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T01:03:21+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -220,8 +220,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-27T17:43:19+09:00",
+   "first_seen": "2026-12-28T01:03:21+09:00",
+   "last_seen": "2026-12-28T01:03:21+09:00",
    "history": [
     [
      "2026-12-27T17:43:19+09:00",
@@ -611,7 +611,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T03:41:00+09:00",
-   "last_seen": "2026-12-27T13:56:05+09:00",
+   "last_seen": "2026-12-28T01:03:21+09:00",
    "history": [
     [
      "2026-12-24T22:03:09+09:00",
@@ -1519,7 +1519,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:38:02+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T01:03:21+09:00",
    "history": [
     [
      "2026-12-24T07:51:10+09:00",
@@ -1837,6 +1837,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-263438508f68",
+   "name": "CJ 진한고기만두 327G  SSG.COM",
+   "price": 7980,
+   "base_price": 7980,
+   "image": "https://sitem.ssgcdn.com/01/46/05/item/1000551054601_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000551054601%26siteNo%3D7009%26sale%3D",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T01:03:21+09:00",
+   "history": [
+    [
+     "2026-12-28T01:03:21+09:00",
+     7980
+    ]
+   ],
+   "low": 7980,
+   "high": 7980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-4ff8a19c40f8",
    "name": "독일 닥터베크만 카펫클리너 650ml",
    "price": 7999,
@@ -1853,7 +1883,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T00:03:12+09:00",
-   "last_seen": "2026-12-27T17:43:19+09:00",
+   "last_seen": "2026-12-28T01:03:21+09:00",
    "history": [
     [
      "2026-12-25T22:35:30+09:00",
@@ -1883,7 +1913,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T01:03:21+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2017,36 +2047,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-a5903f725f33",
-   "name": "오리온 치즈뿌린 치킨팝 65g, 10개",
-   "price": 8900,
-   "base_price": 12900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9201149708/B.webp?448110952",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9201149708%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T00:03:12+09:00",
-   "history": [
-    [
-     "2026-12-26T00:03:12+09:00",
-     8900
-    ]
-   ],
-   "low": 8900,
-   "high": 8900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-593c7f4a35ca",
    "name": "바세린 바디밤 젤리 스틱 오리지널 15g 2개",
    "price": 8930,
@@ -2132,66 +2132,6 @@
    ],
    "low": 9000,
    "high": 9000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-744cc8017b31",
-   "name": "남아 기모 후드 점퍼 21D0134_BK",
-   "price": 9680,
-   "base_price": 80000,
-   "image": "https://cdn2.halfclub.com/cdn/product/A8667/P407955335/2_P407955335_basic_1760443248120.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F407955335",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-25T14:49:42+09:00",
-   "last_seen": "2026-12-26T00:03:12+09:00",
-   "history": [
-    [
-     "2026-12-25T08:26:31+09:00",
-     9680
-    ]
-   ],
-   "low": 9680,
-   "high": 9680,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-978f608323f6",
-   "name": "여아 자수 양털 본딩 후드 점퍼 21W0152_MT",
-   "price": 9680,
-   "base_price": 120000,
-   "image": "https://cdn2.halfclub.com/cdn/product/A8667/P406470844/2_P406470844_basic_1758606046546.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F406470844",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-25T12:05:16+09:00",
-   "last_seen": "2026-12-26T00:03:12+09:00",
-   "history": [
-    [
-     "2026-12-25T08:42:38+09:00",
-     9680
-    ]
-   ],
-   "low": 9680,
-   "high": 9680,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2497,6 +2437,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-3fab82f30ba6",
+   "name": "펫토리아 강아지/고양이 인기 간식 한입뚝딱 한캔뚝딱 동결건조 뚝딱뚝딱 대용량 육포",
+   "price": 10320,
+   "base_price": 12900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/3/5/2/2/2/bIFJy/1552535222_242119430_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1552535222%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T01:03:21+09:00",
+   "history": [
+    [
+     "2026-12-28T01:03:21+09:00",
+     10320
+    ]
+   ],
+   "low": 10320,
+   "high": 10320,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-d3302444fd24",
    "name": "[순수한면] 입는 오버나이트 중대형 4매, 4개",
    "price": 10500,
@@ -2707,6 +2677,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-ca9d5c13ac1e",
+   "name": "우리곡물 크리스피 23곡 660g(약 66개입) /후기보장 /건강한 온가족간",
+   "price": 10900,
+   "base_price": 13620,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8037393923/B.webp?758411624",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8037393923%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T01:03:21+09:00",
+   "history": [
+    [
+     "2026-12-28T01:03:21+09:00",
+     10900
+    ]
+   ],
+   "low": 10900,
+   "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-6d16024f3110",
    "name": "치킨 골라담기",
    "price": 10980,
@@ -2722,8 +2722,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-27T18:41:03+09:00",
+   "first_seen": "2026-12-28T01:03:21+09:00",
+   "last_seen": "2026-12-28T01:03:21+09:00",
    "history": [
     [
      "2026-12-27T18:41:03+09:00",
@@ -2732,6 +2732,36 @@
    ],
    "low": 10980,
    "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ac2067cee32f",
+   "name": "투쿨포스쿨 바이로댕 듀얼 컨투어 스틱",
+   "price": 11000,
+   "base_price": 15000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/4/7/5/8/4/ncGVz/1539547584_239077857.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1539547584%3FtrTypeCd%3D42",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T01:03:21+09:00",
+   "history": [
+    [
+     "2026-12-28T01:03:21+09:00",
+     11000
+    ]
+   ],
+   "low": 11000,
+   "high": 11000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2822,36 +2852,6 @@
    ],
    "low": 12530,
    "high": 12530,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12855,
-   "base_price": 12855,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-27T22:51:09+09:00",
-   "history": [
-    [
-     "2026-12-27T22:51:09+09:00",
-     12855
-    ]
-   ],
-   "low": 12855,
-   "high": 12855,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
