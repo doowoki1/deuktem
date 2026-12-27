@@ -2688,6 +2688,7 @@ NEW_CSS = r"""
 .filterbar{position:sticky;top:var(--head-h,0px);z-index:55;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);padding:8px 0 2px;margin:0 -4px}
 .filterbar .filters{margin-bottom:8px}
 .pageshare{flex:none}
+@media(max-width:720px){.pageshare{display:inline-flex;padding:11px 16px;font-size:13px}.hero-cta .pageshare{order:3}}
 .smore{display:block;width:100%;padding:12px;border:1px solid #cfded5;background:#fff;color:#0b4a3b;font-weight:800;border-radius:12px;cursor:pointer}
 .sres-meta .ended{background:#eceeed;color:#5c6b63}
 .gatoggle{border:1px solid #cfded5;background:#fff;color:#0b4a3b;border-radius:20px;padding:8px 14px;font-weight:800;cursor:pointer}
