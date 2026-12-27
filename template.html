@@ -2,6 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://count.getloli.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{TITLE}}</title>
 <meta name="description" content="{{OG_DESC}}">
@@ -208,12 +211,7 @@ nav.cats .catlinks a:first-child::after{content:none}
       </button>
     </form>
 
-    <div class="src-chips">
-      <span class="lbl">수집</span>
-      <span class="chip-plat p-coupang"><i></i>쿠팡</span>
-      <span class="chip-plat p-toss"><i></i>토스</span>
-      <span class="chip-plat p-kakao"><i></i>톡딜</span>
-    </div>
+    <div class="src-chips">{{SRC_CHIPS}}</div>
 
     <div class="head-icons">
       <span class="note">최근 갱신 <b>{{UPDATED}}</b></span>
@@ -250,6 +248,7 @@ nav.cats .catlinks a:first-child::after{content:none}
             <svg width="15" height="15" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
           </a>
           <a href="#how" class="link-ghost">어떻게 자동으로 모으나요?</a>
+          <button class="sharebtn2 pageshare" type="button" data-share-name="{{SHARE_TITLE}}" data-share-url="{{SHARE_URL}}">이 페이지 공유</button>
         </div>
       </div>
 
@@ -276,6 +275,7 @@ nav.cats .catlinks a:first-child::after{content:none}
       </div>
     </div>
 
+    <div class="filterbar">
     <div class="filters" id="catFilters" role="group" aria-label="카테고리">
       <button data-filter="all" aria-pressed="true">전체</button>
       {{CATS}}
@@ -292,6 +292,8 @@ nav.cats .catlinks a:first-child::after{content:none}
       <button data-prange="10000-30000" aria-pressed="false">1만~3만원</button>
       <button data-prange="30000-100000" aria-pressed="false">3만~10만원</button>
       <button data-prange="100000-0" aria-pressed="false">10만원 이상</button>
+      <button id="favFilter" aria-pressed="false">♥ 찜한 특가 <span id="favCount">0</span></button>
+    </div>
     </div>
 
     <div class="noresult" id="noResult" hidden>
@@ -318,11 +320,11 @@ nav.cats .catlinks a:first-child::after{content:none}
   <section class="how" id="how">
     <div class="eyebrow"><span class="pip"></span>Automation</div>
     <h2>이 페이지는 사람 손 없이 채워집니다</h2>
-    <p class="lead">크롤링이 아니라 쿠팡파트너스 <b style="color:#fff">공식 API</b>만 씁니다. 시간당 호출 한도(검색 10회)를 코드가 스스로 지키고, 한도를 넘으면 조용히 쉬었다가 다음 주기에 이어갑니다.</p>
+    <p class="lead">크롤링이 아니라 제휴 <b style="color:#fff">공식 API</b>와 직접 확인한 특가를 씁니다. 호출 한도는 코드가 스스로 지키고, 한도를 넘으면 쉬었다가 다음 주기에 이어갑니다.</p>
     <div class="steps">
-      <div class="step"><div class="n">STEP 01</div><h4>제휴 API 수집</h4><p>골드박스 1콜 + 키워드 검색 N콜. HMAC 서명으로 인증하고, 실행마다 예산을 기록해 한도를 넘지 않습니다.</p><div class="src">GET /products/goldbox</div></div>
+      <div class="step"><div class="n">STEP 01</div><h4>제휴 API 수집</h4><p>여러 쇼핑몰 제휴 API와 직접 확인한 특가를 모읍니다. 실행마다 호출 예산을 기록해 한도를 넘지 않습니다.</p><div class="src">affiliate APIs</div></div>
       <div class="step"><div class="n">STEP 02</div><h4>정규화 · 중복 제거</h4><p>상품ID 기준으로 합치고, 48시간 동안 다시 보이지 않은 상품은 자동으로 내립니다.</p><div class="src">dedupe by productId</div></div>
-      <div class="step"><div class="n">STEP 03</div><h4>가격 이력 계산</h4><p>매 수집의 가격을 쌓아 관측 최저·최고를 뽑고, 그 차이를 관측 하락률로 표시합니다. 정가를 주지 않는 API의 빈칸을 이력으로 메웁니다.</p><div class="src">history → drop%</div></div>
+      <div class="step"><div class="n">STEP 03</div><h4>가격 흐름 계산</h4><p>매 수집의 가격을 쌓아 가장 낮았던 가격·가장 높았던 가격을 뽑고, 실제로 내려간 폭을 표시합니다.</p><div class="src">history → drop%</div></div>
       <div class="step"><div class="n">STEP 04</div><h4>정적 빌드 · 배포</h4><p>HTML을 미리 렌더링해 GitHub Pages로 배포. 서버·DB 없이 CDN만으로 돌아갑니다.</p><div class="src">python build.py → /docs</div></div>
     </div>
   </section>
@@ -330,8 +332,8 @@ nav.cats .catlinks a:first-child::after{content:none}
   <section class="how" id="about">
     <div class="eyebrow"><span class="pip"></span>Why Deuktem</div>
     <h2>오늘의 핫딜 · 특가를 매시간 자동 업데이트</h2>
-    <p class="lead">득템은 여러 쇼핑몰의 <b style="color:#fff">핫딜, 특가 정보</b>를 매시간 자동으로 수집해, 추천순으로 보여줍니다. 추천순은 최근 48시간 실제로 내려간 폭·방금 수집됐는지·1만원 이하 실용 특가인지를 함께 본 순서입니다. 방금 들어온 특가만 보고 싶으면 <b style="color:#fff">최근 수집순</b>, 가격이 크게 내려간 상품만 보고 싶으면 <b style="color:#fff">가격 하락순</b>으로 바꿀 수 있습니다. 쿠팡 골드박스부터 11번가·이유몰·CJ ONSTYLE·SSG·보리보리, 알리익스프레스·KKday·크몽 같은 해외·국내 제휴몰까지 — "지금 사면 얼마나 싼지"를 한 페이지에서 비교하세요.</p>
-    <p class="lead" style="margin-top:10px">카테고리별로 보려면 <b style="color:#fff">{{CAT_NAV}}</b> 페이지를 이용하세요. 이렇게 검색해 들어오셨다면 딱 이 페이지입니다: <b style="color:#fff">오늘의 핫딜</b>, 특가, 쇼핑몰 할인 정보, 쿠팡 골드박스 오늘, 알리익스프레스 세일, 가격 하락 상품. 상품마다 가격 이력을 쌓아 두어 "진짜 내려간 가격"과 "원래 이 정도인 가격"을 구분해 보여드립니다. 목록은 매시간 새로고침되며, 실제 결제 가격과 재고는 각 판매처 상품 페이지에서 확인하세요.</p>
+    <p class="lead">득템은 여러 쇼핑몰의 <b style="color:#fff">핫딜, 특가 정보</b>를 매시간 자동으로 수집해, 추천순으로 보여줍니다. 추천순은 최근 48시간 실제로 내려간 폭·방금 수집됐는지·1만원 이하 실용 특가인지를 함께 본 순서입니다. 방금 들어온 특가만 보고 싶으면 <b style="color:#fff">최근 수집순</b>, 가격이 크게 내려간 상품만 보고 싶으면 <b style="color:#fff">가격 하락순</b>으로 바꿀 수 있습니다. 배송비 포함 실구매가와 쿠폰 조건까지 함께 확인하세요.</p>
+    <p class="lead" style="margin-top:10px">카테고리별로 보려면 <b style="color:#fff">{{CAT_NAV}}</b> 페이지를 이용하세요. 상품마다 가격 흐름을 쌓아 두어 "진짜 내려간 가격"과 "원래 이 정도인 가격"을 구분해 보여드립니다. 목록은 매시간 새로고침되며, 실제 결제 가격과 재고는 각 판매처 상품 페이지에서 확인하세요.</p>
   </section>
   <section class="how" id="faq">
     <div class="eyebrow"><span class="pip"></span>FAQ</div>
@@ -388,7 +390,7 @@ nav.cats .catlinks a:first-child::after{content:none}
       <span class="strong">대가성 고지</span> — 이 사이트의 모든 구매 링크는 쿠팡파트너스·애드픽·링크프라이스 제휴몰 제휴 링크이며, 구매 발생 시 운영자가 일정액의 수수료를 지급받습니다. 공정거래위원회 「추천·보증 등에 관한 표시·광고 심사지침」에 따라 상단에 상시 표시합니다.<br>
       <b>가격·재고 안내</b> — 표시 가격은 수집 시점({{DATE_LABEL}}) 기준이며 이후 변동될 수 있습니다. 실제 결제 가격은 각 판매처 상품 페이지에서 확인하세요.<br>
       {{NOTE}}<br>
-      사업자등록번호 441-06-03229 · 통신판매업신고 제2026-경기시흥-2097호 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com<br>이 사이트는 회원가입을 받지 않으며 이름·전화번호 같은 개인정보를 직접 수집하지 않습니다. 방문 통계를 위해 Google Analytics(GA4) 쿠키를 사용합니다 — 자세한 내용과 거부 방법은 <a href="privacy.html">개인정보처리방침</a>을 확인하세요.<br><a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a>
+      사업자등록번호 441-06-03229 · 통신판매업신고 제2026-경기시흥-2097호 · 상호 프로다팜 · 대표 김두원 · 문의 k.doowon@gmail.com<br>이 사이트는 회원가입을 받지 않으며 이름·전화번호 같은 개인정보를 직접 수집하지 않습니다. 방문 통계를 위해 Google Analytics(GA4) 쿠키를 사용합니다 — 자세한 내용과 거부 방법은 <a href="privacy.html">개인정보처리방침</a>을 확인하세요.<br><a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · <button type="button" class="gatoggle" data-ga-toggle>방문 통계(GA4) 끄기</button>
     </div>
   </div>
 </footer>
@@ -402,12 +404,13 @@ nav.cats .catlinks a:first-child::after{content:none}
   var cards = [].slice.call(grid.querySelectorAll(".card"));
   var countEl = document.getElementById("dealCount");
   var totalEl = document.getElementById("dealTotal");
-  var state = {filter:"all", plat:"all", sort:"rec", q:"", prange:"all"};
+  var state = {filter:"all", plat:"all", sort:"rec", q:"", prange:"all", fav:false};
 
   // 화면 약 900px 전부터 미리 불러오기
   function loadImage(img){
     if(!img.dataset.src) return;
     img.loading = "eager";
+    if(img.dataset.srcset) img.srcset = img.dataset.srcset;
     img.src = img.dataset.src;
     delete img.dataset.src;
     if(imageObserver) imageObserver.unobserve(img);
@@ -465,7 +468,7 @@ nav.cats .catlinks a:first-child::after{content:none}
     // '가격 하락순' 정렬은 실제로 내려간 상품을 보려고 누르는 것이다. 이때 TOP 3 섹션에
     // 오른 상품까지 목록에서 빼면 정작 내려간 상품이 전부 가려지고 하락 0원인
     // 상품만 남는다 → '가격 하락순' 정렬에서는 TOP 3 중복 제거를 하지 않는다(섹션은 숨김).
-    return state.filter === "all" && state.plat === "all" && state.prange === "all" && !state.q
+    return state.filter === "all" && state.plat === "all" && state.prange === "all" && !state.q && !state.fav
       && state.sort !== "drop";
   }
   function apply(){
@@ -481,7 +484,8 @@ nav.cats .catlinks a:first-child::after{content:none}
         return v >= mn && (mx === 0 || v < mx);
       })();
       var okQ = !state.q || (c.querySelector(".ctitle").textContent + " " + (c.dataset.cat||"")).toLowerCase().indexOf(state.q) > -1;
-      var show = okCat && okPlat && okQ && okPrice && !(plain && c.dataset.top3 === "1");
+      var okFav = !state.fav || !!(window.__deuktemFavs && window.__deuktemFavs[c.dataset.favid]);
+      var show = okCat && okPlat && okQ && okPrice && okFav && !(plain && c.dataset.top3 === "1");
       c.style.display = show ? "" : "none";
       if(show) shown++;
     });
@@ -549,24 +553,14 @@ nav.cats .catlinks a:first-child::after{content:none}
     state.q = e.target.value.trim().toLowerCase(); apply();
   });
 
-  // ---- 상품 공유 (모바일 공유 시트, 없으면 링크 복사) ----
-  if(navigator.share) document.documentElement.classList.add("share-on");
-  grid.addEventListener("click", function(e){
-    var btn = e.target.closest(".sharebtn");
-    if(!btn) return;
-    e.preventDefault(); e.stopPropagation();
-    var name = btn.dataset.shareName || "득템 특가";
-    var url = btn.dataset.shareUrl || location.href;
-    var text = (btn.dataset.sharePrice ? btn.dataset.sharePrice + " · " : "") + name;
-    if(navigator.share){
-      navigator.share({title:name, text:text, url:url}).catch(function(){});
-      return;
-    }
-    var done = function(){ btn.setAttribute("aria-label","링크를 복사했습니다"); };
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(url).then(done, function(){ window.prompt("링크를 복사하세요", url); });
-    }else{ window.prompt("링크를 복사하세요", url); }
+  // 공유·찜은 site.js 공통 코드가 처리한다 (토스트 포함)
+  var favFilterBtn=document.getElementById("favFilter");
+  if(favFilterBtn) favFilterBtn.addEventListener("click",function(){
+    state.fav=!state.fav;
+    favFilterBtn.setAttribute("aria-pressed",state.fav?"true":"false");
+    apply();
   });
+  document.addEventListener("deuktem:favs",function(){ if(state.fav) apply(); });
 
   // ---- 필터·정렬 상태를 주소에 반영 (?cat=식품&plat=mall:11번가&sort=price&q=물티슈) ----
   // 우리가 다루지 않는 파라미터(utm_* 등)는 그대로 둔다.
