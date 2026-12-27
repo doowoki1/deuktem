@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T15:21:56+09:00",
- "generated_at_label": "12.27 15:21",
+ "generated_at": "2026-12-27T17:43:19+09:00",
+ "generated_at_label": "12.27 17:43",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,8 +8,8 @@
   "rocket": 0,
   "drops": 2,
   "avg_drop": 2,
-  "min_price": 299,
-  "cheapest": "키키쿼카 하삐 코코넛치즈빵 40g"
+  "min_price": 180,
+  "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
  "items": [
   {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -103,7 +103,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -205,6 +205,36 @@
    "best_price": false
   },
   {
+   "id": "sdk-6edb77df158d",
+   "name": "[정성담은] 뼈없는 칼집 돼지왕구이 600g",
+   "price": 180,
+   "base_price": 180,
+   "image": "http://www.eyoumall.co.kr/shop/img/goods663751.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663751",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-27T17:43:19+09:00",
+   "history": [
+    [
+     "2026-12-27T17:43:19+09:00",
+     180
+    ]
+   ],
+   "low": 180,
+   "high": 180,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-cfab838eda70",
    "name": "키키쿼카 하삐 코코넛치즈빵 40g",
    "price": 299,
@@ -281,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T08:42:38+09:00",
-   "last_seen": "2026-12-25T22:35:30+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
@@ -401,7 +431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T05:47:28+09:00",
-   "last_seen": "2026-12-27T03:00:44+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-25T22:35:30+09:00",
@@ -491,7 +521,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-27T14:06:17+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-23T22:02:03+09:00",
@@ -794,8 +824,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-27T14:06:17+09:00",
+   "first_seen": "2026-12-27T17:43:19+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-27T14:06:17+09:00",
@@ -949,7 +979,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-27T14:15:00+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1413,36 +1443,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-f91d712504c8",
-   "name": "어헤즈 리페어 두피 샴푸 1000ml",
-   "price": 4999,
-   "base_price": 23000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261211/b/21.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663156%26category%3D035",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-21T15:27:16+09:00",
-   "last_seen": "2026-12-25T15:50:16+09:00",
-   "history": [
-    [
-     "2026-12-21T15:27:16+09:00",
-     4999
-    ]
-   ],
-   "low": 4999,
-   "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-d13ede4fe885",
    "name": "백관정 600mg x 60정(1개월분)",
    "price": 4999,
@@ -1489,7 +1489,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T14:43:02+09:00",
-   "last_seen": "2026-12-27T14:15:00+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-26T08:54:06+09:00",
@@ -1763,7 +1763,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T08:26:31+09:00",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-24T12:03:39+09:00",
@@ -1943,7 +1943,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T00:03:12+09:00",
-   "last_seen": "2026-12-26T10:32:13+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-25T22:35:30+09:00",
@@ -1973,7 +1973,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2033,7 +2033,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T16:42:48+09:00",
-   "last_seen": "2026-12-27T03:00:44+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-26T05:47:28+09:00",
@@ -2183,7 +2183,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T04:37:25+09:00",
-   "last_seen": "2026-12-27T14:35:17+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-26T00:03:12+09:00",
@@ -2457,36 +2457,6 @@
    "history": [
     [
      "2026-12-23T22:02:03+09:00",
-     9980
-    ]
-   ],
-   "low": 9980,
-   "high": 9980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-d88f72626ecd",
-   "name": "[1+1]CJ 크리스피치킨텐더 300g",
-   "price": 9980,
-   "base_price": 19960,
-   "image": "https://img.cjthemarket.com/images/file/product/885/20260318220546399.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223026",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-25T15:50:16+09:00",
-   "history": [
-    [
-     "2026-12-25T15:50:16+09:00",
      9980
     ]
    ],
@@ -2797,6 +2767,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-e67ad1b658db",
+   "name": "리엔 흑모비책골드 염색약 자연갈색, 90g, 3개",
+   "price": 11900,
+   "base_price": 23900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5765959022/B.webp?996197165",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5765959022",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-27T17:43:19+09:00",
+   "history": [
+    [
+     "2026-12-27T17:43:19+09:00",
+     11900
+    ]
+   ],
+   "low": 11900,
+   "high": 11900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "reco-a499438a2ebb",
    "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
    "price": 12855,
@@ -2812,8 +2812,8 @@
    "commission": "3.5%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "first_seen": "2026-12-27T17:43:19+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
      "2026-12-27T15:21:56+09:00",
@@ -2827,13 +2827,13 @@
    "best_price": true
   },
   {
-   "id": "sdk-680fdbaa3008",
-   "name": "[닥터방기원] 랩 헤어토닉 150mlx3 탈모케어 두피토닉",
-   "price": 16560,
-   "base_price": 19900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/7/5/7/0/6/PsYUG/5443675706_245517533_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5443675706",
-   "category": "기타",
+   "id": "sdk-1a790c115a91",
+   "name": "삼립 냉동 쫄깃한 잉글리쉬머핀 10봉",
+   "price": 12900,
+   "base_price": 16120,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/5/5/6/4/0/zGJld/6974655640_245217931.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6974655640%3FtrTypeCd%3D42",
+   "category": "식품",
    "keyword": "",
    "source": "adpick_sdk",
    "platform": "other",
@@ -2843,15 +2843,15 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "last_seen": "2026-12-27T17:43:19+09:00",
    "history": [
     [
-     "2026-12-27T15:21:56+09:00",
-     16560
+     "2026-12-27T17:43:19+09:00",
+     12900
     ]
    ],
-   "low": 16560,
-   "high": 16560,
+   "low": 12900,
+   "high": 12900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
