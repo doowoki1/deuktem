@@ -337,11 +337,11 @@ def price_panel(item: dict) -> tuple[str, float]:
         saved = high - current
         rate = (saved * 1000 // high) / 10
         return (f'<div class="reference-price has-discount observed"><div class="reference-top">'
-                f'<span class="discount-arrow num" title="관측 최고가 대비 하락률">{rate:g}%</span>'
+                f'<span class="discount-arrow num" title="관측 최고가 대비 할인율">{rate:g}%</span>'
                 f'<del class="reference-original num" title="우리가 직접 관측한 최고가">{won(high)}원</del>'
                 f'<span class="reference-basis">관측 최고가</span></div>'
                 f'<div class="reference-line"><span class="reference-current num">{won(current)}원</span>'
-                f'<span class="reference-saving num">{won(saved)}원 하락</span></div></div>'), 0
+                f'<span class="reference-saving num">{won(saved)}원 할인</span></div></div>'), 0
     return (f'<div class="reference-price"><div class="reference-line"><span class="reference-current num">{won(current)}원</span></div><div class="reference-note">정가 정보 미제공</div></div>'), 0
 
 
