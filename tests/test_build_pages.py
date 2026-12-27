@@ -359,6 +359,25 @@ def test_observed_drop_ignores_sale_rate_and_risen_price():
     assert drop_risen < drop_dropped, "가격이 오른 상품이 가격 하락순에서 위로 올라감"
 
 
+def test_price_panel_arrow_basis_and_no_fake_discount():
+    """캡처형 가격: 화살표 할인율 + 회색 취소선(위) + 빨간 현재가(아래).
+
+    정가와 관측 최고가는 라벨로 구분하고, 근거가 없으면 할인율을 만들지 않는다.
+    """
+    html, rate = build.price_panel({"price": 31900, "original_price": 59000, "source": "adpick_sdk"})
+    assert rate == 45.9 and 'class="discount-arrow num"' in html and "45.9%" in html
+    assert "<del" in html and "59,000원" in html and "판매처 정가" in html
+    assert html.index("discount-arrow") < html.index("31,900원"), "현재가가 취소선보다 위에 있음"
+
+    html, rate = build.price_panel({"price": 8000, "high": 10000, "source": "coupang"})
+    assert rate == 0, "관측 하락률이 정가 대비 할인율로 새어 나감"
+    assert "20%" in html and "관측 최고가" in html and "2,000원 하락" in html
+
+    html, rate = build.price_panel({"price": 5000, "source": "coupang"})
+    assert rate == 0 and "discount-arrow" not in html and "<del" not in html
+    assert "5,000원" in html and "정가 정보 미제공" in html
+
+
 def test_top3_rank_lists_only_real_price_drops():
     """'많이 내려간' 섹션에 안 내려간 상품(정가 할인만 큰 상품)을 올리지 않는다."""
     _setup()
@@ -414,9 +433,9 @@ def test_pages_do_not_claim_cross_seller_lowest_price():
         assert "최저가" not in html, f"{name}에 '최저가' 표기가 남음"
     tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
     assert "최저가" not in tpl, "템플릿에 '최저가' 표기가 남음"
-    # 정가 대비 할인 배지는 근거를 title 로 밝힌다
+    # 정가 대비 할인율 화살표는 근거를 라벨·title 로 밝힌다
     priced = build.card(dict(_fruit(), price=5999, original_price=12000))
-    assert "% 특가" in priced and "판매처가 제공한 정가 대비" in priced
+    assert "discount-arrow" in priced and "판매처 정가" in priced and "판매처 제공 정가 대비" in priced
 
 
 def test_top3_items_are_the_ones_ranked_and_marked():
