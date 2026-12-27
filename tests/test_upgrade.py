@@ -176,6 +176,14 @@ def test_template_links_rss_and_search_entry():
     assert 'action="search.html"' in tpl and 'name="q"' in tpl
 
 
+
+def test_card_share_button_visible_without_hover():
+    """모바일에는 hover가 없어 공유 버튼이 항상 보여야 한다 (display:none 금지)."""
+    tpl = (build.ROOT / "template.html").read_text(encoding="utf-8")
+    assert ".sharebtn{" in tpl and "display:inline-flex" in tpl.split(".sharebtn{", 1)[1].split("}", 1)[0]
+    assert ".share-on .sharebtn" not in tpl
+    assert "@media (hover:none)" in tpl
+
 if __name__ == "__main__":
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for fn in fns:
@@ -215,3 +223,4 @@ def test_search_index_includes_archive():
     idx = build.search_index([_item()], [{"name": "종료상품", "price": 1000, "category": "식품",
                                           "mall": "가몰", "id": "x1", "source": "manual"}])
     assert idx["count"] == 2 and idx["items"][1]["e"] == 1
+
