@@ -117,14 +117,12 @@
 .chg.up{color:#a8482f;background:#fbeee9}
 .sparkrow .chg{margin-left:2px}
 
-/* 카드 공유 버튼 */
+/* 카드 공유 버튼 — 모바일(터치)에는 hover가 없어 숨기면 안 보이므로 항상 표시 */
 .card{position:relative}
-.sharebtn{position:absolute;right:9px;top:9px;z-index:3;display:none;align-items:center;justify-content:center;width:30px;height:30px;padding:0;border-radius:50%;border:1px solid #dce5df;background:rgba(255,255,255,.94);color:#5d6f66;box-shadow:0 2px 7px #133c2c14;cursor:pointer;transition:background .15s,color .15s}
-.sharebtn:hover{background:#0b4a3b;color:#fff;border-color:#0b4a3b}
+.sharebtn{position:absolute;right:9px;top:9px;z-index:3;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border-radius:50%;border:1px solid #dce5df;background:rgba(255,255,255,.94);color:#5d6f66;box-shadow:0 2px 7px #133c2c14;cursor:pointer;transition:background .15s,color .15s}
+.sharebtn:hover,.sharebtn:active{background:#0b4a3b;color:#fff;border-color:#0b4a3b}
 .sharebtn svg{stroke:currentColor}
-.share-on .sharebtn{display:inline-flex}
-.card:hover .sharebtn,.card:focus-within .sharebtn{display:inline-flex}
-@media (hover:none){.share-on .sharebtn{display:inline-flex}}
+@media (hover:none),(max-width:720px){.sharebtn{width:38px;height:38px;right:8px;top:8px}}
 .card .thumb .reference-badge{z-index:2}
 
 .noresult{padding:56px 24px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:14px;margin-bottom:8px}
