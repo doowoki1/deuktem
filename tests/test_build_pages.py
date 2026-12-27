@@ -103,8 +103,9 @@ def test_internal_memo_not_rendered():
     memo = "루프탑 인피니티 풀 · 쇼츠 유입용 특가 호텔"
     it = dict(_fruit(), source="manual", manual=True, memo=memo, price=0)
     html = build.card(it)
+    # 카드는 할인된 가격까지만 — 메모(공개 부분 포함)도 카드에 나가지 않는다
     assert "쇼츠" not in html and "유입용" not in html
-    assert "루프탑 인피니티 풀" in html
+    assert "루프탑 인피니티 풀" not in html
 
 
 def test_public_memo_keeps_public_part():
@@ -113,9 +114,10 @@ def test_public_memo_keeps_public_part():
 
 
 def test_rocket_badge_follows_item_flag():
+    # 카드는 할인된 가격까지만 — 배송 관련 배지는 카드에 나오지 않는다
     _setup()
-    html = build.card(dict(_fruit(), rocket=True))
-    assert "로켓배송" in html
+    html = build.card(dict(_fruit(), rocket=True, free_shipping=True))
+    assert "로켓배송" not in html and "무료배송" not in html
 
 
 def test_rel_time_labels():
@@ -298,12 +300,14 @@ def test_search_suggestions_render_for_empty_result():
 
 
 def test_card_low_label_names_its_basis():
-    """카드의 최저 표기는 근거를 밝힌다 — 기간·근거 없는 '최저'나 타 판매처 비교 '최저가'를 쓰지 않는다."""
+    """카드는 할인된 가격까지만 — 최저·가격 흐름 표기는 상세페이지에만 남긴다."""
     _setup()
     html = build.card(_fruit())
-    assert "우리가 본 가장 낮은 가격" in html or "가장 낮았던 가격" in html
-    assert "원 최저</span>" not in html, "근거가 없는 '최저' 표기가 남아 있음"
+    assert "가장 낮았던 가격" not in html and "sparkrow" not in html
+    assert "배송비 포함" not in html and "실구매가" not in html
+    assert "상세·가격 흐름" not in html and "deallink" not in html
     assert "최저가" not in html and "48시간 최저" not in html
+    assert "favbtn" in html and "♡ 찜" in html, "찜 버튼이 사라짐"
 
 
 def test_risen_price_card_shows_observed_low_not_current_price():
@@ -318,11 +322,10 @@ def test_risen_price_card_shows_observed_low_not_current_price():
         ],
     )
     html = build.card(it)
-    assert "가장 낮았던 가격 4,999원" in html, html
-    assert "우리가 본 가장 낮은 가격" not in html, "현재가를 최저로 보여줌"
-    assert "48시간 최저" not in html
-    assert "lowlab" not in html, "최저가 아닌데 최저로 강조됨"
-    assert "▲ 3,000원" in html, "가격이 올랐다는 사실이 같이 보이지 않음"
+    # 카드는 할인된 가격까지만 — 관측 최저·변동 표기는 상세페이지에만
+    assert "7,999원" in html
+    assert "가장 낮았던 가격" not in html and "우리가 본 가장 낮은 가격" not in html
+    assert "48시간 최저" not in html and "lowlab" not in html and "▲" not in html
 
 
 def test_card_low_is_highlighted_only_when_current_is_lowest():
@@ -335,8 +338,8 @@ def test_card_low_is_highlighted_only_when_current_is_lowest():
         ],
     )
     html = build.card(it)
-    assert "1,999원 · 우리가 본 가장 낮은 가격" in html
-    assert "lowlab" in html, "지금이 관측 최저인데 강조되지 않음"
+    assert "1,999원" in html
+    assert "우리가 본 가장 낮은 가격" not in html and "lowlab" not in html
 
 
 def test_observed_drop_ignores_sale_rate_and_risen_price():
@@ -601,15 +604,15 @@ def test_recent_sort_orders_by_collection_time():
 
 
 def test_card_has_no_nested_anchor():
-    """'상세·가격이력'을 카드 링크(<a>) 안에 넣으면 파서가 링크를 끊어
-    카드 DOM 이 뒤집히고 모바일에서 배지와 '48시간 최저'가 겹쳤다."""
+    """카드는 할인된 가격까지만, 하단에는 찜 버튼만 남긴다(상세 링크 없음)."""
     _setup()
     html = build.card(_fruit())
     start = html.index('<a class="card-link"')
     end = html.index("</a>", start)
-    assert "deallink" not in html[start:end], "카드 링크 안에 또 다른 링크가 들어감"
-    assert html.count("<a ") == 2, html.count("<a ")
+    assert "deallink" not in html and "상세·가격 흐름" not in html
+    assert html.count("<a ") == 1, html.count("<a ")
     assert 'class="cardfoot"' in html and html.index("cardfoot") > end
+    assert "favbtn" in html[html.index("cardfoot"):]
 
 
 def test_price_unknown_card_shows_no_zero_won():
