@@ -59,7 +59,7 @@ providers:
   #  · API 키·비즈 승인·Whitelist 불필요, 실시간 핫딜 30건 내외
   adpick_sdk:
     enabled: true
-    affid: "6ad2b6"          # 시크릿 ADPICK_AFFID 로 덮어쓸 수 있음
+    affid: ""                # 시크릿 ADPICK_AFFID 로 주입 (여기에 직접 적지 마세요)
     max_items: 60
 
   # 토스쇼핑 쉐어링크 Open API (공식)
@@ -90,7 +90,7 @@ providers:
   #  · 핫딜 피드에 없는 몰(트립닷컴·KKday·크몽·딜팡·알리익스프레스) 수집
   adpick_reco:
     enabled: true
-    affid: "6ad2b6"          # 시크릿 ADPICK_AFFID 로 덮어쓸 수 있음
+    affid: ""                # 시크릿 ADPICK_AFFID 로 주입 (여기에 직접 적지 마세요)
     max_items: 30
 
   # 링크프라이스 — 광고주 조회 API + 핫딜 API (2026-12 추가)
