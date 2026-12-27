@@ -1406,36 +1406,18 @@ def dedup(items: list[dict]) -> tuple[list[dict], list[dict]]:
     return kept, removed
 
 def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False) -> str:
-    badge, sub = label_for(item)
     plat = item.get("platform") or "coupang"
     pcls = plat if plat in PLAT_CLASS else "other"
     pname = plat_label(item)
     pkey = plat_key(item)
-    ls = str(item.get("last_seen") or "")
-    seen = (ls[5:10].replace("-", ".") + " " + ls[11:16]) if len(ls) >= 16 else ""
-    rel = rel_time(item.get("last_seen"))
-    flags = []
-    today_str = BUILD_AT.strftime("%Y-%m-%d")
-    if (item.get("last_seen") or "")[:10] == today_str:
-        flags.append('<span class="fresh">오늘 업데이트</span>')
-    if item.get("rocket"):
-        flags.append('<span class="ship">로켓배송</span>')
-    if item.get("free_shipping"):
-        flags.append("<span>무료배송</span>")
-    if ends_soon(item):
-        flags.append('<span class="endsoon">마감 임박</span>')
-    # 상대시간을 먼저 보여주고, 정확한 수집 시각은 title 로 남긴다.
-    when = f"{rel} 확인" if rel else f"{seen} 확인"
-    flags.append(f'<span class="mono" title="{ESC(seen)} KST 확인">{ESC(when)}</span>')
-    meta = '<span class="sepdot"></span>'.join(flags)
-    # 상세 링크는 카드 본문(<a class="card-link">) 밖, 카드 하단 줄에 둔다.
-    # <a> 안에 <a> 를 넣으면 HTML 파서가 바깥 링크를 먼저 닫아 버려(중첩 앵커 금지)
-    # 카드 DOM 이 뒤집히고, 모바일에서 '48시간 최저'와 배지가 겹쳐 보였다.
+    # 찜 버튼은 카드 본문(<a class="card-link">) 밖, 카드 하단 줄에 둔다(중첩 앵커 금지).
     dh = DEAL_MAP.get(str(item.get("id") or ""))
     fav_btn = (f'<button class="favbtn" type="button" aria-pressed="false" aria-label="찜하기" '
                f'data-fav-id="{ESC(item.get("id") or dh)}" data-fav-name="{ESC(item["name"])}" '
                f'data-fav-url="{ESC(dh or "")}" data-fav-price="{to_int(item.get("price"))}">♡ 찜</button>')
-    foot = f'<div class="cardfoot">{fav_btn}<a class="deallink" href="{ESC(dh)}">상세·가격 흐름</a></div>' if dh else f'<div class="cardfoot">{fav_btn}</div>'
+    # 카드는 할인된 가격까지만 보여준다. 배송비 포함 실구매가·가격 흐름·상세 링크는
+    # 카드에서 빼고 상세페이지에만 남긴다. 찜 버튼만 카드 하단에 유지한다.
+    foot = f'<div class="cardfoot">{fav_btn}</div>'
 
     pricing, sale_rate = price_panel(item)
     # 정가 대비 할인율(sale_rate)과 관측 하락률(drop_pct)은 다른 값이다.
@@ -1443,39 +1425,7 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
     # 우리가 직접 관측한 하락만 넣는다.
     drop_amt, drop_pct = observed_drop(item)
     rec = rec_score(item)
-    sale_badge = (f'<span class="reference-badge num" title="판매처가 제공한 정가 대비">{sale_rate:g}% 특가</span>'
-                  if sale_rate else "")
     hot_badge = '<span class="hotbadge num">HOT</span>' if hot else ""
-    low_obs = observed_low(item)
-    obs_n = len(observed_prices(item))
-    # 현재가가 지금까지 관측한 최저가일 때만 강조한다(관측이 하나뿐이면 강조하지 않음).
-    at_low = to_int(item.get("price")) > 0 and to_int(item.get("price")) <= low_obs
-    low_ok = at_low and obs_n >= 2
-    if at_low:
-        low_text = f'{won(low_obs)}원 · 우리가 본 가장 낮은 가격'
-        low_title = "득템이 지켜본 기간 중 가장 낮은 가격입니다."
-    else:
-        low_text = f'가장 낮았던 가격 {won(low_obs)}원'
-        low_title = "득템이 본 가장 낮은 가격 — 현재가는 이보다 높습니다."
-    if item.get("manual"):
-        tail = item.get("ends_label") or "직접 확인"
-        notes = public_memo(item.get("memo")) or "직접 확인한 특가"
-        sparkrow = (
-            '<div class="sparkrow"><span class="manualnote">'
-            f'{ESC(notes)}</span>'
-            f'<span class="sparklab">{ESC(tail)}</span></div>'
-        )
-    elif to_int(item.get("price")) > 0:
-        sparkrow = (
-            '<div class="sparkrow">'
-            f'{spark(item.get("history"))}'
-            f'{change_badge(item)}'
-            f'<span class="sparklab{"" if not low_ok else " lowlab"}" title="{ESC(low_title)}">{low_text}</span>'
-            '</div>'
-        )
-    else:
-        # 가격 미상 상품에 '0원 48시간 최저'가 뜨지 않게 한다
-        sparkrow = '<div class="sparkrow"><span class="manualnote">가격은 판매처에서 확인</span></div>'
     image_url = img_src(item.get("image")).strip()
     has_image = bool(image_url) and image_url.startswith(("http://", "https://", "data:image/", "assets/"))
     onerr = "var b=this.closest('.thumb,.fimg,.rrow');if(b)b.classList.add('img-broken')"
@@ -1495,7 +1445,7 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
     return f'''<article class="card" data-favid="{ESC(item.get('id') or dh)}" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-rec="{rec:g}" data-drop="{drop_pct:g}" data-dropamt="{drop_amt}" data-sale="{sale_rate:g}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1" style="display:none"' if top3 else ''}>
 <a class="card-link" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener" aria-label="{ESC(item['name'])}">
 <div class="{thumb_class}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-initial">{ESC(str(item["name"])[:1])}</span>{ESC(item.get("category") or "특가")} · 이미지 준비 중</span>{img_html}{fallback}<span class="pbadge {pcls}"><i></i>{pname}</span>{hot_badge}</div>
-<div class="cbody"><p class="ctitle">{ESC(item['name'])}</p>{pricing}{purchase_terms_html(item)}<div class="meta">{meta}</div>{sparkrow}</div>
+<div class="cbody"><p class="ctitle">{ESC(item['name'])}</p>{pricing}</div>
 </a>
 {foot}
 <button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="{ESC(item['name'])}" data-share-url="{ESC(s_url)}" data-share-price="{display_price(item)}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
@@ -1511,7 +1461,7 @@ def hero(item: dict) -> str:
       <div class="ftop"><span class="feature-kicker">오늘 눈여겨볼 특가</span><span class="feature-platform">{ESC(platform)}</span></div>
       <div class="fimg"><span class="thumb-fallback" aria-hidden="true"><span class="tf-initial">{ESC(str(item['name'])[:1])}</span>{ESC(item.get('category') or '특가')} · 이미지 준비 중</span><img src="{img_src(item.get('image'))}" alt="{ESC(item['name'])}" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></div>
       <p class="ftitle">{ESC(item['name'])}</p>
-      {pricing}{purchase_terms_html(item)}
+      {pricing}
       <div class="feature-action">판매처에서 상품 확인 <span aria-hidden="true">→</span></div>
     </a>"""
 
