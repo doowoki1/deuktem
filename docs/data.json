@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T01:03:21+09:00",
- "generated_at_label": "12.28 01:03",
+ "generated_at": "2026-12-28T04:02:12+09:00",
+ "generated_at_label": "12.28 04:02",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,8 +8,8 @@
   "rocket": 0,
   "drops": 2,
   "avg_drop": 2,
-  "min_price": 180,
-  "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
+  "min_price": 163,
+  "cheapest": "[홈쇼핑판매상품] 더블모 어성초 샴푸 모음전"
  },
  "items": [
   {
@@ -203,6 +203,36 @@
    "drop": 116,
    "drop_pct": 1,
    "best_price": false
+  },
+  {
+   "id": "sdk-f423e2d3fa4c",
+   "name": "[홈쇼핑판매상품] 더블모 어성초 샴푸 모음전",
+   "price": 163,
+   "base_price": 163,
+   "image": "https://eyoumall.godohosting.com/pages/asu/210205/b/71.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D347902",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T04:02:12+09:00",
+   "history": [
+    [
+     "2026-12-28T04:02:12+09:00",
+     163
+    ]
+   ],
+   "low": 163,
+   "high": 163,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
   },
   {
    "id": "sdk-6edb77df158d",
@@ -401,7 +431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T08:54:06+09:00",
-   "last_seen": "2026-12-27T03:00:44+09:00",
+   "last_seen": "2026-12-28T04:02:12+09:00",
    "history": [
     [
      "2026-12-25T14:49:42+09:00",
@@ -521,7 +551,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-27T17:43:19+09:00",
+   "last_seen": "2026-12-28T04:02:12+09:00",
    "history": [
     [
      "2026-12-23T22:02:03+09:00",
@@ -611,7 +641,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T03:41:00+09:00",
-   "last_seen": "2026-12-28T01:03:21+09:00",
+   "last_seen": "2026-12-28T04:02:12+09:00",
    "history": [
     [
      "2026-12-24T22:03:09+09:00",
@@ -765,7 +795,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-21T15:00:16+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T04:02:12+09:00",
    "history": [
     [
      "2026-12-21T12:57:21+09:00",
@@ -979,7 +1009,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-27T18:41:03+09:00",
+   "last_seen": "2026-12-28T04:02:12+09:00",
    "history": [
     [
      "2026-12-16T14:46:10+09:00",
@@ -1399,7 +1429,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T14:15:00+09:00",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "last_seen": "2026-12-28T04:02:12+09:00",
    "history": [
     [
      "2026-12-27T10:26:15+09:00",
@@ -1593,6 +1623,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-dc471e1fd5bf",
+   "name": "[1개+1개 신지모루 C타입 고속충전 케이블 모음전] C타입 8핀 5핀 아이폰 갤럭시 고속 초고속 충전기 충전선 급속 초고속 애플 삼성 노트불 태블릿 아이패드 갤럭시탭 C to C USB A 멀티 어댑터 라이트닝 PD",
+   "price": 5900,
+   "base_price": 6000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/0/5/1/0/3/fysDe/2084505103_245067608.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2084505103",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T04:02:12+09:00",
+   "history": [
+    [
+     "2026-12-28T04:02:12+09:00",
+     5900
+    ]
+   ],
+   "low": 5900,
+   "high": 5900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-46901b4dc447",
    "name": "[20%쿠폰할인] 26FW 신상 9부/통큰 실내복&잠옷 단독 특가 할인전",
    "price": 5920,
@@ -1707,6 +1767,36 @@
    "history": [
     [
      "2026-12-27T06:42:32+09:00",
+     6980
+    ]
+   ],
+   "low": 6980,
+   "high": 6980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-493dad64e04e",
+   "name": "CJ 한섬만두320g  SSG.COM",
+   "price": 6980,
+   "base_price": 6980,
+   "image": "https://sitem.ssgcdn.com/25/76/65/item/1000524657625_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000524657625",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T04:02:12+09:00",
+   "history": [
+    [
+     "2026-12-28T04:02:12+09:00",
      6980
     ]
    ],
@@ -2347,6 +2437,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-27f6dca6c098",
+   "name": "[1+1]소바바 황금홀릭 순살 240g",
+   "price": 9980,
+   "base_price": 19960,
+   "image": "https://img.cjthemarket.com/images/file/product/174/20260331180533787.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40225459%26spclCtgrId%3D%26ctgrId%3D%26plnId%3D700004%26areaNum%3D1",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T04:02:12+09:00",
+   "history": [
+    [
+     "2026-12-28T04:02:12+09:00",
+     9980
+    ]
+   ],
+   "low": 9980,
+   "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-1f84fc1be4c5",
    "name": "[전자레인지3분!] 쫀득 달콤 찰옥수수 10개입 (10~14cm)",
    "price": 9999,
@@ -2441,7 +2561,7 @@
    "name": "펫토리아 강아지/고양이 인기 간식 한입뚝딱 한캔뚝딱 동결건조 뚝딱뚝딱 대용량 육포",
    "price": 10320,
    "base_price": 12900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/3/5/2/2/2/bIFJy/1552535222_242119430_05.webp",
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/3/5/2/2/2/rhrBH/1552535222_245381404_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1552535222%3FtrTypeCd%3D42",
    "category": "식품",
    "keyword": "",
@@ -2452,8 +2572,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T01:03:21+09:00",
+   "first_seen": "2026-12-28T04:02:12+09:00",
+   "last_seen": "2026-12-28T04:02:12+09:00",
    "history": [
     [
      "2026-12-28T01:03:21+09:00",
@@ -2723,7 +2843,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-28T01:03:21+09:00",
-   "last_seen": "2026-12-28T01:03:21+09:00",
+   "last_seen": "2026-12-28T04:02:12+09:00",
    "history": [
     [
      "2026-12-27T18:41:03+09:00",
@@ -2732,126 +2852,6 @@
    ],
    "low": 10980,
    "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ac2067cee32f",
-   "name": "투쿨포스쿨 바이로댕 듀얼 컨투어 스틱",
-   "price": 11000,
-   "base_price": 15000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/4/7/5/8/4/ncGVz/1539547584_239077857.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1539547584%3FtrTypeCd%3D42",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T01:03:21+09:00",
-   "history": [
-    [
-     "2026-12-28T01:03:21+09:00",
-     11000
-    ]
-   ],
-   "low": 11000,
-   "high": 11000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e67ad1b658db",
-   "name": "리엔 흑모비책골드 염색약 자연갈색, 90g, 3개",
-   "price": 11900,
-   "base_price": 23900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5765959022/B.webp?996197165",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5765959022",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-27T17:43:19+09:00",
-   "history": [
-    [
-     "2026-12-27T17:43:19+09:00",
-     11900
-    ]
-   ],
-   "low": 11900,
-   "high": 11900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6e977a615887",
-   "name": "[광천김] 바삭바삭 해물 모둠 김자반 40g x 10봉",
-   "price": 12370,
-   "base_price": 13300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/9/9/2/5/PiyGJ/2781249925_244939300_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2781249925%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-27T22:51:09+09:00",
-   "history": [
-    [
-     "2026-12-27T22:51:09+09:00",
-     12370
-    ]
-   ],
-   "low": 12370,
-   "high": 12370,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c86c0d7df51b",
-   "name": "[몰리멜리프렌즈] 겨울맞이 홈웨어 특가 잠옷/파자마/원피스 파자마/실내복 모음",
-   "price": 12530,
-   "base_price": 64900,
-   "image": "https://cdn2.halfclub.com/cdn/product/A3996/P345674469/2_P345674469_basic_1697433999298.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F344717872%3F_n_m2%3Db_linkprice%26gSeq%3D3276224389%26partnerid%3Db_linkprice%26mt%3D20260711111134",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "보리보리",
-   "mall_name": "보리보리",
-   "commission": "3%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-27T22:51:09+09:00",
-   "history": [
-    [
-     "2026-12-27T22:51:09+09:00",
-     12530
-    ]
-   ],
-   "low": 12530,
-   "high": 12530,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
