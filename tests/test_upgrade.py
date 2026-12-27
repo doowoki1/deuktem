@@ -64,7 +64,9 @@ def test_ended_page_marks_out_of_stock_and_shows_alt_deals():
     html = build.ended_page(rec, BASE, "", NOW, "득템", "cat-식품.html",
                             [("대안 특가", "deal-alt.html", 4900)],
                             "같은 카테고리(식품) 진행 중인 대안 특가")
-    assert "noindex,follow" in html and "판매 종료" in html
+    assert "index,follow" in html and "판매 종료" in html  # 종료 30일 이내는 색인 유지
+    old = dict(rec, last_seen=(NOW - timedelta(days=40)).isoformat(timespec="seconds"))
+    assert "noindex,follow" in build.ended_page(old, BASE, "", NOW, "득템", "cat-식품.html", [], "")
     assert "종료된 특가" in html
     assert "https://schema.org/OutOfStock" in html
     assert "deal-alt.html" in html and "같은 카테고리(식품) 진행 중인 대안 특가" in html
@@ -74,11 +76,11 @@ def test_ended_page_marks_out_of_stock_and_shows_alt_deals():
 def test_price_position_box_judges_low_mid_high_and_hides_zero_won():
     _setup()
     low = build.price_position_box(_item(price=9900, low=9900, high=12000))
-    assert "pos-low" in low and "관측 최저 수준" in low
+    assert "pos-low" in low and "가장 싼 수준" in low
     high = build.price_position_box(_item(price=12000, low=9900, high=12000))
-    assert "pos-high" in high and "관측 최고 수준" in high
+    assert "pos-high" in high and "비싼 편" in high
     mid = build.price_position_box(_item(price=11000, low=9900, high=12000))
-    assert "pos-mid" in mid and "관측 평균" in mid and "관측 최저" in mid
+    assert "pos-mid" in mid and "평균 가격" in mid and "가장 낮았던 가격" in mid
     # 이력 1회는 판정 보류
     one = build.price_position_box(_item(price=9900, high=9900, low=9900, history=[]))
     assert "pos-na" in one
@@ -100,7 +102,7 @@ def test_card_share_url_uses_site_page_and_utm():
 def test_deal_page_has_position_box_share_utm_and_rss_link():
     _setup()
     html = build.deal_page(_item(), BASE, "", NOW, "득템", "식품", "cat-식품.html")
-    assert "관측 가격 위치 판정" in html and "posbox" in html
+    assert "지금 가격이 싼 편일까?" in html and "posbox" in html
     assert "sharebtn2" in html and "utm_source=deuktem&amp;utm_medium=share" in html
     assert 'rel="alternate"' in html and "rss.xml" in html
     assert "assets/base.css" in html and "assets/site.js" in html
@@ -138,7 +140,7 @@ def test_search_index_is_lightweight_and_has_no_affiliate_urls():
     _setup()
     idx = build.search_index([_item()])
     row = idx["items"][0]
-    assert set(row) == {"n", "p", "c", "m", "s", "r", "d"}
+    assert set(row) == {"n", "p", "c", "m", "s", "r", "d", "e"} and row["e"] == 0
     assert row["s"].startswith("deal-") and "example.com" not in json.dumps(idx)
 
 
@@ -180,3 +182,36 @@ if __name__ == "__main__":
         fn()
         print("ok -", fn.__name__)
     print(f"\n{len(fns)}개 통과")
+
+
+def test_purchase_terms_only_from_note():
+    it = {"price": 31900, "source": "manual", "note": "배송비 3,000원 · 배송비 포함 34,900원 · 쿠폰 적용가 29,900원"}
+    t = build.purchase_terms(it)
+    assert t["final"] == 34900 and t["coupon"] == 29900
+    assert "실구매가" in build.purchase_terms_html(it) and "쿠폰 적용가" in build.purchase_terms_html(it)
+    # 메모에 없는 조건은 만들지 않는다
+    assert build.purchase_terms({"price": 1000, "source": "adpick_sdk"}) == {}
+    t2 = build.purchase_terms({"price": 5000, "note": "1.5만원 이상 무료배송"})
+    assert t2["free_over"] == 15000
+
+
+def test_price_history_section_honest_and_external_note():
+    one = build.price_history_section({"price": 1000, "history": [], "note": "식비세이버 최저 900원"})
+    assert "1회뿐" in one and "식비세이버" in one
+    hist = [[(NOW - timedelta(days=2)).isoformat(), 3000], [NOW.isoformat(), 2000]]
+    html = build.price_history_section({"price": 2000, "history": hist})
+    assert "<svg" in html and "과거 가격" in html and "2,000원" in html
+
+
+def test_stats_and_src_chips_use_real_data():
+    items = [{"price": 5000, "original_price": 10000, "mall": "가몰", "note": "무료배송"},
+             {"price": 20000, "original_price": 25000, "mall": "나몰"}]
+    html = build.stats_html(items)
+    assert "50" in html and "최대 할인율" in html and "무료배송 특가" in html
+    assert "가몰" in build.src_chips(items)
+
+
+def test_search_index_includes_archive():
+    idx = build.search_index([_item()], [{"name": "종료상품", "price": 1000, "category": "식품",
+                                          "mall": "가몰", "id": "x1", "source": "manual"}])
+    assert idx["count"] == 2 and idx["items"][1]["e"] == 1
