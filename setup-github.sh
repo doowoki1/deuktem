@@ -31,7 +31,12 @@ git -c user.name="deuktem" -c user.email="deuktem@users.noreply.github.com" \
 git push -u origin main
 
 echo "▶ 3/6 애드픽 affid 시크릿 등록"
-gh secret set ADPICK_AFFID --body "6ad2b6" --repo "$OWNER/$REPO"
+if [ -n "${ADPICK_AFFID:-}" ]; then
+  printf '%s' "$ADPICK_AFFID" | gh secret set ADPICK_AFFID --repo "$OWNER/$REPO"
+  echo "  등록: ADPICK_AFFID"
+else
+  echo "  건너뜀: ADPICK_AFFID (export ADPICK_AFFID=<애드픽 affid> 후 다시 실행하거나 Settings > Secrets 에서 추가)"
+fi
 
 echo "▶ 4/6 쿠팡 키 확인 (없으면 건너뜀)"
 for k in COUPANG_ACCESS_KEY COUPANG_SECRET_KEY COUPANG_PARTNER_ID; do
