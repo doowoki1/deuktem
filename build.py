@@ -322,12 +322,27 @@ def price_panel(item: dict) -> tuple[str, float]:
     if original > current:
         saved = original - current
         rate = (saved * 1000 // original) / 10
-        return (f'<div class="reference-price"><div class="reference-line"><span class="reference-current num">{won(current)}원</span><del class="reference-original num" title="{basis}">{won(original)}원</del></div>'
-                f'<div class="reference-saving num">{won(saved)}원 할인</div></div>'), rate
+        label = "입력 정가" if item.get("manual") else "판매처 정가"
+        return (f'<div class="reference-price has-discount"><div class="reference-top">'
+                f'<span class="discount-arrow num" title="{basis} 대비 할인율">{rate:g}%</span>'
+                f'<del class="reference-original num" title="{basis}">{won(original)}원</del>'
+                f'<span class="reference-basis">{label}</span></div>'
+                f'<div class="reference-line"><span class="reference-current num">{won(current)}원</span>'
+                f'<span class="reference-saving num">{won(saved)}원 할인</span></div></div>'), rate
 
     high = to_int(item.get("high"))
-    note = f'관측 최고가 {won(high)}원 대비 {won(high-current)}원 하락' if high > current else '정가 정보 미제공'
-    return (f'<div class="reference-price"><div class="reference-line"><span class="reference-current num">{won(current)}원</span></div><div class="reference-note">{note}</div></div>'), 0
+    if high > current:
+        # 정가가 없어도 우리가 직접 관측한 최고가가 있으면 그 기준으로만 표시한다.
+        # 반환 rate는 0으로 둬 '정가 대비 특가' 배지·정렬·설명과 섞이지 않게 한다.
+        saved = high - current
+        rate = (saved * 1000 // high) / 10
+        return (f'<div class="reference-price has-discount observed"><div class="reference-top">'
+                f'<span class="discount-arrow num" title="관측 최고가 대비 하락률">{rate:g}%</span>'
+                f'<del class="reference-original num" title="우리가 직접 관측한 최고가">{won(high)}원</del>'
+                f'<span class="reference-basis">관측 최고가</span></div>'
+                f'<div class="reference-line"><span class="reference-current num">{won(current)}원</span>'
+                f'<span class="reference-saving num">{won(saved)}원 하락</span></div></div>'), 0
+    return (f'<div class="reference-price"><div class="reference-line"><span class="reference-current num">{won(current)}원</span></div><div class="reference-note">정가 정보 미제공</div></div>'), 0
 
 
 
@@ -710,11 +725,15 @@ def deal_slug(item: dict) -> str:
 
 
 PRICE_CSS = (".reference-price{margin:7px 0 13px;padding:0;border:0;background:none;overflow:hidden}"
- ".reference-line{display:flex;align-items:baseline;gap:7px;row-gap:3px;flex-wrap:wrap;line-height:1.45}"
- ".reference-current{font-size:28px;font-weight:800;letter-spacing:-.7px;color:#151515;white-space:nowrap}"
- ".reference-original{font-size:17px;font-weight:400;color:#99999e;text-decoration-thickness:1px;white-space:nowrap}"
- ".reference-saving{font-size:16px;font-weight:600;color:#e33f43;margin-top:4px;letter-spacing:-.3px}"
+ ".reference-top{display:flex;align-items:center;gap:6px;row-gap:3px;flex-wrap:wrap;line-height:1.35}"
+ ".discount-arrow{display:inline-flex;align-items:center;justify-content:center;background:#e60023;color:#fff;font-size:15px;font-weight:800;line-height:1.25;padding:3px 7px 7px;clip-path:polygon(0 0,100% 0,100% 76%,50% 100%,0 76%);white-space:nowrap}"
+ ".reference-basis{font-size:11px;color:#8a8a8f;white-space:nowrap}"
+ ".reference-line{display:flex;align-items:baseline;gap:7px;row-gap:2px;flex-wrap:wrap;line-height:1.35;margin-top:2px}"
+ ".reference-current{font-size:28px;font-weight:800;letter-spacing:-.7px;color:#e60023;white-space:nowrap}"
+ ".reference-original{font-size:16px;font-weight:400;color:#99999e;text-decoration:line-through;text-decoration-thickness:1px;white-space:nowrap}"
+ ".reference-saving{font-size:13px;font-weight:700;color:#e33f43;letter-spacing:-.3px;white-space:nowrap}"
  ".reference-note{font-size:11px;line-height:1.5;color:#8a8a8f;margin-top:3px}"
+ "@media(max-width:600px){.reference-current{font-size:23px}.reference-original{font-size:14px}.discount-arrow{font-size:13px;padding:2px 6px 6px}.reference-saving{font-size:12px}}"
  ".sp{width:96px;height:18px;color:#8C9A91}.sp polyline{fill:none;stroke:currentColor;stroke-width:1.5;vector-effect:non-scaling-stroke}"
  ".chg{display:inline-flex;align-items:center;font-size:11px;font-weight:800;border-radius:5px;padding:1px 5px}"
  ".chg.down{color:#0b6b45;background:#e6f4eb}.chg.up{color:#a8482f;background:#fbeee9}")
@@ -1308,7 +1327,7 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
     s_url = share_url(dh or "")
     return f'''<article class="card" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-rec="{rec:g}" data-drop="{drop_pct:g}" data-dropamt="{drop_amt}" data-sale="{sale_rate:g}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1" style="display:none"' if top3 else ''}>
 <a class="card-link" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener" aria-label="{ESC(item['name'])}">
-<div class="{thumb_class}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>{img_html}{fallback}<span class="pbadge {pcls}"><i></i>{pname}</span>{sale_badge}{hot_badge}</div>
+<div class="{thumb_class}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>{img_html}{fallback}<span class="pbadge {pcls}"><i></i>{pname}</span>{hot_badge}</div>
 <div class="cbody"><p class="ctitle">{ESC(item['name'])}</p>{pricing}<div class="meta">{meta}</div>{sparkrow}</div>
 </a>
 {foot}
@@ -1323,7 +1342,7 @@ def hero(item: dict) -> str:
     platform = item.get("platform_label") or PLAT_NAMES.get(item.get("platform"), "특가")
     return f"""<a class="feature" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener">
       <div class="ftop"><span class="feature-kicker">오늘 눈여겨볼 특가</span><span class="feature-platform">{ESC(platform)}</span></div>
-      <div class="fimg"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span>{sale_badge}<img src="{img_src(item.get('image'))}" alt="{ESC(item['name'])}" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></div>
+      <div class="fimg"><span class="thumb-fallback" aria-hidden="true"><span class="tf-icon"></span>이미지 준비 중</span><img src="{img_src(item.get('image'))}" alt="{ESC(item['name'])}" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></div>
       <p class="ftitle">{ESC(item['name'])}</p>
       {pricing}
       <div class="feature-action">판매처에서 상품 확인 <span aria-hidden="true">→</span></div>
