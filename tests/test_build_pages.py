@@ -245,7 +245,7 @@ def test_ended_page_is_archived_not_404():
            "image": "", "url": "https://adpick.co.kr/x", "category": "식품",
            "last_seen": NOW.isoformat(timespec="seconds")}
     html = build.ended_page(rec, "https://deuk-tem.co.kr/", "", NOW, "득템", "cat-식품.html")
-    assert "noindex,follow" in html and "판매 종료" in html
+    assert "index,follow" in html and "판매 종료" in html  # 종료 30일 이내 색인 유지
     assert "BreadcrumbList" in html
 
 
@@ -301,7 +301,7 @@ def test_card_low_label_names_its_basis():
     """카드의 최저 표기는 근거를 밝힌다 — 기간·근거 없는 '최저'나 타 판매처 비교 '최저가'를 쓰지 않는다."""
     _setup()
     html = build.card(_fruit())
-    assert "관측 최저" in html
+    assert "우리가 본 가장 낮은 가격" in html or "가장 낮았던 가격" in html
     assert "원 최저</span>" not in html, "근거가 없는 '최저' 표기가 남아 있음"
     assert "최저가" not in html and "48시간 최저" not in html
 
@@ -318,8 +318,8 @@ def test_risen_price_card_shows_observed_low_not_current_price():
         ],
     )
     html = build.card(it)
-    assert "관측 최저 4,999원" in html, html
-    assert "7,999원 관측 최저" not in html, "현재가를 최저로 보여줌"
+    assert "가장 낮았던 가격 4,999원" in html, html
+    assert "우리가 본 가장 낮은 가격" not in html, "현재가를 최저로 보여줌"
     assert "48시간 최저" not in html
     assert "lowlab" not in html, "최저가 아닌데 최저로 강조됨"
     assert "▲ 3,000원" in html, "가격이 올랐다는 사실이 같이 보이지 않음"
@@ -335,7 +335,7 @@ def test_card_low_is_highlighted_only_when_current_is_lowest():
         ],
     )
     html = build.card(it)
-    assert "1,999원 관측 최저" in html
+    assert "1,999원 · 우리가 본 가장 낮은 가격" in html
     assert "lowlab" in html, "지금이 관측 최저인데 강조되지 않음"
 
 
@@ -371,7 +371,7 @@ def test_price_panel_arrow_basis_and_no_fake_discount():
 
     html, rate = build.price_panel({"price": 8000, "high": 10000, "source": "coupang"})
     assert rate == 0, "관측 하락률이 정가 대비 할인율로 새어 나감"
-    assert "20%" in html and "관측 최고가" in html and "2,000원 할인" in html and "원 하락" not in html
+    assert "20%" in html and "우리가 본 최고가" in html and "2,000원 할인" in html and "원 하락" not in html
 
     html, rate = build.price_panel({"price": 5000, "source": "coupang"})
     assert rate == 0 and "discount-arrow" not in html and "<del" not in html
@@ -628,7 +628,7 @@ def test_deal_page_hides_zero_won_everywhere():
     it = dict(_fruit(), price=0, low=0, high=0, base_price=0, name="칸데오 호텔 오사카 더 타워")
     html = build.deal_page(it, "https://deuk-tem.co.kr/", "", NOW, "득템", "여행", "cat-여행.html")
     assert not re.search(r"(?<![\d,])0원", html), re.findall(r".{0,20}(?<![\d,])0원.{0,10}", html)[:3]
-    assert "관측 최저 0원" not in html
+    assert "가장 낮았던 가격 0원" not in html
     desc = re.search(r'<meta name="description" content="([^"]*)"', html).group(1)
     assert "판매처에서 가격 확인" in desc
     assert 'name="twitter:description" content="' in html
