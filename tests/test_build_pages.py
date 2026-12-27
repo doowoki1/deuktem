@@ -371,7 +371,7 @@ def test_price_panel_arrow_basis_and_no_fake_discount():
 
     html, rate = build.price_panel({"price": 8000, "high": 10000, "source": "coupang"})
     assert rate == 0, "관측 하락률이 정가 대비 할인율로 새어 나감"
-    assert "20%" in html and "관측 최고가" in html and "2,000원 하락" in html
+    assert "20%" in html and "관측 최고가" in html and "2,000원 할인" in html and "원 하락" not in html
 
     html, rate = build.price_panel({"price": 5000, "source": "coupang"})
     assert rate == 0 and "discount-arrow" not in html and "<del" not in html
