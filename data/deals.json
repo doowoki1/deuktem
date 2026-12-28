@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T12:09:20+09:00",
- "generated_at_label": "12.28 12:09",
+ "generated_at": "2026-12-28T16:59:30+09:00",
+ "generated_at_label": "12.28 16:59",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-28T12:09:20+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -89,8 +89,8 @@
   {
    "id": "reco-186b6055a2e6",
    "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8240,
-   "base_price": 8240,
+   "price": 8239,
+   "base_price": 8239,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
    "category": "여행",
@@ -103,7 +103,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-28T12:09:20+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -196,11 +196,15 @@
     [
      "2026-12-25T14:49:42+09:00",
      8240
+    ],
+    [
+     "2026-12-28T16:59:30+09:00",
+     8239
     ]
    ],
    "low": 8184,
    "high": 8356,
-   "drop": 116,
+   "drop": 117,
    "drop_pct": 1,
    "best_price": false
   },
@@ -251,7 +255,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-28T01:03:21+09:00",
-   "last_seen": "2026-12-28T09:57:57+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-12-27T17:43:19+09:00",
@@ -521,7 +525,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-17T00:45:07+09:00",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-12-16T21:56:28+09:00",
@@ -671,7 +675,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -701,7 +705,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-28T12:09:20+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -791,7 +795,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-20T23:24:13+09:00",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-12-20T22:56:10+09:00",
@@ -1579,7 +1583,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:38:02+09:00",
-   "last_seen": "2026-12-28T01:03:21+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-12-24T07:51:10+09:00",
@@ -1588,36 +1592,6 @@
    ],
    "low": 5315,
    "high": 5315,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-abd9811840bb",
-   "name": "비비고 김말이 500g",
-   "price": 5452,
-   "base_price": 7680,
-   "image": "https://img.cjthemarket.com/images/file/product/034/20260319183222923.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40181869%26plnId%3D606129",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-26T08:54:06+09:00",
-   "last_seen": "2026-12-26T14:43:02+09:00",
-   "history": [
-    [
-     "2026-12-26T04:46:13+09:00",
-     5452
-    ]
-   ],
-   "low": 5452,
-   "high": 5452,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2063,7 +2037,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-28T12:09:20+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2287,36 +2261,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-3bebfe7d6369",
-   "name": "컴포트랩_ 가슴을 잡아주는 여름속옷 브라렛 BEST 모음",
-   "price": 9000,
-   "base_price": 12850,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/21/8/0/3/5/3/5/URcXp/1718803535_L300.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1718803535%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-26T16:42:48+09:00",
-   "last_seen": "2026-12-26T16:42:48+09:00",
-   "history": [
-    [
-     "2026-12-26T04:46:13+09:00",
-     9000
-    ]
-   ],
-   "low": 9000,
-   "high": 9000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-5ca99ab30c9b",
    "name": "(11번가단독) 쉬즈 팬티라이너40px 8팩(총320매) / 라이너 생리대",
    "price": 9850,
@@ -2342,36 +2286,6 @@
    ],
    "low": 9850,
    "high": 9850,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-507dac02866b",
-   "name": "오리온 고소미 70g, 5개 + 치즈크림 샌드 나 77g, 5개",
-   "price": 9900,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8614071818/B.webp?563344966",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8614071818%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-26T16:42:48+09:00",
-   "last_seen": "2026-12-26T16:42:48+09:00",
-   "history": [
-    [
-     "2026-12-26T07:05:56+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2482,8 +2396,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T04:02:12+09:00",
+   "first_seen": "2026-12-28T16:59:30+09:00",
+   "last_seen": "2026-12-28T16:59:30+09:00",
    "history": [
     [
      "2026-12-28T04:02:12+09:00",
@@ -2552,66 +2466,6 @@
    ],
    "low": 9999,
    "high": 9999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-0f279e476efa",
-   "name": "오리온 예감 오리지널 64g, 10개",
-   "price": 10100,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9167337169/B.webp?714901762",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167337169",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-26T14:43:02+09:00",
-   "last_seen": "2026-12-26T16:42:48+09:00",
-   "history": [
-    [
-     "2026-12-26T08:54:06+09:00",
-     10100
-    ]
-   ],
-   "low": 10100,
-   "high": 10100,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e9e1c165cda7",
-   "name": "오리온 예감 오리지널 64g, 5개 + 예감 치즈 64g, 5개",
-   "price": 10100,
-   "base_price": 15900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8614044937/B.webp?241251230",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8614044937%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T16:42:48+09:00",
-   "history": [
-    [
-     "2026-12-26T16:42:48+09:00",
-     10100
-    ]
-   ],
-   "low": 10100,
-   "high": 10100,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2852,6 +2706,156 @@
    ],
    "low": 10900,
    "high": 10900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6d16024f3110",
+   "name": "치킨 골라담기",
+   "price": 10980,
+   "base_price": 10980,
+   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T16:59:30+09:00",
+   "history": [
+    [
+     "2026-12-28T16:59:30+09:00",
+     10980
+    ]
+   ],
+   "low": 10980,
+   "high": 10980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-3350ffd8a59a",
+   "name": "신림동 미림통통 백순대 볶음 2인분 (순대+간)",
+   "price": 12790,
+   "base_price": 16600,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/4/9/4/0/6/1/xyJPD/7967494061_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7967494061%3FtrTypeCd%3D42",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T16:59:30+09:00",
+   "history": [
+    [
+     "2026-12-28T16:59:30+09:00",
+     12790
+    ]
+   ],
+   "low": 12790,
+   "high": 12790,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-a499438a2ebb",
+   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
+   "price": 12853,
+   "base_price": 12853,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
+   "category": "여행",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kkday",
+   "platform_label": "KKday",
+   "mall_name": "KKday",
+   "commission": "3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T16:59:30+09:00",
+   "history": [
+    [
+     "2026-12-28T16:59:30+09:00",
+     12853
+    ]
+   ],
+   "low": 12853,
+   "high": 12853,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ded5225aeba6",
+   "name": "김정문알로에 큐어 하이드라 수딩 토너+에멀전 세트",
+   "price": 17780,
+   "base_price": 21000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/3/8/8/8/1/BcUGs/4429438881_235169044.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4429438881%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T16:59:30+09:00",
+   "history": [
+    [
+     "2026-12-28T16:59:30+09:00",
+     17780
+    ]
+   ],
+   "low": 17780,
+   "high": 17780,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "reco-633800c2fd3a",
+   "name": "100채 매도 경험, 부동산 법인 투자 스킬",
+   "price": 19000,
+   "base_price": 19000,
+   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fd2v80xjmx68n4w.cloudfront.net%2Fgigs%2FHwzA01653265732.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b3347&url=https%3A%2F%2Fkmong.com%2Fgig%2F386310",
+   "category": "서비스",
+   "keyword": "",
+   "source": "adpick_reco",
+   "platform": "kmong",
+   "platform_label": "크몽",
+   "mall_name": "크몽",
+   "commission": "최대 3.5%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T16:59:30+09:00",
+   "history": [
+    [
+     "2026-12-28T16:59:30+09:00",
+     19000
+    ]
+   ],
+   "low": 19000,
+   "high": 19000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
