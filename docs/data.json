@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T08:09:33+09:00",
- "generated_at_label": "12.28 08:09",
+ "generated_at": "2026-12-28T09:57:57+09:00",
+ "generated_at_label": "12.28 09:57",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-28T08:09:33+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -103,7 +103,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-28T08:09:33+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -251,7 +251,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-28T01:03:21+09:00",
-   "last_seen": "2026-12-28T07:20:31+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-27T17:43:19+09:00",
@@ -341,7 +341,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T08:42:38+09:00",
-   "last_seen": "2026-12-28T08:09:33+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
@@ -401,7 +401,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T22:02:03+09:00",
-   "last_seen": "2026-12-28T08:09:33+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-23T18:51:04+09:00",
@@ -581,7 +581,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-28T05:37:26+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -710,6 +710,36 @@
    ],
    "low": 2810,
    "high": 2810,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6405bf1d9c38",
+   "name": "맥심 TOP 스위트 아메리카노 380ml  SSG.COM",
+   "price": 2880,
+   "base_price": 2880,
+   "image": "https://sitem.ssgcdn.com/00/69/79/item/1000017796900_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000017796900%26siteNo%3D6001%26salestrNo%3D2037",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T09:57:57+09:00",
+   "history": [
+    [
+     "2026-12-28T09:57:57+09:00",
+     2880
+    ]
+   ],
+   "low": 2880,
+   "high": 2880,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -915,7 +945,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-28T05:37:26+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1219,7 +1249,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T10:26:15+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-27T00:10:07+09:00",
@@ -1399,7 +1429,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T10:26:15+09:00",
-   "last_seen": "2026-12-27T10:26:15+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-27T04:37:25+09:00",
@@ -1429,7 +1459,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T14:15:00+09:00",
-   "last_seen": "2026-12-28T04:02:12+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-27T10:26:15+09:00",
@@ -1519,7 +1549,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T06:42:32+09:00",
-   "last_seen": "2026-12-28T05:37:26+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-27T03:00:44+09:00",
@@ -1853,7 +1883,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-23T19:43:54+09:00",
@@ -1862,6 +1892,36 @@
    ],
    "low": 7680,
    "high": 7680,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-8baa78d19d66",
+   "name": "[단품] 국내생산 실바트 프리미엄 실리콘 인덕션 보호매트 5컬러 초내열 / 냄비받침 / 스크래치 방지",
+   "price": 7700,
+   "base_price": 11000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/9/7/0/3/6/rRKsL/8771797036_245468196.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8771797036",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T09:57:57+09:00",
+   "history": [
+    [
+     "2026-12-28T09:57:57+09:00",
+     7700
+    ]
+   ],
+   "low": 7700,
+   "high": 7700,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1943,7 +2003,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-28T08:09:33+09:00",
+   "last_seen": "2026-12-28T09:57:57+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -1987,36 +2047,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-d0f50fbd6a4d",
-   "name": "제주 감귤 10kg(가정용)",
-   "price": 8400,
-   "base_price": 8900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/2/2/2/8/5/uVhcI/3804622285_245577390_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3804622285",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T08:54:06+09:00",
-   "history": [
-    [
-     "2026-12-26T08:54:06+09:00",
-     8400
-    ]
-   ],
-   "low": 8400,
-   "high": 8400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-d9adedbe1763",
    "name": "만두 골라담기",
    "price": 8780,
@@ -2042,6 +2072,36 @@
    ],
    "low": 8780,
    "high": 8780,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-a8f7fb96d1ea",
+   "name": "아이러브베베 딥큐 캡슐세제 오션브리즈 100개입 3in1/대용량/실내건조/드럼 일반 겸용 외 BEST 세탁용품",
+   "price": 8900,
+   "base_price": 12710,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/2/4/1/7/0/SfunK/7499424170_245270902_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7499424170",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T09:57:57+09:00",
+   "history": [
+    [
+     "2026-12-28T09:57:57+09:00",
+     8900
+    ]
+   ],
+   "low": 8900,
+   "high": 8900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2167,36 +2227,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-3f71e3ff6416",
-   "name": "[본사직영] 덴트릭스 가글액 플러스 250ml 3개",
-   "price": 9900,
-   "base_price": 23300,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/7/0/4/9/7/PukeJ/7799170497_245523860_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7799170497",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-26T08:54:06+09:00",
-   "last_seen": "2026-12-26T08:54:06+09:00",
-   "history": [
-    [
-     "2026-12-26T05:47:28+09:00",
-     9900
-    ]
-   ],
-   "low": 9900,
-   "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-507dac02866b",
    "name": "오리온 고소미 70g, 5개 + 치즈크림 샌드 나 77g, 5개",
    "price": 9900,
@@ -2247,6 +2277,36 @@
    "history": [
     [
      "2026-12-27T10:26:15+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-56c524c93fc6",
+   "name": "짱구 흰둥이 차량용 방향제 그네 피규어 블랙체리향",
+   "price": 9900,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/2/2/2/1/4/nNOjE/9751822214_245559815.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9751822214",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T09:57:57+09:00",
+   "history": [
+    [
+     "2026-12-28T09:57:57+09:00",
      9900
     ]
    ],
@@ -2312,6 +2372,36 @@
    ],
    "low": 9980,
    "high": 9980,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-62fd32b8a862",
+   "name": "[전세계 호환] 스카이 필 해외 여행용 GaN 20W 멀티 플러그 어댑터 T20PD USB C타입 해외 일본 베트남 호주",
+   "price": 9990,
+   "base_price": 14990,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/4/8/1/9/3/KRuaK/7750548193_245562690_05.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7750548193%3FtrTypeCd%3D42",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T09:57:57+09:00",
+   "history": [
+    [
+     "2026-12-28T09:57:57+09:00",
+     9990
+    ]
+   ],
+   "low": 9990,
+   "high": 9990,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2762,100 +2852,6 @@
    ],
    "low": 11856,
    "high": 11856,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c987c2b79dc0",
-   "name": "신림동 순대타운맛집 미림통통 백순대 볶음 2~3인분 순대+곱창+간",
-   "price": 12790,
-   "base_price": 16600,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/9/9/3/4/9/rimtS/2528799349_245530549_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2528799349",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T08:09:33+09:00",
-   "history": [
-    [
-     "2026-12-28T08:09:33+09:00",
-     12790
-    ]
-   ],
-   "low": 12790,
-   "high": 12790,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-a499438a2ebb",
-   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12853,
-   "base_price": 12853,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
-   "category": "여행",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kkday",
-   "platform_label": "KKday",
-   "mall_name": "KKday",
-   "commission": "3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-28T07:20:31+09:00",
-   "last_seen": "2026-12-28T08:09:33+09:00",
-   "history": [
-    [
-     "2026-12-28T05:37:26+09:00",
-     12855
-    ],
-    [
-     "2026-12-28T07:20:31+09:00",
-     12853
-    ]
-   ],
-   "low": 12853,
-   "high": 12855,
-   "drop": 2,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a480312875e0",
-   "name": "[하이다나 콜라보] 투쿨포스쿨 에어 핏 쿠션 (본품) (+플러피 파우치)",
-   "price": 14440,
-   "base_price": 26000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/4/5/7/3/1/nsZBZ/9338645731_239077965_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9338645731%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T05:37:26+09:00",
-   "history": [
-    [
-     "2026-12-28T05:37:26+09:00",
-     14440
-    ]
-   ],
-   "low": 14440,
-   "high": 14440,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
