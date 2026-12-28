@@ -3251,6 +3251,18 @@ def main() -> int:
                             ("guide.html", "0.7", "weekly"), ("privacy.html", "0.3", "yearly"), ("terms.html", "0.3", "yearly")):
         sm.append(f"  <url><loc>{quote(base + path, safe=':/')}</loc><lastmod>{_lm(at)}</lastmod>"
                   f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>")
+    # 날짜별 페이지는 45일 보관·index,follow이므로 보관 중인 것은 모두 사이트맵에 넣는다
+    # (오늘 것만 넣으면 지난 날짜 페이지는 발견만 되고 색인 신호가 약해진다)
+    for old_daily in sorted(out.glob("daily-*.html")):
+        if old_daily.name == daily_name:
+            continue
+        try:
+            dd = datetime.strptime(old_daily.stem[6:], "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        sm.append(f"  <url><loc>{quote(base + old_daily.name, safe=':/')}</loc>"
+                  f"<lastmod>{_lm(dd)}</lastmod>"
+                  "<changefreq>monthly</changefreq><priority>0.4</priority></url>")
     for slug, rec in ended:
         last_dt = _parse_dt(rec.get("last_seen"))
         if last_dt and (at - last_dt) <= timedelta(days=30):
