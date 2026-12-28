@@ -1203,8 +1203,23 @@
    "image": "https://img.cjthemarket.com/images/file/product/20260311/269_212269_1.jpg?SF=webp&RS=600x600",
    "ends_at": null,
    "free_shipping": false
+  },
+  {
+   "platform": "other",
+   "mall_name": "11번가",
+   "name": "제주 햇 세척 월동무 9kg",
+   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8943510183",
+   "price": 6660,
+   "base_price": 7400,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "11번가 · 7,400원→6,660원(10% 할인) · 9kg·100g당 74원 · 원산지 국내 · 평점 4.5(리뷰 39)·Q&A 9 · 최고집_ 판매(판매자만족 85.2%·응답률 100%) · 무료배송 CJ대한통운·모레 12/30(수) 도착 예정(제주 3,000원·도서산간 6,000원) · '무' 베스트 1위 · 조건 없는 판매가 · 식비세이버 '11번가 추적 최저 · 관측 31일(가격 확인 6일)'·'가장 낮은 가격 유지'·'지금이 기록한 31일 중 가장 싼 가격'(31일 평균 7,642원 대비 13%↓·평균보다 980원 아껴요·최고가 10,470원 대비 36%) · 식비세이버 '쿠팡 인기 월동무 평균보다 100g당 43% 싸요'(11번가 100g당 74원 vs 쿠팡 인기 3개 평균 100g당 129원) · 딜바고 15009330 가격 흐름(3개월 유사 9kg 상품 비교)은 최저 5,890원 대비 +13%·'평소 핫딜가보다 17% 저렴' 표기 — 이 상품 자체의 31일 추적 기록으로는 가장 낮은 가격 · 12/28 17:00 확인 6,660원·무료배송·구매 버튼 활성",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/5/1/0/1/8/3/aKlxW/8943510183_245536285.webp",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-28T07:25:00+09:00"
+ "updated_at": "2026-12-28T17:10:00+09:00"
 }
