@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T07:16:21+09:00",
- "generated_at_label": "12.29 07:16",
+ "generated_at": "2026-12-29T07:53:49+09:00",
+ "generated_at_label": "12.29 07:53",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-29T07:16:21+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -103,7 +103,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-29T07:16:21+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -315,7 +315,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T12:06:59+09:00",
-   "last_seen": "2026-12-28T12:09:20+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-22T10:01:56+09:00",
@@ -404,8 +404,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T07:16:21+09:00",
+   "first_seen": "2026-12-29T07:53:49+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-29T07:16:21+09:00",
@@ -465,7 +465,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T22:02:03+09:00",
-   "last_seen": "2026-12-28T09:57:57+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-23T18:51:04+09:00",
@@ -615,7 +615,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-29T03:55:47+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-23T22:02:03+09:00",
@@ -765,7 +765,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-28T16:59:30+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -855,7 +855,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T15:21:56+09:00",
-   "last_seen": "2026-12-28T05:37:26+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-27T14:15:00+09:00",
@@ -1087,36 +1087,6 @@
    "best_price": false
   },
   {
-   "id": "sdk-6d6cfa8d831b",
-   "name": "사바티노 트러플 오일 250ml",
-   "price": 3999,
-   "base_price": 26800,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/7.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662401",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-28T04:02:12+09:00",
-   "history": [
-    [
-     "2026-12-16T14:46:10+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-fda3877590e3",
    "name": "그레이트헤어 스팀 클리닉 스칼프 헤어 에센스 샴푸 500ml",
    "price": 3999,
@@ -1253,7 +1223,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T10:26:15+09:00",
-   "last_seen": "2026-12-28T12:09:20+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-27T00:10:07+09:00",
@@ -1447,6 +1417,40 @@
    "best_price": true
   },
   {
+   "id": "sdk-6d6cfa8d831b",
+   "name": "사바티노 트러플 오일 250ml",
+   "price": 4999,
+   "base_price": 26800,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/7.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662401",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2026-12-16T15:57:50+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
+   "history": [
+    [
+     "2026-12-16T14:46:10+09:00",
+     3999
+    ],
+    [
+     "2026-12-29T07:53:49+09:00",
+     4999
+    ]
+   ],
+   "low": 3999,
+   "high": 4999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": false
+  },
+  {
    "id": "sdk-d13ede4fe885",
    "name": "백관정 600mg x 60정(1개월분)",
    "price": 4999,
@@ -1493,7 +1497,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T14:43:02+09:00",
-   "last_seen": "2026-12-29T07:16:21+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-26T08:54:06+09:00",
@@ -2007,7 +2011,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T00:03:12+09:00",
-   "last_seen": "2026-12-28T01:03:21+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-25T22:35:30+09:00",
@@ -2037,7 +2041,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-29T07:16:21+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2427,7 +2431,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T14:06:17+09:00",
-   "last_seen": "2026-12-27T14:06:17+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-26T08:54:06+09:00",
@@ -2681,6 +2685,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-8ecbba155870",
+   "name": "맥널티 병커피 50g 3개 골라담기(에스프레소,헤이즐넛,아이리쉬크림)",
+   "price": 11900,
+   "base_price": 13220,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/4/4/0/2/1/VbSAZ/8835144021_244941541.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fm.11st.co.kr%2Fproducts%2Fma%2F8835144021",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-29T07:53:49+09:00",
+   "history": [
+    [
+     "2026-12-29T07:53:49+09:00",
+     11900
+    ]
+   ],
+   "low": 11900,
+   "high": 11900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-3350ffd8a59a",
    "name": "신림동 미림통통 백순대 볶음 2인분 (순대+간)",
    "price": 12790,
@@ -2727,7 +2761,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-28T17:07:07+09:00",
-   "last_seen": "2026-12-29T07:16:21+09:00",
+   "last_seen": "2026-12-29T07:53:49+09:00",
    "history": [
     [
      "2026-12-28T16:59:30+09:00",
@@ -2736,6 +2770,36 @@
    ],
    "low": 12853,
    "high": 12853,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ba63620409d8",
+   "name": "저온압착 통참깨 꼬소한 참기름 350ml 2병",
+   "price": 12960,
+   "base_price": 16200,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/4/0/1/2/9/Deqkk/8963440129_244448584_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8963440129",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-29T07:53:49+09:00",
+   "history": [
+    [
+     "2026-12-29T07:53:49+09:00",
+     12960
+    ]
+   ],
+   "low": 12960,
+   "high": 12960,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2796,66 +2860,6 @@
    ],
    "low": 14800,
    "high": 14800,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-9ef408afa478",
-   "name": "[무료배송]백설 1분링 멸치디포리 200g, 2개+사골 80g",
-   "price": 17457,
-   "base_price": 45940,
-   "image": "https://img.cjthemarket.com/images/file/product/984/20260318223622037.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40215993",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T21:14:20+09:00",
-   "history": [
-    [
-     "2026-12-28T21:14:20+09:00",
-     17457
-    ]
-   ],
-   "low": 17457,
-   "high": 17457,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-a988c513b576",
-   "name": "항 공 직 송 직수입 알이 큰 생체리 9.5R(특대과) 700g (2개구매시 1.5kg로 발송 )",
-   "price": 17480,
-   "base_price": 19000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/7777313715/B.webp?256377663",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7777313715",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T07:16:21+09:00",
-   "history": [
-    [
-     "2026-12-29T07:16:21+09:00",
-     17480
-    ]
-   ],
-   "low": 17480,
-   "high": 17480,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
