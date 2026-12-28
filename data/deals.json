@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T09:57:57+09:00",
- "generated_at_label": "12.28 09:57",
+ "generated_at": "2026-12-28T12:09:20+09:00",
+ "generated_at_label": "12.28 12:09",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-28T09:57:57+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -103,7 +103,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-28T09:57:57+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -281,7 +281,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T07:05:56+09:00",
-   "last_seen": "2026-12-28T07:20:31+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-25T12:05:16+09:00",
@@ -311,7 +311,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-22T12:06:59+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-22T10:01:56+09:00",
@@ -341,7 +341,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T08:42:38+09:00",
-   "last_seen": "2026-12-28T09:57:57+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
@@ -701,7 +701,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-27T15:21:56+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -885,7 +885,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T17:43:19+09:00",
-   "last_seen": "2026-12-27T17:43:19+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-27T14:06:17+09:00",
@@ -1069,7 +1069,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-16T16:36:29+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-16T16:36:29+09:00",
@@ -1249,7 +1249,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T10:26:15+09:00",
-   "last_seen": "2026-12-28T09:57:57+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-27T00:10:07+09:00",
@@ -1653,6 +1653,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-608cb69e0f6e",
+   "name": "[월튼키즈][15%+20%+3장이상4%]겨울신상 따뜻 기모 티셔츠/팬츠/상하복외 전품목 겨울등원룩 추천",
+   "price": 5870,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/2/2/3/8/3/xQpKK/292822383_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F292822383",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T12:09:20+09:00",
+   "history": [
+    [
+     "2026-12-28T12:09:20+09:00",
+     5870
+    ]
+   ],
+   "low": 5870,
+   "high": 5870,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-dc471e1fd5bf",
    "name": "[1개+1개 신지모루 C타입 고속충전 케이블 모음전] C타입 8핀 5핀 아이폰 갤럭시 고속 초고속 충전기 충전선 급속 초고속 애플 삼성 노트불 태블릿 아이패드 갤럭시탭 C to C USB A 멀티 어댑터 라이트닝 PD",
    "price": 5900,
@@ -1957,6 +1987,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-f6a8dca0bd2f",
+   "name": "[무배+5만원이상  랜덤굿즈] 네스카페 돌체구스토 캡슐커피 12P",
+   "price": 7990,
+   "base_price": 8870,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/0/3/9/5/9/BnBBd/2012103959_232267328_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2012103959",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T12:09:20+09:00",
+   "history": [
+    [
+     "2026-12-28T12:09:20+09:00",
+     7990
+    ]
+   ],
+   "low": 7990,
+   "high": 7990,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-4ff8a19c40f8",
    "name": "독일 닥터베크만 카펫클리너 650ml",
    "price": 7999,
@@ -2003,7 +2063,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-28T09:57:57+09:00",
+   "last_seen": "2026-12-28T12:09:20+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2012,6 +2072,66 @@
    ],
    "low": 8000,
    "high": 8000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-adee9a082f80",
+   "name": "맛콩 병아리콩 50g, 10개(소비기한 27.02.18)",
+   "price": 8046,
+   "base_price": 29800,
+   "image": "https://img.cjthemarket.com/images/file/product/770/20260318222020443.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40222757",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T12:09:20+09:00",
+   "history": [
+    [
+     "2026-12-28T12:09:20+09:00",
+     8046
+    ]
+   ],
+   "low": 8046,
+   "high": 8046,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-949b3784cd79",
+   "name": "[밀크마일]윈터L!VE 연말룩 준비완!아우터/상하복/티셔츠/팬츠/레깅스/원피스/스키복 外",
+   "price": 8160,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/9/3/2/8/0/pAthY/2037093280_244396632_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2037093280",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-28T12:09:20+09:00",
+   "history": [
+    [
+     "2026-12-28T12:09:20+09:00",
+     8160
+    ]
+   ],
+   "low": 8160,
+   "high": 8160,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2732,126 +2852,6 @@
    ],
    "low": 10900,
    "high": 10900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ca9d5c13ac1e",
-   "name": "우리곡물 크리스피 23곡 660g(약 66개입) /후기보장 /건강한 온가족간",
-   "price": 10900,
-   "base_price": 13620,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8037393923/B.webp?758411624",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8037393923%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T01:03:21+09:00",
-   "history": [
-    [
-     "2026-12-28T01:03:21+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-6d16024f3110",
-   "name": "치킨 골라담기",
-   "price": 10980,
-   "base_price": 10980,
-   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2026/8b5deaedc31789708692.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0004511",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-28T01:03:21+09:00",
-   "last_seen": "2026-12-28T07:20:31+09:00",
-   "history": [
-    [
-     "2026-12-27T18:41:03+09:00",
-     10980
-    ]
-   ],
-   "low": 10980,
-   "high": 10980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-68c3a76d3331",
-   "name": "투쿨포스쿨 워터/피치 베어 선크림 SPF50+ PA++++",
-   "price": 11000,
-   "base_price": 18000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/9/2/6/1/7/ztdgF/4539392617_245568459.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4539392617%3FtrTypeCd%3D42",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-28T08:09:33+09:00",
-   "last_seen": "2026-12-28T08:09:33+09:00",
-   "history": [
-    [
-     "2026-12-28T05:37:26+09:00",
-     11000
-    ]
-   ],
-   "low": 11000,
-   "high": 11000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-1446d7b48ba4",
-   "name": "비비고 꽉찬 왕만두 고기 1.05kg",
-   "price": 11856,
-   "base_price": 12480,
-   "image": "https://img.cjthemarket.com/images/file/product/229/20260618084647628.png?SF=webp&RS=480",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40229248%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D1",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T08:09:33+09:00",
-   "history": [
-    [
-     "2026-12-28T08:09:33+09:00",
-     11856
-    ]
-   ],
-   "low": 11856,
-   "high": 11856,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
