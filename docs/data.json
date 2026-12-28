@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T21:14:20+09:00",
- "generated_at_label": "12.28 21:14",
+ "generated_at": "2026-12-29T03:55:47+09:00",
+ "generated_at_label": "12.29 03:55",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-28T21:14:20+09:00",
+   "last_seen": "2026-12-29T03:55:47+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -103,7 +103,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-28T21:14:20+09:00",
+   "last_seen": "2026-12-29T03:55:47+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -255,7 +255,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-28T01:03:21+09:00",
-   "last_seen": "2026-12-28T21:14:20+09:00",
+   "last_seen": "2026-12-29T03:55:47+09:00",
    "history": [
     [
      "2026-12-27T17:43:19+09:00",
@@ -349,6 +349,36 @@
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
+     799
+    ]
+   ],
+   "low": 799,
+   "high": 799,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2d0f86a0438f",
+   "name": "[실온보관]밥클럽 계란게살맛 볶음밥 200g",
+   "price": 799,
+   "base_price": 3000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261225/b/2.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664837%26mode%3Devent",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-29T03:55:47+09:00",
+   "history": [
+    [
+     "2026-12-29T03:55:47+09:00",
      799
     ]
    ],
@@ -555,7 +585,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-28T17:07:07+09:00",
+   "last_seen": "2026-12-29T03:55:47+09:00",
    "history": [
     [
      "2026-12-23T22:02:03+09:00",
@@ -933,36 +963,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-f42540d68881",
-   "name": "미정당 밀 국물떡볶이 401.2g",
-   "price": 3452,
-   "base_price": 5480,
-   "image": "https://img.cjthemarket.com/images/file/product/839/20261110114335644.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40187662%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D4",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-26T17:04:01+09:00",
-   "last_seen": "2026-12-27T00:10:07+09:00",
-   "history": [
-    [
-     "2026-12-26T04:46:13+09:00",
-     3452
-    ]
-   ],
-   "low": 3452,
-   "high": 3452,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-1cabc097d2c4",
    "name": "닭가슴살 골라담기",
    "price": 3480,
@@ -988,6 +988,36 @@
    ],
    "low": 3480,
    "high": 3480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-181f989867cd",
+   "name": "팀메이커 압박서포트슬리브 종아리 보정 압박밴드 무발 고탄력 데일리 착용",
+   "price": 3910,
+   "base_price": 5900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/8/2/7/4/9/zPryt/9060182749_229228867_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9060182749%3FtrTypeCd%3D42",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-29T03:55:47+09:00",
+   "history": [
+    [
+     "2026-12-29T03:55:47+09:00",
+     3910
+    ]
+   ],
+   "low": 3910,
+   "high": 3910,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1133,7 +1163,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T11:48:09+09:00",
-   "last_seen": "2026-12-28T17:07:07+09:00",
+   "last_seen": "2026-12-29T03:55:47+09:00",
    "history": [
     [
      "2026-12-22T16:42:44+09:00",
@@ -1202,36 +1232,6 @@
    ],
    "low": 3999,
    "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f1ed6894dd07",
-   "name": "[10%+~10%+T11%]리르 시카 토너 진정패드  체험특가 외 베스트1+1&메이크업/스킨케어/헤어바디 득템찬스",
-   "price": 4410,
-   "base_price": 4900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/6/1/1/4/6/1/KgUIW/4017611461_245064674.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4017611461",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-26T21:53:01+09:00",
-   "last_seen": "2026-12-27T00:10:07+09:00",
-   "history": [
-    [
-     "2026-12-26T14:43:02+09:00",
-     4410
-    ]
-   ],
-   "low": 4410,
-   "high": 4410,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1463,7 +1463,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T14:15:00+09:00",
-   "last_seen": "2026-12-28T09:57:57+09:00",
+   "last_seen": "2026-12-29T03:55:47+09:00",
    "history": [
     [
      "2026-12-27T10:26:15+09:00",
@@ -1871,6 +1871,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-ddf61f4c2646",
+   "name": "갤럭시워치 7 6 5 4 클래식 날개형 웨이브 스트랩 실리콘 스포츠밴드 시계줄 40mm 44mm",
+   "price": 7000,
+   "base_price": 12000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/9/0/9/7/BVtvf/8156059097_230982252_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8156059097%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-29T03:55:47+09:00",
+   "history": [
+    [
+     "2026-12-29T03:55:47+09:00",
+     7000
+    ]
+   ],
+   "low": 7000,
+   "high": 7000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-75132f118cce",
    "name": "떡갈비완자 골라담기",
    "price": 7680,
@@ -2037,7 +2067,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-28T21:14:20+09:00",
+   "last_seen": "2026-12-29T03:55:47+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2337,7 +2367,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T08:42:38+09:00",
-   "last_seen": "2026-12-27T22:51:09+09:00",
+   "last_seen": "2026-12-29T03:55:47+09:00",
    "history": [
     [
      "2026-12-23T22:02:03+09:00",
@@ -2501,36 +2531,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-0e65c6887cfc",
-   "name": "[임박] 시어모이스처 헤어 마스크 326g 2개 (오일 선택)",
-   "price": 10540,
-   "base_price": 12400,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/1/7/1/6/5/ZHZZC/9567917165_245065807.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9567917165",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T21:53:01+09:00",
-   "history": [
-    [
-     "2026-12-26T21:53:01+09:00",
-     10540
-    ]
-   ],
-   "low": 10540,
-   "high": 10540,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-ea3aa441887e",
    "name": "홀던 스마트케어 방수 홑 매트리스 커버 12size (패밀리사이즈 포함)",
    "price": 10700,
@@ -2586,66 +2586,6 @@
    ],
    "low": 10773,
    "high": 10773,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-cc8ef2abfd88",
-   "name": "오리온 찍먹 예감 치폴레마요소스맛, 4개 + 갈릭청양마요소스맛 , 4개",
-   "price": 10900,
-   "base_price": 17900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9384464787/B.jpg?688013622",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9384464787%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-26T21:53:01+09:00",
-   "last_seen": "2026-12-26T21:53:01+09:00",
-   "history": [
-    [
-     "2026-12-26T17:04:01+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-148957260497",
-   "name": "3초떡볶이 보통맛 7팩",
-   "price": 10900,
-   "base_price": 12970,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/2/9/2/7/9/ouGHL/5969929279_245512876_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5969929279",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-26T21:53:01+09:00",
-   "history": [
-    [
-     "2026-12-26T21:53:01+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2787,7 +2727,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-28T17:07:07+09:00",
-   "last_seen": "2026-12-28T21:14:20+09:00",
+   "last_seen": "2026-12-29T03:55:47+09:00",
    "history": [
     [
      "2026-12-28T16:59:30+09:00",
@@ -2796,6 +2736,66 @@
    ],
    "low": 12853,
    "high": 12853,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-3752b8a8ee91",
+   "name": "[자이스] 렌즈 와이프 200매 (+증 렌즈와이프 12매+안티포그8매) 일회용 휴대폰클리너 먼지제거",
+   "price": 13900,
+   "base_price": 23100,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/1/3/4/2/9/chAWm/9078513429_245155540_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9078513429",
+   "category": "디지털",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-29T03:55:47+09:00",
+   "history": [
+    [
+     "2026-12-29T03:55:47+09:00",
+     13900
+    ]
+   ],
+   "low": 13900,
+   "high": 13900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-c69f0ac64625",
+   "name": "[건자두증정] 푸룬주스 1.89L x 2병",
+   "price": 14800,
+   "base_price": 19730,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/9/7/7/0/4/OvPgt/4181397704_237675678.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4181397704",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-29T03:55:47+09:00",
+   "history": [
+    [
+     "2026-12-29T03:55:47+09:00",
+     14800
+    ]
+   ],
+   "low": 14800,
+   "high": 14800,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
