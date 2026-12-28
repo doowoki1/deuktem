@@ -1218,8 +1218,53 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/dl/v2/5/1/0/1/8/3/aKlxW/8943510183_245536285.webp",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "G마켓",
+   "name": "(신선집중) 병아리콩 5kg 2026년산 햇곡",
+   "url": "https://linkmoa.kr/click.php?m=gmarket&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2050473780",
+   "price": 9120,
+   "base_price": 9800,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "G마켓 · 9,800원→9,120원(6% 할인)·할인가 · 5kg·100g당 182원 · 원산지 상세설명 참조 · 평점 4.6(상품평 5,103)·상품문의 105 · 건강한끼(한끼농산잡곡) 판매 · 무료배송 롯데택배·내일 12/30(수) 출발 예정·12/31(목)까지 도착 확률 94%(제주·도서산간 배송비 별도) · G마켓 가격비교 '온라인 최저' 표시 · 조건 없는 판매가(쿠폰 없음) · 식비세이버 'G마켓 추적 최저 · 관측 29일'·'가장 낮은 가격 유지'·'지금이 지금까지 기록한 가격 중 가장 싼 가격'(90일 최고 9,900원·평균 9,442원) · 12/29 07:05 확인 9,120원·무료배송·구매 버튼 활성 · 옵션 01 병아리콩 5kg(2026년산 햇곡)",
+   "image": "https://gdimg.gmarket.co.kr/2050473780/still/600",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "NS홈쇼핑",
+   "name": "[오늘의채소] 국내산 흙당근 2kg (중사이즈)",
+   "url": "https://linkmoa.kr/click.php?m=nsseshop&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fm.nsmall.com%2Fgoods%2F35998669",
+   "price": 9900,
+   "base_price": null,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "NS홈쇼핑 · 9,900원 · 2kg(중사이즈)·100g당 495원 · 원산지 상세설명 참조 · 평점 4.3(상품평 9)·상품문의 · 무료배송·모레 12/31(목) 이내 도착 예정(제주·도서산간 배송 불가) · 조건 없는 판매가 · 식비세이버 'NS몰 추적 최저 · 관측 40일'·'가장 낮은 가격 유지'·'지금이 기록한 40일 중 가장 싼 가격'(90일 최고 10,500원·평균 9,934원) · 12/29 07:10 확인 9,900원·무료배송·구매 버튼 활성",
+   "image": "https://product-image.prod-nsmall.com/new/35998669_0.jpg",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "풀무원샵",
+   "name": "[풀무원지구식단] 얇은두유면 3개입 (450g)",
+   "url": "https://linkmoa.kr/click.php?m=pulmuone&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshop.pulmuone.co.kr%2Fshop%2FgoodsView%2F43589",
+   "price": 4360,
+   "base_price": 7280,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "풀무원샵 · 7,280원→4,360원(40% 할인) · 450g(150g×3입)·100g당 969원 · 원산지 대두(국산·외국산 혼합, 상세설명 참조)·냉장보관 · 평점 4.9(후기 38) · 배송비 3,000원 별도(40,000원 미만) → 배송비 포함 7,360원 · 조건 없는 판매가 · 식비세이버 '풀무원샵 49일 평균 6,430원보다 32%↓'(평균보다 2,070원 아껴요·90일 최고 7,280원·기록상 최저는 3,640원) · 12/29 07:05 확인 4,360원·구매 버튼 활성",
+   "image": "https://shop-pulmuone.edge.naverncp.com/BOS/il/2025/10/15/640_99796D2BE795437BB782.jpg",
+   "ends_at": null,
+   "free_shipping": false
   }
  ],
  "version": 1,
- "updated_at": "2026-12-28T17:10:00+09:00"
+ "updated_at": "2026-12-29T07:20:00+09:00"
 }
