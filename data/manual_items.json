@@ -1293,8 +1293,38 @@
    "image": "https://contents.lotteon.com/itemimage/20261202095901/LO/27/77/83/01/40/_2/77/78/30/14/1/LO2777830140_2777830141_1.jpg/dims/resizef/600x600/optimize",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "현대Hmall",
+   "name": "우리쌀로 만든 떡국떡 1kg x 2팩",
+   "url": "https://linkmoa.kr/click.php?m=hmall&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.hmall.com%2Fmd%2Fpda%2FitemPtc%3FslitmCd%3D2245229258",
+   "price": 7500,
+   "base_price": 9420,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "현대Hmall · 푸드앳홈 · 7,500원(판매처 정가 표기 없음·식비세이버 40일 평균 9,420원 대비 20% 할인, 90일 고가 9,900원) · 1kg×2팩(총 2kg)·100g당 375원 · 원산지 한국 · 떡류(유창식품) · 평점 4.8(상품평 24)·알리미 3·찜 9 · 무료배송 CJ대한통운·도서산간·제주 배송 불가 · 냉동보관(-18도 이하)·제조일로부터 90일 · 조건 없는 판매가 · 식비세이버 'B 특가'·90일 최저 7,500원 · 협력사 휴무 12/31~1/3로 휴무기간 주문은 순차배송 · 12/30 07:05 확인 판매가 7,500원·무료배송·구매하기 활성",
+   "image": "https://image.hmall.com/static/2/9/22/45/2245229258_0.jpg?RS=600x600",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "풀무원샵",
+   "name": "한우와 한돈을 더한 토마토함박 (155g)",
+   "url": "https://linkmoa.kr/click.php?m=pulmuone&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshop.pulmuone.co.kr%2Fshop%2FgoodsView%2F44941",
+   "price": 6200,
+   "base_price": 6900,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "풀무원샵 · 올가 · 정상가 6,900원(10% 할인) · 155g·100g당 4,000원(10g당 400원) · 원산지 상세설명 참조 · 평점 4.9(후기 606) 베스트 · 냉장보관·HACCP · 배송비 3,000원 별도(4만원 이상 무료, 배송비 포함 9,200원) · 12/31(목) 도착 예정 · 조건 없는 판매가 · 식비세이버 '풀무원샵 추적 최저 · 관측 55일'·'가장 낮은 가격 유지'·'지금이 기록한 55일 중 가장 싼 가격'(90일 고가 6,900원) · 12/30 07:08 확인 판매가 6,200원·바로구매 활성",
+   "image": "https://shop-pulmuone.edge.naverncp.com//BOS/il/2026/06/05/640_1ED34CB20B8C430D98ED.jpg",
+   "ends_at": null,
+   "free_shipping": false
   }
  ],
  "version": 1,
- "updated_at": "2026-12-29T17:20:00+09:00"
+ "updated_at": "2026-12-30T07:05:57+09:00"
 }
