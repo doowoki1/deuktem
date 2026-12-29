@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T22:52:16+09:00",
- "generated_at_label": "12.29 22:52",
+ "generated_at": "2026-12-30T03:46:06+09:00",
+ "generated_at_label": "12.30 03:46",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-29T22:52:16+09:00",
+   "last_seen": "2026-12-30T03:46:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -155,7 +155,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-29T22:52:16+09:00",
+   "last_seen": "2026-12-30T03:46:06+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -431,6 +431,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-71702594a8d5",
+   "name": "[실온보관]밥클럽 계란게살맛 볶음밥 200g",
+   "price": 799,
+   "base_price": 3000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261225/b/2.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664837%26mode%3Drank",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-30T03:46:06+09:00",
+   "history": [
+    [
+     "2026-12-30T03:46:06+09:00",
+     799
+    ]
+   ],
+   "low": 799,
+   "high": 799,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-bc459387a8a0",
    "name": "나이샷 질소 콜드브루 커피 20ml",
    "price": 999,
@@ -536,8 +566,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T19:48:02+09:00",
+   "first_seen": "2026-12-30T03:46:06+09:00",
+   "last_seen": "2026-12-30T03:46:06+09:00",
    "history": [
     [
      "2026-12-29T19:48:02+09:00",
@@ -1020,11 +1050,41 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T17:08:24+09:00",
+   "first_seen": "2026-12-30T03:46:06+09:00",
+   "last_seen": "2026-12-30T03:46:06+09:00",
    "history": [
     [
      "2026-12-29T17:08:24+09:00",
+     2999
+    ]
+   ],
+   "low": 2999,
+   "high": 2999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-50e604f0d60f",
+   "name": "[제모크림의 1위] 바디네이처 키트 제모크림 언더밤 앤 비키니 워드 오키드 75ml",
+   "price": 2999,
+   "base_price": 9240,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261223/b/10.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664776",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-30T03:46:06+09:00",
+   "history": [
+    [
+     "2026-12-30T03:46:06+09:00",
      2999
     ]
    ],
@@ -1853,36 +1913,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-263438508f68",
-   "name": "CJ 진한고기만두 327G  SSG.COM",
-   "price": 7980,
-   "base_price": 7980,
-   "image": "https://sitem.ssgcdn.com/01/46/05/item/1000551054601_i1_1200.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000551054601%26siteNo%3D7009%26sale%3D",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "SSG",
-   "mall_name": "SSG",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T01:03:21+09:00",
-   "history": [
-    [
-     "2026-12-28T01:03:21+09:00",
-     7980
-    ]
-   ],
-   "low": 7980,
-   "high": 7980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-2bb38d87d511",
    "name": "CJ 김치왕교자 315g  SSG.COM",
    "price": 7980,
@@ -2019,7 +2049,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-29T22:52:16+09:00",
+   "last_seen": "2026-12-30T03:46:06+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2028,6 +2058,36 @@
    ],
    "low": 8000,
    "high": 8000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-a45ce7fd6582",
+   "name": "[단독 한정] 머지 수분촉촉 스킨케어 럭키박스",
+   "price": 8010,
+   "base_price": 15800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/2982751420/B.jpg?770351040",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2982751420",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-30T03:46:06+09:00",
+   "history": [
+    [
+     "2026-12-30T03:46:06+09:00",
+     8010
+    ]
+   ],
+   "low": 8010,
+   "high": 8010,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2109,7 +2169,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:12:18+09:00",
-   "last_seen": "2026-12-29T19:48:02+09:00",
+   "last_seen": "2026-12-30T03:46:06+09:00",
    "history": [
     [
      "2026-12-23T12:02:56+09:00",
@@ -2693,6 +2753,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-0ea00647aa03",
+   "name": "[5매][노프랍] 하이드로겔 마스크",
+   "price": 12520,
+   "base_price": 22500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/7/3/5/5/2/qoWtD/8517273552_244812588_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8517273552%3FtrTypeCd%3D42",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-30T03:46:06+09:00",
+   "history": [
+    [
+     "2026-12-30T03:46:06+09:00",
+     12520
+    ]
+   ],
+   "low": 12520,
+   "high": 12520,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "reco-a499438a2ebb",
    "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
    "price": 12835,
@@ -2709,7 +2799,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-29T19:48:02+09:00",
-   "last_seen": "2026-12-29T22:52:16+09:00",
+   "last_seen": "2026-12-30T03:46:06+09:00",
    "history": [
     [
      "2026-12-29T17:08:24+09:00",
@@ -2778,96 +2868,6 @@
    ],
    "low": 13490,
    "high": 13490,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3752b8a8ee91",
-   "name": "[자이스] 렌즈 와이프 200매 (+증 렌즈와이프 12매+안티포그8매) 일회용 휴대폰클리너 먼지제거",
-   "price": 13900,
-   "base_price": 23100,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/1/3/4/2/9/chAWm/9078513429_245155540_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9078513429",
-   "category": "디지털",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T22:52:16+09:00",
-   "history": [
-    [
-     "2026-12-29T22:52:16+09:00",
-     13900
-    ]
-   ],
-   "low": 13900,
-   "high": 13900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-cda19c2435be",
-   "name": "오리온 비쵸비 딸기 125g, 3개 + 비쵸비, 3개",
-   "price": 14900,
-   "base_price": 17900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9273599736/B.webp?649885409",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2Fpa%2F9273599736",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-29T22:52:16+09:00",
-   "last_seen": "2026-12-29T22:52:16+09:00",
-   "history": [
-    [
-     "2026-12-29T17:08:24+09:00",
-     14900
-    ]
-   ],
-   "low": 14900,
-   "high": 14900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-c1654ddd5a09",
-   "name": "오리온 비쵸비 125g, 6개",
-   "price": 14900,
-   "base_price": 17900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6307815341/B.webp?448450248",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6307815341",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T19:48:02+09:00",
-   "history": [
-    [
-     "2026-12-29T19:48:02+09:00",
-     14900
-    ]
-   ],
-   "low": 14900,
-   "high": 14900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
