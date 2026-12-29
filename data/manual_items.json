@@ -1263,8 +1263,38 @@
    "image": "https://shop-pulmuone.edge.naverncp.com/BOS/il/2025/10/15/640_99796D2BE795437BB782.jpg",
    "ends_at": null,
    "free_shipping": false
+  },
+  {
+   "platform": "other",
+   "mall_name": "현대Hmall",
+   "name": "[현대단독][한설] 깨끗한 국내가공 진미채 150g x 2봉 (지퍼백 소포장)",
+   "url": "https://linkmoa.kr/click.php?m=hmall&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.hmall.com%2Fmd%2Fpda%2FitemPtc%3FslitmCd%3D2248545828",
+   "price": 9900,
+   "base_price": null,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "현대Hmall · 9,900원 · 150g×2봉(총 300g)·100g당 3,300원 · 원산지 상세설명 참고 · 평점 4.9(상품평 1,903)·총 685개 구매·알리미 92·찜 205 · 한설식품 · 무료배송 롯데택배·1/4(월) 배송예정 · 조건 없는 판매가 · 식비세이버 '현대Hmall 추적 최저 · 관측 42일(가격 확인 10일)'·'가장 낮은 가격 재등장'·'지금이 기록한 42일 중 가장 싼 가격'(90일 고가 11,900원·평균 10,900원) · 현대Hmall '현대단독' 표기 · 옵션 선택01 150g×2봉 9,900원(선택02 1kg 24,900원) · 12/29 17:05 확인 9,900원·무료배송·구매 버튼 활성",
+   "image": "https://image.hmall.com/static/8/5/54/48/2248545828_0.jpg?RS=600x600",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "other",
+   "mall_name": "롯데온",
+   "name": "[집밥상점] 신품종 주황빛 달달한 호풍미 호박고구마 3kg/5kg",
+   "url": "https://linkmoa.kr/click.php?m=lotteon&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fproduct%2FLO2777830140",
+   "price": 9410,
+   "base_price": 16500,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "롯데온 · 16,500원→9,410원(42% 할인) · 옵션 '호풍미 한입 x 3kg' 9,410원(중 3kg 12,830원·특상 3kg 13,780원·한입 5kg 13,780원~) · 100g당 314원 · 원산지 한국·호박고구마 · 평점 4.9(리뷰 7)·월간구매 11 · 판매자 고상주_집밥상점 · 무료배송(내일ON다 10:30 마감)·12/31(목) 도착예정 · 조건 없는 판매가 · 식비세이버 '롯데ON 추적 최저 · 관측 13일(가격 확인 2일)'·'새 최저'·'지금까지 기록한 가격 중 가장 싼 가격' · 리뷰 1건(4점)에 '썩은 게 제법 있었다' 언급 · 12/29 17:10 확인 판매가 9,410원·배송비 무료·구매 버튼 활성",
+   "image": "https://contents.lotteon.com/itemimage/20261202095901/LO/27/77/83/01/40/_2/77/78/30/14/1/LO2777830140_2777830141_1.jpg/dims/resizef/600x600/optimize",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-29T07:20:00+09:00"
+ "updated_at": "2026-12-29T17:20:00+09:00"
 }
