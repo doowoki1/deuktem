@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T07:53:49+09:00",
- "generated_at_label": "12.29 07:53",
+ "generated_at": "2026-12-29T11:20:57+09:00",
+ "generated_at_label": "12.29 11:20",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-29T07:53:49+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -103,7 +103,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-29T07:53:49+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -465,7 +465,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T22:02:03+09:00",
-   "last_seen": "2026-12-29T07:53:49+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-23T18:51:04+09:00",
@@ -555,7 +555,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T14:43:02+09:00",
-   "last_seen": "2026-12-28T05:37:26+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-25T08:26:31+09:00",
@@ -949,7 +949,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T17:43:19+09:00",
-   "last_seen": "2026-12-28T12:09:20+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-27T14:06:17+09:00",
@@ -1023,36 +1023,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-11f3c5b7d94a",
-   "name": "100%국산! 강원도 고추장 더덕무침 100g 국산고추가루사용 가정식 냉동반찬",
-   "price": 3980,
-   "base_price": 7480,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/6/0/1/0/0/sYvkP/3996260100_245578604_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3996260100%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-27T08:55:30+09:00",
-   "last_seen": "2026-12-27T08:55:30+09:00",
-   "history": [
-    [
-     "2026-12-27T06:42:32+09:00",
-     3980
-    ]
-   ],
-   "low": 3980,
-   "high": 3980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-b8518e3ae79b",
    "name": "로트리 루스파우더 바이올렛 20g",
    "price": 3999,
@@ -1069,7 +1039,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T19:43:54+09:00",
-   "last_seen": "2026-12-28T17:07:07+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-23T11:48:09+09:00",
@@ -1497,7 +1467,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T14:43:02+09:00",
-   "last_seen": "2026-12-29T07:53:49+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-26T08:54:06+09:00",
@@ -1527,7 +1497,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T06:42:32+09:00",
-   "last_seen": "2026-12-28T09:57:57+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-27T03:00:44+09:00",
@@ -1557,7 +1527,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:38:02+09:00",
-   "last_seen": "2026-12-28T21:14:20+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-24T07:51:10+09:00",
@@ -2011,7 +1981,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T00:03:12+09:00",
-   "last_seen": "2026-12-29T07:53:49+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-25T22:35:30+09:00",
@@ -2041,7 +2011,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-29T07:53:49+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2230,6 +2200,36 @@
    ],
    "low": 8999,
    "high": 8999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-95d08975d908",
+   "name": "백설 멸치디포리 육수에는 1분링 200g",
+   "price": 9869,
+   "base_price": 18980,
+   "image": "https://asset.cjthemarket.com/images/file/product/20260311/374_211374_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40195341%26areaNum%3D1",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-29T11:20:57+09:00",
+   "history": [
+    [
+     "2026-12-29T11:20:57+09:00",
+     9869
+    ]
+   ],
+   "low": 9869,
+   "high": 9869,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2747,8 +2747,8 @@
   {
    "id": "reco-a499438a2ebb",
    "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
-   "price": 12853,
-   "base_price": 12853,
+   "price": 12835,
+   "base_price": 12835,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F19691",
    "category": "여행",
@@ -2761,16 +2761,20 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-28T17:07:07+09:00",
-   "last_seen": "2026-12-29T07:53:49+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-28T16:59:30+09:00",
      12853
+    ],
+    [
+     "2026-12-29T11:20:57+09:00",
+     12835
     ]
    ],
-   "low": 12853,
+   "low": 12835,
    "high": 12853,
-   "drop": 0,
+   "drop": 18,
    "drop_pct": 0,
    "best_price": true
   },
@@ -2790,8 +2794,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T07:53:49+09:00",
+   "first_seen": "2026-12-29T11:20:57+09:00",
+   "last_seen": "2026-12-29T11:20:57+09:00",
    "history": [
     [
      "2026-12-29T07:53:49+09:00",
