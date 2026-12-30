@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T07:00:28+09:00",
- "generated_at_label": "12.31 07:00",
+ "generated_at": "2026-12-31T07:07:32+09:00",
+ "generated_at_label": "12.31 07:07",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-31T07:00:28+09:00",
+   "last_seen": "2026-12-31T07:07:32+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -111,7 +111,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-31T07:00:28+09:00",
+   "last_seen": "2026-12-31T07:07:32+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -741,7 +741,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-25T03:41:00+09:00",
-   "last_seen": "2026-12-30T09:58:30+09:00",
+   "last_seen": "2026-12-31T07:07:32+09:00",
    "history": [
     [
      "2026-12-24T22:03:09+09:00",
@@ -801,7 +801,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-14T18:43:45+09:00",
-   "last_seen": "2026-12-31T00:59:51+09:00",
+   "last_seen": "2026-12-31T07:07:32+09:00",
    "history": [
     [
      "2026-12-14T16:59:56+09:00",
@@ -1070,8 +1070,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-31T02:54:44+09:00",
+   "first_seen": "2026-12-31T07:07:32+09:00",
+   "last_seen": "2026-12-31T07:07:32+09:00",
    "history": [
     [
      "2026-12-31T02:54:44+09:00",
@@ -1225,7 +1225,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-30T13:24:44+09:00",
-   "last_seen": "2026-12-31T02:54:44+09:00",
+   "last_seen": "2026-12-31T07:07:32+09:00",
    "history": [
     [
      "2026-12-29T22:52:16+09:00",
@@ -1829,7 +1829,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-30T18:45:20+09:00",
-   "last_seen": "2026-12-30T18:45:20+09:00",
+   "last_seen": "2026-12-31T07:07:32+09:00",
    "history": [
     [
      "2026-12-30T13:24:44+09:00",
@@ -1859,7 +1859,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-31T07:00:28+09:00",
+   "last_seen": "2026-12-31T07:07:32+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2729,7 +2729,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-29T19:48:02+09:00",
-   "last_seen": "2026-12-31T07:00:28+09:00",
+   "last_seen": "2026-12-31T07:07:32+09:00",
    "history": [
     [
      "2026-12-29T17:08:24+09:00",
@@ -2807,6 +2807,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-734aeb1db2bd",
+   "name": "국내제작 경이로운 소문 무지 반바지 집업세트(상하) 한벌 M~4XL 남여공용 빅사이즈 트레이닝",
+   "price": 13430,
+   "base_price": 45800,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/0/3/7/2/3/RwxhJ/7489303723_238825911_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7489303723%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T07:07:32+09:00",
+   "history": [
+    [
+     "2026-12-31T07:07:32+09:00",
+     13430
+    ]
+   ],
+   "low": 13430,
+   "high": 13430,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-7e557009d233",
    "name": "[1+1]백설 알룰로스 700g",
    "price": 13700,
@@ -2862,36 +2892,6 @@
    ],
    "low": 13900,
    "high": 13900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-4b2001e4407a",
-   "name": "한우물 참치김치 구운주먹밥 100g x 5개 + 한우물 참치마요 구운주먹밥 100g x 5개",
-   "price": 14420,
-   "base_price": 15500,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/8/4/6/5/Ftleh/8905248465_241144026.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8905248465",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-31T07:00:28+09:00",
-   "history": [
-    [
-     "2026-12-31T07:00:28+09:00",
-     14420
-    ]
-   ],
-   "low": 14420,
-   "high": 14420,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
