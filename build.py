@@ -1028,17 +1028,23 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     seen = ((ls[5:10].replace("-", ".") + " ") if len(ls) >= 16 else "") + (ls[11:16] or at.strftime("%H:%M"))
     rel = rel_time(ls, at)
     short = name if len(name) <= 38 else name[:37] + "…"
-    # '최저가'는 단정 근거가 있을 때만 쓴다: 관측 이력 2회 이상이고 현재가가
-    # 우리가 본 관측 최저가 이하일 때만 '관측 최저가', 그 외에는 가격 이력 안내로.
+    # 제목은 상품명+가격+판매처로 검색 의도에 맞춘다. 맨 '최저가'는 단정 근거가
+    # 없어 쓰지 않고, 관측 이력 2회 이상이고 현재가가 우리가 본 관측 최저가
+    # 이하일 때만 '관측 최저가'로 한정해 쓴다.
     if price > 0 and len(observed_prices(item)) >= 2 and price <= observed_low(item):
-        title = f"{short} 관측 최저가·특가 — {site_name}"
+        title = f"{short} {won(price)}원 관측 최저가·특가 — {mall} | {site_name}"
+    elif price > 0:
+        title = f"{short} {won(price)}원 특가 — {mall} | {site_name}"
     else:
-        title = f"{short} 특가·가격 이력 — {site_name}"
-    if price > 0:
-        desc = f"{short} {won(price)}원 · {mall} — 관측 가격 이력은 {site_name}"
+        title = f"{short} 특가 — {mall} | {site_name}"
+    if price > 0 and 0 < rate < 80:
+        # 할인율은 정가 대비임을 명시한다. 80% 이상은 부풀린 정가로 보고 제외.
+        desc = f"{short} {won(price)}원 · {mall} 정가 대비 {rate:g}% 할인 — {site_name}에서 가격 확인"
+    elif price > 0:
+        desc = f"{short} {won(price)}원 · {mall} 특가 — {site_name}에서 가격 확인"
     else:
         # 가격 미상 상품의 메타 설명에 '0원'이 나가지 않게 한다
-        desc = f"{short} 특가 · {mall} — 판매처에서 가격 확인, 가격 이력은 {site_name}"
+        desc = f"{short} 특가 · {mall} — 판매처에서 가격 확인"
     desc = _clip80(desc)
     img = str(item.get("image") or "")
     has_img = img.startswith(("http://", "https://", "data:image/", "assets/"))
@@ -1059,7 +1065,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     # 가격 미상(0원) 상품은 Product 스키마를 넣지 않고 BreadcrumbList 만 내보낸다.
     ld_nodes: list[dict] = []
     if price > 0:
-        product_ld: dict = {"@type": "Product", "name": name, "url": canon}
+        product_ld: dict = {"@type": "Product", "name": name, "description": desc, "url": canon}
         if og_img.startswith("https://"):
             product_ld["image"] = [og_img]
         product_ld["offers"] = {"@type": "Offer", "price": str(price), "priceCurrency": "KRW",
