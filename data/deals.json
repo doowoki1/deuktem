@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T10:11:07+09:00",
- "generated_at_label": "12.30 10:11",
+ "generated_at": "2026-12-30T11:06:33+09:00",
+ "generated_at_label": "12.30 11:06",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -15,8 +15,8 @@
   {
    "id": "reco-186b6055a2e6",
    "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8189,
-   "base_price": 8189,
+   "price": 8228,
+   "base_price": 8228,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
    "category": "여행",
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-30T10:11:07+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -134,11 +134,15 @@
     [
      "2026-12-30T09:29:14+09:00",
      8189
+    ],
+    [
+     "2026-12-30T11:06:33+09:00",
+     8228
     ]
    ],
    "low": 8184,
    "high": 8356,
-   "drop": 167,
+   "drop": 128,
    "drop_pct": 2,
    "best_price": false
   },
@@ -159,7 +163,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-30T10:11:07+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -1085,7 +1089,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-06T20:53:31+09:00",
-   "last_seen": "2026-12-30T09:29:14+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-06T19:57:26+09:00",
@@ -1145,7 +1149,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T19:43:54+09:00",
-   "last_seen": "2026-12-29T11:20:57+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-23T11:48:09+09:00",
@@ -1269,7 +1273,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-29T22:52:16+09:00",
-   "last_seen": "2026-12-29T22:52:16+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-29T19:48:02+09:00",
@@ -1933,7 +1937,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-30T10:11:07+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2382,8 +2386,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-28T16:59:30+09:00",
+   "first_seen": "2026-12-30T11:06:33+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-28T16:59:30+09:00",
@@ -2653,7 +2657,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-29T19:48:02+09:00",
-   "last_seen": "2026-12-30T10:11:07+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-29T17:08:24+09:00",
@@ -2682,8 +2686,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-30T10:11:07+09:00",
+   "first_seen": "2026-12-30T11:06:33+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-30T10:11:07+09:00",
@@ -2712,8 +2716,8 @@
    "commission": "최대 2.1%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-30T09:58:30+09:00",
+   "first_seen": "2026-12-30T11:06:33+09:00",
+   "last_seen": "2026-12-30T11:06:33+09:00",
    "history": [
     [
      "2026-12-30T09:58:30+09:00",
@@ -2817,6 +2821,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-8a12195dc0dd",
+   "name": "오리온 카스타드 딸기생크림276g + 후레쉬베리 12입 각2개 (총4개)",
+   "price": 16900,
+   "base_price": 21900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8789436752/B.webp?871872808",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8789436752%3FtrTypeCd%3D42",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-30T11:06:33+09:00",
+   "history": [
+    [
+     "2026-12-30T11:06:33+09:00",
+     16900
+    ]
+   ],
+   "low": 16900,
+   "high": 16900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-9ef408afa478",
    "name": "[무료배송]백설 1분링 멸치디포리 200g, 2개+사골 80g",
    "price": 17457,
@@ -2842,36 +2876,6 @@
    ],
    "low": 17457,
    "high": 17457,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-77a6d191566f",
-   "name": "프레시누리 미국산 프리미엄 우삼겹(3초구이 샤브용) 250gX4팩",
-   "price": 17500,
-   "base_price": 21870,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/8/8/4/1/9/sQkcO/708088419_245050051.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F708088419%3FtrTypeCd%3D42",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-30T09:29:14+09:00",
-   "history": [
-    [
-     "2026-12-30T09:29:14+09:00",
-     17500
-    ]
-   ],
-   "low": 17500,
-   "high": 17500,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
