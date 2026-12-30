@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T02:54:44+09:00",
- "generated_at_label": "12.31 02:54",
+ "generated_at": "2026-12-31T07:00:28+09:00",
+ "generated_at_label": "12.31 07:00",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-31T02:54:44+09:00",
+   "last_seen": "2026-12-31T07:00:28+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -97,8 +97,8 @@
   {
    "id": "reco-186b6055a2e6",
    "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
-   "price": 8189,
-   "base_price": 8189,
+   "price": 8224,
+   "base_price": 8224,
    "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b796d&url=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2F5989",
    "category": "여행",
@@ -111,7 +111,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-31T02:54:44+09:00",
+   "last_seen": "2026-12-31T07:00:28+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -224,11 +224,15 @@
     [
      "2026-12-30T13:24:44+09:00",
      8189
+    ],
+    [
+     "2026-12-31T07:00:28+09:00",
+     8224
     ]
    ],
    "low": 8184,
    "high": 8356,
-   "drop": 167,
+   "drop": 132,
    "drop_pct": 2,
    "best_price": false
   },
@@ -297,36 +301,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-2d0f86a0438f",
-   "name": "[실온보관]밥클럽 계란게살맛 볶음밥 200g",
-   "price": 799,
-   "base_price": 3000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261225/b/2.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664837%26mode%3Devent",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T03:55:47+09:00",
-   "history": [
-    [
-     "2026-12-29T03:55:47+09:00",
-     799
-    ]
-   ],
-   "low": 799,
-   "high": 799,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-19ae458a5512",
    "name": "[실온보관]밥클럽 계란게살맛 볶음밥 200g",
    "price": 799,
@@ -372,8 +346,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-30T03:46:06+09:00",
+   "first_seen": "2026-12-31T07:00:28+09:00",
+   "last_seen": "2026-12-31T07:00:28+09:00",
    "history": [
     [
      "2026-12-30T03:46:06+09:00",
@@ -1111,36 +1085,6 @@
    "best_price": true
   },
   {
-   "id": "sdk-181f989867cd",
-   "name": "팀메이커 압박서포트슬리브 종아리 보정 압박밴드 무발 고탄력 데일리 착용",
-   "price": 3910,
-   "base_price": 5900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/8/2/7/4/9/zPryt/9060182749_229228867_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9060182749%3FtrTypeCd%3D42",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T03:55:47+09:00",
-   "history": [
-    [
-     "2026-12-29T03:55:47+09:00",
-     3910
-    ]
-   ],
-   "low": 3910,
-   "high": 3910,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
    "id": "sdk-b8518e3ae79b",
    "name": "로트리 루스파우더 바이올렛 20g",
    "price": 3999,
@@ -1371,7 +1315,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T10:26:15+09:00",
-   "last_seen": "2026-12-30T07:07:10+09:00",
+   "last_seen": "2026-12-31T07:00:28+09:00",
    "history": [
     [
      "2026-12-27T04:37:25+09:00",
@@ -1525,7 +1469,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T06:42:32+09:00",
-   "last_seen": "2026-12-31T02:54:44+09:00",
+   "last_seen": "2026-12-31T07:00:28+09:00",
    "history": [
     [
      "2026-12-27T03:00:44+09:00",
@@ -1684,36 +1628,6 @@
    ],
    "low": 6980,
    "high": 6980,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-ddf61f4c2646",
-   "name": "갤럭시워치 7 6 5 4 클래식 날개형 웨이브 스트랩 실리콘 스포츠밴드 시계줄 40mm 44mm",
-   "price": 7000,
-   "base_price": 12000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/5/9/0/9/7/BVtvf/8156059097_230982252_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8156059097%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T03:55:47+09:00",
-   "history": [
-    [
-     "2026-12-29T03:55:47+09:00",
-     7000
-    ]
-   ],
-   "low": 7000,
-   "high": 7000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1945,7 +1859,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-31T02:54:44+09:00",
+   "last_seen": "2026-12-31T07:00:28+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2199,6 +2113,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-9bbd3c62d5db",
+   "name": "케이클럽!~긴팔버전추가! [MADE]시루아 레이어드 뷔스티에 블라우스 세트 (S-L/5만장돌파/하객룩/출근룩/나시세트/뷔스티에/오간자블라우스)",
+   "price": 9900,
+   "base_price": 9900,
+   "image": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/0/9/6/7/8/7/dxBZV/8478096787_B.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8478096787",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T07:00:28+09:00",
+   "history": [
+    [
+     "2026-12-31T07:00:28+09:00",
+     9900
+    ]
+   ],
+   "low": 9900,
+   "high": 9900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-cb61f7616a63",
    "name": "올챌린지 뽑아쓰는 3겹 키친타올 그레이 100매 9개입 / 유해성분 NO! 천연펄프",
    "price": 9950,
@@ -2274,8 +2218,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-31T02:54:44+09:00",
+   "first_seen": "2026-12-31T07:00:28+09:00",
+   "last_seen": "2026-12-31T07:00:28+09:00",
    "history": [
     [
      "2026-12-31T02:54:44+09:00",
@@ -2369,6 +2313,36 @@
    "history": [
     [
      "2026-12-30T18:45:20+09:00",
+     10000
+    ]
+   ],
+   "low": 10000,
+   "high": 10000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-56ff94affeb4",
+   "name": "[30%즉시할인][탠디](3+1행사) 선물추천 가을신상 울/캐시미어 머플러/실크/스카프/선물추천",
+   "price": 10000,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/3156424230/B.webp?115220823",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3156424230",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T07:00:28+09:00",
+   "history": [
+    [
+     "2026-12-31T07:00:28+09:00",
      10000
     ]
    ],
@@ -2755,7 +2729,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-29T19:48:02+09:00",
-   "last_seen": "2026-12-31T02:54:44+09:00",
+   "last_seen": "2026-12-31T07:00:28+09:00",
    "history": [
     [
      "2026-12-29T17:08:24+09:00",
@@ -2888,6 +2862,36 @@
    ],
    "low": 13900,
    "high": 13900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-4b2001e4407a",
+   "name": "한우물 참치김치 구운주먹밥 100g x 5개 + 한우물 참치마요 구운주먹밥 100g x 5개",
+   "price": 14420,
+   "base_price": 15500,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/4/8/4/6/5/Ftleh/8905248465_241144026.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8905248465",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T07:00:28+09:00",
+   "history": [
+    [
+     "2026-12-31T07:00:28+09:00",
+     14420
+    ]
+   ],
+   "low": 14420,
+   "high": 14420,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
