@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T07:07:32+09:00",
- "generated_at_label": "12.31 07:07",
+ "generated_at": "2026-12-31T08:54:55+09:00",
+ "generated_at_label": "12.31 08:54",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-31T07:07:32+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -111,7 +111,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-31T07:07:32+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -347,7 +347,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-31T07:00:28+09:00",
-   "last_seen": "2026-12-31T07:00:28+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-30T03:46:06+09:00",
@@ -467,7 +467,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T05:47:28+09:00",
-   "last_seen": "2026-12-30T09:29:14+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-25T22:35:30+09:00",
@@ -621,7 +621,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-31T02:54:44+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-23T22:02:03+09:00",
@@ -810,36 +810,6 @@
    ],
    "low": 2810,
    "high": 2810,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-75ab80b4b04e",
-   "name": "[자농의뜨락] 소포장떡 취향대로 골라담기 (송편/한천꿀설기,꿀떡,인절미)",
-   "price": 2899,
-   "base_price": 9900,
-   "image": "http://www.eyoumall.co.kr/shop/img/goods637018.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D637018%26amp%253Bmode%3Devent",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-27T15:21:56+09:00",
-   "last_seen": "2026-12-29T07:53:49+09:00",
-   "history": [
-    [
-     "2026-12-27T14:15:00+09:00",
-     2899
-    ]
-   ],
-   "low": 2899,
-   "high": 2899,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1165,7 +1135,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T22:51:09+09:00",
-   "last_seen": "2026-12-30T10:11:07+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-27T00:10:07+09:00",
@@ -1375,7 +1345,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-30T06:28:36+09:00",
-   "last_seen": "2026-12-30T16:50:53+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-29T19:48:02+09:00",
@@ -1387,40 +1357,6 @@
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
-  },
-  {
-   "id": "sdk-6d6cfa8d831b",
-   "name": "사바티노 트러플 오일 250ml",
-   "price": 4999,
-   "base_price": 26800,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261204/b/7.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662401",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-16T15:57:50+09:00",
-   "last_seen": "2026-12-29T07:53:49+09:00",
-   "history": [
-    [
-     "2026-12-16T14:46:10+09:00",
-     3999
-    ],
-    [
-     "2026-12-29T07:53:49+09:00",
-     4999
-    ]
-   ],
-   "low": 3999,
-   "high": 4999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": false
   },
   {
    "id": "sdk-58ad64762b95",
@@ -1538,6 +1474,36 @@
    ],
    "low": 5480,
    "high": 5480,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-ab47406433f4",
+   "name": "삼립 발효미종 정통단팥호빵 380g(4입)  SSG.COM",
+   "price": 6180,
+   "base_price": 6180,
+   "image": "https://sitem.ssgcdn.com/28/90/32/item/1000518329028_i1_1200.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Fm.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000518329028%26siteNo%3D6001%26salestrNo%3D2043",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "SSG",
+   "mall_name": "SSG",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T08:54:55+09:00",
+   "history": [
+    [
+     "2026-12-31T08:54:55+09:00",
+     6180
+    ]
+   ],
+   "low": 6180,
+   "high": 6180,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1769,7 +1735,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-26T00:03:12+09:00",
-   "last_seen": "2026-12-31T00:59:51+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-25T22:35:30+09:00",
@@ -1798,8 +1764,8 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-30T10:05:48+09:00",
+   "first_seen": "2026-12-31T08:54:55+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-30T10:05:48+09:00",
@@ -1859,7 +1825,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-31T07:07:32+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -1979,7 +1945,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T12:12:18+09:00",
-   "last_seen": "2026-12-30T10:05:48+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-23T12:02:56+09:00",
@@ -2138,36 +2104,6 @@
    ],
    "low": 9900,
    "high": 9900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-cb61f7616a63",
-   "name": "올챌린지 뽑아쓰는 3겹 키친타올 그레이 100매 9개입 / 유해성분 NO! 천연펄프",
-   "price": 9950,
-   "base_price": 11700,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/6/4/1/4/6/rxsOA/9075064146_244883689.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9075064146",
-   "category": "생활",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T07:16:21+09:00",
-   "history": [
-    [
-     "2026-12-29T07:16:21+09:00",
-     9950
-    ]
-   ],
-   "low": 9950,
-   "high": 9950,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2353,6 +2289,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-ea983d95df6f",
+   "name": "[25%] 체이스컬트 본사 고민하면 품절 겨울 인기템! 기모템/맨투맨/팬츠/아우터/경량 외",
+   "price": 10000,
+   "base_price": 10000,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/9/0/4/7/5/iKGAN/2343990475_244476491_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2343990475",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T08:54:55+09:00",
+   "history": [
+    [
+     "2026-12-31T08:54:55+09:00",
+     10000
+    ]
+   ],
+   "low": 10000,
+   "high": 10000,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-588f06db8254",
    "name": "썬리지 고당도 베트남 고산지 바나나 3.5kg내외 (2~4봉내외)",
    "price": 10400,
@@ -2378,36 +2344,6 @@
    ],
    "low": 10400,
    "high": 10400,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e798e38af79b",
-   "name": "오리온 초코송이 말차 45g, 12개",
-   "price": 10900,
-   "base_price": 13900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9455482328/B.webp?192538544",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9455482328",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-29T07:16:21+09:00",
-   "history": [
-    [
-     "2026-12-29T07:16:21+09:00",
-     10900
-    ]
-   ],
-   "low": 10900,
-   "high": 10900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2558,6 +2494,36 @@
    ],
    "low": 11700,
    "high": 11700,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-076aded58c45",
+   "name": "전라도 국산 100% 봄동 겉절이 2kg",
+   "price": 11800,
+   "base_price": 13880,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/9/9/3/1/5/sVvre/7944599315_245064317.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7944599315",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T08:54:55+09:00",
+   "history": [
+    [
+     "2026-12-31T08:54:55+09:00",
+     11800
+    ]
+   ],
+   "low": 11800,
+   "high": 11800,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2729,7 +2695,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-29T19:48:02+09:00",
-   "last_seen": "2026-12-31T07:07:32+09:00",
+   "last_seen": "2026-12-31T08:54:55+09:00",
    "history": [
     [
      "2026-12-29T17:08:24+09:00",
@@ -2892,6 +2858,36 @@
    ],
    "low": 13900,
    "high": 13900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-e27532cee1a3",
+   "name": "[코카콜라] 코카콜라 190ml, 30개",
+   "price": 16800,
+   "base_price": 26150,
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8057955967/B.webp?115954258",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8057955967",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T08:54:55+09:00",
+   "history": [
+    [
+     "2026-12-31T08:54:55+09:00",
+     16800
+    ]
+   ],
+   "low": 16800,
+   "high": 16800,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
