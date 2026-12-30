@@ -3260,6 +3260,16 @@ def main() -> int:
         f'{at.strftime("%m월 %d일")} 기준 <b style="color:#fff">{len(day_items)}건</b>의 특가를 정리했습니다.',
         f"{date_str} · {len(day_items)}건 · {upd} 수집", daily_intro)
     (out / daily_name).write_text(render(t_daily), encoding="utf-8")
+    # 지난 날짜 페이지는 다시 만들지 않으므로, 옛 빌드가 제목 앞부분을 사이트명으로
+    # 넣은 WebSite JSON-LD만 제자리에서 바로잡는다 (멱등).
+    for old_daily in out.glob("daily-*.html"):
+        if old_daily.name == daily_name:
+            continue
+        _h = old_daily.read_text(encoding="utf-8")
+        _h2 = re.sub(r'(\{"@type": "WebSite", "name": ")[^"]+(")',
+                     r"\g<1>" + site_name + r"\g<2>", _h, count=1)
+        if _h2 != _h:
+            old_daily.write_text(_h2, encoding="utf-8")
 
     # ---- 품목별 특가 랜딩 · 쿠팡 골드박스 · 질문형 가이드 · 통합 검색 · RSS
     for topic in KEYWORD_TOPICS:
