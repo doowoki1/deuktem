@@ -1323,8 +1323,23 @@
    "image": "https://shop-pulmuone.edge.naverncp.com//BOS/il/2026/06/05/640_1ED34CB20B8C430D98ED.jpg",
    "ends_at": null,
    "free_shipping": false
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "샤오커오라 비타민C 종합사탕, 100g, 1개",
+   "url": "https://toss.shopping/_m/bY1K26Qx",
+   "price": 3860,
+   "base_price": 6500,
+   "original_price": null,
+   "category": "식품",
+   "pinned": false,
+   "memo": "토스쇼핑 · 정가 6,500원(40% 할인) · 3,860원 · 100g 1개·100g당 3,860원 · 조건 없는 판매가 · 선착순 하루특가(12/30 23:59 마감), 수량 마감 시 4,200원으로 전환될 수 있음 · 판매자 주식회사 샤오커오라코리아(베스트판매자) · 무료배송·내일 도착 예정 · 평점 4.8(리뷰 640) · 일반하드캔디 11위 · 12/30 09:55 상품 페이지에서 평점·판매자·배송 확인(가격은 토스 앱에서 확인)",
+   "image": "https://shopping.toss.im/live/taca/ai/MzI0MTcw/QUxQTHJ6RTFwdGJUMmZiVnBzNTJiUzAycTA1NXMwdXpoOWpaU0RWTWROL3E.png",
+   "ends_at": "2026-12-30T23:59:59+09:00",
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-30T07:05:57+09:00"
+ "updated_at": "2026-12-30T09:57:11+09:00"
 }
