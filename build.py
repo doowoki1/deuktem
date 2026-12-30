@@ -327,7 +327,7 @@ def hero_pick(items: list[dict]) -> dict | None:
 def price_panel(item: dict) -> tuple[str, float]:
     current = to_int(item.get("price"))
     original = to_int(item.get("original_price"))
-    basis = "입력 정가" if item.get("manual") else "판매처 제공 정가"
+    basis = "정가" if item.get("manual") else "판매처 제공 정가"
     if not original and item.get("source") == "adpick_sdk":
         original = to_int(item.get("base_price"))
     if current <= 0:
@@ -335,7 +335,7 @@ def price_panel(item: dict) -> tuple[str, float]:
     if original > current:
         saved = original - current
         rate = (saved * 1000 // original) / 10
-        label = "입력 정가" if item.get("manual") else "판매처 정가"
+        label = "정가" if item.get("manual") else "판매처 정가"
         return (f'<div class="reference-price has-discount"><div class="reference-top">'
                 f'<span class="discount-arrow num" title="{basis} 대비 할인율">{rate:g}%</span>'
                 f'<del class="reference-original num" title="{basis}">{won(original)}원</del>'

@@ -381,6 +381,17 @@ def test_price_panel_arrow_basis_and_no_fake_discount():
     assert "5,000원" in html and "정가 정보 미제공" in html
 
 
+def test_manual_price_panel_uses_plain_price_label():
+    """수동 등록 상품의 정가 라벨은 '정가' — '입력 정가'라는 표현은 쓰지 않는다."""
+    html, rate = build.price_panel({"price": 3860, "original_price": 6500, "manual": True, "source": "manual"})
+    assert rate == 40.6 and "40.6%" in html
+    assert '>정가</span>' in html and 'title="정가 대비 할인율"' in html and 'title="정가"' in html
+    assert "입력 정가" not in html
+    # 자동 수집 상품의 '판매처 정가' 라벨은 그대로 둔다
+    html2, _ = build.price_panel({"price": 5999, "original_price": 12000, "source": "adpick_sdk"})
+    assert "판매처 정가" in html2 and "판매처 제공 정가 대비 할인율" in html2
+
+
 def test_top3_rank_lists_only_real_price_drops():
     """'많이 내려간' 섹션에 안 내려간 상품(정가 할인만 큰 상품)을 올리지 않는다."""
     _setup()
