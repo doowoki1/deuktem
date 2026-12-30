@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T08:54:55+09:00",
- "generated_at_label": "12.31 08:54",
+ "generated_at": "2026-12-31T08:59:32+09:00",
+ "generated_at_label": "12.31 08:59",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-31T08:54:55+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -111,7 +111,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-31T08:54:55+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -296,6 +296,36 @@
    ],
    "low": 581,
    "high": 581,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-8939286cccbc",
+   "name": "프로틴넛츠 20g",
+   "price": 699,
+   "base_price": 3500,
+   "image": "https://eyoumall.godohosting.com/pages/asu/251015/b/9.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D606774%26mode%3Devent",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T08:59:32+09:00",
+   "history": [
+    [
+     "2026-12-31T08:59:32+09:00",
+     699
+    ]
+   ],
+   "low": 699,
+   "high": 699,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -861,7 +891,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T17:43:19+09:00",
-   "last_seen": "2026-12-30T18:45:20+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-27T14:06:17+09:00",
@@ -1010,8 +1040,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-30T16:50:53+09:00",
+   "first_seen": "2026-12-31T08:59:32+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-30T16:50:53+09:00",
@@ -1285,7 +1315,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T10:26:15+09:00",
-   "last_seen": "2026-12-31T07:00:28+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-27T04:37:25+09:00",
@@ -1615,7 +1645,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-31T00:59:51+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-23T19:43:54+09:00",
@@ -1825,7 +1855,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-31T08:54:55+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -1924,6 +1954,36 @@
    ],
    "low": 8010,
    "high": 8010,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-229074192509",
+   "name": "플로라 프리미엄 극세사/순면/세미/모달코튼 베개커버 모음 74종",
+   "price": 8720,
+   "base_price": 12900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/5/9/4/6/9/1/LQjQj/6799594691_245587292_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6799594691",
+   "category": "생활",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T08:59:32+09:00",
+   "history": [
+    [
+     "2026-12-31T08:59:32+09:00",
+     8720
+    ]
+   ],
+   "low": 8720,
+   "high": 8720,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2215,7 +2275,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T14:06:17+09:00",
-   "last_seen": "2026-12-30T17:07:16+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-26T08:54:06+09:00",
@@ -2349,6 +2409,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-6b154fc35324",
+   "name": "썬리지 후숙 잘되는 아보카도 중소과 8과 총 1.4kg내외 (개당 180g내외)",
+   "price": 10770,
+   "base_price": 11700,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/4/7/3/6/8/IuSBT/7742947368_245146939_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7742947368",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-31T08:59:32+09:00",
+   "history": [
+    [
+     "2026-12-31T08:59:32+09:00",
+     10770
+    ]
+   ],
+   "low": 10770,
+   "high": 10770,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-03178f311f6f",
    "name": "CKD 비타씨테카 트리플 흔적 기미패치 60매 / 얼굴덜룩 잡티 흔적 개선 리포좀 비타민C",
    "price": 10900,
@@ -2395,7 +2485,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-30T11:06:33+09:00",
-   "last_seen": "2026-12-31T00:59:51+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-28T16:59:30+09:00",
@@ -2695,7 +2785,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-29T19:48:02+09:00",
-   "last_seen": "2026-12-31T08:54:55+09:00",
+   "last_seen": "2026-12-31T08:59:32+09:00",
    "history": [
     [
      "2026-12-29T17:08:24+09:00",
@@ -2798,96 +2888,6 @@
    ],
    "low": 13430,
    "high": 13430,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-7e557009d233",
-   "name": "[1+1]백설 알룰로스 700g",
-   "price": 13700,
-   "base_price": 27400,
-   "image": "https://img.cjthemarket.com/images/file/product/20260212/428_214428_1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40228523%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D4",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-30T17:07:16+09:00",
-   "history": [
-    [
-     "2026-12-30T17:07:16+09:00",
-     13700
-    ]
-   ],
-   "low": 13700,
-   "high": 13700,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-2dfc38b625b8",
-   "name": "마켓오 브라우니 바이트_제주말차 240g, 3개",
-   "price": 13900,
-   "base_price": 17900,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8719472361/B.webp?200990795",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8719472361%3FtrTypeCd%3D42",
-   "category": "패션",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-30T11:06:33+09:00",
-   "last_seen": "2026-12-30T11:06:33+09:00",
-   "history": [
-    [
-     "2026-12-30T10:11:07+09:00",
-     13900
-    ]
-   ],
-   "low": 13900,
-   "high": 13900,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e27532cee1a3",
-   "name": "[코카콜라] 코카콜라 190ml, 30개",
-   "price": 16800,
-   "base_price": 26150,
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8057955967/B.webp?115954258",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8057955967",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-31T08:54:55+09:00",
-   "history": [
-    [
-     "2026-12-31T08:54:55+09:00",
-     16800
-    ]
-   ],
-   "low": 16800,
-   "high": 16800,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true

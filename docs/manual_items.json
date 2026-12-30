@@ -1428,8 +1428,53 @@
    "image": "https://contents.lotteon.com/itemimage/20261120091435/LO/26/98/44/43/70/_2/69/84/44/37/1/LO2698444370_2698444371_1.jpg/dims/resizef/600x600/optimize",
    "ends_at": null,
    "free_shipping": true
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
+   "url": "https://toss.shopping/_m/vM9tnYRd",
+   "price": 8580,
+   "base_price": 22650,
+   "original_price": 22650,
+   "category": "식품",
+   "pinned": false,
+   "memo": "토스쇼핑 · 정가 22,650원 · 기본 할인가 16,580원, 토스쇼핑 개인 '내 할인가' 8,580원 기준(개인 쿠폰·혜택에 따라 실제 결제가는 다를 수 있음) · 245ml×30개(총 7.35L)·100ml당 117원 · 평점 4.9(리뷰 999+) · 콜라 1위 · 오늘 출발·무료배송 · 토스 앱 30일 기준 낮은 가격 표시 · 12/31 08:52 사용자 화면 확인(가격은 토스 앱에서 확인) · 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "image": "https://shopping.toss.im/e8b/live/product/771980673/e8bdf856-eee7-4adb-9566-e84c41cb4657.jpg",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "스파클 생수 무라벨, 500ml, 40병",
+   "url": "https://toss.shopping/_m/Fjdx83Nq",
+   "price": 6890,
+   "base_price": 12000,
+   "original_price": 12000,
+   "category": "식품",
+   "pinned": false,
+   "memo": "토스쇼핑 · 정가 12,000원(42% 할인) · 6,890원 · 500ml×40병(총 20L)·100ml당 35원 · 기간 할인 판매가 · 평점 4.8(리뷰 999+) · 국산생수 1위 · 판매자 공식 스파클 · 오늘 출발·1월 2일(토) 도착예정·무료배송 · 포인트 481원 최대적립 · 12/31 08:53 사용자 화면 확인(가격은 토스 앱에서 확인) · 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
+   "ends_at": null,
+   "free_shipping": true
+  },
+  {
+   "platform": "toss",
+   "mall_name": "토스쇼핑",
+   "name": "맛꾼 구운란, 대란, 30구, 1개",
+   "url": "https://toss.shopping/_m/tBFaSv3",
+   "price": 5250,
+   "base_price": 19900,
+   "original_price": 19900,
+   "category": "식품",
+   "pinned": false,
+   "memo": "토스쇼핑 · 정가 19,900원 · 기본 할인가 15,900원, 토스쇼핑 개인 '내 할인가' 5,250원 기준(개인 쿠폰·혜택에 따라 실제 결제가는 다를 수 있음) · 구운란 대란 30구 1판·1구당 175원 · 평점 4.7(리뷰 999+) · 구운계란·훈제란 1위 · 내일 도착·늦으면 보상·23시 30분 주문까지·무료배송 · 포인트 367원 최대적립 · 토스 앱 30일 기준 낮은 가격 표시 · 12/31 08:54 사용자 화면 확인(가격은 토스 앱에서 확인) · 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "image": "https://shopping.toss.im/live/temp/2026-01-27/1bf55bed-c772-4d55-9035-2a657f24e3b3.jpeg",
+   "ends_at": null,
+   "free_shipping": true
   }
  ],
  "version": 1,
- "updated_at": "2026-12-31T07:10:00+09:00"
+ "updated_at": "2026-12-31T08:58:10+09:00"
 }
