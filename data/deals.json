@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T10:05:48+09:00",
- "generated_at_label": "12.30 10:05",
+ "generated_at": "2026-12-30T10:11:07+09:00",
+ "generated_at_label": "12.30 10:11",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-30T10:05:48+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -159,7 +159,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2026-12-30T10:05:48+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -451,7 +451,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T22:02:03+09:00",
-   "last_seen": "2026-12-30T06:28:36+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-23T18:51:04+09:00",
@@ -541,7 +541,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-30T07:07:10+09:00",
-   "last_seen": "2026-12-30T10:05:48+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-30T06:28:36+09:00",
@@ -721,7 +721,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-26T02:10:23+09:00",
-   "last_seen": "2026-12-30T06:28:36+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-11-25T21:06:54+09:00",
@@ -841,7 +841,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-11-22T17:00:13+09:00",
-   "last_seen": "2026-12-30T09:29:14+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-11-22T16:40:46+09:00",
@@ -1239,7 +1239,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T22:51:09+09:00",
-   "last_seen": "2026-12-29T07:16:21+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-27T00:10:07+09:00",
@@ -1723,7 +1723,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-24T02:12:45+09:00",
-   "last_seen": "2026-12-30T10:05:48+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-23T19:43:54+09:00",
@@ -1933,7 +1933,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2026-12-30T10:05:48+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -2293,7 +2293,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-27T14:06:17+09:00",
-   "last_seen": "2026-12-29T17:08:24+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-26T08:54:06+09:00",
@@ -2653,7 +2653,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-29T19:48:02+09:00",
-   "last_seen": "2026-12-30T10:05:48+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-29T17:08:24+09:00",
@@ -2662,6 +2662,36 @@
    ],
    "low": 12835,
    "high": 12835,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-2dfc38b625b8",
+   "name": "마켓오 브라우니 바이트_제주말차 240g, 3개",
+   "price": 13900,
+   "base_price": 17900,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/8719472361/B.webp?200990795",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8719472361%3FtrTypeCd%3D42",
+   "category": "패션",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2026-12-30T10:11:07+09:00",
+   "history": [
+    [
+     "2026-12-30T10:11:07+09:00",
+     13900
+    ]
+   ],
+   "low": 13900,
+   "high": 13900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2802,8 +2832,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2026-12-30T09:29:14+09:00",
+   "first_seen": "2026-12-30T10:11:07+09:00",
+   "last_seen": "2026-12-30T10:11:07+09:00",
    "history": [
     [
      "2026-12-30T09:29:14+09:00",
@@ -2842,36 +2872,6 @@
    ],
    "low": 17500,
    "high": 17500,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-633800c2fd3a",
-   "name": "100채 매도 경험, 부동산 법인 투자 스킬",
-   "price": 19000,
-   "base_price": 19000,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fd2v80xjmx68n4w.cloudfront.net%2Fgigs%2FHwzA01653265732.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b3347&url=https%3A%2F%2Fkmong.com%2Fgig%2F386310",
-   "category": "서비스",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kmong",
-   "platform_label": "크몽",
-   "mall_name": "크몽",
-   "commission": "최대 3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2026-12-30T09:58:30+09:00",
-   "last_seen": "2026-12-30T10:05:48+09:00",
-   "history": [
-    [
-     "2026-12-30T09:29:14+09:00",
-     19000
-    ]
-   ],
-   "low": 19000,
-   "high": 19000,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
