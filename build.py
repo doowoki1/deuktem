@@ -2850,8 +2850,8 @@ def main() -> int:
     base = _site_base(site)
     SHARE_BASE = base
     schedule_label = str(cfg.get("schedule_label", "매시간"))
-    page_title = f"오늘의 핫딜·특가 모음 — {schedule_label} 갱신 | {site_name}"
-    og_desc = _clip80(f"여러 쇼핑몰 핫딜·특가를 {schedule_label} 모아 가격 이력과 함께 보여줍니다. "
+    page_title = f"오늘의 핫딜·특가 모음 — 매시간 갱신 | {site_name}"
+    og_desc = _clip80(f"여러 쇼핑몰 핫딜·특가를 매시간 모아 가격 이력과 함께 보여줍니다. "
                       f"오늘의 특가 {len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
     upd = at.strftime("%m.%d %H:%M")
 
@@ -2888,8 +2888,8 @@ def main() -> int:
     suggest_html = "".join(f'<button type="button" data-suggest="{ESC(c)}">{ESC(c)} 특가 보기</button>' for c in suggest_cats)
     placeholder = "특가 검색 — 예: " + ", ".join(suggest_cats[:2]) if suggest_cats else "특가 검색"
 
-    home_h1 = f'오늘의 핫딜·특가 모음 — <span class="hl">{ESC(schedule_label)} 갱신</span>,<br>가격 흐름까지 보고 고르세요.'
-    home_sub = (f'여러 쇼핑몰 핫딜·특가를 <b style="color:#fff">{ESC(schedule_label)}</b> 모아 가격 이력과 함께 보여줍니다. '
+    home_h1 = '오늘의 핫딜·특가 모음 — <span class="hl">매시간 갱신</span>,<br>가격 흐름까지 보고 고르세요.'
+    home_sub = (f'여러 쇼핑몰 핫딜·특가를 <b style="color:#fff">매시간</b> 모아 가격 이력과 함께 보여줍니다. '
                 '판매처 정가만이 아니라 <b style="color:#fff">득템이 직접 본 가격 흐름</b>과 배송비 포함 실구매가를 함께 보여줍니다.')
 
     repl = {
