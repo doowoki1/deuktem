@@ -52,6 +52,20 @@ HEAD_META = (
 )
 
 
+# 정적 가이드류 최종 수정일 — 매시간 빌드 시각으로 lastmod·dateModified가 흔들리지 않게 고정한다.
+STATIC_UPDATED = datetime(2026, 12, 30, tzinfo=KST)
+
+
+def _clip80(text: str) -> str:
+    """메타 설명 80자 상한. 넘으면 말줄임으로 자른다."""
+    return text if len(text) <= 80 else text[:79] + "…"
+
+
+def _short_title(title: str) -> str:
+    """제목에서 ' | 득템' 꼬리를 뗀 H1·브레드크럼용 짧은 제목."""
+    return title.rsplit(" | ", 1)[0] if " | " in title else title.split(" — ")[0]
+
+
 def asset_href(name: str) -> str:
     return f"assets/{name}?v={ASSET_VER}" if ASSET_VER else f"assets/{name}"
 
@@ -806,6 +820,8 @@ def rec_first(items: list[dict]) -> list[dict]:
 # 카테고리 페이지가 홈과 같은 제목·소개를 쓰지 않도록 페이지마다 고유 문구를 둔다.
 CAT_SEO: dict[str, dict] = {
     "식품": {
+        "title": "식품 핫딜·특가 — 오늘 갱신 | {site}",
+        "desc": "식품 핫딜 {n}건을 추천순으로 정리했습니다. 과일·간식·간편식·정육·수산 특가를 마트 가격과 비교하세요. {time} 갱신.",
         "lead": "과일·간식·간편식·정육·수산까지, 마트에서 사기 전에 가격을 먼저 비교하세요. 식품은 신선도와 유통기한이 중요하므로 표시 가격과 함께 판매처의 배송 조건을 꼭 확인하세요.",
         "faq": (
             ("식품 특가는 얼마나 자주 바뀌나요?", "식품은 판매처 재고·행사에 따라 가격이 자주 바뀝니다. 득템은 매시간 제휴 API에서 다시 받아 오고, 이 페이지의 확인 시각을 기준으로 가격을 표시합니다."),
@@ -813,6 +829,8 @@ CAT_SEO: dict[str, dict] = {
         ),
     },
     "뷰티": {
+        "title": "뷰티 핫딜·특가 — 오늘 갱신 | {site}",
+        "desc": "뷰티 핫딜 {n}건을 추천순으로 정리했습니다. 스킨케어·메이크업·헤어·바디 특가를 용량당 가격과 함께 비교하세요. {time} 갱신.",
         "lead": "스킨케어·메이크업·헤어·바디 제품을 할인 폭이 큰 순서로 모았습니다. 같은 제품이라도 용량·구성에 따라 단위 가격이 달라지니 함께 비교해 보세요.",
         "faq": (
             ("화장품 정가 할인율을 그대로 믿어도 되나요?", "브랜드 정가는 행사 때 올려 표시되는 경우가 있습니다. 득템은 정가 대신 지금까지 직접 관측한 최고가와 비교한 하락 폭을 함께 보여줍니다."),
@@ -820,6 +838,8 @@ CAT_SEO: dict[str, dict] = {
         ),
     },
     "패션": {
+        "title": "패션 핫딜·특가 — 오늘 갱신 | {site}",
+        "desc": "패션 핫딜 {n}건을 추천순으로 정리했습니다. 의류·신발·잡화 특가를 모았습니다. 사이즈·교환 조건을 확인하세요. {time} 갱신.",
         "lead": "의류·신발·잡화 특가를 모았습니다. 사이즈와 소재는 판매처마다 표기가 다를 수 있고, 시즌오프 상품은 교환·반품이 제한되는 경우가 있으니 결제 전 약관을 확인하세요.",
         "faq": (
             ("패션 상품은 교환·반품이 되나요?", "판매처와 상품마다 다릅니다. 특가·시즌오프 상품은 단순 변심 반품이 제한되는 경우가 있으므로 구매 전 판매처의 교환·반품 안내를 확인하세요."),
@@ -827,6 +847,8 @@ CAT_SEO: dict[str, dict] = {
         ),
     },
     "디지털": {
+        "title": "디지털 핫딜·특가 — 오늘 갱신 | {site}",
+        "desc": "디지털 핫딜 {n}건을 추천순으로 정리했습니다. 노트북·모니터·주변기기·생활가전 특가를 보증 조건과 함께 비교하세요. {time} 갱신.",
         "lead": "노트북·모니터·주변기기부터 생활가전까지 한 이름으로 모았습니다(예전 '가전' 카테고리를 합쳤습니다). 같은 모델이라도 리퍼·병행·정품 여부에 따라 가격과 보증이 달라집니다.",
         "faq": (
             ("가전·디지털은 왜 한 카테고리인가요?", "예전에 '가전'과 '디지털'로 나뉘어 있던 카테고리를 '디지털' 하나로 통일했습니다. 같은 상품이 두 페이지에 중복 노출되지 않게 하기 위해서입니다."),
@@ -834,6 +856,9 @@ CAT_SEO: dict[str, dict] = {
         ),
     },
     "생활": {
+        "title": "생활용품 핫딜·특가 — 오늘 갱신 | {site}",
+        "desc": "생활용품 핫딜 {n}건을 추천순으로 정리했습니다. 생필품·주방·욕실·세제 특가를 단위 가격과 함께 비교하세요. {time} 갱신.",
+        "name": "생활용품",
         "lead": "생필품·주방·욕실·세제처럼 자주 사는 물건의 특가를 모았습니다. 대용량·묶음 상품은 100g·100ml당 가격으로 환산해 비교하면 실제로 싼지 판단하기 쉽습니다.",
         "faq": (
             ("생필품은 묶음 구매가 유리한가요?", "항상 그렇지는 않습니다. 용량과 개수를 나눠 단위 가격을 계산하고, 보관 공간과 유통기한도 함께 고려하세요."),
@@ -841,6 +866,8 @@ CAT_SEO: dict[str, dict] = {
         ),
     },
     "여행": {
+        "title": "여행 핫딜·특가 — 호텔·투어 | {site}",
+        "desc": "여행 핫딜 {n}건을 추천순으로 정리했습니다. 호텔·항공권·투어·입장권 특가를 날짜·환불 조건과 함께 확인하세요. {time} 갱신.",
         "lead": "호텔·항공권·투어·입장권 특가를 모았습니다. 여행 상품은 날짜·인원·환불 규정에 따라 실제 결제액이 크게 달라지므로 반드시 조건을 확인하세요.",
         "faq": (
             ("여행 상품 가격은 1인 기준인가요?", "상품마다 다릅니다. 1인·1박 기준인지, 세금·수수료가 포함인지 판매처 페이지에서 확인해야 합니다."),
@@ -848,6 +875,8 @@ CAT_SEO: dict[str, dict] = {
         ),
     },
     "기타": {
+        "title": "기타 핫딜·특가 — 오늘 갱신 | {site}",
+        "desc": "기타 핫딜 {n}건을 추천순으로 정리했습니다. 카테고리를 확정하지 못한 특가를 모았습니다. {time} 갱신.",
         "lead": "아직 카테고리를 확정하지 못한 특가를 모았습니다. 상품명에 카테고리 단서가 없는 경우가 많아, 사이트는 키워드 규칙으로 계속 분류를 개선하고 있습니다.",
         "faq": (
             ("'기타'에는 어떤 상품이 모이나요?", "상품명에서 카테고리를 판단하기 어려운 상품입니다. 수집원이 카테고리를 주지 않는 경우가 있어 이름의 키워드로 추정하며, 규칙은 계속 보강됩니다."),
@@ -863,6 +892,8 @@ def cat_seo(cname: str) -> dict:
     if base:
         return base
     return {
+        "title": f"{cname} 핫딜·특가 — 오늘 갱신 | {{site}}",
+        "desc": f"{cname} 핫딜 {{n}}건을 추천순으로 정리했습니다. 표시 가격은 수집 시점 기준입니다. {{time}} 갱신.",
         "lead": f"{cname} 카테고리의 특가를 가격이 내려간 순서로 모았습니다. 표시 가격은 수집 시점 기준이며 최종 가격·재고는 판매처에서 확인하세요.",
         "faq": (
             (f"{cname} 특가는 언제 갱신되나요?", "매시간 제휴 API에서 새로 수집하며, 이 페이지의 확인 시각을 기준으로 가격을 표시합니다."),
@@ -997,16 +1028,18 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     seen = ((ls[5:10].replace("-", ".") + " ") if len(ls) >= 16 else "") + (ls[11:16] or at.strftime("%H:%M"))
     rel = rel_time(ls, at)
     short = name if len(name) <= 38 else name[:37] + "…"
-    title = f"{short} 특가 — {site_name}"
+    # '최저가'는 단정 근거가 있을 때만 쓴다: 관측 이력 2회 이상이고 현재가가
+    # 우리가 본 관측 최저가 이하일 때만 '관측 최저가', 그 외에는 가격 이력 안내로.
+    if price > 0 and len(observed_prices(item)) >= 2 and price <= observed_low(item):
+        title = f"{short} 관측 최저가·특가 — {site_name}"
+    else:
+        title = f"{short} 특가·가격 이력 — {site_name}"
     if price > 0:
-        # '85.7% 할인'만 쓰면 무엇 대비인지 모호하다 — 판매처 정가 대비임을 밝힌다(타 판매처 비교 아님).
-        desc = (f"{short} {won(price)}원" + (f"(정가 대비 {rate:g}% 할인)" if rate else "")
-                + f" · {mall} — 가격 이력은 {site_name}")
+        desc = f"{short} {won(price)}원 · {mall} — 관측 가격 이력은 {site_name}"
     else:
         # 가격 미상 상품의 메타 설명에 '0원'이 나가지 않게 한다
         desc = f"{short} 특가 · {mall} — 판매처에서 가격 확인, 가격 이력은 {site_name}"
-    if len(desc) > 80:
-        desc = desc[:79] + "…"
+    desc = _clip80(desc)
     img = str(item.get("image") or "")
     has_img = img.startswith(("http://", "https://", "data:image/", "assets/"))
     if img.startswith("https://"):
@@ -1149,8 +1182,11 @@ def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
     price = to_int(rec.get("price"))
     img = str(rec.get("image") or "")
     has_img = img.startswith(("http://", "https://", "data:image/", "assets/"))
-    title = f"판매 종료 — {short} — {site_name}"
-    desc = f"{short} 특가가 종료되었습니다. 지금 뜬 비슷한 특가를 {site_name}에서 확인하세요."
+    title = f"{short} 판매 종료 — 대안 특가 | {site_name}"
+    desc = _clip80(f"{short} 특가가 종료되었습니다."
+                   + (f" 마지막 확인 가격 {won(price)}원 ·" if price > 0 else "")
+                   + f" 같은 카테고리({cat_name}) 진행 중인 대안 특가를 {site_name}에서 확인하세요.")
+    og_img = img if img.startswith("https://") else base + "assets/og-cover.png"
     ld_nodes: list[dict] = []
     rec_url = str(rec.get("url") or "")
     if price > 0:
@@ -1201,7 +1237,11 @@ def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
 <meta property="og:url" content="{ESC(canon)}">
 <meta property="og:site_name" content="{ESC(site_name)}">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="{ESC(base)}assets/og-cover.png">
+<meta property="og:image" content="{ESC(og_img)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{ESC(title)}">
+<meta name="twitter:description" content="{ESC(desc)}">
+<meta name="twitter:image" content="{ESC(og_img)}">
 {GA_SNIPPET}
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <link rel="stylesheet" href="{asset_href('base.css')}">
@@ -1243,8 +1283,15 @@ def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
 
 def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
     """정적 콘텐츠 페이지: 정보성 롱테일 검색(핫딜 잘 사는 법 등) 유입용."""
-    title = "핫딜·특가 쇼핑 가이드 — 잘 사는 법"
-    desc = "핫딜·특가 놓치지 않는 법 — 골드박스 활용, 할인율 구별법, 결제 전 체크리스트 정리."
+    title = f"핫딜·특가 잘 사는 법 — 쇼핑 가이드 | {site_name}"
+    desc = "핫딜·특가를 놓치지 않는 법 — 쿠팡 골드박스 활용, 할인율 구분법, 결제 전 체크리스트를 정리했습니다."
+    ld = {"@context": "https://schema.org", "@type": "Article",
+          "headline": _short_title(title), "description": desc,
+          "dateModified": STATIC_UPDATED.isoformat(timespec="seconds"), "inLanguage": "ko-KR",
+          "mainEntityOfPage": base + "guide.html",
+          "author": {"@type": "Organization", "name": site_name},
+          "publisher": {"@type": "Organization", "name": site_name}}
+    ld_s = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     cat_links = " · ".join(
         f'<a href="{ESC(u)}">{ESC(c)} 핫딜</a>' for c, u in sorted(cat_href_map.items())
     )
@@ -1254,7 +1301,7 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 <meta charset="utf-8">
 {HEAD_META}
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{ESC(title)} — {ESC(site_name)}</title>
+<title>{ESC(title)}</title>
 <meta name="description" content="{ESC(desc)}">
 <link rel="canonical" href="{ESC(base)}guide.html">
 {RSS_LINK}
@@ -1271,6 +1318,7 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{ESC(title)}">
 <meta name="twitter:description" content="{ESC(desc)}">
+<script type="application/ld+json">{ld_s}</script>
 {GA_SNIPPET}
 <meta name="google-site-verification" content="zXdcn_uuIMezFVBJylEO6_gY6u99-Y6v-V8RSkiqMLI">
 <meta name="naver-site-verification" content="df82cb86277613c4417d81f0bc88b224831c542a">
@@ -1284,11 +1332,12 @@ def guide_page(base: str, css: str, at: datetime, site_name: str, cat_href_map: 
 <div class="topbar"><div class="wrap"><p><span>이 페이지의 판매처 링크 중 일부는 <b>제휴 링크</b>이며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</span></p></div></div>
 <main class="gd">
   <nav class="dcrumb"><a href="/">득템 홈</a> › 쇼핑 가이드</nav>
-  <h1>핫딜·특가 쇼핑 가이드 — 잘 사는 법</h1>
-  <div class="up">{at.strftime('%Y.%m.%d')} 기준 · {ESC(site_name)} 정리</div>
+  <h1>{ESC(_short_title(title))}</h1>
+  <div class="up">{STATIC_UPDATED.strftime('%Y.%m.%d')} 기준 · {ESC(site_name)} 정리</div>
+  <p>핫딜·특가를 놓치지 않는 법을 정리했습니다. 쿠팡 골드박스 활용, 할인율 구분법, 결제 전 체크리스트 순서로 확인하세요.</p>
 
   <h2>핫딜은 어디서 터지나?</h2>
-  <p>국내에서 규모가 큰 핫딜은 크게 세 곳에서 나옵니다. 첫째, <b>쿠팡 골드박스</b> — 매일 자정에 오늘의 특가로 갈아끼워지고 인기 품목은 오전~낮 사이에 소진되는 경우가 많습니다. 둘째, <b>11번가·SSG·CJ ONSTYLE 같은 제휴몰의 기획전</b> — 시즌 전환(환절기·명절·블랙프라이데이) 직전에 폭이 큰 딜이 몰립니다. 셋째, <b>브랜드 공식몰의 시즌아웃·리퍼 세일</b> — 수량이 적지만 정가 대비 하락폭이 가장 큽니다. 득템은 이 중 제휴 API로 연결된 곳을 매시간 자동 수집해, 가격이 크게 내려간 순서로 정리해 드립니다.</p>
+  <p>국내에서 규모가 큰 핫딜은 크게 세 곳에서 나옵니다. 첫째, <b>쿠팡 골드박스</b> — 매일 오전 7시에 새 상품으로 바뀌고 인기 품목은 오전~낮 사이에 소진되는 경우가 많습니다. 둘째, <b>11번가·SSG·CJ ONSTYLE 같은 제휴몰의 기획전</b> — 시즌 전환(환절기·명절·블랙프라이데이) 직전에 폭이 큰 딜이 몰립니다. 셋째, <b>브랜드 공식몰의 시즌아웃·리퍼 세일</b> — 수량이 적지만 정가 대비 하락폭이 가장 큽니다. 득템은 이 중 제휴 API로 연결된 곳을 매시간 자동 수집해, 가격이 크게 내려간 순서로 정리해 드립니다.</p>
 
   <h2>할인율, 왜 조심해야 하나</h2>
   <p>판매자가 표시하는 "정가"는 행사 기간에 맞춰 올려진 경우가 있습니다. 그래서 <b>같은 30% 할인이라도 실제 폭은 다를 수 있습니다</b>. 득템은 판매처가 준 정가 대신 <b>우리가 직접 관측한 최고가</b>를 기준으로 하락폭을 계산해, 마케팅용 할인율과 실제 하락을 구분해 보여줍니다. 상품마다 붙어 있는 스파크라인과 관측 최저·최고가가 그 근거입니다.</p>
@@ -1620,7 +1669,8 @@ def _breadcrumb_ld(base: str, crumbs: list[tuple[str, str]]) -> dict:
 
 
 def jsonld(items: list[dict], base: str, title: str, faq: list | None = None,
-           breadcrumbs: list[tuple[str, str]] | None = None) -> str:
+           breadcrumbs: list[tuple[str, str]] | None = None,
+           site_name: str = "득템", site_desc: str = "") -> str:
     """검색엔진용 구조화 데이터(WebSite + ItemList). 상위 30건만 넣어 페이지 크기를 줄인다."""
     rows = []
     # Search Console 은 offers/review/aggregateRating 이 없는 Product 를 오류로 본다.
@@ -1644,9 +1694,11 @@ def jsonld(items: list[dict], base: str, title: str, faq: list | None = None,
             "availability": "https://schema.org/InStock", "url": url,
         }
         rows.append({"@type": "ListItem", "position": len(rows) + 1, "item": node})
-    ld_nodes: list[dict] = [
-        {"@type": "WebSite", "name": title.split(" — ")[0], "url": base, "inLanguage": "ko-KR"},
-    ]
+    website: dict = {"@type": "WebSite", "name": site_name,
+                     "url": urljoin(base, "/"), "inLanguage": "ko-KR"}
+    if site_desc:
+        website["description"] = site_desc
+    ld_nodes: list[dict] = [website]
     if rows:
         ld_nodes.append({"@type": "ItemList", "name": title, "numberOfItems": len(rows),
                          "itemListElement": rows})
@@ -1957,9 +2009,10 @@ def _simple_shell(*, base: str, path: str, title: str, desc: str, body: str, sit
                   at: datetime, cat_href_map: dict, ld_nodes: list[dict] | None = None,
                   robots: str = "index,follow", og_type: str = "article") -> str:
     """가이드·품목 랜딩·골드박스·검색 등 공통 레이아웃 (base.css·site.js 외부 캐시)."""
+    desc = _clip80(desc)
     canon = base + path
     nodes = list(ld_nodes or [])
-    nodes.append(_breadcrumb_ld(base, [(site_name + " 홈", base), (title.split(" — ")[0], canon)]))
+    nodes.append(_breadcrumb_ld(base, [(site_name + " 홈", base), (_short_title(title), canon)]))
     ld_s = json.dumps({"@context": "https://schema.org", "@graph": nodes}, ensure_ascii=False).replace("</", "<\\/")
     cat_links = " · ".join(f'<a href="{ESC(u)}">{ESC(c)} 핫딜</a>' for c, u in sorted(cat_href_map.items()))
     return f"""<!DOCTYPE html>
@@ -2029,25 +2082,25 @@ def _faq_block(pairs: list[tuple[str, str]], cls: str = "gfaq") -> str:
 # ---- 질문형 가이드 6편 + 허브
 GUIDES: list[dict] = [
     {
-        "slug": "guide-goldbox-time.html", "key": "goldbox",
+        "slug": "guide-goldbox-time.html", "title": "쿠팡 골드박스 오픈 시간 — 몇 시에 열릴까? | 득템", "key": "goldbox",
         "question": "쿠팡 골드박스는 몇 시에 열릴까? 오픈 시간과 이용 팁",
-        "desc": "쿠팡 골드박스는 매일 오전 7시에 새 상품으로 바뀌는 와우 회원 전용 하루 특가 코너입니다. 오픈 시간과 소진·배송비 체크 포인트를 정리했습니다.",
+        "desc": "쿠팡 골드박스는 매일 오전 7시에 새 상품으로 바뀌는 와우 회원 전용 특가 코너입니다. 오픈 시간과 소진·배송비 체크 포인트를 정리했습니다.",
         "body": """<p>쿠팡 골드박스는 쿠팡이 <b>매일 다른 상품을 하루 특가로 판매</b>하는 코너로, 쿠팡 공식 안내 기준 <b>매일 오전 7시</b>에 새 상품 구성으로 바뀌어 약 24시간 동안 열립니다. 쿠팡 와우 멤버십 회원을 대상으로 하며, 상품마다 정해진 시간과 수량이 있어 오전 7시에 열렸다고 해서 하루 종일 같은 가격으로 살 수 있는 것은 아닙니다.</p><h2>오픈 시간에 맞춰 살 때의 팁</h2><ul><li><b>오전 7시 직후:</b> 인기 품목은 수량이 적어 빠르게 품절됩니다. 목록을 먼저 훑고 원하는 품목이 있으면 장바구니 단계까지 미리 확인해 두세요.</li><li><b>와우 가격 확인:</b> 상품마다 일반회원가와 와우회원가가 다르게 표시될 수 있어 결제 직전 내가 받는 가격을 확인하세요.</li><li><b>한정 시간·한정 수량:</b> 골드박스 화면에 붙은 판매 시간과 남은 수량을 확인하고, 결제 직전 최종 가격·배송비를 다시 확인하세요.</li><li><b>배송비 포함 총액:</b> 표시 가격이 낮아도 배송비가 붙으면 총액이 달라집니다. 무료배송 여부와 도착 예정일을 함께 보세요.</li></ul><h2>득템에서는 어떻게 보나요?</h2><p>득템은 쿠팡 골드박스 포함 제휴 API로 수집한 특가를 매시간 정리하고, 판매처가 준 정가 대신 <b>우리가 직접 관측한 최고가·최저 가격</b>와 비교해 보여드립니다. 골드박스 특가 모음은 <a href="coupang-goldbox.html">쿠팡 골드박스 안내 페이지</a>에서, 전체 특가는 <a href="/">오늘의 핫딜</a>에서 볼 수 있습니다.</p><p class="gnote">※ 위 시간·대상은 쿠팡 공식 안내를 기준으로 정리했으며, 프로모션 사정에 따라 바뀔 수 있습니다. 결제 전 쿠팡 앱의 골드박스 화면에서 최종 조건을 확인하세요.</p>""",
-        "faq": [("쿠팡 골드박스는 언제 열리나요?", "쿠팡 공식 안내 기준 매일 오전 7시에 새 상품으로 바뀌어 약 24시간 동안 판매됩니다. 프로모션 사정에 따라 달라질 수 있습니다."),
+        "faq": [("쿠팡 골드박스는 몇 시에 열리나요?", "쿠팡 공식 안내 기준 매일 오전 7시에 새 상품으로 바뀌어 약 24시간 동안 판매됩니다. 프로모션 사정에 따라 달라질 수 있습니다."),
                 ("골드박스는 누구나 살 수 있나요?", "쿠팡 와우 멤버십 회원 대상 코너로 안내되고 있습니다. 상품별로 일반회원가와 와우회원가가 다르게 표시될 수 있습니다."),
                 ("골드박스 인기 상품은 언제 품절되나요?", "수량이 한정되어 있어 오전 7시 직후 인기 품목이 빠르게 소진되는 경우가 많습니다. 남은 수량은 골드박스 화면에서 확인하세요.")],
     },
     {
-        "slug": "guide-observed-price.html", "key": "observed",
+        "slug": "guide-observed-price.html", "title": "진짜 할인 구분법 — 관측 가격·최저가 | 득템", "key": "observed",
         "question": "정말 싸진 걸까? 관측 가격으로 진짜 할인 구분하는 법",
-        "desc": "판매처 정가 대신 득템이 직접 쌓은 관측 최고·최저·평균으로 지금 가격이 진짜 내려간 것인지 구분하는 방법을 설명합니다.",
+        "desc": "판매처 정가 대신 득템이 직접 쌓은 관측 최고·최저·평균 가격으로 지금 가격이 진짜 내려간 것인지 구분하는 방법을 설명합니다.",
         "body": """<p>쇼핑몰의 \"정가 대비 50%\"는 행사 직전에 정가를 올려 두고 만든 숫자인 경우가 있어, 할인율만으로는 정말 싸진 것인지 알기 어렵습니다. 득템은 판매처가 알려준 정가와 별개로, <b>매시간 수집하면서 직접 본 가격 이력</b>을 쌓습니다.</p><h2>가격 기록 4가지</h2><ul><li><b>가장 낮았던 가격:</b> 지금까지 우리가 본 가장 낮은 가격. 현재가가 이 값과 같으면 카드에 강조 표시됩니다.</li><li><b>가장 높았던 가격:</b> 지금까지 본 가장 높은 가격. '가격 하락순' 정렬과 하락폭 계산의 기준입니다.</li><li><b>평균 가격:</b> 가격 기록의 평균. 현재가가 평균보다 낮으면 싼 편, 높으면 비싼 편입니다.</li><li><b>현재가:</b> 이번 수집에서 확인한 판매처 가격.</li></ul><h2>상세 페이지 '지금 가격이 싼 편일까?' 읽는 법</h2><p>상품 상세 페이지의 막대는 현재가가 가장 낮았던 가격과 가장 높았던 가격 사이에서 어디쯤에 있는지 보여줍니다. 막대가 왼쪽에 가까울수록 가장 싼 수준, 오른쪽에 가까울수록 비싼 편입니다. 기록이 한 번뿐이면 판단하지 않고 기록을 쌓습니다. 아래 '가격 흐름'에서 과거 가격 표도 볼 수 있습니다.</p><h2>그래도 결제 전에 확인할 것</h2><ul><li>표시 가격은 수집 시점 기준입니다. 결제 창의 최종 금액·배송비·쿠폰 적용 후 가격을 확인하세요.</li><li>정가 대비 할인율과 관측 하락률은 서로 다른 숫자입니다. 카드의 '특가' 배지는 판매처 정가 대비, 파란 변동 배지는 직전 관측가 대비 변동입니다.</li></ul><p>관측 가격으로 정리한 상품은 <a href="/">오늘의 핫딜</a>과 <a href="today.html">날짜별 핫딜</a>에서 볼 수 있습니다.</p>""",
         "faq": [("가장 낮았던 가격이란 무엇인가요?", "득템이 매시간 수집하면서 직접 본 가장 낮은 가격입니다. 판매처가 제공한 정가와는 별개로 계산합니다."),
                 ("할인율이 큰데도 비싼 경우가 있나요?", "있습니다. 정가를 올린 뒤 할인율을 크게 표시하는 경우가 있어, 득템은 관측 최고가 대비 실제로 내려간 폭을 함께 보여줍니다."),
                 ("관측 이력이 적으면 어떻게 보나요?", "이력이 1회뿐이면 위치 판정을 보류하고, 수집이 쌓이면 평균·최저·최고와 함께 표시합니다.")],
     },
     {
-        "slug": "guide-coupon-card.html", "key": "coupon",
+        "slug": "guide-coupon-card.html", "title": "쿠폰·카드 할인 중복 사용 체크리스트 | 득템", "key": "coupon",
         "question": "쿠폰과 카드 할인은 같이 쓸 수 있을까? 중복 할인 체크리스트",
         "desc": "쿠폰·카드 할인·적립금을 겹쳐 쓸 때 결제 전에 확인해야 할 항목을 체크리스트로 정리했습니다.",
         "body": """<p>표시 가격이 이미 낮아도, 결제 단계에서 쿠폰이나 카드 할인을 겹치면 실구매가가 더 내려가는 경우가 많습니다. 다만 중복 적용 여부는 판매처·상품·결제수단마다 달라서, 결제 직전에 직접 확인하는 것이 가장 정확합니다.</p><h2>결제 전 체크리스트</h2><ul><li><b>상품 쿠폰:</b> 상품 페이지의 '쿠폰 받기' 버튼을 눌렀는지, 쿠폰 적용 후 가격이 장바구니에 반영됐는지 확인합니다.</li><li><b>몰 장바구니 쿠폰:</b> 11번가·G마켓·SSG 같은 제휴몰은 장바구니·기획전 쿠폰을 따로 나눠 주는 경우가 있습니다.</li><li><b>카드 즉시 할인:</b> 특정 카드사·간편결제 수단에만 붙는 청구 할인·즉시 할인이 있는지 결제 창에서 확인합니다.</li><li><b>적립금·포인트:</b> 사용 가능한 적립금과 최소 사용 금액을 확인합니다.</li><li><b>배송비 조건:</b> 쿠폰 적용 후 무료배송 기준이 깨지는지, 묶음배송이 되는지 확인합니다.</li><li><b>최종 결제 금액:</b> 할인 전 가격이 아니라 카드·계좌 승인 직전 화면의 최종 금액을 캡처해 두면 나중에 비교하기 좋습니다.</li></ul><h2>주의할 점</h2><ul><li>쿠폰은 보통 유효기간과 사용 조건(최소 구매 금액·특정 상품·1인 1회)이 있습니다.</li><li>카드 할인은 전월 실적·결제일·할인 한도 같은 조건이 붙을 수 있습니다.</li><li>쿠폰가·카드가가 적용된 가격은 득템의 관측 가격과 다를 수 있으니, 상품 상세 페이지의 가격 이력과 함께 비교해 보세요.</li></ul><p><a href="today.html">오늘의 핫딜</a>에서 쿠폰 정보가 있는 특가를 확인해 보세요.</p>""",
@@ -2055,7 +2108,7 @@ GUIDES: list[dict] = [
                 ("결제 전에 꼭 확인할 것은?", "쿠폰 적용 후 최종 금액, 배송비, 무료배송 기준 유지 여부, 카드 할인 한도·전월 실적 조건입니다.")],
     },
     {
-        "slug": "guide-expired-deal.html", "key": "expired",
+        "slug": "guide-expired-deal.html", "title": "만료된 딜 대신 대안 특가 찾기 | 득템", "key": "expired",
         "question": "만료된 딜을 봤을 때 대안 특가 찾는 법",
         "desc": "종료된 특가 페이지에 들어왔다면 같은 카테고리의 진행 중인 대안 특가를 찾는 방법을 안내합니다.",
         "body": """<p>핫딜은 시간이 지나면 판매처에서 내려가거나 가격이 바뀝니다. 검색으로 들어온 상품 페이지가 종료된 특가라면, 득템은 그 페이지를 지우지 않고 <b>'종료된 특가'</b> 배지와 함께 지금 진행 중인 대안 특가를 보여드립니다.</p><h2>종료된 딜 페이지에서 확인할 것</h2><ul><li><b>종료된 특가 배지:</b> 페이지 상단의 배지가 보이면 그 상품은 현재 수집 목록에서 내려간 상태입니다. 구조화 데이터도 품절(OutOfStock)로 표시합니다.</li><li><b>같은 카테고리 대안 특가:</b> 종료된 상품 페이지 상단에 같은 카테고리에서 지금 진행 중인 특가를 바로 연결해 드립니다.</li><li><b>판매처 현재 상태:</b> 판매처에서 다시 판매되거나 가격이 바뀌었을 수 있으니 '판매처에서 현재 상태 확인' 링크로 확인해 보세요.</li></ul><h2>다른 대안 찾는 순서</h2><ul><li><a href="today.html">오늘의 핫딜</a>에서 오늘 날짜 기준 유효한 특가를 봅니다.</li><li>원하는 품목이 있으면 <a href="keyword-water.html">생수</a> · <a href="keyword-tissue.html">물티슈</a> · <a href="keyword-egg.html">계란·식품</a> · <a href="keyword-ramen.html">라면·간편식</a> · <a href="keyword-coffee.html">커피·음료</a> 같은 품목별 페이지를 확인합니다.</li><li>카테고리 페이지에서 '가격 하락순'이나 '최근 수집순'으로 정렬해 새로 들어온 특가를 찾습니다.</li></ul><p>종료된 특가는 <a href="/">전체 특가</a> 목록과 <a href="rss.xml">RSS</a>에도 나오지 않습니다.</p>""",
@@ -2063,7 +2116,7 @@ GUIDES: list[dict] = [
                 ("종료된 상품이 다시 판매될 수 있나요?", "판매처 사정에 따라 다시 판매되거나 가격이 바뀔 수 있습니다. 판매처 페이지에서 현재 상태를 확인하세요.")],
     },
     {
-        "slug": "guide-under-10000.html", "key": "under10000",
+        "slug": "guide-under-10000.html", "title": "1만 원 이하 생필품 추천 기준 | 득템", "key": "under10000",
         "question": "1만 원 이하 생필품, 어떤 기준으로 고를까?",
         "desc": "1만 원 이하 생필품·식품 특가를 고를 때 확인할 기준과 득템 추천순이 1만 원 이하 상품을 우대하는 방식을 설명합니다.",
         "body": """<p>1만 원 이하 생필품은 부담이 적어 자주 사게 되지만, 단위 가격과 배송비를 보지 않으면 오히려 비싸게 사기 쉽습니다. 득템은 <b>1만 원 이하 실용 특가</b>에 추천 점수를 더해 눈에 잘 띄게 정리합니다.</p><h2>1만 원 이하 생필품 고르는 기준</h2><ul><li><b>단위 가격:</b> 개당·100g당·1L당 가격을 따로 계산해 비교합니다. 묶음 구성이 커 보여도 단위 가격이 높을 수 있습니다.</li><li><b>배송비 포함 총액:</b> 1만 원 이하라도 배송비가 붙으면 총액이 올라갑니다. 무료배송 여부를 먼저 봅니다.</li><li><b>소비기한·유통기한:</b> 식품은 남은 기한과 보관 방법을 확인합니다.</li><li><b>구성품·옵션:</b> 색상·사이즈 랜덤 발송, 리필·교체용 구성인지 확인합니다.</li><li><b>최근 가격 흐름:</b> 상세 페이지의 관측 가격 위치 판정에서 지금이 관측 최저 수준인지 확인합니다.</li></ul><h2>득템 추천순에서 1만 원 이하가 유리한 이유</h2><p>추천순은 최근 48시간 실제 가격 하락, 수집 신선도, 그리고 <b>판매가 1만 원 이하 실용 특가 가점(10점)</b>을 합산합니다. 그래서 1만 원 이하 생필품 특가가 위로 올라오기 쉽고, 가격 미상(0원) 상품은 맨 뒤로 보냅니다.</p><p><a href="/?price=0-10000">1만 원 이하 특가만 모아 보기</a> · <a href="keyword-tissue.html">물티슈·화장지 특가</a> · <a href="keyword-egg.html">계란·식품 특가</a></p>""",
@@ -2071,7 +2124,7 @@ GUIDES: list[dict] = [
                 ("추천순에서 1만 원 이하가 유리한가요?", "네. 0원 초과 1만 원 이하 상품에는 10점 가점이 붙습니다. 가격 미상 상품에는 붙지 않습니다.")],
     },
     {
-        "slug": "guide-shipping-total.html", "key": "shipping",
+        "slug": "guide-shipping-total.html", "title": "배송비 포함 실구매가 계산법 | 득템", "key": "shipping",
         "question": "배송비까지 합친 실구매가는 얼마일까? 계산 체크",
         "desc": "표시 가격·쿠폰·배송비·수량을 합친 실구매가를 계산하는 법과 특가 구매 전 체크 포인트를 정리했습니다.",
         "body": """<p>특가를 비교할 때는 화면에 보이는 판매가보다 <b>실제 결제 금액</b>이 기준이어야 합니다. 배송비·쿠폰·수량 조건에 따라 순위가 뒤집히는 경우가 많습니다.</p><h2>실구매가 계산 순서</h2><ul><li>판매가 × 필요한 수량을 더합니다. 단위 가격이 더 낮은 묶음이 있는지도 비교합니다.</li><li>상품 쿠폰·장바구니 쿠폰을 적용한 뒤의 금액을 확인합니다.</li><li>배송비·묶음배송 조건을 더합니다. 무료배송 기준 금액에 못 미치면 다른 상품과 함께 담는 것도 방법입니다.</li><li>카드 즉시 할인·적립금을 반영한 <b>최종 결제금액</b>을 적어 둡니다.</li></ul><h2>놓치기 쉬운 조건</h2><ul><li>표시 가격은 수집 시점 기준이라 이후 변동될 수 있습니다. 결제 창이 기준입니다.</li><li>단위 가격 표기(개당·100g당)가 붙은 상품은 품질 대비 비교를 위해 단위 가격을 함께 보세요.</li><li>마감 임박·한정 수량 상품은 재고가 빠르게 줄 수 있습니다.</li></ul><p>득템 상세 페이지의 '관측 가격 위치 판정'과 함께 실구매가를 비교해 보세요. <a href="guide-coupon-card.html">쿠폰·카드 중복 할인 체크리스트</a>도 참고하세요.</p>""",
@@ -2083,16 +2136,17 @@ GUIDES: list[dict] = [
 
 def guide_article_page(g: dict, base: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
     path = g["slug"]
-    title = f"{g['question']} — {site_name}"
+    title = g["title"]
     body = (f'<nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="guides.html">질문별 쇼핑 가이드</a></nav>'
-            f'<article class="gd"><h1>{ESC(g["question"])}</h1>'
-            f'<div class="up">{at.strftime("%Y.%m.%d")} 기준 · {ESC(site_name)} 정리</div>'
+            f'<article class="gd"><h1>{ESC(_short_title(title))}</h1>'
+            f'<div class="up">{STATIC_UPDATED.strftime("%Y.%m.%d")} 기준 · {ESC(site_name)} 정리</div>'
+            f'<p>{ESC(g["desc"])}</p>'
             f'{g["body"]}{_faq_block(g["faq"])}'
             '<p class="gback"><a class="cta" href="/">오늘의 핫딜 전체 보기 →</a></p>'
             '<p class="gnote">이 글은 일반적인 쇼핑 정보이며, 가격·조건은 판매처와 시점에 따라 달라질 수 있습니다.</p></article>')
     nodes = [
-        {"@type": "Article", "headline": g["question"], "description": g["desc"],
-         "dateModified": at.isoformat(timespec="seconds"), "inLanguage": "ko-KR",
+        {"@type": "Article", "headline": _short_title(title), "description": g["desc"],
+         "dateModified": STATIC_UPDATED.isoformat(timespec="seconds"), "inLanguage": "ko-KR",
          "mainEntityOfPage": base + path, "author": {"@type": "Organization", "name": site_name},
          "publisher": {"@type": "Organization", "name": site_name}},
         _faq_ld(g["faq"]),
@@ -2104,15 +2158,15 @@ def guide_article_page(g: dict, base: str, at: datetime, site_name: str, cat_hre
 def guides_hub_page(base: str, at: datetime, site_name: str, cat_href_map: dict) -> str:
     cards = "".join(
         f'<a class="guidecard" href="{ESC(g["slug"])}"><span class="gk">질문 가이드</span>'
-        f'<strong>{ESC(g["question"])}</strong><span class="gdsc">{ESC(g["desc"])}</span></a>'
+        f'<strong>{ESC(_short_title(g["title"]))}</strong><span class="gdsc">{ESC(g["desc"])}</span></a>'
         for g in GUIDES)
     faqs = [("쿠팡 골드박스는 몇 시에 열리나요?", "쿠팡 공식 안내 기준 매일 오전 7시에 새 상품으로 바뀝니다. 프로모션 사정에 따라 달라질 수 있습니다."),
             ("득템의 '가장 낮았던 가격'은 어떻게 정하나요?", "매시간 수집하면서 직접 본 가장 낮은 가격입니다. 판매처 정가와 별개로 계산합니다."),
             ("종료된 특가는 어디서 대안을 찾나요?", "종료된 특가 페이지 상단에 같은 카테고리 진행 중인 대안 특가를 연결해 두었습니다.")]
     body = (f'<nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › 질문별 쇼핑 가이드</nav>'
-            '<div class="gd"><h1>질문별 쇼핑 가이드</h1>'
-            f'<div class="up">{at.strftime("%Y.%m.%d")} 기준 · {ESC(site_name)} 정리</div>'
-            '<p>핫딜을 볼 때 자주 생기는 질문 6가지를 짧게 정리했습니다. 원하는 질문을 눌러 확인하세요.</p>'
+            '<div class="gd"><h1>핫딜·특가 쇼핑 가이드 — 질문 6편</h1>'
+            f'<div class="up">{STATIC_UPDATED.strftime("%Y.%m.%d")} 기준 · {ESC(site_name)} 정리</div>'
+            '<p>골드박스 시간, 진짜 할인 구분법, 쿠폰·카드 중복, 만료 딜 대안, 1만 원 이하 생필품, 배송비 실구매가 — 핫딜을 볼 때 자주 생기는 질문 6편을 정리했습니다. 원하는 질문을 눌러 확인하세요.</p>'
             f'<div class="guidegrid">{cards}</div>'
             '<h2>품목별 특가 모아보기</h2>'
             '<p><a href="keyword-water.html">생수 특가</a> · <a href="keyword-tissue.html">물티슈·화장지 특가</a> · '
@@ -2120,10 +2174,11 @@ def guides_hub_page(base: str, at: datetime, site_name: str, cat_href_map: dict)
             '<a href="keyword-coffee.html">커피·음료 특가</a> · <a href="keyword-snack.html">간식·과자 특가</a></p>'
             f'{_faq_block(faqs)}'
             '<p class="gback"><a class="cta" href="/">오늘의 핫딜 전체 보기 →</a> · <a href="guide.html">기본 쇼핑 가이드</a></p></div>')
-    nodes = [{"@type": "CollectionPage", "name": "질문별 쇼핑 가이드", "description": "핫딜·특가 쇼핑 질문별 가이드 모음", "inLanguage": "ko-KR"},
+    hub_desc = "골드박스 시간, 진짜 할인 구분법, 쿠폰·카드 중복, 만료 딜 대안, 1만 원 이하 생필품, 배송비 실구매가 — 질문 6편 가이드입니다."
+    nodes = [{"@type": "CollectionPage", "name": "핫딜·특가 쇼핑 가이드 — 질문 6편", "description": hub_desc, "inLanguage": "ko-KR"},
              _faq_ld(faqs)]
-    return _simple_shell(base=base, path="guides.html", title=f"질문별 쇼핑 가이드 — {site_name}",
-                         desc="쿠팡 골드박스 오픈 시간, 관측 가격으로 진짜 할인 구분법, 쿠폰·카드 중복 할인, 만료된 딜 대안 찾기, 1만 원 이하 생필품 고르기 등 질문 6편을 정리했습니다.",
+    return _simple_shell(base=base, path="guides.html", title=f"핫딜·특가 쇼핑 가이드 — 질문 6편 | {site_name}",
+                         desc=hub_desc,
                          body=body, site_name=site_name, at=at, cat_href_map=cat_href_map, ld_nodes=nodes)
 
 
@@ -2795,9 +2850,9 @@ def main() -> int:
     base = _site_base(site)
     SHARE_BASE = base
     schedule_label = str(cfg.get("schedule_label", "매시간"))
-    page_title = f"{site_name} — 오늘의 핫딜 · 특가 모음"  # 검색용 타이틀은 키워드 고정 (브랜드 tagline은 별도)
-    og_desc = (f"여러 쇼핑몰 핫딜·특가를 {schedule_label} 모아 가격 흐름과 함께 보여줍니다. "
-               f"{len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
+    page_title = f"오늘의 핫딜·특가 모음 — {schedule_label} 갱신 | {site_name}"
+    og_desc = _clip80(f"여러 쇼핑몰 핫딜·특가를 {schedule_label} 모아 가격 이력과 함께 보여줍니다. "
+                      f"오늘의 특가 {len(items)}건 · {at.strftime('%m.%d %H:%M')} 갱신.")
     upd = at.strftime("%m.%d %H:%M")
 
     # ---- 카테고리 페이지 대상: config 순서 + 데이터에만 있는 카테고리, 0건 페이지는 만들지 않는다
@@ -2833,8 +2888,8 @@ def main() -> int:
     suggest_html = "".join(f'<button type="button" data-suggest="{ESC(c)}">{ESC(c)} 특가 보기</button>' for c in suggest_cats)
     placeholder = "특가 검색 — 예: " + ", ".join(suggest_cats[:2]) if suggest_cats else "특가 검색"
 
-    home_h1 = f'{ESC(site_name)} — 오늘의 핫딜,<br><span class="hl">가격 흐름</span>까지 보고 고르세요.'
-    home_sub = (f'여러 쇼핑몰 핫딜을 <b style="color:#fff">{ESC(schedule_label)}</b> 모읍니다. '
+    home_h1 = f'오늘의 핫딜·특가 모음 — <span class="hl">{ESC(schedule_label)} 갱신</span>,<br>가격 흐름까지 보고 고르세요.'
+    home_sub = (f'여러 쇼핑몰 핫딜·특가를 <b style="color:#fff">{ESC(schedule_label)}</b> 모아 가격 이력과 함께 보여줍니다. '
                 '판매처 정가만이 아니라 <b style="color:#fff">득템이 직접 본 가격 흐름</b>과 배송비 포함 실구매가를 함께 보여줍니다.')
 
     repl = {
@@ -2845,7 +2900,7 @@ def main() -> int:
         "{{CANON}}": ESC(base),
         "{{OG_DESC}}": ESC(og_desc),
         "{{OG_IMAGE}}": ESC(base + "assets/og-cover.png"),
-        "{{JSONLD}}": jsonld(items, base, page_title, faq=FAQS),
+        "{{JSONLD}}": jsonld(items, base, page_title, faq=FAQS, site_name=site_name, site_desc=og_desc),
         "{{UPDATED}}": upd,
         "{{DATE_LABEL}}": at.strftime("%Y.%m.%d %H:%M"),
         "{{SCHEDULE}}": ESC(schedule_label),
@@ -2939,9 +2994,10 @@ def main() -> int:
         sub_known = [p for p in PLAT_ORDER if p in sub_counts]
         sub_malls = sorted((k for k in sub_counts if k not in sub_known), key=lambda k: -sub_counts[k])
         sub_plats = sub_known + sub_malls
-        cat_title = f"{cname} 핫딜 · 특가 — {site_name}"
+        cat_title = seo["title"].format(site=site_name)
         lead = seo["lead"]
-        cat_desc = (f"{cname} 핫딜 {len(subset)}건을 추천순으로 정리했습니다. {upd} 갱신. {lead}")[:155]
+        cat_desc = _clip80(seo["desc"].format(n=len(subset), time=upd, site=site_name))
+        cat_disp = seo.get("name") or cname
         cat_intro = (
             f'  <section class="catintro"><h2>{ESC(cname)} 특가 안내</h2>'
             f'<p>{ESC(lead)}</p>'
@@ -2985,7 +3041,8 @@ def main() -> int:
             "{{CANON}}": ESC(cbase),
             "{{OG_DESC}}": ESC(cat_desc),
             "{{JSONLD}}": jsonld(subset, cbase, cat_title, faq=list(seo["faq"]),
-                                  breadcrumbs=[(f"{site_name} 홈", base), (f"{cname} 핫딜", cbase)]),
+                                  breadcrumbs=[(f"{site_name} 홈", base), (f"{cname} 핫딜", cbase)],
+                                  site_name=site_name, site_desc=cat_desc),
             "{{CARD_COUNT}}": f"{len(subset)}건",
             "{{CARD_TOTAL}}": f"{len(subset)}건",
             "{{COUNT}}": str(len(subset)),
@@ -3000,9 +3057,9 @@ def main() -> int:
             ),
             "{{CATS}}": "".join(f'<button data-filter="{ESC(c)}" aria-pressed="false">{ESC(c)}</button>' for c in [cname]),
             "{{DATA_JSON}}": json.dumps({"count": len(subset), "generated_at": data.get("generated_at", "")}, ensure_ascii=False).replace("</", "<\\/"),
-            "{{H1}}": f'{ESC(cname)} 핫딜 — <span class="hl">오늘 특가</span> 모아보기.',
-            "{{HERO_SUB}}": f'{ESC(cname)} 특가 <b style="color:#fff">{len(subset)}건</b>을 {ESC(schedule_label)} 다시 수집합니다. ' + ESC(lead),
-            "{{HERO_EYEBROW}}": f"{ESC(cname)} · {len(subset)}건 · {upd} 수집",
+            "{{H1}}": f'{ESC(_short_title(cat_title))}.',
+            "{{HERO_SUB}}": f'{ESC(cat_disp)} 핫딜 <b style="color:#fff">{len(subset)}건</b>을 추천순으로 정리했습니다. ' + ESC(lead),
+            "{{HERO_EYEBROW}}": f"{ESC(cat_disp)} · {len(subset)}건 · {upd} 수집",
             "{{KEYWORD_NAV}}": "",  # 품목별 특가 칩은 홈 상단에만
             "{{CAT_INTRO}}": cat_intro,
             "{{FAQ_HTML}}": faq_html(seo["faq"]),
@@ -3141,7 +3198,8 @@ def main() -> int:
             "{{CANON}}": ESC(cbase),
             "{{OG_DESC}}": ESC(desc),
             "{{JSONLD}}": jsonld(subset, cbase, title, faq=FAQS,
-                                 breadcrumbs=[(f"{site_name} 홈", base), (title.split(" — ")[0], cbase)]),
+                                 breadcrumbs=[(f"{site_name} 홈", base), (_short_title(title), cbase)],
+                                 site_name=site_name, site_desc=desc),
             "{{STATS}}": stats_html(subset, "표시 중인 특가"),
             "{{COUNT}}": str(len(subset)),
             "{{CARD_COUNT}}": f"{len(subset)}건",
@@ -3247,9 +3305,13 @@ def main() -> int:
                   f"<lastmod>{_lm(_parse_dt(i.get('last_seen')))}</lastmod>"
                   "<changefreq>daily</changefreq><priority>0.6</priority></url>")
     for path, pri, freq in (("today.html", "0.9", "hourly"), (daily_name, "0.7", "daily"),
-                            ("coupang-goldbox.html", "0.8", "daily"), ("guides.html", "0.7", "weekly"),
-                            ("guide.html", "0.7", "weekly"), ("privacy.html", "0.3", "yearly"), ("terms.html", "0.3", "yearly")):
+                            ("coupang-goldbox.html", "0.8", "daily")):
         sm.append(f"  <url><loc>{quote(base + path, safe=':/')}</loc><lastmod>{_lm(at)}</lastmod>"
+                  f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>")
+    # 정적 가이드·고지 페이지는 실제 수정일(STATIC_UPDATED) 고정 — 매시간 바뀌는 lastmod는 신호가 되지 않는다
+    for path, pri, freq in (("guides.html", "0.7", "weekly"), ("guide.html", "0.7", "weekly"),
+                            ("privacy.html", "0.3", "yearly"), ("terms.html", "0.3", "yearly")):
+        sm.append(f"  <url><loc>{quote(base + path, safe=':/')}</loc><lastmod>{_lm(STATIC_UPDATED)}</lastmod>"
                   f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>")
     # 날짜별 페이지는 45일 보관·index,follow이므로 보관 중인 것은 모두 사이트맵에 넣는다
     # (오늘 것만 넣으면 지난 날짜 페이지는 발견만 되고 색인 신호가 약해진다)
@@ -3273,7 +3335,7 @@ def main() -> int:
         sm.append(f"  <url><loc>{quote(base + topic['slug'], safe=':/')}</loc><lastmod>{_lm(at)}</lastmod>"
                   "<changefreq>daily</changefreq><priority>0.7</priority></url>")
     for g in GUIDES:
-        sm.append(f"  <url><loc>{quote(base + g['slug'], safe=':/')}</loc><lastmod>{_lm(at)}</lastmod>"
+        sm.append(f"  <url><loc>{quote(base + g['slug'], safe=':/')}</loc><lastmod>{_lm(STATIC_UPDATED)}</lastmod>"
                   "<changefreq>monthly</changefreq><priority>0.6</priority></url>")
     sm.append("</urlset>")
     (out / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
