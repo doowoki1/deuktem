@@ -2696,7 +2696,7 @@ NEW_CSS = r"""
 .extnote h3{margin:0 0 6px;font-size:13px}
 .extnote ul{margin:0;padding-left:17px}
 .extnote p{font-size:11.5px;color:#6c7d74;margin:8px 0 0}
-.filterbar{position:sticky;top:var(--head-h,0px);z-index:55;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);padding:8px 0 2px;margin:0 -4px}
+.filterbar{position:static;padding:2px 0;margin:0}
 .filterbar .filters{margin-bottom:8px}
 .pageshare{flex:none}
 @media(max-width:720px){.pageshare{display:inline-flex;padding:11px 16px;font-size:13px}.hero-cta .pageshare{order:3}}
@@ -2894,8 +2894,8 @@ def main() -> int:
     suggest_html = "".join(f'<button type="button" data-suggest="{ESC(c)}">{ESC(c)} 특가 보기</button>' for c in suggest_cats)
     placeholder = "특가 검색 — 예: " + ", ".join(suggest_cats[:2]) if suggest_cats else "특가 검색"
 
-    home_h1 = '오늘의 핫딜·특가 모음 — <span class="hl">매시간 갱신</span>,<br>가격 흐름까지 보고 고르세요.'
-    home_sub = (f'여러 쇼핑몰 핫딜·특가를 <b style="color:#fff">매시간</b> 모아 가격 이력과 함께 보여줍니다. '
+    home_h1 = '오늘의 핫딜·특가 모음,<br><span class="hl">가격 흐름</span>까지 보고 고르세요.'
+    home_sub = (f'여러 쇼핑몰 핫딜·특가를 모아 가격 이력과 함께 보여줍니다. '
                 '판매처 정가만이 아니라 <b style="color:#fff">득템이 직접 본 가격 흐름</b>과 배송비 포함 실구매가를 함께 보여줍니다.')
 
     repl = {
