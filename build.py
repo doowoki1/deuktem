@@ -252,7 +252,7 @@ def load_manual(path: Path = MANUAL_DEFAULT, at: datetime | None = None) -> tupl
             "rocket": bool(r.get("rocket")),
             "free_shipping": bool(r.get("free_shipping")),
             "first_seen": "",
-            "last_seen": at.isoformat(timespec="seconds"),
+            "last_seen": "",  # 수동 등록 가격은 자동 재확인되지 않음 — 빌드 시각을 확인 시각으로 위장하지 않는다
             "history": [],
         })
     return out, warn
@@ -595,6 +595,14 @@ def rel_time(ts, at: datetime | None = None) -> str:
     return f"{hours // 24}일 전"
 
 
+def price_seen_label(item: dict) -> str:
+    """카드용 가격 기준 표기 — 언제 본 가격인지 숨기지 않는다."""
+    if item.get("manual"):
+        return "등록 시점 가격 · 판매처에서 최종 확인"
+    rel = rel_time(item.get("last_seen"))
+    return f"{rel} 확인 가격 · 판매처에서 최종 확인" if rel else "판매처에서 최종 가격 확인"
+
+
 def ends_soon(item: dict, at: datetime | None = None, hours: int = 24) -> bool:
     """마감이 hours 시간 안으로 다가왔는가 (마감 정보가 있을 때만)."""
     dt = _parse_dt(item.get("ends_at"))
@@ -923,7 +931,8 @@ PRICE_CSS = (".reference-price{margin:7px 0 13px;padding:0;border:0;background:n
  "@media(max-width:600px){.reference-current{font-size:23px}.reference-original{font-size:14px}.discount-arrow{font-size:13px;padding:2px 6px 6px}.reference-saving{font-size:12px}}"
  ".sp{width:96px;height:18px;color:#8C9A91}.sp polyline{fill:none;stroke:currentColor;stroke-width:1.5;vector-effect:non-scaling-stroke}"
  ".chg{display:inline-flex;align-items:center;font-size:11px;font-weight:800;border-radius:5px;padding:1px 5px}"
- ".chg.down{color:#0b6b45;background:#e6f4eb}.chg.up{color:#a8482f;background:#fbeee9}")
+ ".chg.down{color:#0b6b45;background:#e6f4eb}.chg.up{color:#a8482f;background:#fbeee9}"
+ ".cseen{font-size:11px;color:#8a8a8f;margin:2px 0 0;line-height:1.4}")
 
 DEAL_CSS = (".dwrap{max-width:900px;margin:0 auto;padding:26px 18px 44px}"
  ".dcrumb{font-size:12px;color:#64736b;margin-bottom:16px}.dcrumb a{color:#0b4a3b;font-weight:700}"
@@ -1045,7 +1054,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
     price = to_int(item.get("price"))
     mall = plat_label(item)
     ls = str(item.get("last_seen") or "")
-    seen = ((ls[5:10].replace("-", ".") + " ") if len(ls) >= 16 else "") + (ls[11:16] or at.strftime("%H:%M"))
+    seen = (ls[5:10].replace("-", ".") + " " + ls[11:16]) if len(ls) >= 16 else ""
     rel = rel_time(ls, at)
     short = name if len(name) <= 38 else name[:37] + "…"
     # 제목은 상품명+가격+판매처로 검색 의도에 맞춘다. 맨 '최저가'는 단정 근거가
@@ -1171,7 +1180,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
       {end_html}
       {toss_disclosure_html(item)}
       <div class="dshare">{share_html} <button class="favbtn favbtn-lg" type="button" aria-pressed="false" data-fav-id="{ESC(item.get('id') or deal_slug(item))}" data-fav-name="{ESC(name)}" data-fav-url="{ESC(deal_slug(item))}" data-fav-price="{price}">♡ 찜하기</button> <a class="dshare-link" href="today.html">오늘의 핫딜 더 보기</a></div>
-      <div class="dmeta">{ESC(mall)} · {rel + ' · ' if rel else ''}{seen} KST 확인 · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
+      <div class="dmeta">{ESC(mall)} · {(rel + ' · ' + seen + ' KST 확인') if seen else '등록 시점 가격'} · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
     </div>
   </div>
   <section class="dsec">
@@ -1477,7 +1486,7 @@ def dedup(items: list[dict]) -> tuple[list[dict], list[dict]]:
         if len(rows) == 1:
             kept.append(rows[0])
             continue
-        best = max(rows, key=lambda r: (bool(r.get("pinned")), -to_int(r.get("price")), len(r.get("history") or [])))
+        best = max(rows, key=lambda r: (bool(r.get("pinned")), str(r.get("last_seen") or ""), len(r.get("history") or [])))  # 낡은 낮은 가격보다 신선한 가격 우선
         kept.append(best)
         removed.extend(r for r in rows if r is not best)
     return kept, removed
@@ -1522,7 +1531,7 @@ def card(item: dict, eager: bool = False, hot: bool = False, top3: bool = False)
     return f'''<article class="card" data-favid="{ESC(item.get('id') or dh)}" data-cat="{ESC(item.get('category'))}" data-price="{item['price']}" data-rec="{rec:g}" data-drop="{drop_pct:g}" data-dropamt="{drop_amt}" data-sale="{sale_rate:g}" data-ts="{ESC(item.get('last_seen'))}" data-plat="{ESC(pkey)}"{' data-top3="1" style="display:none"' if top3 else ''}>
 <a class="card-link" href="{ESC(item.get('url'))}" target="_blank" rel="nofollow sponsored noopener" aria-label="{ESC(item['name'])}">
 <div class="{thumb_class}"><span class="thumb-fallback" aria-hidden="true"><span class="tf-initial">{ESC(str(item["name"])[:1])}</span>{ESC(item.get("category") or "특가")} · 이미지 준비 중</span>{img_html}{fallback}<span class="pbadge {pcls}"><i></i>{pname}</span>{hot_badge}</div>
-<div class="cbody"><p class="ctitle">{ESC(item['name'])}</p>{pricing}</div>
+<div class="cbody"><p class="ctitle">{ESC(item['name'])}</p>{pricing}<p class="cseen">{ESC(price_seen_label(item))}</p></div>
 </a>
 {foot}
 <button class="sharebtn" type="button" aria-label="이 상품 공유" data-share-name="{ESC(item['name'])}" data-share-url="{ESC(s_url)}" data-share-price="{display_price(item)}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5"/><path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/></svg></button>
