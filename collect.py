@@ -325,7 +325,7 @@ def merge(cache: dict[str, dict], fresh: list[dict], at: datetime) -> dict[str, 
     return cache
 
 
-def prune(cache: dict[str, dict], at: datetime, hours: int = 48) -> dict[str, dict]:
+def prune(cache: dict[str, dict], at: datetime, hours: int = 12) -> dict[str, dict]:  # 피드에서 사라진 딜은 12시간까지만 유지
     cutoff = at - timedelta(hours=hours)
     out = {}
     for pid, item in cache.items():
@@ -354,7 +354,8 @@ def write_output(cache: dict[str, dict], cfg: dict, at: datetime, note: str = ""
     items = [derive(v) for v in cache.values()]
     # 노출 우선순위: 골드박스 > 로켓배송 > 나머지, 그 다음 가격 하락 폭
     rank = {"goldbox": 0, "best": 1, "search": 2}
-    items.sort(key=lambda i: (rank.get(i.get("source", ""), 3), -i.get("drop_pct", 0), i["price"]))
+    items.sort(key=lambda i: str(i.get("last_seen") or ""), reverse=True)
+    items.sort(key=lambda i: (rank.get(i.get("source", ""), 3), -i.get("drop_pct", 0), i["price"]))  # 안정 정렬: 동순위에서는 신선한 것 유지
 
     limit = int(cfg.get("collect", {}).get("max_items", 60))
     items = items[:limit]
