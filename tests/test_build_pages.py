@@ -703,6 +703,30 @@ def test_sponsor_ad_slot_sits_above_footer_with_mailto():
     assert "@media (max-width:640px)" in css, "모바일(390px) 대응 규칙이 없음"
 
 
+def test_toss_deal_pages_show_sharelink_disclosure_only():
+    """토스쇼핑 쉐어링크 상품 상세에는 전용 대가성 고지가 보이고, 다른 상품에는 나오지 않는다."""
+    _setup()
+    base = "https://deuk-tem.co.kr/"
+    note = "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+    assert "최저가" not in note
+    toss = dict(_fruit(), id="manual-toss-1", source="manual", manual=True, platform="toss",
+                platform_label="토스쇼핑", mall_name="토스쇼핑", url="https://toss.shopping/_m/abc")
+    html = build.deal_page(toss, base, "", NOW, "득템", "식품", "cat-식품.html")
+    assert note in html and 'class="ddisclosure"' in html
+    # 11번가 등 비토스 상품에는 토스 전용 문구가 나오지 않는다
+    other = dict(_fruit(), id="manual-other-1", source="manual", manual=True, platform="other",
+                 platform_label="11번가", mall_name="11번가", url="https://11st.co.kr/x")
+    assert note not in build.deal_page(other, base, "", NOW, "득템", "식품", "cat-식품.html")
+    # 종료된 토스 상품 페이지(아카이브)도 링크로 판별해 고지를 유지한다
+    rec = {"slug": "deal-old.html", "name": "종료된 토스 특가", "price": 5000, "image": "",
+           "url": "https://toss.shopping/_m/old", "category": "식품",
+           "last_seen": NOW.isoformat(timespec="seconds")}
+    assert note in build.ended_page(rec, base, "", NOW, "득템", "cat-식품.html")
+    # 상단·하단 공통 제휴 고지에도 토스쇼핑 쉐어링크가 들어간다
+    tpl = (Path(__file__).resolve().parents[1] / "template.html").read_text(encoding="utf-8")
+    assert "토스쇼핑 쉐어링크" in tpl
+
+
 if __name__ == "__main__":
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for fn in fns:

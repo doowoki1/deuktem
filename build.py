@@ -949,7 +949,8 @@ DEAL_CSS = (".dwrap{max-width:900px;margin:0 auto;padding:26px 18px 44px}"
  ".tf-icon{width:26px;height:26px;border:1.5px solid #c6d4cb;border-radius:7px;background:radial-gradient(circle at 8px 8px,#c6d4cb 2.2px,transparent 2.6px)}"
  ".img-broken .thumb-fallback{display:flex}.img-broken img{display:none}"
  ".dend{font-size:12px;font-weight:700;color:#a8482f;background:#fbeee9;border-radius:8px;padding:7px 10px;margin-top:9px}"
- ".dended{display:inline-flex;align-items:center;gap:6px;background:#f2f4f3;color:#5c6b63;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:800;margin:2px 0 8px}")
+ ".dended{display:inline-flex;align-items:center;gap:6px;background:#f2f4f3;color:#5c6b63;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:800;margin:2px 0 8px}"
+ ".ddisclosure{margin:10px 0 0;padding:9px 12px;background:#f4f8f6;border:1px solid #dce5df;border-left:3px solid #0B4A3B;border-radius:8px;font-size:12.5px;line-height:1.6;color:#3d4a43;font-weight:600}")
 
 
 # ------------------------------------------------------- 판매처 비교 (딜 페이지)
@@ -1015,6 +1016,25 @@ def compare_section(item: dict) -> str:
         f'아래는 {ESC(cname)} 카테고리와 종합쇼핑몰 제휴처 바로가기이며, 이용·구매 시 운영자가 '
         f'수수료를 받습니다(방문자 결제 가격은 동일).</p>'
         f'<div class="lpchips">{chips}</div></section>\n')
+
+# 토스쇼핑 쉐어링크(제휴) 필수 대가성 고지 — 토스쇼핑 안내 문구 그대로.
+TOSS_DISCLOSURE = "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+
+
+def is_toss_affiliate(item: dict) -> bool:
+    """토스쇼핑 쉐어링크 제휴 상품인지 — 전용 고지 문구를 붙일 대상."""
+    url = str(item.get("url") or "").lower()
+    return (str(item.get("platform") or "").lower() == "toss"
+            or str(item.get("mall_name") or "").strip() == "토스쇼핑"
+            or "toss.shopping" in url or "sharelink.toss.im" in url)
+
+
+def toss_disclosure_html(item: dict) -> str:
+    """토스쇼핑 쉐어링크 상품 상세에만 붙는 전용 고지 박스. 해당 없으면 빈 문자열."""
+    if not is_toss_affiliate(item):
+        return ""
+    return f'<p class="ddisclosure">{TOSS_DISCLOSURE}</p>'
+
 
 def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
               cat_name: str, cat_href: str,
@@ -1137,7 +1157,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><p><span>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스 제휴 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준입니다.</span></p></div></div>
+<div class="topbar"><div class="wrap"><p><span>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스·토스쇼핑 쉐어링크 제휴 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준입니다.</span></p></div></div>
 <main class="dwrap">
   <nav class="dcrumb"><a href="/">{ESC(site_name)} 홈</a> › <a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜</a></nav>
   {pos_html}
@@ -1149,6 +1169,7 @@ def deal_page(item: dict, base: str, css: str, at: datetime, site_name: str,
       <div class="dspark">{spark(item.get("history"))} {chg} <span>{price_note}</span></div>
       <a class="dcta" href="{ESC(url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 가격 확인하기 →</a>
       {end_html}
+      {toss_disclosure_html(item)}
       <div class="dshare">{share_html} <button class="favbtn favbtn-lg" type="button" aria-pressed="false" data-fav-id="{ESC(item.get('id') or deal_slug(item))}" data-fav-name="{ESC(name)}" data-fav-url="{ESC(deal_slug(item))}" data-fav-price="{price}">♡ 찜하기</button> <a class="dshare-link" href="today.html">오늘의 핫딜 더 보기</a></div>
       <div class="dmeta">{ESC(mall)} · {rel + ' · ' if rel else ''}{seen} KST 확인 · 카테고리 {ESC(cat_name)} · 가격·재고는 판매처에서 확인하세요</div>
     </div>
@@ -1274,6 +1295,7 @@ def ended_page(rec: dict, base: str, css: str, at: datetime, site_name: str,
       <div class="reference-note">마지막 확인 {ESC(seen or '기록 없음')} KST · 판매 종료</div></div>
       <p class="dmeta">이 특가는 수집 목록에서 내려갔습니다. 판매처에서 다시 판매되거나 가격이 바뀌었을 수 있으니 아래에서 현재 상태를 확인하세요.</p>
       {f'<a class="dcta" href="{ESC(rec_url)}" target="_blank" rel="nofollow sponsored noopener">판매처에서 현재 상태 확인 →</a>' if rec_url.startswith('http') else ''}
+      {toss_disclosure_html(rec)}
       <div class="dshare"><button class="sharebtn2" type="button" data-share-name="{ESC(name)}" data-share-url="{ESC(canon)}?{SHARE_UTM}" data-share-price="{ESC(won(price) + '원' if price else '')}">공유하기</button></div>
       <div class="dmeta"><a href="{ESC(cat_href)}">{ESC(cat_name)} 핫딜 모아보기</a> · <a href="/">오늘의 특가 전체 보기</a> · <a href="today.html">오늘의 핫딜</a></div>
     </div>
@@ -1845,7 +1867,7 @@ def _legal_page(title: str, desc: str, path: str, body: str, base: str, css: str
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><p><span>이 페이지는 <b>쿠팡파트너스 및 애드픽 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</span></p></div></div>
+<div class="topbar"><div class="wrap"><p><span>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스·토스쇼핑 쉐어링크 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다.</span></p></div></div>
 <main class="lp">
   <nav class="dcrumbs"><a href="/">{ESC(site_name)} 홈</a> › {ESC(title)}</nav>
   <h1>{ESC(title)}</h1>
@@ -1892,7 +1914,7 @@ def privacy_page(base: str, css: str, at: datetime, site_name: str, cat_href_map
     <li>Google Analytics (방문 통계, 사업자: Google LLC)</li>
     <li>Google Fonts·jsDelivr (글꼴·아이콘 로딩)</li>
     <li>상품 이미지를 제공하는 판매처의 이미지 서버</li>
-    <li>상품을 눌렀을 때 이동하는 판매처 및 제휴 서비스(쿠팡파트너스·애드픽·링크프라이스 등)</li>
+    <li>상품을 눌렀을 때 이동하는 판매처 및 제휴 서비스(쿠팡파트너스·애드픽·링크프라이스·토스쇼핑 쉐어링크 등)</li>
   </ul>
 
   <h2>4. 제휴 링크 안내</h2>
@@ -2053,7 +2075,7 @@ def _simple_shell(*, base: str, path: str, title: str, desc: str, body: str, sit
 <link rel="stylesheet" href="{asset_href('base.css')}">
 </head>
 <body>
-<div class="topbar"><div class="wrap"><p><i class="dot"></i><span>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준이며 최종 가격·재고는 판매처에서 확인하세요.</span></p></div></div>
+<div class="topbar"><div class="wrap"><p><i class="dot"></i><span>이 페이지는 <b>쿠팡파트너스·애드픽·링크프라이스·토스쇼핑 쉐어링크 제휴몰 링크</b>를 포함하며, 구매 발생 시 운영자가 일정액의 수수료를 받습니다. 표시 가격은 수집 시점 기준이며 최종 가격·재고는 판매처에서 확인하세요.</span></p></div></div>
 <header class="simplehead"><div class="wrap">
   <a class="logo" href="/"><span class="mark"></span><span><b>{ESC(site_name)}</b><em>DEUKTEM</em></span></a>
   <nav class="simplenav" aria-label="사이트 안내"><a href="/">전체 특가</a><a href="today.html">오늘의 핫딜</a><a href="coupang-goldbox.html">쿠팡 골드박스</a><a href="guides.html">질문별 가이드</a><a href="guide.html">쇼핑 가이드</a><a href="search.html">통합 검색</a></nav>
