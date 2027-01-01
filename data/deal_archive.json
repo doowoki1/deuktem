@@ -89,6 +89,7 @@
  },
  "deal-04dc024e6a4b.html": {
   "category": "기타",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/566/20260428112204065.jpg",
   "last_seen": "2027-01-01T07:17:05+09:00",
   "name": "[무료배송]고메 통등심 2개+바삭튀겨낸모짜렐라돈카츠 450g (총3개)",
@@ -393,7 +394,7 @@
   "category": "식품",
   "ended_at": "2027-01-01T07:17:05+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/840/20260318155412489.jpg",
-  "last_seen": "2027-01-01T00:38:29+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "[박스특가]햇반 발아현미밥 210g, 36개",
   "price": 47520,
   "slug": "deal-0c39a4472da1.html",
@@ -462,7 +463,7 @@
   "category": "생활",
   "ended_at": "2027-01-01T07:17:05+09:00",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fd2v80xjmx68n4w.cloudfront.net%2Fgigs%2FYEWWl1754476623.jpg",
-  "last_seen": "2027-01-01T17:08:03+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "구글 애드센스 끝판왕이 알려주는 AI시대 수익형 블로그",
   "price": 66000,
   "slug": "deal-0f4e2c31e923.html",
@@ -496,6 +497,15 @@
   "price": 9720,
   "slug": "deal-10897b613762.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2219671788"
+ },
+ "deal-113b6ad8008d.html": {
+  "category": "뷰티",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/product/3835074434/B.webp?47412599",
+  "last_seen": "2027-01-01T20:43:34+09:00",
+  "name": "온더바디 발을씻자 코튼풋샴푸 자몽, 385ml, 3개",
+  "price": 13500,
+  "slug": "deal-113b6ad8008d.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3835074434%3FtrTypeCd%3D42"
  },
  "deal-12076e93dcda.html": {
   "category": "기타",
@@ -1242,7 +1252,7 @@
   "category": "여행",
   "ended_at": "2026-12-23T11:48:09+09:00",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_144383%2F20261106032554_vuKhW%2Fjpg",
-  "last_seen": "2027-01-01T17:09:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "도쿄 해리포터 스튜디오 투어 입장권",
   "price": 53934,
   "slug": "deal-2a9138ae119b.html",
@@ -1525,6 +1535,7 @@
  },
  "deal-33357aca8ba0.html": {
   "category": "기타",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "",
   "last_seen": "2027-01-01T07:05:05+09:00",
   "name": "아동 플렉스 어드밴스 TD DD0303005",
@@ -1634,7 +1645,7 @@
   "category": "여행",
   "ended_at": "2026-12-21T07:49:05+09:00",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_123012%2F20230515090628_hHZTs%2Fjpg",
-  "last_seen": "2027-01-01T17:09:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "해운대 블루라인파크 스카이캡슐 / 해변열차 탑승권",
   "price": 8000,
   "slug": "deal-384ddf7f2d79.html",
@@ -1644,7 +1655,7 @@
   "category": "뷰티",
   "ended_at": "2027-01-01T00:38:29+09:00",
   "image": "https://eyoumall.godohosting.com/pages/asu/261223/b/10.jpg",
-  "last_seen": "2027-01-01T17:09:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "[제모크림의 1위] 바디네이처 키트 제모크림 언더밤 앤 비키니 워드 오키드 75ml",
   "price": 2999,
   "slug": "deal-38c873950fd0.html",
@@ -1752,11 +1763,20 @@
   "category": "식품",
   "ended_at": "2026-12-24T20:51:37+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/243/20250724164232084.jpg",
-  "last_seen": "2027-01-01T03:39:01+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "[무료배송]그리카야 그릭요거트 100g, 5개+저당 콩포트 5개(복숭아, 2, 딸기, 블루베리, 애플망고)",
   "price": 23920,
   "slug": "deal-3c5bc9e1a467.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40215498"
+ },
+ "deal-3c7645d41929.html": {
+  "category": "생활",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/7/9/5/6/7/2/mHsXZ/8508795672_245930294_05.webp",
+  "last_seen": "2027-01-01T20:43:34+09:00",
+  "name": "일월 본사직영 워셔블 분리난방 온열매트 2종 더블사이즈",
+  "price": 29000,
+  "slug": "deal-3c7645d41929.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8508795672%3FtrTypeCd%3D42"
  },
  "deal-3ccd2cf0e5bb.html": {
   "category": "기타",
@@ -1781,7 +1801,7 @@
  "deal-3cf4a4382a00.html": {
   "category": "뷰티",
   "image": "https://eyoumall.godohosting.com/pages/asu/261218/b/17.jpg",
-  "last_seen": "2027-01-01T12:04:40+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "에센스 에어볼 원데이키트 (히알루론) 27mg x 1개 + 1.3ml x 1개",
   "price": 1999,
   "slug": "deal-3cf4a4382a00.html",
@@ -1954,6 +1974,15 @@
   "price": 1999,
   "slug": "deal-426acaa73f14.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663025"
+ },
+ "deal-4296d5d53505.html": {
+  "category": "식품",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/3/1/3/1/2/yIoLe/9580431312_244384912_05.webp",
+  "last_seen": "2027-01-01T20:43:34+09:00",
+  "name": "[2종증정] 푸룬주스 1.89L x 2병",
+  "price": 25800,
+  "slug": "deal-4296d5d53505.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9580431312"
  },
  "deal-42bb2bd3c303.html": {
   "category": "패션",
@@ -2431,7 +2460,7 @@
  "deal-4f9a2bb49e07.html": {
   "category": "여행",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_18565%2F20171213024302_WDF7g%2Fjpg",
-  "last_seen": "2027-01-01T17:09:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "도쿄 지하철 패스 (1일권·2일권·3일권)",
   "price": 8171,
   "slug": "deal-4f9a2bb49e07.html",
@@ -2783,7 +2812,7 @@
   "category": "식품",
   "ended_at": "2027-01-01T17:08:03+09:00",
   "image": "https://asset.cjthemarket.com/images/file/product/597/20261103234646969.png",
-  "last_seen": "2027-01-01T17:08:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "[박스특가]햇반 귀리흑미 곤약밥 150g, 24개",
   "price": 40766,
   "slug": "deal-5cfb820bf79c.html",
@@ -2832,7 +2861,7 @@
   "category": "식품",
   "ended_at": "2026-12-23T07:21:00+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/617/20261008174801646.jpg",
-  "last_seen": "2026-12-31T19:39:40+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "그리카야 그릭요거트 100g, 6개",
   "price": 24565,
   "slug": "deal-5f415654ad19.html",
@@ -2915,6 +2944,15 @@
   "price": 9200,
   "slug": "deal-636d2dee90b5.html",
   "url": "https://linkmoa.kr/click.php?m=11st&a=A100711437&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7553201365"
+ },
+ "deal-636f08ac844b.html": {
+  "category": "기타",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/product/5873237737/B.jpg?879000000",
+  "last_seen": "2027-01-01T20:43:34+09:00",
+  "name": "잘풀리는집 키친타월, 150매, 4+2롤, 2개",
+  "price": 10500,
+  "slug": "deal-636f08ac844b.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5873237737%3FtrTypeCd%3D42"
  },
  "deal-63eae391ce71.html": {
   "category": "식품",
@@ -3196,7 +3234,7 @@
  "deal-6f0455941383.html": {
   "category": "식품",
   "image": "https://img.cjthemarket.com/images/file/product/424/20261112105047409.png",
-  "last_seen": "2027-01-01T09:23:00+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "[박스특가]비비고 한우사골곰탕 500g, 18개",
   "price": 28980,
   "slug": "deal-6f0455941383.html",
@@ -3449,6 +3487,7 @@
  },
  "deal-7a9d4b30a185.html": {
   "category": "디지털",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/4266010485/B.webp?373836004",
   "last_seen": "2027-01-01T07:17:05+09:00",
   "name": "건조기용피죤 드라이시트 플라워페스티벌 120매, 1개+시그니처 미스틱레인 120매, 1개",
@@ -3801,6 +3840,15 @@
   "slug": "deal-847623088f3f.html",
   "url": "https://toss.shopping/t/2670130549?referrer=affiliate&k=1de24ec0-f181-4930-b42b-046f77dc42a4"
  },
+ "deal-8480de014887.html": {
+  "category": "생활",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/9/7/2/2/7/wxTgf/6379997227_245270921.webp",
+  "last_seen": "2027-01-01T20:43:34+09:00",
+  "name": "[숨] 100% 천연펄프 소프트 블랙 3겹 30m 30롤 2팩 비데겸용 화장지 휴지 두루마리",
+  "price": 17600,
+  "slug": "deal-8480de014887.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6379997227"
+ },
  "deal-849d6abf1525.html": {
   "category": "식품",
   "ended_at": "2026-12-17T11:14:46+09:00",
@@ -4120,11 +4168,20 @@
   "category": "기타",
   "ended_at": "2026-12-15T18:36:54+09:00",
   "image": "https://asset.cjthemarket.com/images/file/product/920/20260402084521335.jpg",
-  "last_seen": "2027-01-01T12:04:40+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "고메 통등심 돈카츠 450g",
   "price": 9991,
   "slug": "deal-9145a208bb15.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40165021%26spclCtgrId%3D%26ctgrId%3D%26plnId%3D400132%26giftSetEvntId%3D%26areaNum%3D5%26code%3DLP1"
+ },
+ "deal-91ff309d9f00.html": {
+  "category": "기타",
+  "image": "https://eyoumall.godohosting.com/pages/asu/210507/b/5-1.jpg",
+  "last_seen": "2027-01-01T20:43:34+09:00",
+  "name": "비스카 2in1 키높이 에어써큘레이터 기계식 화이트 VK-PE700AC",
+  "price": 39999,
+  "slug": "deal-91ff309d9f00.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D361205"
  },
  "deal-920e7ef1f872.html": {
   "category": "식품",
@@ -4305,7 +4362,7 @@
   "category": "여행",
   "ended_at": "2026-12-14T15:34:34+09:00",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_29003%2F20241008010030_lcvE4%2Fjpg",
-  "last_seen": "2027-01-01T17:09:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "오사카 라피트 예약｜간사이 공항 ⇄ 난바역 (편도/왕복)",
   "price": 12748,
   "slug": "deal-9a3df66ea034.html",
@@ -4469,6 +4526,7 @@
  },
  "deal-9e3550390ec2.html": {
   "category": "생활",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/9e30c0bcf11747201163.png",
   "last_seen": "2027-01-01T07:17:05+09:00",
   "name": "[디어스킨] 팬티라이너 슈퍼롱 30매, 3개",
@@ -4556,7 +4614,7 @@
   "category": "생활",
   "ended_at": "2026-12-23T11:48:09+09:00",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fd2v80xjmx68n4w.cloudfront.net%2Fgigs%2FPDx201681280006.png",
-  "last_seen": "2027-01-01T17:09:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "2026 최단기간 한번에 합격하는 정보보안기사",
   "price": 39000,
   "slug": "deal-a26c574e7618.html",
@@ -4604,6 +4662,7 @@
  },
  "deal-a43f940cd71c.html": {
   "category": "식품",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/6/0/8/5/9/doUju/4373460859_236042092.jpg",
   "last_seen": "2027-01-01T07:17:05+09:00",
   "name": "[대한민국농수산] 국내산 자포니카 민물장어 1kg(손질 후 700g내외)",
@@ -4643,6 +4702,7 @@
  },
  "deal-a6477d1555ff.html": {
   "category": "기타",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/937/20260104153732172.jpg",
   "last_seen": "2027-01-01T07:05:05+09:00",
   "name": "[무료배송]스팸 클래식 200gX10개",
@@ -4937,6 +4997,7 @@
  },
  "deal-b0af83e0e731.html": {
   "category": "식품",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/010/20260914185018905.jpg",
   "last_seen": "2027-01-01T07:17:05+09:00",
   "name": "[무료배송]햇반 닭갈비 440g, 2개+차돌깍두기 410g, 2개+스팸김치볶음밥 440g, 2개 (총6개)",
@@ -5075,6 +5136,7 @@
  },
  "deal-b4ce44960329.html": {
   "category": "식품",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/665/20261008103936151.png",
   "last_seen": "2027-01-01T07:17:05+09:00",
   "name": "[무료배송]고메 샤오롱바오 141g, 3개+고메 새우하가우 135g, 3개 (총6개)",
@@ -5153,7 +5215,7 @@
   "category": "여행",
   "ended_at": "2026-12-23T11:48:09+09:00",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_35992%2F20260731094936_6R8OP%2Fpng",
-  "last_seen": "2027-01-01T17:08:03+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "유니버설 스튜디오 재팬 입장권",
   "price": 48400,
   "slug": "deal-b63a729af230.html",
@@ -5221,7 +5283,7 @@
   "category": "생활",
   "ended_at": "2026-12-23T11:48:09+09:00",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fstatic.cdn.kmong.com%2Fgigs%2FWlm2I1789375399.jpg",
-  "last_seen": "2027-01-01T17:09:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "팔리는 마케팅이 포함된 상세페이지 템플릿 +가이드북",
   "price": 45000,
   "slug": "deal-b970d066d3ee.html",
@@ -5268,6 +5330,7 @@
  },
  "deal-bb527ef8792e.html": {
   "category": "식품",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/5/6/0/2/8/uiXKa/23256028_245740120_05.webp",
   "last_seen": "2027-01-01T07:17:05+09:00",
   "name": "[리뷰 1.9만] 하누소 갈비탕 700g x 5팩 +고기소스",
@@ -5852,6 +5915,15 @@
   "slug": "deal-d3e4774db890.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662120"
  },
+ "deal-d48fc67bf1c6.html": {
+  "category": "기타",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/0/9/0/9/5/aCxZl/2925409095_245530103_05.webp",
+  "last_seen": "2027-01-01T20:43:34+09:00",
+  "name": "[누적판매 20만개] 알티지 오메가3 밸런스 90캡슐 (3개월분)",
+  "price": 21040,
+  "slug": "deal-d48fc67bf1c6.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2925409095"
+ },
  "deal-d4d6ff34d883.html": {
   "category": "기타",
   "ended_at": "2026-12-21T02:53:54+09:00",
@@ -6332,7 +6404,7 @@
   "category": "생활",
   "ended_at": "2026-12-23T07:21:00+09:00",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fd2v80xjmx68n4w.cloudfront.net%2Fgigs%2FHwzA01653265732.jpg",
-  "last_seen": "2027-01-01T17:09:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "100채 매도 경험, 부동산 법인 투자 스킬",
   "price": 19000,
   "slug": "deal-e9059ab75ef1.html",
@@ -6341,7 +6413,7 @@
  "deal-e95a7feb1e52.html": {
   "category": "식품",
   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/6/7/0/9/6/HvqyD/4918367096_245872510_05.webp",
-  "last_seen": "2027-01-01T07:17:05+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "부산깡통시장 어육 80% 꼬치어묵 30개(10개입x3봉)+소스3봉",
   "price": 10970,
   "slug": "deal-e95a7feb1e52.html",
@@ -6436,6 +6508,15 @@
   "price": 6980,
   "slug": "deal-ebd83065b29f.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b735e&url=https%3A%2F%2Femart.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000609556510%26siteNo%3D6001%26salestrNo%3D2037"
+ },
+ "deal-ec0cc29f26b2.html": {
+  "category": "기타",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/1/6/5/7/1/4/vXcTg/9834165714_B.webp",
+  "last_seen": "2027-01-01T20:43:34+09:00",
+  "name": "[당도 13-14브릭스] 제주 햇 한라봉 3kg 정품 혼합과 (맛 당도 품질 보장)",
+  "price": 15230,
+  "slug": "deal-ec0cc29f26b2.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9834165714"
  },
  "deal-ed5779871cc7.html": {
   "category": "기타",
@@ -6582,7 +6663,7 @@
  "deal-f26476743b39.html": {
   "category": "식품",
   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/8/9/5/4/6/tZYIL/8210989546_245928546_05.webp",
-  "last_seen": "2027-01-01T12:04:40+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "[햅쌀] [특등급] 26년산 밥맛좋은 새청무 10kg",
   "price": 35190,
   "slug": "deal-f26476743b39.html",
@@ -6656,6 +6737,15 @@
   "price": 12530,
   "slug": "deal-f409f9f77f78.html",
   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F344717872%3F_n_m2%3Db_linkprice%26gSeq%3D3276224389%26partnerid%3Db_linkprice%26mt%3D20260711111134"
+ },
+ "deal-f509c6311466.html": {
+  "category": "기타",
+  "image": "https://cdn.011st.com/11dims/resize/300/11src/product/6913340377/B.webp?132298168",
+  "last_seen": "2027-01-01T20:43:34+09:00",
+  "name": "캐츠랑 전연령 비타플러스 고양이 사료, 5kg, 3개",
+  "price": 37900,
+  "slug": "deal-f509c6311466.html",
+  "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6913340377"
  },
  "deal-f5b1c7cfd814.html": {
   "category": "기타",
@@ -6756,6 +6846,7 @@
  },
  "deal-f8a3f6400ba6.html": {
   "category": "기타",
+  "ended_at": "2027-01-01T20:43:34+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/20260114/642_180642_1.jpg",
   "last_seen": "2027-01-01T07:17:05+09:00",
   "name": "맛밤 42g, 10개",
@@ -6935,7 +7026,7 @@
   "category": "식품",
   "ended_at": "2027-01-01T12:04:40+09:00",
   "image": "https://img.cjthemarket.com/images/file/product/062/20260318163210828.jpg",
-  "last_seen": "2027-01-01T17:08:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "[박스특가]햇반 찰잡곡밥 210g, 36개",
   "price": 45540,
   "slug": "deal-ffa7c4eaa111.html",
@@ -6945,7 +7036,7 @@
   "category": "여행",
   "ended_at": "2026-12-23T07:21:00+09:00",
   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fimage.kkday.com%2Fimage%2Fget%2Fw_600%252Cc_fit%2Fs1.kkday.com%2Fproduct_21443%2F20210616073428_002Ko%2Fjpg",
-  "last_seen": "2027-01-01T17:09:35+09:00",
+  "last_seen": "2027-01-01T20:43:34+09:00",
   "name": "대구 아쿠아리움 입장권",
   "price": 24000,
   "slug": "deal-ffea70bff225.html",
