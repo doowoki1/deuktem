@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T07:12:24+09:00",
- "generated_at_label": "01.02 07:12",
+ "generated_at": "2027-01-02T08:30:17+09:00",
+ "generated_at_label": "01.02 08:30",
  "source": "coupang-partners",
  "note": "",
  "stats": {
@@ -8,8 +8,8 @@
   "rocket": 0,
   "drops": 4,
   "avg_drop": 2,
-  "min_price": 442,
-  "cheapest": "제대로 채우다 뜨끈한 국탕류 3종 모음 (육개장/소머리곰탕/파주장단콩비지찌개)"
+  "min_price": 210,
+  "cheapest": "[정성담은] 뼈없는 칼집 돼지왕구이 600g"
  },
  "items": [
   {
@@ -29,7 +29,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -119,7 +119,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-09T12:46:59+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2026-12-09T12:33:32+09:00",
@@ -265,7 +265,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-29T19:48:02+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2026-12-29T17:08:24+09:00",
@@ -307,7 +307,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2027-01-01T00:38:29+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2026-12-31T19:39:40+09:00",
@@ -322,6 +322,36 @@
    "high": 54283,
    "drop": 349,
    "drop_pct": 1,
+   "best_price": true
+  },
+  {
+   "id": "sdk-6edb77df158d",
+   "name": "[정성담은] 뼈없는 칼집 돼지왕구이 600g",
+   "price": 210,
+   "base_price": 210,
+   "image": "http://www.eyoumall.co.kr/shop/img/goods663751.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663751",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T08:30:17+09:00",
+     210
+    ]
+   ],
+   "low": 210,
+   "high": 210,
+   "drop": 0,
+   "drop_pct": 0,
    "best_price": true
   },
   {
@@ -427,6 +457,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-e7970b12d6c7",
+   "name": "골라앤골라 저알러지 국내산 애견간식 60g 3종",
+   "price": 999,
+   "base_price": 3000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261230/b/1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D665271%26mode%3Devent",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T08:30:17+09:00",
+     999
+    ]
+   ],
+   "low": 999,
+   "high": 999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-5c7464614087",
    "name": "맛간식/나쵸/팝콘 스낵 골라담기",
    "price": 1700,
@@ -442,8 +502,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "first_seen": "2027-01-02T08:30:17+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2027-01-02T07:12:24+09:00",
@@ -547,6 +607,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-d27aab81d675",
+   "name": "웰리즈 식물성 NMN 트리플에스 파이토 500mg x 60정 (2개월분)",
+   "price": 2999,
+   "base_price": 13900,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261216/b/28.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664022",
+   "category": "기타",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2027-01-02T08:30:17+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T02:18:17+09:00",
+     2999
+    ]
+   ],
+   "low": 2999,
+   "high": 2999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-50e604f0d60f",
+   "name": "[제모크림의 1위] 바디네이처 키트 제모크림 언더밤 앤 비키니 워드 오키드 75ml",
+   "price": 2999,
+   "base_price": 9240,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261223/b/10.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664776",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "2027-01-01T17:09:35+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-01T17:08:03+09:00",
+     2999
+    ]
+   ],
+   "low": 2999,
+   "high": 2999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-12462b75360c",
    "name": "크노르 치킨스톡 파우더 120g",
    "price": 2999,
@@ -577,12 +697,12 @@
    "best_price": true
   },
   {
-   "id": "sdk-d27aab81d675",
-   "name": "웰리즈 식물성 NMN 트리플에스 파이토 500mg x 60정 (2개월분)",
-   "price": 2999,
-   "base_price": 13900,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261216/b/28.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664022",
+   "id": "sdk-f2691ff6d189",
+   "name": "코시코우지 미소된장 1kg",
+   "price": 3999,
+   "base_price": 18000,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261218/b/20.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664378",
    "category": "기타",
    "keyword": "",
    "source": "adpick_sdk",
@@ -592,46 +712,16 @@
    "commission": "2.8%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2027-01-02T02:18:17+09:00",
-   "history": [
-    [
-     "2027-01-02T02:18:17+09:00",
-     2999
-    ]
-   ],
-   "low": 2999,
-   "high": 2999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-50e604f0d60f",
-   "name": "[제모크림의 1위] 바디네이처 키트 제모크림 언더밤 앤 비키니 워드 오키드 75ml",
-   "price": 2999,
-   "base_price": 9240,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261223/b/10.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664776",
-   "category": "뷰티",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
    "first_seen": "2027-01-01T17:09:35+09:00",
-   "last_seen": "2027-01-01T20:43:34+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2027-01-01T17:08:03+09:00",
-     2999
+     3999
     ]
    ],
-   "low": 2999,
-   "high": 2999,
+   "low": 3999,
+   "high": 3999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -653,36 +743,6 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2027-01-01T17:08:35+09:00",
-   "last_seen": "2027-01-02T02:18:17+09:00",
-   "history": [
-    [
-     "2027-01-01T17:08:03+09:00",
-     3999
-    ]
-   ],
-   "low": 3999,
-   "high": 3999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-f2691ff6d189",
-   "name": "코시코우지 미소된장 1kg",
-   "price": 3999,
-   "base_price": 18000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/261218/b/20.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664378",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2027-01-01T17:09:35+09:00",
    "last_seen": "2027-01-02T02:18:17+09:00",
    "history": [
     [
@@ -802,8 +862,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "first_seen": "2027-01-02T08:30:17+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2027-01-02T07:12:24+09:00",
@@ -907,6 +967,66 @@
    "best_price": true
   },
   {
+   "id": "sdk-953cb75e3b74",
+   "name": "유브이셀 슈퍼 콜라겐 브이 리프팅 마스크팩 10매입",
+   "price": 7900,
+   "base_price": 79000,
+   "image": "http://www.eyoumall.co.kr/shop/img/goods663021.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663021",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T08:30:17+09:00",
+     7900
+    ]
+   ],
+   "low": 7900,
+   "high": 7900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-680176d70a89",
+   "name": "[올리브영판매상품] 블리블리 나노 스피큘 1200 리프팅 크림 50ml",
+   "price": 7999,
+   "base_price": 23850,
+   "image": "https://eyoumall.godohosting.com/pages/asu/261225/b/3.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664838",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T08:30:17+09:00",
+     7999
+    ]
+   ],
+   "low": 7999,
+   "high": 7999,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-5c8040908163",
    "name": "웰러스 장에는 유산균 프로바이오틱스 400mg x 300캡슐(10개월분)",
    "price": 7999,
@@ -953,7 +1073,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-23T07:21:00+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2026-12-23T06:54:49+09:00",
@@ -1073,7 +1193,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2027-01-02T05:19:28+09:00",
-   "last_seen": "2027-01-02T05:19:28+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2027-01-02T02:18:17+09:00",
@@ -1601,6 +1721,36 @@
    "best_price": true
   },
   {
+   "id": "sdk-5eff18c187c2",
+   "name": "기초건강 닥터뉴트리 11종 골라담기",
+   "price": 15900,
+   "base_price": 15900,
+   "image": "https://asset.cjthemarket.com/images/file/product/109/20261014110624545.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3DS0005793",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T08:30:17+09:00",
+     15900
+    ]
+   ],
+   "low": 15900,
+   "high": 15900,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
    "id": "sdk-36ba7f00f53c",
    "name": "성균관 뼈를위한 검은콩 고칼슘 두유 190ml x 48팩",
    "price": 15900,
@@ -1767,7 +1917,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2026-12-31T19:39:40+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2026-12-31T17:20:39+09:00",
@@ -1806,6 +1956,36 @@
    ],
    "low": 19745,
    "high": 19745,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-41650ca1b027",
+   "name": "[홈쇼핑상품] H2 옴므 올인원 남성화장품 200mlx2개+(파우치10장증정)",
+   "price": 19999,
+   "base_price": 59600,
+   "image": "https://eyoumall.godohosting.com/pages/asu/251017/b/105.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D606824",
+   "category": "뷰티",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "이유몰",
+   "mall_name": "이유몰",
+   "commission": "2.8%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T08:30:17+09:00",
+     19999
+    ]
+   ],
+   "low": 19999,
+   "high": 19999,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1887,7 +2067,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2027-01-02T07:12:24+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2027-01-02T05:19:28+09:00",
@@ -1896,6 +2076,36 @@
    ],
    "low": 23850,
    "high": 23850,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-0e44a22cd5b3",
+   "name": "[심야마트] 오뚜기 맛있는 볶음밥 225g 4종 5+5 골라담기 / 계란 베이컨김치 새우 쇠고기",
+   "price": 23900,
+   "base_price": 25440,
+   "image": "https://cdn.011st.com/11dims/resize/300/11src/product/9853660645/B.webp?952977171",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9853660645",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "11번가",
+   "mall_name": "11번가",
+   "commission": "최대 2.1%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T08:30:17+09:00",
+     23900
+    ]
+   ],
+   "low": 23900,
+   "high": 23900,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -1947,7 +2157,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2027-01-01T00:38:29+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2026-12-31T19:39:40+09:00",
@@ -2126,8 +2336,8 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2027-01-02T05:19:28+09:00",
+   "first_seen": "2027-01-02T08:30:17+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2027-01-02T05:19:28+09:00",
@@ -2246,11 +2456,41 @@
    "commission": "1.6%",
    "rocket": false,
    "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "first_seen": "2027-01-02T08:30:17+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2027-01-02T07:12:24+09:00",
+     29104
+    ]
+   ],
+   "low": 29104,
+   "high": 29104,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-efbbe8d2c403",
+   "name": "[무료배송]햇반 닭갈비 440g, 2개+차돌깍두기 410g, 2개+스팸김치볶음밥 440g, 2개 (총6개)",
+   "price": 29104,
+   "base_price": 43440,
+   "image": "https://img.cjthemarket.com/images/file/product/010/20260914185018905.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223105",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T08:30:17+09:00",
      29104
     ]
    ],
@@ -2341,7 +2581,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2027-01-01T07:05:05+09:00",
-   "last_seen": "2027-01-02T02:18:17+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2027-01-01T03:39:01+09:00",
@@ -2350,6 +2590,36 @@
    ],
    "low": 30195,
    "high": 30195,
+   "drop": 0,
+   "drop_pct": 0,
+   "best_price": true
+  },
+  {
+   "id": "sdk-a9a6428ac2bb",
+   "name": "[박스특가]햇반 윤기가득쌀밥 210g, 24개",
+   "price": 30636,
+   "base_price": 44400,
+   "image": "https://img.cjthemarket.com/images/file/product/684/20260318155605571.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40213292%26spclCtgrId%3D%26ctgrId%3D%26plnId%3D300004%26areaNum%3D2",
+   "category": "식품",
+   "keyword": "",
+   "source": "adpick_sdk",
+   "platform": "other",
+   "platform_label": "CJ 더 마켓",
+   "mall_name": "CJ 더 마켓",
+   "commission": "1.6%",
+   "rocket": false,
+   "free_shipping": false,
+   "first_seen": "",
+   "last_seen": "2027-01-02T08:30:17+09:00",
+   "history": [
+    [
+     "2027-01-02T08:30:17+09:00",
+     30636
+    ]
+   ],
+   "low": 30636,
+   "high": 30636,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
@@ -2641,7 +2911,7 @@
    "rocket": false,
    "free_shipping": false,
    "first_seen": "2027-01-01T00:38:29+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
+   "last_seen": "2027-01-02T08:30:17+09:00",
    "history": [
     [
      "2026-12-31T19:39:40+09:00",
@@ -2650,276 +2920,6 @@
    ],
    "low": 39000,
    "high": 39000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5e3bf969f73d",
-   "name": "[박스특가]맛콩 검은콩 50g, 40개",
-   "price": 39336,
-   "base_price": 119200,
-   "image": "https://img.cjthemarket.com/images/file/product/798/20260325175145673.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40227217",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2027-01-01T07:05:05+09:00",
-   "last_seen": "2027-01-02T02:18:17+09:00",
-   "history": [
-    [
-     "2027-01-01T00:38:29+09:00",
-     39336
-    ]
-   ],
-   "low": 39336,
-   "high": 39336,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-3e9ce9f3a6ae",
-   "name": "비스카 2in1 키높이 에어써큘레이터 기계식 화이트 VK-PE700AC",
-   "price": 39999,
-   "base_price": 109000,
-   "image": "https://eyoumall.godohosting.com/pages/asu/210507/b/5-1.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D361205",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "이유몰",
-   "mall_name": "이유몰",
-   "commission": "2.8%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2027-01-02T07:12:24+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
-   "history": [
-    [
-     "2027-01-01T20:43:34+09:00",
-     39999
-    ]
-   ],
-   "low": 39999,
-   "high": 39999,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-738cc486429b",
-   "name": "[박스특가]햇반 귀리흑미 곤약밥 150g, 24개",
-   "price": 40766,
-   "base_price": 71520,
-   "image": "https://asset.cjthemarket.com/images/file/product/597/20261103234646969.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189184",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2027-01-01T20:43:34+09:00",
-   "last_seen": "2027-01-01T20:43:34+09:00",
-   "history": [
-    [
-     "2027-01-01T17:08:35+09:00",
-     40766
-    ]
-   ],
-   "low": 40766,
-   "high": 40766,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-122b78f461fc",
-   "name": "[UPCYCLE]햇반 윤기가득쌀밥 210g, 36개",
-   "price": 43848,
-   "base_price": 75600,
-   "image": "https://img.cjthemarket.com/images/file/product/987/20260318155658787.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40213293",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2027-01-02T05:19:28+09:00",
-   "history": [
-    [
-     "2027-01-02T05:19:28+09:00",
-     43848
-    ]
-   ],
-   "low": 43848,
-   "high": 43848,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "reco-1a4f79ee1beb",
-   "name": "팔리는 마케팅이 포함된 상세페이지 템플릿 +가이드북",
-   "price": 45000,
-   "base_price": 45000,
-   "image": "https://d2iaagr1j041pi.cloudfront.net/apis/imageshop.php?f=https%3A%2F%2Fstatic.cdn.kmong.com%2Fgigs%2FWlm2I1789375399.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=b3347&url=https%3A%2F%2Fkmong.com%2Fgig%2F409964",
-   "category": "서비스",
-   "keyword": "",
-   "source": "adpick_reco",
-   "platform": "kmong",
-   "platform_label": "크몽",
-   "mall_name": "크몽",
-   "commission": "최대 3.5%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2027-01-01T17:08:35+09:00",
-   "last_seen": "2027-01-02T07:12:24+09:00",
-   "history": [
-    [
-     "2027-01-01T17:08:03+09:00",
-     45000
-    ]
-   ],
-   "low": 45000,
-   "high": 45000,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-b2939d133ce7",
-   "name": "[박스특가]햇반 잡곡밥 210g, 36개",
-   "price": 45540,
-   "base_price": 99000,
-   "image": "https://img.cjthemarket.com/images/file/product/877/20260318163116369.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40189153%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D41",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2027-01-02T07:12:24+09:00",
-   "history": [
-    [
-     "2027-01-02T07:12:24+09:00",
-     45540
-    ]
-   ],
-   "low": 45540,
-   "high": 45540,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-10c796d66ce5",
-   "name": "[박스특가]햇반 찰잡곡밥 210g, 36개",
-   "price": 45540,
-   "base_price": 99000,
-   "image": "https://img.cjthemarket.com/images/file/product/062/20260318163210828.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189156",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "2027-01-01T20:43:34+09:00",
-   "last_seen": "2027-01-01T20:43:34+09:00",
-   "history": [
-    [
-     "2027-01-01T17:08:35+09:00",
-     45540
-    ]
-   ],
-   "low": 45540,
-   "high": 45540,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-5d356af555d7",
-   "name": "[36팩/42팩] 빙그레 더단백 드링크 8종 골라담기",
-   "price": 46800,
-   "base_price": 52000,
-   "image": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/2/4/6/5/9/pDQXc/4283924659_244987531_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4283924659",
-   "category": "기타",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "11번가",
-   "mall_name": "11번가",
-   "commission": "최대 2.1%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2027-01-01T20:43:34+09:00",
-   "history": [
-    [
-     "2027-01-01T20:43:34+09:00",
-     46800
-    ]
-   ],
-   "low": 46800,
-   "high": 46800,
-   "drop": 0,
-   "drop_pct": 0,
-   "best_price": true
-  },
-  {
-   "id": "sdk-e6f75a578af4",
-   "name": "[박스특가]햇반 발아현미밥 210g, 36개",
-   "price": 47520,
-   "base_price": 99000,
-   "image": "https://img.cjthemarket.com/images/file/product/840/20260318155412489.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=6ad2b6&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40189157",
-   "category": "식품",
-   "keyword": "",
-   "source": "adpick_sdk",
-   "platform": "other",
-   "platform_label": "CJ 더 마켓",
-   "mall_name": "CJ 더 마켓",
-   "commission": "1.6%",
-   "rocket": false,
-   "free_shipping": false,
-   "first_seen": "",
-   "last_seen": "2027-01-01T20:43:34+09:00",
-   "history": [
-    [
-     "2027-01-01T20:43:34+09:00",
-     47520
-    ]
-   ],
-   "low": 47520,
-   "high": 47520,
    "drop": 0,
    "drop_pct": 0,
    "best_price": true
